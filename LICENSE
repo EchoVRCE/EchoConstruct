@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Scope of this licence
-
-This licence covers only original EchoConstruct code and documentation. It does not cover, and grants no rights
-in, the following files, which are adapted from Echo VR's shaders for interoperability and are not original
-EchoConstruct work (NOTICE, "Adapted game shaders", lists them and explains their status):
-
-  src/renderer/shaders/programs/*.hlsli  (every file in that folder)
-  the other files listed in NOTICE under "Adapted game shaders"
-
-Nor does it grant any rights in Echo VR, its assets, its data formats or anything derived from its data.
