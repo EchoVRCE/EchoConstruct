@@ -4,6 +4,7 @@
 # <OutDir>\stage, writes MANIFEST.txt (sha256 of every file), runs check_package.ps1 on the folder and on the zip,
 # package\package_report.py (pages, licences, file list against -Previous) and verify_package.ps1 (starts it from an
 # empty folder with empty settings). The version comes from CMakeLists.txt.
+#   -Version <v>      another version than CMakeLists.txt says; GitHub's build takes it from next_version.ps1
 #   -QuestData <dir>  the map verify_package.ps1 makes is exported for Quest too, and quest_export_verify checks it
 #   -SkipBuild        <BuildDir> is a finished release build already
 #   -NoGameData       instead of -Corpus, for a PC without the game's files or a graphics card (.github\workflows\build.yml):
@@ -23,7 +24,8 @@ param(
   [switch]$SkipBuild,
   [switch]$NoGameData,
   [string]$Toolset = "14.38",
-  [string]$Draft = ""
+  [string]$Draft = "",
+  [string]$Version = ""
 )
 $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -38,7 +40,8 @@ foreach ($dir in $BuildDir, $OutDir) {
 }
 $cmakeLists = [IO.File]::ReadAllText((Join-Path $repo "CMakeLists.txt"))
 if ($cmakeLists -notmatch '(?m)^set\(ECHO_RELEASE_VERSION "([0-9]+\.[0-9]+\.[0-9]+)"\)') { throw "CMakeLists.txt sets no ECHO_RELEASE_VERSION" }
-$Version = $Matches[1]
+if (-not $Version) { $Version = $Matches[1] }
+if ($Version -notmatch '^[0-9]+\.[0-9]+\.[0-9]+$') { throw "-Version $Version is not a number like 1.0.1" }
 if ($Previous -and -not (Test-Path -LiteralPath $Previous -PathType Leaf)) { throw "-Previous $Previous is not a file." }
 # check_package checks the shipped fits against the game corpus; refuse here rather than after the build.
 if ($NoGameData) {
@@ -105,7 +108,7 @@ function Invoke-BuildAndInstall {
   if ($QuestData) { $targets += " quest_export_verify" }
   $steps = @()
   if (-not $SkipBuild) {
-    $steps += "cmake -S `"$repo`" -B `"$BuildDir`" -G Ninja -DCMAKE_BUILD_TYPE=Release -DECHO_DEV_PATHS=OFF >> `"$log`" 2>&1 || goto done"
+    $steps += "cmake -S `"$repo`" -B `"$BuildDir`" -G Ninja -DCMAKE_BUILD_TYPE=Release -DECHO_DEV_PATHS=OFF -DECHO_BUILD_VERSION=$Version >> `"$log`" 2>&1 || goto done"
     $steps += "cmake --build `"$BuildDir`" --target $targets -j $Jobs >> `"$log`" 2>&1 || goto done"
   }
   $steps += "cmake --install `"$BuildDir`" --prefix `"$stage`" --component runtime >> `"$log`" 2>&1 || goto done"

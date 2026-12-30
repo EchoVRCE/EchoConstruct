@@ -185,6 +185,11 @@ target_link_libraries(mcp PUBLIC ws2_32 advapi32)
 # The one place the version is written: About, the logs, exported maps, the programs' file properties and tools/package.ps1
 # take it from here. Not a cache entry, or an old build folder would keep the old number.
 set(ECHO_RELEASE_VERSION "1.0.0")
+set(ECHO_RELEASE_NOTES "docs/RELEASE_NOTES_${ECHO_RELEASE_VERSION}.md")
+# tools/package.ps1 always passes this one: GitHub's build counts the last number up by itself (tools/next_version.ps1).
+if(ECHO_BUILD_VERSION)
+    set(ECHO_RELEASE_VERSION "${ECHO_BUILD_VERSION}")
+endif()
 # Windows shows this under a program's Properties > Details.
 function(echo_file_properties target description)
     string(REPLACE "." "," ECHO_RC_VERSION "${ECHO_RELEASE_VERSION}.0")
@@ -1215,7 +1220,7 @@ install(FILES "${CMAKE_CURRENT_SOURCE_DIR}/data/script_exit_pins.tsv" "${CMAKE_C
 install(DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/tools/script-harness/catalog/" DESTINATION script/catalog COMPONENT runtime
     FILES_MATCHING PATTERN "*.tsv")
 install(FILES ${echo_beside_exe_data} LICENSE NOTICE README.md THIRD_PARTY_NOTICES.txt DESTINATION . COMPONENT runtime)
-install(FILES docs/USER_GUIDE.md docs/HOSTING_CUSTOM_MAPS.md "docs/RELEASE_NOTES_${ECHO_RELEASE_VERSION}.md" DESTINATION docs COMPONENT runtime)
+install(FILES docs/USER_GUIDE.md docs/HOSTING_CUSTOM_MAPS.md "${ECHO_RELEASE_NOTES}" DESTINATION docs COMPONENT runtime)
 install(DIRECTORY docs/creator/ DESTINATION docs/creator COMPONENT runtime FILES_MATCHING PATTERN "*.md")
 # Apache-2.0 4(d): a NOTICE file ships with its licence (nevr-sdk). Monocypher spells it LICENCE.md.
 file(GLOB echo_third_party_licenses "${CMAKE_CURRENT_SOURCE_DIR}/third_party/*/LICENSE*"

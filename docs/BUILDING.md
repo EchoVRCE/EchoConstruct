@@ -53,8 +53,11 @@ all of it passed. The version is `ECHO_RELEASE_VERSION` in `CMakeLists.txt`, and
 Then follow [CLEAN_MACHINE_CHECKLIST.md](CLEAN_MACHINE_CHECKLIST.md) before giving the zip to anyone.
 
 GitHub builds the download (`.github/workflows/build.yml`). It has no game files, so it runs `package.ps1 -NoGameData`, which leaves out
-the checks that need them or a graphics card and says so. Run `tools\check_built_zip.ps1` on that zip before you publish it: it does the
-rest on a PC with the game's files. A tag `v*` makes a draft pre-release.
+the checks that need them or a graphics card and says so. Run `tools\check_built_zip.ps1` on that zip before you make it a full release:
+it does the rest on a PC with the game's files.
+
+To release: **Actions**, **Build**, **Run workflow** on `main`. It builds, then publishes a pre-release. The last number goes up by itself:
+1.0.1 after 1.0.0. For 1.1.0 or 2.0.0, write that number in `CMakeLists.txt` and add its release notes first. Untick **Publish** for a try.
 
 The zip's `EvrMapLoader.dll` is the finished file in `loader/prebuilt`, not one from the build.
 
