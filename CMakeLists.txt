@@ -173,7 +173,7 @@ add_custom_command(
     OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/generated/codegen_fingerprint.hpp"
     COMMAND "${CMAKE_COMMAND}" "-DINPUTS=${CMAKE_CURRENT_BINARY_DIR}/generated/codegen_fingerprint_inputs.txt"
             "-DSOURCE_DIR=${CMAKE_CURRENT_SOURCE_DIR}" "-DOUTPUT=${CMAKE_CURRENT_BINARY_DIR}/generated/codegen_fingerprint.hpp"
-            -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/codegen_fingerprint.cmake"
+            "-DSCRIPT=${CMAKE_CURRENT_SOURCE_DIR}/cmake/codegen_fingerprint.cmake" -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/run_script.cmake"
     DEPENDS ${codegen_fingerprint_inputs} "${CMAKE_CURRENT_BINARY_DIR}/generated/codegen_fingerprint_inputs.txt"
             "${CMAKE_CURRENT_SOURCE_DIR}/cmake/codegen_fingerprint.cmake"
     COMMENT "Fingerprinting the script codegen"
@@ -843,7 +843,8 @@ set(echo_fit_code_header "${CMAKE_BINARY_DIR}/generated/fit_code.hpp")
 # The header is rewritten only when the hash moves, so an unchanged hash recompiles nothing; the stamp is the output.
 add_custom_command(OUTPUT "${CMAKE_BINARY_DIR}/generated/fit_code.stamp" BYPRODUCTS "${echo_fit_code_header}"
     COMMAND "${CMAKE_COMMAND}" "-DFIT_LIST=${echo_fit_list}" "-DFIT_ROOT=${CMAKE_CURRENT_SOURCE_DIR}"
-        "-DFIT_OUT=${echo_fit_code_header}" "-DFIT_STAMP=${CMAKE_BINARY_DIR}/generated/fit_code.stamp" -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/hash_fit_sources.cmake"
+        "-DFIT_OUT=${echo_fit_code_header}" "-DFIT_STAMP=${CMAKE_BINARY_DIR}/generated/fit_code.stamp"
+        "-DSCRIPT=${CMAKE_CURRENT_SOURCE_DIR}/cmake/hash_fit_sources.cmake" -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/run_script.cmake"
     DEPENDS ${ECHO_FIT_SOURCES} "${echo_fit_list}" "${CMAKE_CURRENT_SOURCE_DIR}/cmake/hash_fit_sources.cmake"
     COMMENT "Hashing the lighting fit sources (kFitCode)" VERBATIM)
 foreach(target echo_editor)
@@ -992,7 +993,7 @@ add_custom_command(
     OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/generated/oracle_fingerprint.hpp"
     COMMAND "${CMAKE_COMMAND}" "-DINPUTS=${CMAKE_CURRENT_BINARY_DIR}/generated/oracle_fingerprint_inputs.txt"
             "-DSOURCE_DIR=${CMAKE_CURRENT_SOURCE_DIR}" "-DOUTPUT=${CMAKE_CURRENT_BINARY_DIR}/generated/oracle_fingerprint.hpp"
-            -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/oracle_fingerprint.cmake"
+            "-DSCRIPT=${CMAKE_CURRENT_SOURCE_DIR}/cmake/oracle_fingerprint.cmake" -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/run_script.cmake"
     DEPENDS ${oracle_fingerprint_inputs} "${CMAKE_CURRENT_BINARY_DIR}/generated/oracle_fingerprint_inputs.txt"
             "${CMAKE_CURRENT_SOURCE_DIR}/cmake/oracle_fingerprint.cmake"
     COMMENT "Fingerprinting the lift oracle's sources"
@@ -1128,7 +1129,7 @@ add_custom_command(
     COMMAND "${CMAKE_COMMAND}" "-DMANIFEST=${echo_baker_manifest}" "-DSOURCE_DIR=${CMAKE_CURRENT_SOURCE_DIR}"
             "-DBINARY_DIR=${CMAKE_CURRENT_BINARY_DIR}" "-DINPUTS_OUT=${echo_baker_inputs}"
             "-DOUTPUT=${echo_baker_build_source}" "-DSTAMP=${echo_baker_stamp}"
-            -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/baker_fingerprint.cmake"
+            "-DSCRIPT=${CMAKE_CURRENT_SOURCE_DIR}/cmake/baker_fingerprint.cmake" -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/run_script.cmake"
     DEPENDS ${echo_bake_objects} ${echo_bake_shell_objects} "${echo_baker_manifest}"
             "${CMAKE_CURRENT_SOURCE_DIR}/cmake/baker_fingerprint.cmake"
     COMMENT "baker fingerprint over ${echo_bake_targets}, the bake and capture-scene TUs outside them, and their headers"
