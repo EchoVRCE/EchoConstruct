@@ -1,0 +1,231 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	LensEffectNode	200	0
+lit	2	actor	7	0	\0
+lit	2	effectgroupname	2	6eb64549b82e85ae	\0
+lit	2	effectsequencename	2	6eb64549b82e85ae	\0
+lit	2	lenseffectcomp	2	ffffffffffffffff	\0
+lit	2	stopeffectonexit	4	1	\0
+lit	2	waitforend	4	1	\0
+node	3	SendAmbientSoundEventNode	400	0
+lit	3	actor	7	0	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	eventname	3	6eb64549b82e85ae	\0
+node	4	SetAmbientSoundRTPCNode	600	0
+lit	4	actor	7	0	\0
+lit	4	componentname	2	ffffffffffffffff	\0
+lit	4	rtpcname	3	6eb64549b82e85ae	\0
+lit	4	value	1	3f800000	\0
+node	5	SetAmbientSoundSwitchNode	800	0
+lit	5	actor	7	0	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	group	3	6eb64549b82e85ae	\0
+lit	5	value	3	6eb64549b82e85ae	\0
+node	6	SetSound2DRTPCNode	1000	0
+lit	6	rtpcname	3	6eb64549b82e85ae	\0
+lit	6	rtpcvalue	1	3f800000	\0
+node	7	SoundVolumeSetSwitchNode	1200	0
+lit	7	actor	7	0	\0
+lit	7	componentname	2	ffffffffffffffff	\0
+lit	7	switchgroup	3	6eb64549b82e85ae	\0
+lit	7	switchvalue	3	6eb64549b82e85ae	\0
+node	8	OpenSoundPortalNode	1400	0
+lit	8	actor	7	0	\0
+lit	8	blend	1	3f800000	\0
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	enable	4	1	\0
+node	9	ActivateAnimOverrideNode	1600	0
+lit	9	activate	4	1	\0
+lit	9	actor	2	ffffffffffffffff	\0
+lit	9	component	2	ffffffffffffffff	\0
+node	10	PauseAnimLayerNode	1800	0
+lit	10	actorname	2	ffffffffffffffff	\0
+lit	10	componentname	2	ffffffffffffffff	\0
+lit	10	layer	2	6eb64549b82e85ae	\0
+lit	10	resume	4	1	\0
+node	11	SetModelOffsetPositionNode	2000	0
+lit	11	actor	2	ffffffffffffffff	\0
+lit	11	model	2	6eb64549b82e85ae	\0
+lit	11	x	1	3f800000	\0
+lit	11	y	1	3f800000	\0
+lit	11	z	1	3f800000	\0
+node	12	SetModelOffsetRotationNode	2200	0
+lit	12	actor	2	ffffffffffffffff	\0
+lit	12	model	2	6eb64549b82e85ae	\0
+lit	12	pitch	1	3f800000	\0
+lit	12	roll	1	3f800000	\0
+lit	12	yaw	1	3f800000	\0
+node	13	SetModelOffsetScaleNode	2400	0
+lit	13	actor	2	ffffffffffffffff	\0
+lit	13	model	2	6eb64549b82e85ae	\0
+lit	13	nonuniform	4	1	\0
+lit	13	nuscale.x	1	3f800000	\0
+lit	13	nuscale.y	1	3f800000	\0
+lit	13	nuscale.z	1	3f800000	\0
+lit	13	scale	1	3f800000	\0
+node	14	SetLightOffsetNode	2600	0
+lit	14	actor	2	ffffffffffffffff	\0
+lit	14	light	2	6eb64549b82e85ae	\0
+lit	14	x	1	3f800000	\0
+lit	14	y	1	3f800000	\0
+lit	14	z	1	3f800000	\0
+node	15	SetModelLightAttenuationNode	2800	0
+lit	15	actor	2	ffffffffffffffff	\0
+lit	15	attenuation	1	3f800000	\0
+lit	15	hex	4	1	\0
+lit	15	light	2	6eb64549b82e85ae	\0
+lit	15	model	2	6eb64549b82e85ae	\0
+node	16	R15NetSetTeamNode	3000	0
+lit	16	actor	7	0	\0
+lit	16	componentname	2	ffffffffffffffff	\0
+lit	16	team	0	1	\0
+node	17	R15SetDampenerNode	3200	0
+lit	17	actorname	2	ffffffffffffffff	\0
+lit	17	angular	1	3f800000	\0
+lit	17	componentname	2	ffffffffffffffff	\0
+lit	17	linear	1	3f800000	\0
+lit	17	setangular	4	1	\0
+lit	17	setlinear	4	1	\0
+node	18	R15NetExplosionSetDamageFalloffExponentNode	3400	0
+lit	18	actor	2	ffffffffffffffff	\0
+lit	18	arg1	1	3f800000	\0
+lit	18	component	2	ffffffffffffffff	\0
+node	19	R15NetExplosionSetForceFalloffExponentNode	3600	0
+lit	19	actor	2	ffffffffffffffff	\0
+lit	19	arg1	1	3f800000	\0
+lit	19	component	2	ffffffffffffffff	\0
+node	20	R15NetExplosionSetNearForceImpulseNode	3800	0
+lit	20	actor	2	ffffffffffffffff	\0
+lit	20	arg1	1	3f800000	\0
+lit	20	component	2	ffffffffffffffff	\0
+node	21	R15NetExplosionSetNearForceRadiusNode	4000	0
+lit	21	actor	2	ffffffffffffffff	\0
+lit	21	arg1	1	3f800000	\0
+lit	21	component	2	ffffffffffffffff	\0
+node	22	R15NetExplosionSetFarForceImpulseNode	4200	0
+lit	22	actor	2	ffffffffffffffff	\0
+lit	22	arg1	1	3f800000	\0
+lit	22	component	2	ffffffffffffffff	\0
+node	23	R15NetExplosionSetFarForceRadiusNode	4400	0
+lit	23	actor	2	ffffffffffffffff	\0
+lit	23	arg1	1	3f800000	\0
+lit	23	component	2	ffffffffffffffff	\0
+node	24	R15NetGrenadePullPinNode	4600	0
+lit	24	actor	2	ffffffffffffffff	\0
+lit	24	component	2	ffffffffffffffff	\0
+node	25	R15NetGunFireNode	4800	0
+lit	25	actorname	2	ffffffffffffffff	\0
+lit	25	componentname	2	ffffffffffffffff	\0
+lit	25	damage	1	3f800000	\0
+lit	25	velocity.x	1	3f800000	\0
+lit	25	velocity.y	1	3f800000	\0
+lit	25	velocity.z	1	3f800000	\0
+node	26	R15NetGunSetSpreadDistributionNode	5000	0
+lit	26	actor	2	ffffffffffffffff	\0
+lit	26	arg1	1	3f800000	\0
+lit	26	component	2	ffffffffffffffff	\0
+node	27	R15NetTetherActivateNode	5200	0
+lit	27	actorname	2	ffffffffffffffff	\0
+lit	27	componentname	2	ffffffffffffffff	\0
+node	28	R15NetTetherDeactivateNode	5400	0
+lit	28	actorname	2	ffffffffffffffff	\0
+lit	28	componentname	2	ffffffffffffffff	\0
+node	29	R15NetTetherClearTargetNode	5600	0
+lit	29	actorname	2	ffffffffffffffff	\0
+lit	29	componentname	2	ffffffffffffffff	\0
+node	30	R15NetTetherReattachNode	5800	0
+lit	30	actorname	2	ffffffffffffffff	\0
+lit	30	componentname	2	ffffffffffffffff	\0
+lit	30	jntname	2	6eb64549b82e85ae	\0
+node	31	R15EnableNetSocketLinksNode	6000	0
+lit	31	actor	2	ffffffffffffffff	\0
+lit	31	component	2	ffffffffffffffff	\0
+lit	31	link	4	1	\0
+lit	31	unlink	4	1	\0
+node	32	R15EnableSocketLinksNode	6200	0
+lit	32	actor	2	ffffffffffffffff	\0
+lit	32	component	2	ffffffffffffffff	\0
+lit	32	link	4	1	\0
+lit	32	unlink	4	1	\0
+node	33	R15LinkSocketNode	6400	0
+lit	33	link	4	1	\0
+lit	33	socketactor	2	ffffffffffffffff	\0
+lit	33	socketcomponent	2	ffffffffffffffff	\0
+lit	33	socketplugactor	2	ffffffffffffffff	\0
+lit	33	socketplugcomponent	2	ffffffffffffffff	\0
+node	34	RemoveTagNode	6600	0
+lit	34	actorname	2	ffffffffffffffff	\0
+lit	34	componentname	2	ffffffffffffffff	\0
+lit	34	tag	2	6eb64549b82e85ae	\0
+node	35	PhysicsSetCannotSleepNode	6800	0
+lit	35	actorname	2	ffffffffffffffff	\0
+lit	35	cannotsleep	4	1	\0
+lit	35	componentname	2	ffffffffffffffff	\0
+node	36	PhysicsWarpInPlaceNode	7000	0
+lit	36	actor	7	0	\0
+lit	36	component	2	ffffffffffffffff	\0
+lit	36	freeze	4	1	\0
+node	37	SetBillboardTargetNode	7200	0
+lit	37	actorname	7	0	\0
+lit	37	componentname	2	ffffffffffffffff	\0
+lit	37	enable	4	1	\0
+lit	37	targetactorname	7	0	\0
+lit	37	targetcomponentname	2	ffffffffffffffff	\0
+node	38	SetCanvasPositionNode	7400	0
+lit	38	actorname	2	ffffffffffffffff	\0
+lit	38	componentname	2	ffffffffffffffff	\0
+lit	38	position.x	1	3f800000	\0
+lit	38	position.y	1	3f800000	\0
+lit	38	position.z	1	3f800000	\0
+node	39	RunScriptNode	7600	0
+lit	39	actor	2	ffffffffffffffff	\0
+lit	39	script	2	6eb64549b82e85ae	\0
+node	40	StopScriptNode	7800	0
+lit	40	actor	2	ffffffffffffffff	\0
+lit	40	script	2	6eb64549b82e85ae	\0
+node	41	R15NetRequestConnectedObjectTeleportNode	8000	0
+lit	41	actorname	2	ffffffffffffffff	\0
+lit	41	teleportactorsholdingontoself	4	1	\0
+lit	41	teleportobjects	4	1	\0
+lit	41	teleportremoteplayers	4	1	\0
+lit	41	teleporttoactor	2	ffffffffffffffff	\0
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15
+link	15	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	19
+link	19	0	20
+link	20	0	21
+link	21	0	22
+link	22	0	23
+link	23	0	24
+link	24	0	25
+link	25	0	26
+link	26	0	27
+link	27	0	28
+link	28	0	29
+link	29	0	30
+link	30	0	31
+link	31	0	32
+link	32	0	33
+link	33	0	34
+link	34	0	35
+link	35	0	36
+link	36	0	37
+link	37	0	38
+link	38	0	39
+link	39	0	40
+link	40	0	41

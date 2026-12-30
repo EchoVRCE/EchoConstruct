@@ -1,0 +1,218 @@
+ecgraph 1
+object	1460	mpl_mode_door/actor_7F6DED8DA0F37FE5_(2)
+object	1463	mpl_mode_door/blockout_box
+graph
+emk2-graph 2
+var	solved	int
+node	1	OnStart	32	72
+node	2	R15NetGameExpression	262	102
+node	3	Branch	514.5	102
+node	4	R15NetVolumeUserIdAtIndexExpression	812	868
+lit	4	actor	2	da0779b4bd6e7e95	Trigger zone 2
+lit	4	component	2	ffffffffffffffff	\0
+lit	4	index	0	0	\0
+node	5	R15NetUserExpression	1324.5	270
+node	6	R15NetVolumeNumberOfPlayersInVolumeExpression	1144.5	132
+lit	6	actor	2	da0779b4bd6e7e95	Trigger zone 2
+lit	6	component	2	ffffffffffffffff	\0
+node	7	GreaterInteger	1559.5	132
+lit	7	b	0	0	\0
+node	8	EqualInteger	1574.5	270
+lit	8	b	0	0	\0
+node	9	And	1787	132
+node	10	R15NetVolumeUserIdAtIndexExpression	812	1690
+lit	10	actor	2	d3f7e24ab7fbbfd3	Trigger zone 1
+lit	10	component	2	ffffffffffffffff	\0
+lit	10	index	0	0	\0
+node	11	R15NetUserExpression	1324.5	1092
+node	12	R15NetVolumeNumberOfPlayersInVolumeExpression	1144.5	954
+lit	12	actor	2	d3f7e24ab7fbbfd3	Trigger zone 1
+lit	12	component	2	ffffffffffffffff	\0
+node	13	GreaterInteger	1559.5	408
+lit	13	b	0	0	\0
+node	14	EqualInteger	1574.5	546
+lit	14	b	0	1	\0
+node	15	And	1787	270
+node	16	And	1984.5	132
+node	17	WaitUntil	2182	132
+node	18	DelayNode	2479.5	162
+lit	18	time	1	40000000	\0
+node	19	R15NetVolumeUserIdAtIndexExpression	2739.5	928
+lit	19	actor	2	da0779b4bd6e7e95	Trigger zone 2
+lit	19	component	2	ffffffffffffffff	\0
+lit	19	index	0	0	\0
+node	20	R15NetUserExpression	3252	330
+node	21	R15NetVolumeNumberOfPlayersInVolumeExpression	3072	192
+lit	21	actor	2	da0779b4bd6e7e95	Trigger zone 2
+lit	21	component	2	ffffffffffffffff	\0
+node	22	GreaterInteger	3487	192
+lit	22	b	0	0	\0
+node	23	EqualInteger	3502	330
+lit	23	b	0	0	\0
+node	24	And	3714.5	192
+node	25	R15NetVolumeUserIdAtIndexExpression	2739.5	1750
+lit	25	actor	2	d3f7e24ab7fbbfd3	Trigger zone 1
+lit	25	component	2	ffffffffffffffff	\0
+lit	25	index	0	0	\0
+node	26	R15NetUserExpression	3252	1152
+node	27	R15NetVolumeNumberOfPlayersInVolumeExpression	3072	1014
+lit	27	actor	2	d3f7e24ab7fbbfd3	Trigger zone 1
+lit	27	component	2	ffffffffffffffff	\0
+node	28	GreaterInteger	3487	468
+lit	28	b	0	0	\0
+node	29	EqualInteger	3502	606
+lit	29	b	0	1	\0
+node	30	And	3714.5	330
+node	31	And	3912	192
+node	32	Branch	4109.5	192
+node	33	GetVariable	4407	222
+nvar	33	solved
+node	34	AddIntegers	4597	222
+lit	34	b	0	1	\0
+node	35	SetVariable	4794.5	222
+nvar	35	solved
+node	36	R15NetPeerExpression	6629.5	816
+node	37	R15NetSendEventNode	6822	790
+lit	37	excludepeer	2	ffffffffffffffff	\0
+lit	37	name	2	4db684a84b925b9f	\0
+lit	37	relay	4	0	\0
+node	38	R15NetSetFlag	6302	484
+lit	38	actorname	2	ffffffffffffffff	\0
+lit	38	componentname	2	ffffffffffffffff	\0
+lit	38	instanced	4	0	\0
+lit	38	localvars	4	0	\0
+lit	38	name	2	6a9fe6eeda301e5a	door_open
+lit	38	value	4	1	\0
+node	39	R15NetSetFlag	6822	1066
+lit	39	actorname	2	ffffffffffffffff	\0
+lit	39	componentname	2	ffffffffffffffff	\0
+lit	39	instanced	4	0	\0
+lit	39	localvars	4	0	\0
+lit	39	name	2	6a9fe6eeda301e5a	door_open
+lit	39	value	4	0	\0
+node	40	DelayNode	6302	760
+lit	40	time	1	40400000	\0
+node	41	DelayNode	6302	906
+lit	41	time	1	40a00000	\0
+node	42	PlayTimeline	5579.5	282
+node	43	R15NetFlag	262	2148
+lit	43	actorname	2	ffffffffffffffff	\0
+lit	43	componentname	2	ffffffffffffffff	\0
+lit	43	instanced	4	0	\0
+lit	43	localvars	4	0	\0
+lit	43	name	2	6a9fe6eeda301e5a	door_open
+node	44	Branch	549.5	2096
+node	45	EnableActorNode	847	2126
+lit	45	actor	7	5b7	\0
+lit	45	enable	4	0	\0
+node	46	EnableActorNode	847	2298
+lit	46	actor	7	5b7	\0
+lit	46	enable	4	1	\0
+node	47	DelayNode	1122	2156
+lit	47	time	1	3e800000	\0
+node	48	OnStart	32	2066
+node	49	GetVariable	5062	408
+nvar	49	solved
+node	50	R15NetSetInt	5252	252
+lit	50	actorname	2	ffffffffffffffff	\0
+lit	50	componentname	2	ffffffffffffffff	\0
+lit	50	instanced	4	0	\0
+lit	50	localvars	4	0	\0
+lit	50	name	2	3af56a779777bc08	door_solved
+node	51	GetVariable	5817	312
+nvar	51	solved
+node	52	GreaterOrEqualInteger	6007	312
+lit	52	b	0	3	\0
+node	53	Branch	6302	312
+node	54	R15NetPeerExpression	6629.5	368
+node	55	R15NetSendEventNode	6822	342
+lit	55	excludepeer	2	ffffffffffffffff	\0
+lit	55	name	2	28a909aba15932fa	\0
+lit	55	relay	4	0	\0
+node	56	R15NetInt	1072	2860
+lit	56	actorname	2	ffffffffffffffff	\0
+lit	56	componentname	2	ffffffffffffffff	\0
+lit	56	instanced	4	0	\0
+lit	56	localvars	4	0	\0
+lit	56	name	2	3af56a779777bc08	door_solved
+node	57	OnStart	32	2614
+node	58	DelayNode	262	2644
+lit	58	time	1	3f000000	\0
+node	59	R15NetGameExpression	522	2674
+node	60	Branch	774.5	2674
+node	61	inttostring	1359.5	2834
+lit	61	numleadingzeros	0	0	\0
+node	62	ConcatenateText	1662	2808
+lit	62	a	6	0	OPENED: 
+node	63	SetText2Node	1897	2730
+lit	63	actorname	7	5b4	\0
+lit	63	componentname	2	35ec9a0128ec916f	CanvasUI
+lit	63	uiitemname	2	41d2c9281721020c	number
+link	40	0	37
+link	41	0	39
+link	48	0	44
+link	44	0	45
+link	45	0	47
+link	47	0	44
+link	44	1	46
+link	46	0	47
+link	1	0	3
+link	3	0	17
+link	17	0	18
+link	18	0	32
+link	32	0	35
+link	35	0	50
+link	50	0	42
+link	42	0	53
+link	53	0	55
+link	32	1	17
+link	53	1	17
+link	57	0	58
+link	58	0	60
+link	60	1	63
+link	63	0	58
+play	42	38	0
+play	42	40	0
+play	42	41	0
+data	2	isserver	3	condition
+data	4	output	5	userid
+data	6	output	7	a
+data	5	teamid	8	a
+data	7	result	9	a
+data	8	result	9	b
+data	10	output	11	userid
+data	12	output	13	a
+data	11	teamid	14	a
+data	13	result	15	a
+data	14	result	15	b
+data	9	result	16	a
+data	15	result	16	b
+data	16	result	17	condition
+data	19	output	20	userid
+data	21	output	22	a
+data	20	teamid	23	a
+data	22	result	24	a
+data	23	result	24	b
+data	25	output	26	userid
+data	27	output	28	a
+data	26	teamid	29	a
+data	28	result	30	a
+data	29	result	30	b
+data	24	result	31	a
+data	30	result	31	b
+data	31	result	32	condition
+data	33	value	34	a
+data	34	result	35	value
+data	36	allpeers	37	peer
+data	43	value_out	44	condition
+data	49	value	50	value
+data	51	value	52	a
+data	52	result	53	condition
+data	54	allpeers	55	peer
+data	59	isserver	60	condition
+data	56	value_out	61	value_in
+data	61	value_out	62	b
+data	62	result	63	text
+comment	64	0	0	7101.5	1890	On Start	l
+comment	65	0	1994	1334	444	On Start	l
+comment	66	0	2542	2176.5	1364	On Start	l

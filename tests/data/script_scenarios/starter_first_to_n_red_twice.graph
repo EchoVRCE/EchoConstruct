@@ -1,0 +1,38 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3e800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	3	\0
+node	5	R15NetInt	100	200
+lit	5	actorname	2	ffffffffffffffff	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	instanced	4	0	\0
+lit	5	localvars	4	0	\0
+lit	5	name	2	2ed07b1c8c27548d	\0
+node	6	Branch	600	0
+node	7	GreaterOrEqualInteger	500	400
+lit	7	b	0	3	\0
+node	8	R15NetInt	300	400
+lit	8	actorname	2	ffffffffffffffff	\0
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	instanced	4	0	\0
+lit	8	localvars	4	0	\0
+lit	8	name	2	2ed07b1c8c27548d	\0
+node	9	DebugPrintNode	800	0
+lit	9	message	6	0	EMK2-STARTER-FIRST-TO-N
+node	10	SendEventGlobalNode	1000	0
+lit	10	name	2	6eb64549b82e85ae	\0
+link	1	0	2
+link	2	0	3
+link	3	0	9
+link	3	1	6
+link	6	0	9
+link	6	1	2
+link	9	0	10
+data	5	value_out	4	a
+data	4	result	3	condition
+data	8	value_out	7	a
+data	7	result	6	condition
+comment	11	-20	-120	1100	90	First to N: every quarter second, reads blue_score and red_score (the scores the stock rules publish) and ends the round when either team reaches N. Set N on both Greater or Equal nodes. The stock rules stay on and keep scoring.

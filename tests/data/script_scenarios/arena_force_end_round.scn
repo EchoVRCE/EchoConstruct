@@ -1,0 +1,11 @@
+# SC4M: arena 08317e89. A 60 s round is in play from 4.62 s; nevt_force_end_round at 15 s ends it in the
+# same frame.
+seconds 20
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 60 in:key=0x07e855d3b43c3485
+event 15 nevt_force_end_round
+expect 4.6 4.64 R15NETSETSYMBOL name=0xb2996ad399fdc0ff value=0xab08d245b707b56b
+expect 15 15.02 SENDEVENTGLOBALNODE name=0xccea96e48128f05e
+forbid 0 14.99 SENDEVENTGLOBALNODE name=0xccea96e48128f05e

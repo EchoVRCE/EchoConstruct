@@ -1,0 +1,11 @@
+0	name	tag_it	mpl_mode_tag/tag_it
+0	name	tag_loser	mpl_mode_tag/tag_loser
+0	name	tag_passed	mpl_mode_tag/tag_passed
+0	name	tag_over	mpl_mode_tag/tag_over
+0	join	2	0	0	0	0
+3	join	5	1	10	0	0
+10	at	5	1	0	0
+13	at	5	10	0	0
+20	leave	2
+70	join	7	0	10	0	0
+75	end

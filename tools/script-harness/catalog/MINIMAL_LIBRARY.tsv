@@ -1,0 +1,40 @@
+##  Every function REACHABLE by `call` from the 35 binding-slot implementations and
+##  next_node, in the smallest shipped module. This -- not the module's full function
+##  list -- is what an emitted module must actually provide.
+function
+event_handler
+execute_graph
+execute_node_85edcdcc
+execute_thread
+free_thread
+init_autorun
+init_checkpoint
+init_run
+load_graph
+next_node
+save_graph
+script_clear_update_group
+script_debug_names
+script_function_call
+script_function_exists
+script_function_get_param
+script_function_num_params
+script_function_param_name
+script_function_param_type
+script_function_rebind
+script_function_set_param
+script_function_shutdown_threads
+script_get_global_data_len
+script_get_metadata
+script_get_thread_count
+script_get_thread_data_count
+script_get_thread_data_len
+script_get_variable
+script_jump_threads_to_time
+script_manual_update_function_thread
+script_manual_update_update_group
+script_short_circuit_timelines
+script_state_components
+script_state_names
+shutdown_graph
+stop_graph

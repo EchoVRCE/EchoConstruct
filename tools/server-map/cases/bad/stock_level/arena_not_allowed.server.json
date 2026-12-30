@@ -1,0 +1,178 @@
+{
+ "format": "echo-server-map",
+ "version": 1,
+ "note": "Example: the public arena's data. The rules are the server's own (flow arena), so there is no script in it. Values come from Echo-RS 0f5ae0a (its captured id lists and variables, goal.rs, msg.rs, session.rs). Collision left out to keep this readable. No balance section: the stock arena changes none of the server's settings. No quest row: its id list hasn't been compared (section 4). map.version is a placeholder.",
+ "requires": ["ids/1", "vars/1"],
+ "uses": ["places/1"],
+ "map": {
+  "name": "mpl_arena_a",
+  "title": "Arena",
+  "author": "stock",
+  "version": "1",
+  "level": "576ed3f8428ebc4b",
+  "made_with": "written by hand from Echo-RS data",
+  "net_fingerprint": "17b09a9794a7c3e8bd6a22c933d2888aa0f2ff0fcc197eff0daef9d341431187",
+  "clients": [{"platform": "pc", "level": "576ed3f8428ebc4b"}]
+ },
+ "ids": {
+  "levels": [
+   {
+    "id": "main",
+    "name": "mpl_arena_a",
+    "level": "576ed3f8428ebc4b",
+    "entries": [
+     {"name": "53ddc0e28407fa17", "handles": ["a01b"], "note": "disc effects"},
+     {"name": "cf2ed75a700753d3", "handles": ["a01c"]},
+     {"name": "b700627c89359ee3", "handles": ["a01d"]},
+     {"name": "b700627c89359ee0", "handles": ["a01e"]},
+     {"name": "b700627c89359ee1", "handles": ["a01f"]},
+     {"name": "b700627c89359ee6", "handles": ["a020"]},
+     {"name": "b700627c89359ee7", "handles": ["a021"]},
+     {"name": "54127804eab557a5", "handles": ["a022"]},
+     {"name": "54127804eab557a6", "handles": ["a023"]},
+     {"name": "54127804eab557a7", "handles": ["a024"]},
+     {"name": "54127804eab557a0", "handles": ["a025"]},
+     {"name": "54127804eab557a1", "handles": ["a026"]},
+     {"name": "209e002adfe0e911", "handles": ["a027"]},
+     {"name": "32743ccd31f81e42", "handles": ["a028"]},
+     {"name": "85e862909281f035", "handles": ["a029"]},
+     {"name": "d1716acaee4ac823", "handles": ["a02f"]},
+     {"name": "52d27d194e9a5913", "handles": ["a02b"]},
+     {"name": "064b754332516105", "handles": ["a02c"]},
+     {"name": "aff1dc6e34c51025", "handles": ["a02a"]},
+     {"name": "e3b8354d79b3d383", "handles": ["a02e"], "note": "private rules panel"},
+     {"name": "395706ae94979c45", "handles": ["a02d"], "note": "match script"}
+    ]
+   },
+   {
+    "id": "players",
+    "name": "r14_glb_global_mp",
+    "level": "3f9915d3001dc28e",
+    "entries": [
+     {"name": "4a137984af8ea0d1", "handles": ["0000"]},
+     {"name": "604653c3c65539be", "handles": ["0001", "0002", "0003", "0004", "0005", "0006", "0007", "0008", "0009", "000a"]},
+     {"name": "9e65216fb71012f2", "handles": ["000b", "000c", "000d", "000e", "000f", "0010", "0011", "0012", "0013", "0014", "0015", "0016", "0017", "0018", "0019"]},
+     {"name": "13983255ee1dbcbe", "handles": ["001a"]}
+    ]
+   }
+  ],
+  "targets": {"disc_fx": "main/0", "rules_panel": "main/19", "match": "main/20"},
+  "disc": {"level": "main", "entry": 0}
+ },
+ "vars": {
+  "level": "main",
+  "streams": [
+   [
+    {"key": "80edf3877b6ae9c9", "type": "raw", "writer": "core", "raw": "c8c33e48347c10b5"},
+    {"key": "861987b54865c378", "type": "bool", "writer": "mode", "raw": "0000ffffffff0500", "label": "end_doors"},
+    {"key": "8902e3cee2b6f75b", "type": "raw", "writer": "none", "raw": "0000023241700000"},
+    {"key": "8eb25033c171aa84", "type": "raw", "writer": "none", "raw": "7a151569d6e68910"},
+    {"key": "9042518ade2d74b2", "type": "int", "writer": "core", "raw": "0000023200000001", "label": "total_rounds"},
+    {"key": "90a01ed5245059cf", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "994659a65cfa75d3", "type": "raw", "writer": "core", "raw": "0000ffff00000000"},
+    {"key": "a2a147bb829e5814", "type": "raw", "writer": "none", "raw": "7a151569d6e68910"},
+    {"key": "b2996ad399fdc0ff", "type": "hash", "writer": "mode", "raw": "d69cc3ed9f1e31bf", "label": "game_state"},
+    {"key": "b2996ad484f1d1e8", "type": "real", "writer": "mode", "raw": "0000023243960000", "label": "game_timer"},
+    {"key": "b65b57b5c0642223", "type": "raw", "writer": "none", "raw": "0000023243160000"},
+    {"key": "bce37790f0ccd5f9", "type": "raw", "writer": "none", "raw": "0000ffff41700000"},
+    {"key": "be363a15c49828e0", "type": "raw", "writer": "none", "raw": "000002324479c000"},
+    {"key": "c57c9dd184fcef24", "type": "raw", "writer": "none", "raw": "0000000043f00000"},
+    {"key": "cd178a7ae1764792", "type": "bool", "writer": "mode", "raw": "0000000000000001", "label": "not_playing"},
+    {"key": "d389fa2981d5124c", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "da946bf1f8f1e205", "type": "raw", "writer": "none", "raw": "c8c33e48347c10b5"},
+    {"key": "e4056c13b804cba2", "type": "bool", "writer": "mode", "raw": "0000ffffffff0500", "label": "tunnel_doors"},
+    {"key": "e67cd3517ff5f0e9", "type": "raw", "writer": "none", "raw": "0000000000000000"},
+    {"key": "e71395ce7a461593", "type": "raw", "writer": "core", "raw": "c8c33e48347c10b5"},
+    {"key": "ea1c33dcbcc7b49f", "type": "raw", "writer": "none", "raw": "0000000000000000"},
+    {"key": "ee2e44f738a30c35", "type": "bool", "writer": "mode", "raw": "0000ffffffff0500", "label": "sudden_death"},
+    {"key": "ef31e81d7ccf9310", "type": "raw", "writer": "core", "raw": "0000ffffffff0500"},
+    {"key": "f5bb086c1435b529", "type": "bool", "writer": "mode", "raw": "0000000000000000", "label": "celebration"},
+    {"key": "f7dfd2d55b871001", "type": "int", "writer": "mode", "raw": "0000023200000000", "label": "red_round_score"},
+    {"key": "02fe0aa4f2637309", "type": "raw", "writer": "core", "raw": "23e384163cec8162"},
+    {"key": "0494f0238b8ac3e6", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "06cbb12fde970676", "type": "int", "writer": "mode", "raw": "0000023200000000", "label": "overtime_round"},
+    {"key": "098aa551580b0386", "type": "bool", "writer": "mode", "raw": "0000000000000000", "label": "hold"},
+    {"key": "0b64c6bf815b9764", "type": "raw", "writer": "core", "raw": "0000ffffffff0500"},
+    {"key": "1795439c46cffedd", "type": "raw", "writer": "core", "raw": "0000ffffffff0500"},
+    {"key": "19079a534e208dc1", "type": "int", "writer": "mode", "raw": "0000023200000000", "label": "blue_round_score"},
+    {"key": "1b93265a02d6ca8e", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "1c97052a21e09f11", "type": "int", "writer": "mode", "raw": "0000ffff00000000", "label": "blue_score"},
+    {"key": "1ec783ef243da0c4", "type": "bool", "writer": "mode", "raw": "0000000000000000", "label": "round_begun"},
+    {"key": "206026b92d9c8244", "type": "bool", "writer": "mode", "raw": "0000000000000000", "label": "mercy_win"},
+    {"key": "29e261a1df774dd3", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "2ed07b1c8c27548d", "type": "int", "writer": "mode", "raw": "0000023200000000", "label": "red_score"},
+    {"key": "3e766a9afe6c97b0", "type": "real", "writer": "mode", "raw": "00000232421cf8e8", "label": "countdown"},
+    {"key": "4d41736cdb39fe99", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "4eb3e1b152a1ba7a", "type": "int", "writer": "core", "raw": "0000023200000000", "label": "round_counter"},
+    {"key": "50ba16e57e958204", "type": "raw", "writer": "none", "raw": "0000000000000001"},
+    {"key": "518a9f27b5b4814a", "type": "raw", "writer": "none", "raw": "00000232bf800000"},
+    {"key": "5746a009381c12a9", "type": "raw", "writer": "none", "raw": "0000000000000000"},
+    {"key": "5ab0f85126ea3b2b", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "5b748a2b4792dd2d", "type": "raw", "writer": "none", "raw": "000002320000012c"},
+    {"key": "5d531942e174d0cb", "type": "raw", "writer": "none", "raw": "00000232e3ab0000"},
+    {"key": "5ef77e9eacc127c0", "type": "bool", "writer": "mode", "raw": "0000000000000000", "label": "post_match"},
+    {"key": "6a53c5cc3c3fd9c8", "type": "raw", "writer": "none", "raw": "000002320000000c"},
+    {"key": "7011ca8f367db1a2", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "70d86d49e4541bb0", "type": "raw", "writer": "core", "raw": "0000023200000000"},
+    {"key": "72652e2ce806d370", "type": "bool", "writer": "mode", "raw": "0000ffffffff0500", "label": "launch_gates"},
+    {"key": "77c6f68a7ded4ff7", "type": "raw", "writer": "core", "raw": "0000ffffffff0500"},
+    {"key": "7a020348f171ffef", "type": "raw", "writer": "none", "raw": "0000ffffbf800000"},
+    {"key": "7a4f120264134e4d", "type": "raw", "writer": "none", "raw": "576ed3f800000000"},
+    {"key": "7d0a66581bb45536", "type": "int", "writer": "mode", "raw": "0000023200000002", "label": "disc_spawn"}
+   ],
+   [
+    {"key": "8865777f808bb35e", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "88801e5280005aac", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "8935d4450225d7f9", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "a9c9dc636923c387", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "bb370bfcc18fcf33", "type": "raw", "writer": "none", "raw": "000002320000000c"},
+    {"key": "c84bc1ce05c119e2", "type": "raw", "writer": "none", "raw": "0000023200000014"},
+    {"key": "c93764bca4fd235d", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "d18664b7c9b88f78", "type": "raw", "writer": "none", "raw": "0000023200000001"},
+    {"key": "d46e79d8053ed4a5", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "d8c14bc04dbaa43b", "type": "raw", "writer": "none", "raw": "0000023200000003"},
+    {"key": "dad71ae36e5b7e62", "type": "raw", "writer": "none", "raw": "0000023200000003"},
+    {"key": "fc3e0ff301b1c55d", "type": "raw", "writer": "none", "raw": "0000ffffffff0501"},
+    {"key": "090a5a5056c5cd37", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "107c0c008fdb0de4", "type": "raw", "writer": "none", "raw": "0000ffffffff0500"},
+    {"key": "1c977a2a21e09f11", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "2a1ba2d5176a95fe", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "2fc48a9c517a5399", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "2fd686df5a7d518c", "type": "raw", "writer": "none", "raw": "00000000ffffffff"},
+    {"key": "2fda86914b605299", "type": "raw", "writer": "none", "raw": "000002320000000a"},
+    {"key": "354df873aa1b2d91", "type": "raw", "writer": "none", "raw": "000002320000003b"},
+    {"key": "39fb91053df68963", "type": "raw", "writer": "none", "raw": "0000023200000000"},
+    {"key": "62f0fea85dacba6c", "type": "raw", "writer": "none", "raw": "0000023200000001"},
+    {"key": "6348ae13c1da2b2c", "type": "raw", "writer": "none", "raw": "0000023200000000"}
+   ]
+  ]
+ },
+ "places": {
+  "goals": [
+   {
+    "id": "blue_goal",
+    "defended_by": "blue",
+    "box": {
+     "centre": [0.0, 0.043580688536167145, -36.07142639160156],
+     "rotation": [0.3826834261417389, 0.9238795042037964, 5.657129899153029e-17, 2.3432595731167557e-17],
+     "half": [1.1077256202697754, 1.1021053791046143, 0.04215007647871971]
+    },
+    "zone_centre": [0.0, 0.044, -36.737],
+    "zones_from_m": [8.0, 55.0]
+   },
+   {
+    "id": "orange_goal",
+    "defended_by": "orange",
+    "box": {
+     "centre": [0.0, 0.0, 36.04166793823242],
+     "rotation": [-8.000390961194887e-17, -8.000390961194887e-17, 0.3826834559440613, 0.9238795042037964],
+     "half": [1.1077255010604858, 1.1021053791046143, 0.042150065302848816]
+    },
+    "zone_centre": [0.0, 0.0, 36.708],
+    "zones_from_m": [8.0, 55.0]
+   }
+  ],
+  "disc_spawns": [{"value": 0, "at": [0.0, 4.536, -27.5]}, {"value": 1, "at": [0.0, 4.536, 27.5]}, {"value": 2, "at": [0.0, 0.0, 0.0]}]
+ },
+ "modes": [{"gametypes": ["echo_arena"], "flow": "arena"}, {"gametypes": ["echo_arena_private"], "flow": "arena"}]
+}

@@ -1,0 +1,5 @@
+# GM-P2 request_on_event on a client: nothing is sent. MUSTFAIL: the ungated pattern graph.
+seconds 3
+value 0 R15NetGameExpression isserver false
+event 1 0xe88e2ed95f05728a
+forbid 0 3 SENDEVENTGLOBALNODE

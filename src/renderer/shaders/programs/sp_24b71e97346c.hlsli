@@ -1,0 +1,9 @@
+// NOTICE: adapted from Echo VR's shaders, solely for interoperability (an accurate material preview). This is not
+// original EchoConstruct work and is excluded from EchoConstruct's MIT licence. All rights belong to their
+// respective owners (Echo VR's developer and publisher); no ownership is claimed, EchoConstruct is not affiliated
+// with or endorsed by them, and this file will be removed on a rights holder's request. See NOTICE and LICENSE.
+// @program ps=24b71e97346c fn=sp_24b71e97346c
+// @slots 29,33,31,30,34
+// @oracle set=2D33445D1C49D031 element=0 model=volume_static live=1
+// G-LIT-DECAL-LM-VOL-2T, body 2c0d9001f8: sps_vol_static_detail on this PS's SGShaderInputs layout.
+float4 sp_24b71e97346c(VSOut i, MaterialPass p) { return sps_vol_static_detail(i, p); }

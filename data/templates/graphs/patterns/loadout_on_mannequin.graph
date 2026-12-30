@@ -1,0 +1,10 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	R15NetApplyLoadoutToActorNode	500	0
+lit	2	loadout	2	ffffffffffffffff	\0
+node	3	R15NetLoggedInUserExpression	250	200
+node	4	R15NetUserIndexToUserIdExpression	250	400
+lit	4	useridx	0	0	\0
+link	1	0	2
+data	3	userid	2	userid
+comment	100	-20	-120	750	90	Show a loadout on a mannequin: when the level starts, dresses the picked object in a player's loadout. The player setting wires the user id from the local player (node 3) or from the match's first player, the host (node 4).

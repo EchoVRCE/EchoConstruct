@@ -1,0 +1,9 @@
+# Panels that work with no map open (WAVE6 W6-UI, ER-08). Every other panel shows "Open a map to edit it."
+# One PanelSpec id per line; an id that is no panel is a startup warning and fails gate.tables.keys_known.
+Assets
+Console
+GettingStarted
+Guide
+Library
+Preferences
+Settings

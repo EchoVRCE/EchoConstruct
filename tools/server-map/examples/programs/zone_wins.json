@@ -1,0 +1,20 @@
+{
+ "program": 1,
+ "name": "zone_wins",
+ "threads": 8,
+ "vars": [],
+ "starts": [
+  {"on": "start", "step": 0}
+ ],
+ "functions": [],
+ "steps": [
+  {"id": "2", "do": "DelayNode", "in": {"time": {"r": 0.25}}, "next": [1]},
+  {"id": "3", "do": "Branch", "in": {"condition": {"x": 1}}, "next": [2, 0]},
+  {"id": "6", "do": "SendEventGlobalNode", "in": {"actor": {"s": "ffffffffffffffff"}, "component": {"s": "ffffffffffffffff"}, "name": {"s": "6eb64549b82e85ae"}}, "next": []}
+ ],
+ "values": [
+  ["ask", "R15NetInt", "value_out", {"actorname": {"s": "ffffffffffffffff"}, "componentname": {"s": "ffffffffffffffff"}, "instanced": {"b": false}, "localvars": {"b": false}, "name": {"s": "7889e0a46113275d"}}],
+  ["op", "GreaterOrEqualInteger", {"a": {"x": 0}, "b": {"i": 3}}]
+ ],
+ "needs": ["R15NetInt", "SendEventGlobalNode"]
+}

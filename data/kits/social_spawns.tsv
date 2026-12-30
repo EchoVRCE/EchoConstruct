@@ -1,0 +1,34 @@
+kit	social_spawns
+title	Social spawns
+description	The social lobby's spawn points (300-314, 400), its spectator camera and its balance owners.
+source	mpl_lobby_b2
+objective	
+mode	social
+gametype	Social_2.0
+anchor	0	0	0	1	-0.010597481	0	-30.5489	1	1	1
+balance	ba21571f64a5a81a	keep	d7326dc105afb472,0a08fb3274d1619b,2ba5a5812d1af21a
+balance	03f1465abde345a2	keep	f8d40525c88885d8,11a8523ed4724ca7,5d7cb4d5056fc968
+balance	12220d6976c0f3c2	keep	e3830436d1d46da9,12220d7860daffd8,302043c66f60d3ec
+member	6cd82ae4685c3d02	mint	placed	root:spawn	-
+member	9c17d1110efa7c6e	mint	placed	root:spawn	-
+member	80b9022ae3fa63ca	mint	placed	root:spawn	-
+member	7076f9df855c22a6	mint	placed	root:spawn	-
+member	b8015b7ae5779fd4	mint	placed	root:spawn	-
+member	48cea08f83d1deb8	mint	placed	root:spawn	-
+member	546073b46ed1c11c	mint	placed	root:spawn	-
+member	a4af884108778070	mint	placed	root:spawn	-
+member	d07a13b2ee8464e8	mint	placed	root:spawn	-
+member	20b5e84788222584	mint	placed	root:spawn	-
+member	7e0849480c282f3c	mint	placed	root:spawn	-
+member	8ec7b2bd6a8e6e50	mint	placed	root:spawn	-
+member	92696186878e71f4	mint	placed	root:spawn	-
+member	62a69a73e1283098	mint	placed	root:spawn	-
+member	aad138d681038dea	mint	placed	root:spawn	-
+member	5a1ec323e7a5cc86	mint	placed	root:spawn	-
+member	7dc4e0a5dc2a074f	keep	placed	root:spectator-camera	-
+member	ba21571f64a5a81a	keep	fixed	root:balance-owner	-
+member	03f1465abde345a2	keep	fixed	root:balance-owner	-
+member	12220d6976c0f3c2	keep	fixed	root:balance-owner	-
+alias	bdfd09d890bc2055	7dc4e0a5dc2a074f
+script	ed71c77ec459c26b	ba21571f64a5a81a	keep
+script	351c49438bd38225	12220d6976c0f3c2	keep

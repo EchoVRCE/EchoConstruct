@@ -1,0 +1,13 @@
+# D2c section 12.1 group 6: <ECHO_ROOT>/echo-client2/_local/r14logs/[r14(client)]-[05-27-2026]_[15-29-51]_76584.log
+# lines 156-399. A client joins a server's mpl_arena_a (replaced by an installed map) and leaves; line 398
+# "Destroying global gs" is not a fire, 399 unloads the match level.
+# columns: line (in the log), op (load|unload), level, origin (hand-annotated: logs carry no return
+# addresses; R-SL1x logs real origins and P4 diffs them against this column), gs (hand-annotated gamespace
+# identity), expected class (load) and expected live set after the op.
+# "map" rows install a map: name, level_hash, parent_hash, clone_source_hash (0 = none). Each gets one
+# override row; replaces_stock follows from the level being in the stock roster.
+map	my_arena	576ed3f8428ebc4b	3f9915d3001dc28e	0
+156	load	3f9915d3001dc28e	netgame	g0	session	none
+271	load	4d82118c7c91b6bb	api	g1	session	none
+278	load	576ed3f8428ebc4b	api	g2	playmap	my_arena
+399	unload	576ed3f8428ebc4b	-	g2	-	none

@@ -1,0 +1,24 @@
+# S3 P7a F9-SEED: the node types a from-scratch F9 mode needs, by family. Sources: the editor's mode templates
+# (data/templates/graphs/starters.tsv and its graphs: round_timer, first_to_n, teleport), SCRIPTING_V2_PLAN
+# R-READ (team score, clock, player/team counts), S3_DESIGN 10.2 items 2-3, data/scripts/palette.tsv counts.
+# A type the catalogue cannot place carries `refused: <reason>` or `engine_read: <reason>` at the start of why.
+# f9_families_tests checks every row against NodeCatalog::load and that every required family has a row.
+family	type	why
+round_end	OnStart	every starter's entry: the mode's logic starts when the match starts
+round_end	SendEventGlobalNode	starters.tsv round_end: sends the gametype's round-end request (arena nevt_force_end_round, combat nevt_force_start_end); 73 of 261 gamemode scripts
+round_end	DebugPrintNode	every starter prints what it did; the smoke maps' S3> / S3< markers
+timer	DelayNode	round_timer: the round length in seconds from match start; first_to_n: the 0.25 s poll; 124 of 261 gamemode scripts
+score	R15NetInt	first_to_n: polls the team score the stock rules publish four times a second (R-READ: no score-changed event)
+score	GreaterOrEqualInteger	first_to_n: score >= N
+score	Branch	first_to_n: the poll's test; its false exit loops back to the Delay
+score	R15NetTeamMatchStatExpression	R-READ: a team's match statistic, probably the score by another route than the published net int
+countdown_text	SetText2Node	10.2 item 2: the countdown text a player sees; 23 of 261 gamemode scripts
+countdown_text	inttostring	10.2 item 2: the seconds left as text for SetText2Node
+countdown_text	SubtractIntegers	10.2 item 2: one second off the count per Delay (no clock expression is registered)
+countdown_text	SetVariable	10.2 item 2: holds the seconds left between ticks
+countdown_text	GetVariable	10.2 item 2: reads the seconds left
+server_reads	R15NetIsServerNode	10.2 item 3: the multi-exit route; true and false each print on the host; 17 of 261 gamemode scripts
+server_reads	R15NetIsDedicatedNode	the server gate stock gamemode scripts put first; 51 of 261 gamemode scripts
+team_reads	R15NetTeamCountExpression	R-READ: player and team counts
+object	TeleportNode	teleport starter: moves an object a set number of seconds after the match starts
+server_reads	R15NetGameExpression	the stock server gate (arena node 51d887ad): Branch on isserver before every authority send; F9 G3 builds it into every mode graph

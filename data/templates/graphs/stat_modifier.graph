@@ -1,0 +1,11 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	R15NetPropertyModifierAddNode	240	0
+lit	2	modtype	2	1088675897b2dae6	\0
+lit	2	val	1	3f99999a	\0
+lit	2	combotype	0	0	\0
+lit	2	hasduration	4	1	\0
+lit	2	duration	1	41f00000	\0
+lit	2	network	4	1	\0
+link	1	0	2
+comment	3	-20	-120	600	90	Stat modifier: when the match starts (or, by the starter's trigger, when the player spawns or enters a combat land zone), adds a property modifier to the object running this graph (attach it to the player). modtype is the stat (speed mod, damage mod, damage resistance, heal mod, wraith, stun immunity, scan immunity, explosion immunity, disable objectives). A networked add needs a duration.

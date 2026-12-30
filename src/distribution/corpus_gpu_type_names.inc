@@ -1,0 +1,12 @@
+// The reference corpus's unnamed bucket folders: each is the GPU half of a named type,
+// rad_hash(<name in corpus_type_names.inc> + "GPU"). Sorted by hash for binary search. 10 rows.
+    {0x0BE45C22FA8C2D3FULL, "CGParticleEffectResourceWin10GPU"},
+    {0x1173FB0C062915D3ULL, "CGParticleGraphResourceWin10GPU"},
+    {0x43DDBD692282A6A7ULL, "CGShaderSetResourceWin10GPU"},
+    {0x5004F0B9F6645271ULL, "CGReflectionProbeResourceWin10GPU"},
+    {0x7B9A4C9FD03F37EBULL, "CGLightMapResourceWin10GPU"},
+    {0x8B1B28EE9B70EF03ULL, "CGStandaloneShaderResourceWin10GPU"},
+    {0xBEAC1969CB7B8861ULL, "cgtextureresourceWin10GPU"},
+    {0xDD3FF9850E4EED35ULL, "CGStaticInstanceResourceWin10GPU"},
+    {0xE642BFB1ABCF76DFULL, "CGMeshListResourceWin10GPU"},
+    {0xE7A8AB5CEAEF49CBULL, "CGInstancedModelResourceWin10GPU"},

@@ -1,0 +1,30 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3f800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	5	\0
+node	5	DebugPrintNode	600	0
+lit	5	message	6	0	EMK2-TEAM1
+node	6	Branch	800	0
+node	7	GreaterOrEqualInteger	700	200
+lit	7	b	0	5	\0
+node	8	DebugPrintNode	1000	0
+lit	8	message	6	0	EMK2-TEAM0
+node	9	R15NetTeamMatchStatExpression	100	200
+lit	9	teamid	0	1	\0
+lit	9	statname	2	41d2d732132d130d	\0
+node	10	R15NetTeamMatchStatExpression	500	200
+lit	10	teamid	0	0	\0
+lit	10	statname	2	41d2d732132d130d	\0
+data	9	intval	4	a
+data	10	intval	7	a
+data	4	result	3	condition
+data	7	result	6	condition
+link	1	0	2
+link	2	0	3
+link	3	0	5
+link	3	1	6
+link	5	0	6
+link	6	0	8

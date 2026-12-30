@@ -1,0 +1,20 @@
+{
+ "format": "echo-server-map",
+ "version": 1,
+ "requires": ["ids/1","vars/1","scripts/1"],
+ "map": {"name":"made_yard","version":"1","level":"1504e527500a016a","net_fingerprint":"2fd1194edd2c05cec97a167efc8c805251683ec5a23cceea4c32c34a661784d2","clients":[{"platform":"pc","level":"1504e527500a016a"}]},
+ "ids": {"levels":[{"id":"main","name":"made_yard","level":"1504e527500a016a","entries":[{"name":"e32dc7c8cc8341a3","handles":["001b"],"position":[1,2,3]},
+  {"name":"e32dc7d9cb8e50b5","handles":["001c"],"position":[1,2,3]}]},
+  {"id":"players","name":"r14_glb_global_mp","level":"3f9915d3001dc28e","use":"r14_glb_global_mp"}],"targets":{"object_001b":"main/0","object_001c":"main/1"}},
+ "vars": {"level":"main","streams":[[],
+  []]},
+ "scripts": {"programs":[{"id":"asks","packing":"zstd+base64","size":156,"sha256":"5484f304c4dc6471cb15d887af3ce3210d8184935714692097822ccb92ded525","data":"KLUv/SCcZQMAQocWGYBHLQbd2C1WzaiBnxrSfKszOCuOTx3MygjNgG5NCgGXJK0uxFhiKYJtQLdu4uo2NCeyRFLY7YOAb6WototlqGXQrYnLdm4NYEq12zpQ/E4Hru3cB2aBZDITBQAumSST7sEt554FhlBQ"}],"run":[{"program":"asks","module":"c8c33e483b6015a3","target":"object_001b","set":{"thing":{"a":"e32dc7d9cb8e50b5"}}}],"parts":[{"object":"e32dc7c8cc8341a3","has":[{"type":"7a814a0a9b3e479a","name":"351ce175aff8632e"},{"type":"24bcc1192ceb8d62","name":"a99443d5c1a0fab2"}]},
+  {"object":"e32dc7d9cb8e50b5","has":[{"type":"24bcc1192ceb8d62","name":"80aed926f7c47426"}]}],"locals":[{"object":"e32dc7d8d68e56b4","name":"2fda86914b605299","start":{"i":7}},
+  {"object":"e32dc7d8d68e56b4","name":"c8c33e48297a1ab5","start":{"i":1}},
+  {"object":"e32dc7d8d68e56b4","name":"c8c33e4836761fb4","start":{"i":2}},
+  {"object":"e32dc7d8d68e56b4","name":"e32dc7d7dc9d47a9","start":{"b":true}}]},
+ "modes": [{"gametypes":["echo_arena","echo_arena_tournament"],"flow":"scripts","team_size":4},
+  {"gametypes":["echo_arena_private"],"flow":"scripts","team_size":4}],
+ "not_for": [{"gametypes":["echo_arena_public_ai","echo_arena_practice_ai","echo_arena_private_ai"],"text":"This map has no paths for computer players."},
+  {"gametypes":["echo_arena_first_match","echo_arena_npe"],"text":"A player's own game runs this kind of match, without a server."}]
+}

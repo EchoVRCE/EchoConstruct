@@ -1,0 +1,21 @@
+emk2-graph 1
+var	end_after	real
+node	1	OnStart	0	0
+node	2	SetVariable	200	0
+lit	2	value	1	42f00000	\0
+nvar	2	end_after
+node	3	DebugPrintNode	400	0
+lit	3	message	6	0	EMK2-SV3-ARMED
+node	4	DelayNode	600	0
+node	5	GetVariable	400	200
+nvar	5	end_after
+node	6	DebugPrintNode	800	0
+lit	6	message	6	0	EMK2-SV3-FORCE-END
+node	7	SendEventGlobalNode	1000	0
+lit	7	name	2	6eb64549b82e85ae	\0
+data	5	value	4	time
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	6
+link	6	0	7

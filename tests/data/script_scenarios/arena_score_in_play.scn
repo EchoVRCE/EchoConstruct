@@ -1,0 +1,16 @@
+# SC4M: arena 08317e89. A blue goal in play: nevt_increment_score_blue at 8 s adds the engine's
+# lastscorepoints (2) to blue's score and enters point_score. The mercy limit, which arena initialises to
+# 0, is set to 10 by the game at 0.02 s, so the round goes on: it replays the goal and is in play again at 12.6 s.
+seconds 14
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 60 in:key=0x07e855d3b43c3485
+value 0 R15NetGameExpression lastscorepoints 2
+value 0.02 R15NetInt value_out 10 in:name=0x6a53c5cc3c3fd9c8
+event 8 nevt_increment_score_blue
+expect 8 8.03 R15NETSETSYMBOL name=0xb2996ad399fdc0ff value=0x56edca9065f29296
+expect 8 8.05 R15NETSETINT name=blue_score value=2
+forbid 0 14 R15NETSETINT name=red_score value=2
+expect 12.6 12.65 R15NETSETSYMBOL name=0xb2996ad399fdc0ff value=0xab08d245b707b56b
+forbid 0 14 SENDEVENTGLOBALNODE name=0xccea96e48128f05e

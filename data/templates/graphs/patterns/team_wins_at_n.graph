@@ -1,0 +1,32 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3e800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	3	\0
+node	5	R15NetInt	100	200
+lit	5	actorname	2	ffffffffffffffff	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	instanced	4	0	\0
+lit	5	localvars	4	0	\0
+lit	5	name	2	1c97052a21e09f11	\0
+node	6	SendEventGlobalNode	600	0
+lit	6	actor	2	ffffffffffffffff	\0
+lit	6	component	2	ffffffffffffffff	\0
+lit	6	name	2	6eb64549b82e85ae	\0
+node	7	DelayNode	800	0
+lit	7	time	1	3e800000	\0
+node	8	Branch	1000	0
+link	1	0	2
+link	2	0	3
+link	3	0	6
+link	3	1	2
+link	6	0	7
+link	7	0	8
+link	8	0	7
+link	8	1	2
+data	5	value_out	4	a
+data	4	result	3	condition
+data	4	result	8	condition
+comment	100	-20	-120	1300	90	Team wins at N points: every quarter second reads the team's published score and ends the round when it reaches N. Once the score is below N again, in the next round or after a restart, it counts anew.

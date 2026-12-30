@@ -1,0 +1,101 @@
+emk2-graph 1
+var	counting	flag
+var	ends_at	real
+var	left	real
+node	1	OnEvent	0	0
+lit	1	event	2	07fdafd680ee3a56	\0
+node	2	Branch	220	0
+node	3	R15NetGameExpression	100	150
+node	4	Branch	440	0
+node	5	GetVariable	330	150
+nvar	5	counting
+node	6	SetVariable	660	0
+nvar	6	ends_at
+node	7	AddNumbers	550	150
+lit	7	b	1	42f00000	\0
+node	8	GameTime	440	280
+node	9	SetVariable	880	0
+lit	9	value	4	1	\0
+nvar	9	counting
+node	10	DelayNode	1100	0
+lit	10	time	1	3e800000	\0
+node	11	Branch	1320	0
+node	12	GetVariable	1210	150
+nvar	12	counting
+node	13	SetVariable	1540	0
+nvar	13	left
+node	14	SubtractNumbers	1430	150
+node	15	GetVariable	1320	280
+nvar	15	ends_at
+node	16	GameTime	1320	400
+node	17	Branch	1760	0
+node	18	GreaterNumber	1650	150
+lit	18	b	1	00000000	\0
+node	19	GetVariable	1540	280
+nvar	19	left
+node	20	SendEventGlobalNode	2200	300
+lit	20	actor	2	ffffffffffffffff	\0
+lit	20	component	2	ffffffffffffffff	\0
+lit	20	name	2	6eb64549b82e85ae	\0
+node	21	R15NetSetReal	1980	0
+lit	21	actorname	2	ffffffffffffffff	\0
+lit	21	componentname	2	ffffffffffffffff	\0
+lit	21	instanced	4	0	\0
+lit	21	localvars	4	0	\0
+lit	21	name	2	04a745524b9d4dca	\0
+node	22	GetVariable	1870	150
+nvar	22	left
+node	23	R15NetSetReal	1980	300
+lit	23	actorname	2	ffffffffffffffff	\0
+lit	23	componentname	2	ffffffffffffffff	\0
+lit	23	instanced	4	0	\0
+lit	23	localvars	4	0	\0
+lit	23	name	2	04a745524b9d4dca	\0
+lit	23	value	1	00000000	\0
+node	24	SetVariable	260	700
+lit	24	value	4	0	\0
+nvar	24	counting
+node	25	OnEvent	0	600
+lit	25	event	2	2734410ed9528b14	\0
+node	26	OnEvent	0	730
+lit	26	event	2	0772d3c5391ba59e	\0
+node	27	OnEvent	0	860
+lit	27	event	2	449ef6be2f7741e2	\0
+node	28	Branch	480	700
+node	29	R15NetSetReal	700	700
+lit	29	actorname	2	ffffffffffffffff	\0
+lit	29	componentname	2	ffffffffffffffff	\0
+lit	29	instanced	4	0	\0
+lit	29	localvars	4	0	\0
+lit	29	name	2	04a745524b9d4dca	\0
+lit	29	value	1	00000000	\0
+link	1	0	2
+link	2	0	4
+link	4	1	6
+link	6	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	13
+link	13	0	17
+link	17	0	21
+link	21	0	10
+link	17	1	23
+link	23	0	20
+link	25	0	24
+link	26	0	24
+link	27	0	24
+link	24	0	28
+link	28	0	29
+data	3	isserver	2	condition
+data	5	value	4	condition
+data	8	result	7	a
+data	7	result	6	value
+data	12	value	11	condition
+data	15	value	14	a
+data	16	result	14	b
+data	14	result	13	value
+data	19	value	18	a
+data	18	result	17	condition
+data	22	value	21	value
+data	3	isserver	28	condition
+comment	100	-20	-120	2300	90	Round timer: begins when a round begins and the players can go (nevt_new_round_started), and asks the game's rules to end the round when the time is up. The event comes again after each goal; the time goes on then. The end of the round, the end of the match or a restart stops it, and the next round begins with the full time. Only the server counts. The seconds left are in the shared value round_timer_left, so a player who joins late has the right time. In a map without the game's rules, set the first step's event to delegate_onlobbymemberspawned: then it begins with the first player whose game is in the map.

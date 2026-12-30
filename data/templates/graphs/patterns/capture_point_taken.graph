@@ -1,0 +1,9 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e357a3c8b3756f36	\0
+node	2	SendEventGlobalNode	300	0
+lit	2	actor	2	ffffffffffffffff	\0
+lit	2	component	2	ffffffffffffffff	\0
+lit	2	name	2	e88e2ed95f05728a	\0
+link	1	0	2
+comment	100	-20	-120	900	90	Capture point taken: when a team gains possession of the capture point, the game sends nevt_blue_gains_possession or nevt_orange_gains_possession; this sends an event to every script in the level.

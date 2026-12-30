@@ -1,0 +1,776 @@
+# Plain names the Script page shows for nodes and their inputs and outputs. type<TAB>input or output (empty:
+# the node itself)<TAB>name. Type * names an input of any node. Shown only: files and generated code keep the real names.
+OnStart		When it starts
+OnEvent		When something happens
+OnEvent	limit	How many may run at once
+OnEvent	once	Count ended ones too
+OnCheckpoint		When it starts from a checkpoint
+OnCheckpoint	checkpoint	Checkpoint
+SendEventGlobalNode		Send an event
+SendEventGlobalNode	name	Event
+SendEventNode		Send an event in this script
+SendEventNode	name	Event
+R15NetSendEventNode		Send an event to all players
+DelayNode		Wait
+RandomDelayNode		Wait a random time
+RandomDelayNode	time.l	At least
+RandomDelayNode	time.h	At most
+WaitAFrameNode		Wait one frame
+WaitUntil		Wait until
+Branch		If
+Branch	negate	Swap yes and no
+SetVariable		Remember a value
+SetVariable	value.asset.type	Kind of file
+SetVariable	value.asset.name	Which file
+SetVariable	value.elementname	Which part of the file
+SetVariable	value.elementtype	Kind of part
+GetVariable		Use a remembered value
+TeleportNode		Move object
+TeleportNode	mode	How
+TeleportNode	targetactor	To object
+TeleportNode	targetpos	To place
+TeleportNode	targetgamespace	To level
+TeleportNode	targetlocator	To marker
+R15TeleportPlayerNode		Move player
+R15SetPlayerVelocityNode		Push player
+SetText2Node		Change a screen's text
+SetText2Node	actorname	Screen
+SetText2Node	uiitemname	Text box
+ShowUINode		Show or hide part of a screen
+ShowUINode	actorname	Screen
+ShowUINode	itemname	Part
+SetAlphaUINode		Fade part of a screen
+SetAlphaUINode	actorname	Screen
+SetAlphaUINode	itemname	Part
+SetAlphaUINode	alpha	How visible
+EnableActorNode		Turn an object on or off
+EnableComponentNode		Turn part of an object on or off
+EnableCollisionNode		Turn collision on or off
+EnablePlatformNode		Turn a platform on or off
+ShowModelNode		Show or hide an object
+WwiseEvent2DNode		Play a sound everywhere
+WwiseEventNode		Play a sound
+StopSoundNode		Stop a sound
+DebugPrintNode		Write to the log
+DebugPrintNode	message	Text
+R15NetInt		Read a shared whole number
+R15NetReal		Read a shared number
+R15NetIsServerNode		Is this the server?
+R15NetGameExpression		About the match
+SetMaterialPropertyColorNode		Change a colour
+SetLevelLightColorNode		Change a light's colour
+inttostring		Whole number to text
+inttostring	value_in	Number
+inttostring	value_out	Text
+inttostring	numleadingzeros	Zeros in front
+ConcatenateText		Join two texts
+NumberToInteger		Make a whole number
+SelectNumber		Pick one of two numbers
+AddNumbers		Add
+SubtractNumbers		Subtract
+MultiplyNumbers		Multiply
+DivideNumbers		Divide
+AddIntegers		Add whole numbers
+SubtractIntegers		Subtract whole numbers
+EqualInteger		Is equal to
+NotEqualInteger		Is not equal to
+GreaterOrEqualInteger		Is at least
+LessNumber		Is less than
+And		Both are true
+Or		Either is true
+R15SetPlayerRespawnPointNode		Set where players respawn
+R15SetPlayerRespawnPointNode	actor	Spawn point
+R15DamageableRespawnNode	hold	Keep dead
+R15NetChangeTeamNode	userid	Player
+R15NetEnableFriendlyFireNode		Turn friendly fire on or off
+R15NetDamageableDealDamageNode		Deal damage
+R15NetDamageableDealDamageNode	damageamount	Damage
+R15NetDamageableDealDamageNode	damagesource	Cause
+R15NetDamageableDealDamageNode	bodypart	Body part
+R15NetDamageableSetCurrentShieldNode		Set a shield's strength
+R15NetDamageableSetCurrentShieldNode	arg1	Shield
+R15EnableKillVolumeNode		Turn a kill zone on or off
+R15NetAddModifierTagNode		Give a timed boost
+R15NetAddModifierTagNode	modifiername	Boost
+R15NetAddModifierTagNode	duration	Seconds
+R15NetAddModifierTagNode	network	Tell the other players
+R15NetAddModifierTagNode	hasowner	Has an owner
+R15NetAddModifierTagNode	owner	Owner
+R15EnablePlayerOutlineNode		Outline a player
+R15EnablePlayerOutlineNode	actor	Player
+R15EnablePlayerOutlineNode	arg1	On
+R15NetTimeBubbleActivateNode		Turn a time bubble on
+R15NetTimeBubbleDeactivateNode		Turn a time bubble off
+R15NetRemoteVolumeQuerySetRadiusNode		Set a player zone's radius
+R15NetRemoteVolumeQuerySetRadiusNode	arg1	Radius
+R15NetTouchInteractSetStealNode		Let others take a held object
+R15NetTouchInteractSetStealNode	oncontact	By touching it
+R15NetTouchInteractSetStealNode	ongrab	By grabbing it
+PlatformSetSpeedNode		Set a platform's speed
+PlatformSetSpeedNode	arg1	Speed
+R15PlatformSetSpeedNode		Set an Echo platform's speed
+R15PlatformSetSpeedNode	arg1	Speed
+R15NetTrackMoverSetSpeedNode		Set a payload's speed
+R15NetTrackMoverSetSpeedNode	arg1	Speed
+ShowLightNode		Turn an object's light on or off
+ShowLevelLightNode		Turn a map light on or off
+ShowModelLightNode		Turn a model's light on or off
+SetLightIntensityNode		Set an object's light brightness
+SetLightIntensityNode	intensity	Brightness
+SetLightColorNode		Change an object's light colour
+SetLightAttenuationNode		Set how far an object's light reaches
+SetLightAttenuationNode	atten	Reach
+SetLevelLightIntensityNode		Set a map light's brightness
+SetLevelLightIntensityNode	intensity	Brightness
+SetLevelLightAttenuationNode		Set how far a map light reaches
+SetLevelLightAttenuationNode	attenuation	Reach
+ParticleEffectSetHiddenNode		Hide or show an effect
+ParticleEffectSetHiddenNode	arg1	Hidden
+EnableComponentsNode		Turn all parts of one kind on or off
+EnableComponentsNode	type	Kind of part
+FreePooledActorNode		Give back a spawned object
+FreePooledActorNode	scriptactor	Spawned object
+PhysicsSetScaleNode		Resize an object's physics shape
+PhysicsSetScaleNode	physicscomponent	Part
+PhysicsSetScaleNode	scale	Size
+SwapModelNode		Replace an object's model
+SwapModelNode	modelname	New model
+CheckpointNode		Reach a mission checkpoint
+CheckpointNode	checkpoint	Checkpoint
+R15NetVolumeNumberOfPlayersInVolumeExpression		How many players are in a zone
+R15NetVolumeNumberOfPlayersInVolumeExpression	output	Players
+R15NetVolumeUserIdAtIndexExpression		Who is in a zone
+R15NetVolumeUserIdAtIndexExpression	output	Player
+R15NetVolumeUserIdAtIndexExpression	index	Which player, from 0
+R15NetTeamExpression		About a team
+R15NetTeamExpression	teamid	Team
+R15NetTeamExpression	teamalignment	Side
+R15NetTeamExpression	teamcount	Players
+R15NetTeamExpression	teamname	Name
+R15NetPooledActorOwnerExpression		Owner of a spawned object
+R15NetPooledActorOwnerExpression	owner	Owner
+PlatformSetTNode		Put a platform at a point on its path
+PlatformSetTNode	arg1	Where on the path
+R15PlatformSetTNode		Put an Echo platform at a point on its path
+R15PlatformSetTNode	t	Where on the path
+R15PlatformSetBoostModifierNode		Change a platform's boost
+R15PlatformSetBoostModifierNode	arg1	Boost
+R15PlatformSetAddedBoostNode		Add boost speed to a platform
+R15PlatformSetAddedBoostNode	arg1	Added boost
+R15PlatformEnableUpdateNode		Let a platform move or freeze it
+R15LinearPositionConstraintLockToPosNode		Lock a slider or sliding door
+R15LinearPositionConstraintLockToPosNode	arg1	Where on the rail
+R15LinearPositionConstraintUnlockNode		Unlock a slider or sliding door
+ParticleEffectSetRealNode		Set an effect's number
+ParticleEffectSetRealNode	arg1	Setting
+ParticleEffectSetRealNode	arg2	Value
+ParticleEffectSetReal2Node		Set two numbers of an effect
+ParticleEffectSetReal2Node	arg1	Setting
+ParticleEffectSetReal3Node		Set three numbers of an effect
+ParticleEffectSetReal3Node	arg1	Setting
+ParticleForceSetRadiusNode		Set a particle force's reach
+ParticleForceSetRadiusNode	arg1	Radius
+ParticleForceSetMagnitudeNode		Set a particle force's strength
+ParticleForceSetMagnitudeNode	arg1	Strength
+ParticleForceSetHeightNode		Set a particle force's height
+ParticleForceSetHeightNode	arg1	Height
+ParticleForceSetKillRadiusNode		Set where particles disappear
+ParticleForceSetKillRadiusNode	arg1	Radius
+ParticleSetAlphaScaleNode		Fade particles
+ParticleSetAlphaScaleNode	arg1	Opacity
+ParticleSetColorScaleNode		Tint particles
+ParticleSetEmissionRateScaleNode		Set how many particles come out
+ParticleSetEmissionRateScaleNode	arg1	Amount
+ParticleSetEmitterScaleNode		Set the size of a particle source
+ParticleSetParticleScaleNode		Set the size of particles
+ParticleSetForceScaleNode		Set how strongly particles are pushed
+LensEffectNode		Play a screen effect
+SendAmbientSoundEventNode		Play an ambient sound
+SetAmbientSoundRTPCNode		Adjust an ambient sound
+SetAmbientSoundSwitchNode		Switch an ambient sound's version
+SetSound2DRTPCNode		Adjust music and other sounds heard everywhere
+SoundVolumeSetSwitchNode		Switch a sound zone's version
+OpenSoundPortalNode		Let sound through an opening
+ActivateAnimOverrideNode		Turn a replacement animation on or off
+PauseAnimLayerNode		Pause or resume an animation
+SetModelOffsetPositionNode		Move a model on its object
+SetModelOffsetRotationNode		Turn a model on its object
+SetModelOffsetScaleNode		Resize a model on its object
+SetLightOffsetNode		Move a light on its object
+SetModelLightAttenuationNode		Set a model light's reach
+R15NetSetTeamNode		Put a player on a team
+R15SetDampenerNode		Slow an object down in zero gravity
+R15NetExplosionSetDamageFalloffExponentNode		Set how fast blast damage drops
+R15NetExplosionSetDamageFalloffExponentNode	arg1	Falloff
+R15NetExplosionSetForceFalloffExponentNode		Set how fast a blast's push drops
+R15NetExplosionSetForceFalloffExponentNode	arg1	Falloff
+R15NetExplosionSetNearForceImpulseNode		Set a blast's push up close
+R15NetExplosionSetNearForceImpulseNode	arg1	Push
+R15NetExplosionSetNearForceRadiusNode		Set a blast's full push radius
+R15NetExplosionSetNearForceRadiusNode	arg1	Radius
+R15NetExplosionSetFarForceImpulseNode		Set a blast's push at its edge
+R15NetExplosionSetFarForceImpulseNode	arg1	Push
+R15NetExplosionSetFarForceRadiusNode		Set how far a blast pushes
+R15NetExplosionSetFarForceRadiusNode	arg1	Radius
+R15NetGrenadePullPinNode		Pull a grenade's pin
+R15NetGunFireNode		Fire a gun
+R15NetGunSetSpreadDistributionNode		Set a gun's spread
+R15NetGunSetSpreadDistributionNode	arg1	Spread
+R15NetTetherActivateNode		Switch a tether on
+R15NetTetherDeactivateNode		Switch a tether off
+R15NetTetherClearTargetNode		Clear a tether's target
+R15NetTetherReattachNode		Tie a tether to a joint
+R15EnableNetSocketLinksNode		Lock or open a networked socket
+R15EnableSocketLinksNode		Lock or open a socket
+R15LinkSocketNode		Plug an object in or out
+RemoveTagNode		Take a tag off an object
+PhysicsSetCannotSleepNode		Keep a physics object awake
+PhysicsWarpInPlaceNode		Stop a physics object dead
+SetBillboardTargetNode		Choose what an object faces
+SetCanvasPositionNode		Move a screen
+RunScriptNode		Start a script
+StopScriptNode		Stop a script
+R15NetRequestConnectedObjectTeleportNode		Teleport an object and all on it
+*	actor	Object
+*	actorname	Object
+*	component	Part
+*	componentname	Part
+*	condition	Condition
+*	enable	On
+*	event	Event
+*	name	Name
+*	show	Show
+*	sound	Sound
+*	soundname	Sound
+*	text	Text
+*	time	Seconds
+*	value	Value
+*	color	Colour
+SelectBool		Pick one of two yes/no values
+BoolToInteger		Make a number from yes or no
+Not		The opposite
+CallFunction		Run a part of this script
+End		End
+FunctionEntry		To run a part of this script
+PassThrough		Pass a value on
+GreaterNumber		Is more than
+GreaterOrEqualNumber		Is at least (any number)
+LessOrEqualNumber		Is at most
+EqualNumber		Is equal to (any number)
+NotEqualNumber		Is not equal to (any number)
+NotEqualSymbol		Is not the same name
+SameActor		Is the same object
+CallExternalFunction		Run a part of another script
+EqualSymbol		Is the same name
+PlaySoundNode		Play a sound on an object
+PlayTimeline		Play a timeline
+SymbolConcatExpression		Join two names
+PlayDialogueNode		Play a voice line
+SelectText		Pick one of two texts
+SendEvent		Send an event to an object
+DialogueSceneNode		Play a conversation
+AbsNumber		Drop the minus sign
+IntegerToNumber		Whole number to number
+DialogueSceneAbortNode		Stop a conversation
+R15NetClientSettingsFlag		Is this game setting on?
+R15NetUserExpression		About a player
+While		Repeat while
+SelectSymbol		Pick one of two names
+R15NetActorToUserIdExpression		Which player is this object?
+R15UIPage2EnablePageNode		Open a screen page
+MultiplyIntegers		Multiply whole numbers
+GameTime		Game time
+TransformExpression		Where an object is
+FrameTime		Length of this frame
+R15NetBalanceQueryExpression		Look up a game balance value
+UIBehaviorElementNameExpression		Which part of a screen is this?
+SafeDivideNumbers		Divide (safe with zero)
+Switch		Choose by value
+ForLoopIndex		Which round of the loop
+GraphShuttingDown		Is this script stopping?
+EventSender		Who sent the event
+R15NetPeerExpression		About a player's connection
+GreaterInteger		Is more than (whole numbers)
+OnInitialize		When it is loaded
+R15NetFlag		Read a shared yes or no
+SetColorUINode		Change a screen part's colour
+ActorExpression		About an object
+CanvasElementAttributesExpression		About a part of a screen
+SelectInteger		Pick one of two whole numbers
+CreateParticleEffectNode		Start a particle effect
+EnableModelSceneSetNode		Turn a group of models on or off
+R15NetPartyExpression		About the party
+ListItemAtIndexExpression		Get an item from a list
+Fork		Do several things at once
+R15NetSymbol		Read a shared name
+SetMaterialPropertyRealNode		Change a material's number
+EditBlackboardValueNode		Change an animation value
+InverseSqrtNumber		One over the square root
+ArcTangentNumber		Angle from its tangent
+SetAnimationRealChannelNode		Set an animation's number
+PlayAnimationNode		Play an animation
+LessInteger		Is less than (whole numbers)
+R15NetEarlyQuitPenaltyExpression		About the penalty for leaving early
+CreateUIBindingsNode		Connect a screen to its values
+EnableCanvasNode		Turn a screen on or off
+R15NetAlignmentsExpression		Which side a team is on
+R15NetGunOwnerUserIdExpression		Which player holds this gun?
+R15NetUserIdToActorExpression		A player's object
+R15NetSetReal		Change a shared number
+R15NetSetFlag		Change a shared yes or no
+R15NetGunLocalOwnerExpression		Do I hold this gun?
+SendSoundEventAtPointNode		Play a sound at a point
+LessOrEqualInteger		Is at most (whole numbers)
+R15NetLoggedInUserExpression		About the player on this headset
+R15NetIsDedicatedNode		Is this a dedicated server?
+R15NetFlagBaseEnableScoring		Turn a goal's scoring on or off
+PlayAnimationNonblockingNode		Play an animation and carry on
+ModelSetOutlineModeNode		Change an object's outline
+SetSpriteUINode		Change a screen's picture
+R15NetPlayerMatchStatExpression		A player's score or stat
+SetSoundSwitchNode		Switch a sound's version
+R15NetSetInt		Change a shared whole number
+ForLoop		Repeat a number of times
+DebugPrintErrorNode		Write an error to the log
+R15NetTeamMatchStatExpression		A team's score or stat
+R15IsPlayerGrabbingActorExpression		Is a player holding this object?
+R15NetChangeGrabbableNode		Let players grab an object or not
+R15EnableGrabNode		Turn grabbing on or off
+R15SetFrisbeeSlowOnGrabNode		Slow the disc down when it is grabbed
+FadeLevelLightsNode		Fade the map's lights
+R15ENABLEBUTTONINTERACTNODE		Turn a button on or off
+# "other words": what a map maker may type for the node. The node search lists these nodes first, in the order of
+# these rows: of two nodes with the same word, the one a map maker more likely means stands higher.
+OnEvent	other words	when a player enters, comes in, goes in, walks in, leaves, exits, goes out, flies into a zone, trigger, area, touches, grabs, picks up, holds, button is pressed, goal is scored, event
+OnStart	other words	when the match begins, start, begin, first
+SendEventGlobalNode	other words	tell, signal, trigger, message to scripts, give a point, add points, score
+R15NetSendEventNode	other words	tell, signal, everyone, multiplayer
+DelayNode	other words	seconds, time, timer, pause, countdown, later
+RandomDelayNode	other words	seconds, timer, pause, sometimes
+Branch	other words	check, condition, else, then
+SetVariable	other words	counter, count, save, store, number
+GetVariable	other words	counter, count, load, stored, number
+EnableActorNode	other words	enable, disable, appear, disappear, activate, open a door, close a door, wall, barrier
+ShowModelNode	other words	visible, invisible, appear, disappear, vanish, door, wall
+EnableCollisionNode	other words	solid, walk through, block, barrier, wall, door, ghost
+EnablePlatformNode	other words	move, door, elevator, lift, start, stop
+PlatformSetSpeedNode	other words	door, elevator, lift, faster, slower
+R15TeleportPlayerNode	other words	teleport, warp, send, transport, portal, launch pad
+TeleportNode	other words	teleport, warp, place, position
+R15SetPlayerVelocityNode	other words	launch, boost, throw, speed, jump, bounce, shoot, fling
+R15SetPlayerRespawnPointNode	other words	spawn, checkpoint, come back
+R15EnableKillVolumeNode	other words	death, die, lava, damage, kill player
+R15NetDamageableDealDamageNode	other words	hurt, hit, kill, health, die
+R15NetSetTeamNode	other words	change team, blue, orange, switch side
+SetText2Node	other words	message, write, words, show, say, sign, scoreboard, title
+WwiseEvent2DNode	other words	music, noise, audio, horn, effect
+WwiseEventNode	other words	music, noise, audio, horn, effect
+PlaySoundNode	other words	music, noise, audio, horn, effect
+SendSoundEventAtPointNode	other words	noise, audio, horn, effect
+StopSoundNode	other words	music, noise, audio, mute, quiet
+SetMaterialPropertyColorNode	other words	color, paint, red, blue
+ShowLevelLightNode	other words	lamp, light switch, dark, bright
+SetLevelLightColorNode	other words	color, lamp, red, blue
+SetLevelLightIntensityNode	other words	lamp, dim, dark, bright
+ShowLightNode	other words	lamp, light switch, dark, bright
+CreateParticleEffectNode	other words	smoke, sparks, fire, confetti, explosion, glow
+R15NetTeamMatchStatExpression	other words	points, goals, score, leaderboard
+R15NetPlayerMatchStatExpression	other words	points, goals, score, leaderboard
+R15IsPlayerGrabbingActorExpression	other words	hold, held, picked up, carry
+R15NetChangeGrabbableNode	other words	hold, pick up, carry
+R15NetVolumeNumberOfPlayersInVolumeExpression	other words	count players inside, enters, area, trigger
+R15NetVolumeUserIdAtIndexExpression	other words	which player is inside, enters, area, trigger
+R15NetTeamExpression	other words	blue, orange, side
+ForLoop	other words	loop, every, again, times
+While	other words	loop, every, again, forever
+InsertIntoListNode		Put into a list at a place
+InsertIntoListNode	index	Place
+OutputTaggedActorsToListNode		List all objects with a tag
+ListContainsActorExpression		Is an object in a list?
+R15NetServerTimeExpression		Server's clock
+R15NetServerTimeSubExpression		Seconds since a server time
+R15NetServerTimeSubExpression	in_time	Since
+R15NetServerTimeDivExpression		How many times a span has passed
+R15NetServerTimeDivExpression	seconds	Span in seconds
+BlackboardReal2Expression		Read an animation value (pair)
+BlackboardReal3Expression		Read an animation value (three numbers)
+BlackboardReal4Expression		Read an animation value (four numbers)
+BlackboardValueExistsExpression		Is there an animation value?
+SelectRealExpression		Pick a number by a value
+SelectReal2Expression		Pick a pair of numbers by a value
+SelectReal3Expression		Pick three numbers by a value
+SelectReal4Expression		Pick four numbers by a value
+PrintReal3Expression		Write three numbers to the log and pass them on
+PrintReal4Expression		Write four numbers to the log and pass them on
+CDSpringReal2Expression		Move a pair of numbers softly to a target
+CDSpringRotationExpression		Turn softly to a target
+R15NetDamageableHitInfoExpression		Where was it last hit?
+R15NetDamageableLastHitBodyPartExpression		Which body part was last hit?
+R15NetDamageablePropertiesExpression		How much can it take?
+RxSetInvulnerableNode		Make an object with single-player health safe
+RxSetMinimumHealthNode		Keep an object's health above a limit
+RxSetMinimumHealthNode	minhealth	Lowest health
+RxHealNode		Heal an object with single-player health
+RxHealNode	amount	How much
+RxRespawnNode		Bring an object back
+RxSetNeverDieNode		Let an object never break
+R15NetCaptureVolumeClaimingAlignmenExpression		Which team is taking the point?
+R15NetCaptureVolumeClaimingAlignmentConversionTimeExpression		How far is the point taken?
+R15NetCaptureVolumeConversionTimeExpression		How long does taking the point last?
+R15NetCaptureVolumeUncontestedClaimExpression		Does a team hold the zone alone?
+R15NetCaptureVolumeUncontestedClaimExpression	alignment	Team
+ApplyRigidImpulseNode		Push an object at a point
+ApplyRigidImpulseNode	arg1.x	Where, x
+ApplyRigidImpulseNode	arg1.y	Where, y
+ApplyRigidImpulseNode	arg1.z	Where, z
+ApplyRigidImpulseNode	arg2.x	Push, x
+ApplyRigidImpulseNode	arg2.y	Push, y
+ApplyRigidImpulseNode	arg2.z	Push, z
+ApplyRigidImpulseVectorNode		Push an object at a point (any object)
+R15ApplyVelocityTowardPlayerNode		Throw an object to the player
+R15ApplyVelocityTowardPlayerNode	duration	Seconds to get there
+R15NetTouchInteractHoldersExpression		How many players of a team hold it?
+R15NetTouchInteractHoldersExpression	alignment	Team
+R15NetLobbyMemberIntExpression		Read a player's lobby value (whole number)
+R15NetLobbyMemberStringExpression		Read a player's lobby value (text)
+R15NetLobbyMemberSymbolExpression		Read a player's lobby value (name)
+R15NetLobbyOwnerFlagExpression		Read the lobby owner's value (yes or no)
+R15NetLobbyOwnerStringExpression		Read the lobby owner's value (text)
+R15NetLobbyOwnerSymbolExpression		Read the lobby owner's value (name)
+R15NetSetLobbyMemberFlagNode		Set your lobby value (yes or no)
+R15NetSetLobbyMemberIntNode		Set your lobby value (whole number)
+R15NetSetLobbyMemberStringNode		Set your lobby value (text)
+R15NetSetLobbyMemberSymbolNode		Set your lobby value (name)
+R15NetSetLobbyOwnerFlagNode		Set the lobby owner's value (yes or no)
+R15NetSetLobbyOwnerRealNode		Set the lobby owner's value (number)
+R15NetSetLobbyOwnerStringNode		Set the lobby owner's value (text)
+R15NetSetLobbyOwnerSymbolNode		Set the lobby owner's value (name)
+R15NetConfigFlagExpression		Read a setting from the game's service (yes or no)
+R15NetConfigRealExpression		Read a setting from the game's service (number)
+R15NetConfigSymbolExpression		Read a setting from the game's service (name)
+TransformLocalToWorldExpression		Where an object really is
+RotationFromForwardExpression		Turn that looks along a direction
+RotationFromForwardExpression	dirvec	Direction
+RotationFromForwardEulerExpression		Yaw, pitch and roll that look along a direction
+RotationFromForwardEulerExpression	dirvec	Direction
+RotationLocalToWorldExpression		An object's own turn, seen from the level
+RotationLocalToWorldExpression	offset	Turn
+RotationWorldToLocalExpression		A turn in the level, seen from an object
+RotationWorldToLocalExpression	offset	Turn
+RotationToAngleAxisExpression		Split a turn into axis and angle
+RotationAngularDistanceExpression		Angle between two turns
+EulerRotationFromVectorsExpression		Turn from one direction to another
+EulerRotationFromVectorsExpression	base	From
+EulerRotationFromVectorsExpression	goal	To
+DistanceFromOriginExpression		How far an object is from the level's middle
+CosExpression		Cosine
+CosExpression	indegrees	In degrees
+SinExpression		Sine
+SinExpression	indegrees	In degrees
+CartesianToSphericalCoordinatesExpression		Point to distance and two angles
+CartesianToSphericalCoordinatesExpression	theta	Round about
+CartesianToSphericalCoordinatesExpression	phi	From straight up
+CartesianToSphericalCoordinatesExpression	degrees	In degrees
+SphericalToCartesianCoordinatesExpression		Distance and two angles to point
+SphericalToCartesianCoordinatesExpression	theta	Round about
+SphericalToCartesianCoordinatesExpression	phi	From straight up
+SphericalToCartesianCoordinatesExpression	degrees	In degrees
+RotateVectorExpression		Turn a direction
+RotateVectorExpression	eulerangles	Turn in degrees
+Real3BezierExpression		Point on a curve
+Real3BezierExpression	usearclength	Even steps
+PointInConeExpression		Is a point in a cone?
+PointInConeExpression	tippos	Tip
+PointInConeExpression	length	Length
+IsAboveExpression		Is one object above another?
+IsAboveExpression	angle	Within degrees
+ActorLookingAtShapeExpression		Does an object face a shape?
+BitFieldGetBitExpression		Is a bit set?
+BitFieldGetBitExpression	bitname	Bit
+ActorPhysicsBoundsPercentInVolumeExpression		How much of an object is in an area?
+ActorPhysicsBoundsPercentInVolumeExpression	percent	Share
+PhysicsBoundingSphereExpression		How big is an object's body?
+PhysicsIsDynamicExpression		Can physics move this object?
+SetPhysicsBodyModeNode		Make an object fixed or loose
+SetPhysicsBodyModeNode	physics	Physics component
+ShapeBoxExpression		Where is a box shape?
+ShapeBoxExpression	extends	Size
+ShapeSphereExpression		Where is a ball shape?
+ShapePointExpression		Where is a point shape?
+ShapeTransformExpression		Where is a shape and how is it turned?
+SetShapePositionNode		Move a shape of an object
+SetShapeRotationNode		Turn a shape of an object
+SetShapeRotationNode	rotationmode	Kind of turn
+SetShapeScaleNode		Set the size of a shape
+SetShapeScaleNode	nonuniform	Each side its own
+SetShapeScaleNode	nuscale.x	Scale X
+SetShapeScaleNode	nuscale.y	Scale Y
+SetShapeScaleNode	nuscale.z	Scale Z
+EventSetPositionNode		Move a trigger zone
+EventSetRotationNode		Turn a trigger zone
+EventSetRotationNode	mode	Kind of turn
+JointSetPositionNode		Move a joint of a model
+JointSetRotationNode		Turn a joint of a model
+JointSetRotationNode	orientation.x	Turn X
+JointSetRotationNode	orientation.y	Turn Y
+JointSetRotationNode	orientation.z	Turn Z
+RefPointExpression		Where is a point of a model?
+RefPointExpression	refpointname	Point
+RefPointExpression	right.x	Right X
+RefPointExpression	right.y	Right Y
+RefPointExpression	right.z	Right Z
+ActorAttachNode		Attach an object to another
+ActorAttachNode	actorname	Attach to
+ActorAttachNode	targetactorname	Object to attach
+ActorAttachNode	attachtype	Kind
+SetTransformDetachOnParentDisableNode		Let go when the carrier is switched off
+ResetTransformDetachOnParentDisableNode		Normal way when the carrier is switched off
+OutputValueExpression		Read an object's output value
+SetOutputNode		Set an object's output value
+CurrentBlenderValueExpression		Read an animation blend
+CurrentBlenderValueExpression	blendername	Blend
+AnimExpression		Which animation is playing?
+AnimTriggerExpression		State of an animation's marker
+AnimTriggerExpression	triggername	Marker
+SimpleAnimationRealExpression		Read a simple animation's number
+SimpleAnimationRealExpression	nodename	Part
+SimpleAnimationRealExpression	attributename	Value
+ModelVisibleExpression		Is a model visible?
+ModelAssetNameExpression		Which model does an object show?
+CurrentLightIntensityExpression		How bright is an object's light?
+CanvasPositionExpression		Where is a screen panel?
+ParticleForceHeightExpression		How high does a particle force reach?
+ParticleForceRadiusExpression		How wide does a particle force reach?
+ParticleForceKillRadiusExpression		Where does a particle force end particles?
+ParticleForceMagnitudeExpression		How strong is a particle force?
+ParticleSetLifeScaleNode		Set how long particles live
+ParticleSetLifeScaleNode	arg1	Scale
+ParticleSetLocalForceScaleNode		Set an effect's own force
+ParticleSetLocalForceScaleNode	arg1	Scale
+SetInstanceModelMaterialPropertyNode		Set a material value of repeated models
+SetInstanceModelMaterialPropertyNode	instancemodel	Repeated model
+SetInstanceModelMaterialPropertyNode	type	Kind
+SetInstanceModelMaterialPropertyNode	val.x	Value 1
+SetInstanceModelMaterialPropertyNode	val.y	Value 2
+SetInstanceModelMaterialPropertyNode	val.z	Value 3
+SetInstanceModelMaterialPropertyNode	val.w	Value 4
+OverrideColorMaskNode		Colour a picture on a screen
+R15IsSocketLinkedExpression		Is something plugged into a socket?
+R15SocketLinkedObjectNodeIDExpression		What is plugged into a socket?
+R15SocketSetPlugVisibleNode		Show or hide what is plugged in
+R15SocketSetPlugVisibleNode	arg1	Visible
+R15IsNetSocketLinkedExpression		Is something plugged into a match socket?
+R15NetSocketLinkedObjectNodeIDExpression		What is plugged into a match socket?
+R15NetTetherExpression		What is a tether tied to?
+R15NetTetherChangeParametersNode		Change a tether
+R15NetTetherChangeParametersNode	newlen	Length
+R15NetTetherChangeParametersNode	newinitangl	Start angle
+R15NetTetherChangeParametersNode	newconangle	Connection angle
+R15NetTetherChangeParametersNode	newcontime	Connection time
+R15NetTetherChangeParametersNode	changelen	Change length
+R15NetTetherChangeParametersNode	changeinitangl	Change start angle
+R15NetTetherChangeParametersNode	changeconangl	Change connection angle
+R15NetTetherChangeParametersNode	changecontime	Change connection time
+R15NetTetherChangeParametersNode	changejntoffset	Change offset
+R15NetTetherChangeParametersNode	newjntoffset.x	Offset X
+R15NetTetherChangeParametersNode	newjntoffset.y	Offset Y
+R15NetTetherChangeParametersNode	newjntoffset.z	Offset Z
+R15MoverDistanceFromOrigExpression		How far is a track object from its start?
+R15MoverDistanceToDestExpression		How far must a track object still go?
+R15PlatformClosestPointExpression		Nearest point on a platform's path
+R15PlatformClosestPointExpression	tval	Share of the path
+PlatformSetDirectionNode		Set which way a platform goes
+PlatformSetDirectionNode	arg1	Way
+R15PlatformSetIsBoosterNode		Make an Echo platform a booster
+R15PlatformSetIsBoosterNode	arg1	Booster
+R15DampeningExpression		Does a slowing field slow?
+R15TouchInteractTimeSinceLastHeldExpression		How long ago was it held?
+R15HeldObjectHasTagExpression		Does a player hold something with a tag?
+R15OrientationConstraintAnglesExpression		How far is a joint turned?
+R15OrientationConstraintSetAnglesNode		Set how far a joint is turned
+R15OrientationConstraintSetAnglesNode	arg1.x	Angle X
+R15OrientationConstraintSetAnglesNode	arg1.y	Angle Y
+R15OrientationConstraintSetAnglesNode	arg1.z	Angle Z
+R15OrientationConstraintSetMaxLocalAngularVelocityNode		Limit how fast a joint turns
+R15OrientationConstraintSetMaxLocalAngularVelocityNode	arg1	Fastest turn
+R15RigidConstraintAttachToParentNode		Fix an object to another
+R15RigidConstraintAttachToParentNode	attachto	Fix to
+R15RigidConstraintSetLocalTransformNode		Set where a fixed object sits
+R15MoveLinearConstraintTouchInteractNode		Move a slider
+R15MoveLinearConstraintTouchInteractNode	type	Kind
+R15MoveLinearConstraintTouchInteractNode	alongaxis	Along its axis
+R15MoveLinearConstraintTouchInteractNode	warp	At once
+R15LinkNetSocketNode		Plug into or out of a match socket
+R15LinkNetSocketNode	unsocketplugworldvelocity.x	Push out X
+R15LinkNetSocketNode	unsocketplugworldvelocity.y	Push out Y
+R15LinkNetSocketNode	unsocketplugworldvelocity.z	Push out Z
+R15LinkNetSocketNode	unsocketplugangularvelocityangle	Spin
+R15LinkNetSocketNode	unsocketplugangularvelocityaxis.x	Spin axis X
+R15LinkNetSocketNode	unsocketplugangularvelocityaxis.y	Spin axis Y
+R15LinkNetSocketNode	unsocketplugangularvelocityaxis.z	Spin axis Z
+R15NetDamageableRegenRateExpression		How fast does it heal?
+R15NetGunIsOwnerDeadExpression		Is the gun's owner dead?
+R15GunSpreadExpression		How much does a gun spread?
+R15NetBulletCollisionNormalExpression		Which way did a shot hit?
+R15NetBulletMovementDirExpression		Which way does a shot fly?
+R15NetBulletLastDamageTypeExpression		What kind of damage did a shot do?
+R15NetBulletGunTypeExpression		Which gun fired this shot?
+R15NetHealBubbleExpression		Is a heal bubble on?
+R15NetHealBubbleLinkExpression		Whom does a heal bubble reach?
+R15NetHealBubbleLinkExpression	selfactor	Bubble
+R15NetHealBubbleTargetExpression		Is it inside a heal bubble?
+R15NetMagazinePouchIsCooldownActiveExpression		Is an ammo pouch waiting?
+R15NetMaxMagazinesExpression		How many magazines can there be?
+R15NetSetMagazinePouchSpawnType		Set which magazines a pouch gives
+R15NetSetMagazinePouchSpawnType	arg1	Kind
+R15NetGrenadeResetNode		Make a grenade like new
+R15NetPropertyModifierMutateNode		Change a running boost
+R15NetPropertyModifierMutateNode	modtype	Kind
+R15NetPropertyModifierMutateNode	modhandle	Number of the boost
+R15NetPropertyModifierMutateNode	newval	New value
+R15NetPlayerEquipmentWeaponActorExpression		Which weapon does a player have?
+R15NetGameModeExpression		How is this game running?
+R15NetGameModeExpression	mainmenu	Main menu
+R15NetGameModeExpression	isauthority	Has the say
+R15NetGameModeExpression	isheadless	Without a picture
+R15NetGameModeExpression	offlinemode	Offline
+R15NetGameModeExpression	spectatormode	Watching
+R15NetGameIdsExpression		Names of Arena and Combat
+R15NetLocalPlayerMatchStatExpression		Read my own match statistic
+R15NetLocalPlayerPingExpression		My own ping
+ScriptRunningExpression		Is a script running?
+GamespaceTimeExpression		How long has this map been running?
+GamespaceTimeExpression	gsname	Level
+FrameNumberExpression		Number of this frame
+LevelHasSceneSetExpression		Does a level have a scene set?
+LookupStringExpression		Get a game text
+LookupStringExpression	outstr	Text
+R15CameraLookingAtShapeExpression		Is the player looking at a shape?
+R15DistanceFromNearestHandToJointExpression		How near is a hand to a joint?
+SendAmbientSoundActionNode		Play a sound from an ambient sound object
+SendAmbientSoundActionNode	action	Sound
+ControllerShakeNode		Shake a controller
+ControllerShakeNode	shakedata.identifier	Name
+ControllerShakeNode	shakedata.seconds	Seconds
+ControllerShakeNode	shakedata.priority	Priority
+ControllerShakeNode	shakedata.insertiontype	How it joins in
+ClosedCaptionEventNode		Show a caption
+ClosedCaptionEventNode	ccattach	Place it
+ClosedCaptionEventNode	ccactor	Placed at
+ClosedCaptionEventNode	cctransform	Its transform
+RxSetDeathEventNode		Set the event a death sends
+RxSetDeathEventNode	health	Health component
+RxSetDeathEventNode	deathevent	Event
+DebugPrintListNode		Write a list to the log
+DebugPrintListNode	loglevel	Log level
+DebugPrintReal2Node		Write two numbers to the log
+DebugPrintReal2Node	loglevel	Log level
+DebugPrintReal4Node		Write four numbers to the log
+DebugPrintReal4Node	loglevel	Log level
+R15RotationConstraintLockToOriNode		Turn a joint and lock it
+R15RotationConstraintLockToOriNode	arg1	Share of the way
+R15RotationConstraintSetLockedNode		Lock a joint
+R15RotationConstraintSetLockedNode	arg1	Locked
+IsBelowExpression		Is one object below another?
+IsBelowExpression	angle	Within degrees
+IsLeftExpression		Is one object left of another?
+IsLeftExpression	angle	Within degrees
+IsRightExpression		Is one object right of another?
+IsRightExpression	angle	Within degrees
+IsBehindExpression		Is one object behind another?
+IsBehindExpression	angle	Within degrees
+SetShapeTransformNode		Move, turn and size a shape
+SetShapeTransformNode	rotationmode	Kind of turn
+SetShapeTransformNode	nonuniform	Each side its own
+SetShapeTransformNode	nuscale.x	Scale X
+SetShapeTransformNode	nuscale.y	Scale Y
+SetShapeTransformNode	nuscale.z	Scale Z
+R15StuckExpression		Does a sticky object stick?
+R15DetachStickyNode		Let a sticky object go
+R15CollisionNormalExpression		Which way did an object hit something?
+R15CollisionPointExpression		Where did an object hit something?
+R15ActorCollisionNormalExpression		Which way did a thrown object hit?
+R15ActorCollisionNormalExpression	thrownactor	Thrown object
+R15ActorPointOfCollisionExpression		Where did a thrown object hit?
+R15ActorPointOfCollisionExpression	thrownactor	Thrown object
+R15ObjectThrownNearActorExpression		Was something thrown close by?
+R15ObjectThrownNearActorExpression	thrownactor	Thrown object
+R15DetectedThrownNearObjectActorNameExpression		What was something thrown close to?
+R15ThrownObjectIsAboveExpression		Is a thrown object above another?
+R15ThrownObjectIsAboveExpression	thrownactor	Thrown object
+R15ThrownObjectIsAboveExpression	thrownactorgs	Thrown object's level
+R15ThrownObjectIsAboveExpression	throwncomponent	Thrown object's component
+R15ThrownObjectIsAboveExpression	angle	Within degrees
+CameraExpression		Where does a camera look?
+BillboardExpression		What does a turning sign face?
+BillboardExpression	targettransform	Target's transform
+BillboardExpression	useyaw	Turns round
+BillboardExpression	usepitch	Tips
+BillboardExpression	useroll	Rolls
+BillboardExpression	vieworiented	Turns like the view
+BillboardExpression	localspace	On its carrier
+BillboardExpression	orienttarget	Takes the target's turn
+BillboardExpression	useupvector	Has its own up
+AnimationDataExpression		How long is an animation?
+AnimationDataExpression	name	Animation
+AnimationDataExpression	numanimdefs	Animations in the set
+AnimationDataExpression	framecount	Pictures
+AnimationDataExpression	uduration	Microseconds
+AnimationDataExpression	looping	Starts over
+AnimationDataExpression	neverfinish	Never ends
+R15PlatformSetDirectionNode		Set which way an Echo platform goes
+R15PlatformSetDirectionNode	arg1	Way
+R15RocketManTellMeHowFastYouWannaGoNode		Set a rocket object's speed
+R15RocketManTellMeHowFastYouWannaGoNode	arg1	Speed
+R15StopFacingNode		Stop turning to a target
+R15ShowPlayerHuskNode		Show the body left behind
+R15ShowPlayerHuskNode	arg1	Show
+R15SetInteractOutputNode		Set the output of a hand control
+R15SetInteractOutputNode	arg1	Value
+R15SocketLinkedObjectMaskExpression		What kind of plug is in a socket?
+R15TouchInteractAttachPositionInVolumeExpression		Is an object held at a marked spot?
+R15GetPlayerHandGestureExpression		Does the player make a hand sign?
+R15GetPlayerHandGestureExpression	gestureselection	Sign
+R15GetPlayerHandGestureExpression	armselection	Hand
+R15NetMagazinePouchTypeExpression		Which ammunition does a pouch give?
+R15NetExplosionCollectTargetsNode		Let an explosion look for targets
+SetMaterialPropertyNode		Set a material value of a model
+SetMaterialPropertyNode	type	Kind
+SetMaterialPropertyNode	val.x	Value 1
+SetMaterialPropertyNode	val.y	Value 2
+SetMaterialPropertyNode	val.z	Value 3
+SetMaterialPropertyNode	val.w	Value 4
+InstanceModelSetCustomDataReal		Set a custom value of repeated models
+InstanceModelSetCustomDataReal	arg1	Value
+InstanceModelSetCustomDataReal	arg2	Byte
+StaticInstanceModelSetCustomDataReal		Set a custom value of fixed repeated models
+StaticInstanceModelSetCustomDataReal	arg1	Value
+StaticInstanceModelSetCustomDataReal	arg2	Byte
+SetFullScreenGradingNode		Colour the whole picture
+SetFullScreenGradingNode	offsetcenter	Middle
+SetFullScreenGradingNode	restore	Put back at the end
+SetFullScreenGradingNode	offsetlow.x	Dark red
+SetFullScreenGradingNode	offsetlow.y	Dark green
+SetFullScreenGradingNode	offsetlow.z	Dark blue
+SetFullScreenGradingNode	offsetmid.x	Middle red
+SetFullScreenGradingNode	offsetmid.y	Middle green
+SetFullScreenGradingNode	offsetmid.z	Middle blue
+SetFullScreenGradingNode	offsethigh.x	Bright red
+SetFullScreenGradingNode	offsethigh.y	Bright green
+SetFullScreenGradingNode	offsethigh.z	Bright blue
+ClearFSFXNode		End a screen effect
+SetTextDateNode		Show a date on a screen
+SetTextDateNode	dateformat	Date style
+SetTextDateNode	seperator	Between the parts
+SetTextDateNode	stringtable	Text table
+ResolveActorAliasExpression		Which object does a name stand for?
+ResolveActorAliasExpression	actor_in	Name
+ResolveActorAliasExpression	alias	Stands for another
+ResolveActorAliasExpression	gamespace	Level
+ResolveActorAliasExpression	actor_out	Object
+ResourceLoadedExpression		Is a file of the game loaded?
+GenerateUniqueNameExpression		Make a new name
+DebugSymbolToStringExpression		Name to text
+real2tostring		2 numbers to text
+real3tostring		3 numbers to text
+symboltoactor		Name to object

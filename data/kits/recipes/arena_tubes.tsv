@@ -1,0 +1,32 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+# The launch tubes of mpl_arena_a, chosen by rule (KITS_K0 K0b-4, R_K_FRAMES §2.1, §3):
+#   launchers: the hosts of the launcher script cea83dc6 (10 at z +-50, each with its CPlatform, CEvent and
+#     button/touch tables); the second launcher script 39978d1a runs on the same 10 hosts.
+#   tube doors: every other CPlatform owner (20 outer door halves at z +-60.73, 20 inner at z +-40.3; begin/end
+#     slide them sideways). Every CPlatform owner of the source is a tube part, so the table selects them all.
+#   sound hosts: the 30 tube sound emitters at z +-53..59 hosting cd05418b.
+# Placed with arena_match's placement (K-14): make_kits gives it arena_match's anchor (same source level).
+key	arena_tubes
+title	Arena launch tubes
+description	The ten launch tubes with their doors, launcher scripts and tube sounds; placed with the arena match.
+source	mpl_arena_a
+mode	arena
+requires	arena_match
+gametype	echo_arena
+root	launcher	script-hosts:cea83dc626035076
+root	launcher	script-hosts:39978d1add3719db
+root	launcher	table:CPlatformCRWin10
+root	sound-host	script-hosts:cd05418b0922cb6c
+# The named tube exits (blue_tube1..5_exit, orange_tube1..5_exit) the arena mode finds by name. Each owns one
+# CR15NetAIWaypoint row (no flag, no tags; WAYPOINT); `placed` makes them move with the kit.
+root	launcher	actor:cc090110089c3b76	placed
+root	launcher	actor:cc090210089c3b76	placed
+root	launcher	actor:cc090310089c3b76	placed
+root	launcher	actor:cc090410089c3b76	placed
+root	launcher	actor:cc090510089c3b76	placed
+root	launcher	actor:6f03bca8c79944d4	placed
+root	launcher	actor:6f03bfa8c79944d4	placed
+root	launcher	actor:6f03bea8c79944d4	placed
+root	launcher	actor:6f03b9a8c79944d4	placed
+root	launcher	actor:6f03b8a8c79944d4	placed
+require	arena	ARENA.TUBES	role	launcher	60	warning	Some of the arena's launch tubes, or the exits they lead to, are missing. Players ride the tubes into the arena. If yours get in another way, try the map with Play first.

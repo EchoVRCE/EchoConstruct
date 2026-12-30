@@ -1,0 +1,38 @@
+#!/bin/sh
+# Warns loudly when the shared checkout (the main worktree every agent worktree hangs off) changes
+# branch: nobody switches it (D27), and a switch once made later merges land on the wrong branch.
+# Linked worktrees switch freely. Installed with tools/hooks/pre-push by tools/install_hooks.ps1.
+prev=$1
+branch_checkout=$3
+[ "$branch_checkout" = 1 ] || exit 0
+[ "$prev" = 0000000000000000000000000000000000000000 ] && exit 0
+git_dir=$(git rev-parse --path-format=absolute --git-dir) || exit 0
+common=$(git rev-parse --path-format=absolute --git-common-dir) || exit 0
+[ "$git_dir" = "$common" ] || exit 0
+
+move=$(git reflog -1 --format=%gs HEAD 2>/dev/null)
+case $move in
+  "checkout: moving from "*" to "*) ;;
+  *) exit 0 ;;
+esac
+move=${move#checkout: moving from }
+from=${move% to *}
+to=${move##* to }
+[ "$from" = "$to" ] && exit 0
+
+log=$common/checkout_warnings.log
+printf '%s  %s  %s -> %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$(pwd)" "$from" "$to" >> "$log"
+cat >&2 <<WARN
+
+################  WARNING: THE SHARED CHECKOUT CHANGED BRANCH  ################
+  $(pwd)
+  was on '$from', now on '$to'.
+  Nobody switches the shared checkout (D27). Work in your own worktree:
+      git worktree add -b <branch> <dir> main
+  Anything merged or committed here now lands on '$to'. To go back:
+      git checkout $from
+  (logged in $log)
+###############################################################################
+
+WARN
+exit 0

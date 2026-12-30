@@ -1,0 +1,25 @@
+tests/tests.cmake merge=union
+# LIGHTING-FIT-SHIP: -Proof compares a fresh solve with the shipped .lighting byte for byte
+data/derived_lighting/*.lighting text eol=lf
+data/derived_lighting/*.tsv text eol=lf
+tests/w7/w7.cmake merge=union
+# G4: make_templates writes LF and templates_tests compares the bytes
+data/templates/*.tsv text eol=lf
+data/templates/starters/*.tsv text eol=lf
+tools/hooks/* text eol=lf
+# K2/KT: make_kits writes LF and --check compares the bytes
+data/kits/*.tsv text eol=lf
+data/kits/recipes/*.tsv text eol=lf
+data/modes/requirements.tsv text eol=lf
+tests/evidence/kits_census.tsv text eol=lf
+tests/evidence/kits_members.tsv text eol=lf
+# SC3: mod_load --import-all --graphs writes LF and --check-graphs compares the bytes
+data/scripts/imported/* text eol=lf
+data/scripts/*.tsv text eol=lf
+# tools/import_echo_symbols.py writes LF
+data/echo_symbols.tsv text eol=lf
+# NEVR-P2a: the recorded manifest and its minisign signature are verified byte for byte
+tests/data/nevr/** -text
+loader/prebuilt/*.dll binary
+# H2: mod_load --helper-exec --write-ledger writes LF and helper_ledger_regen compares the bytes
+tools/script-harness/catalog/HELPER_LEDGER.tsv text eol=lf

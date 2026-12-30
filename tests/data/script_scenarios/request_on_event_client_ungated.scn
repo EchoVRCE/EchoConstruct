@@ -1,0 +1,4 @@
+# GM-P2 must-fail scenario for the ungated request_on_event pattern graph, which has no isserver input: on a client it still sends.
+seconds 3
+event 1 0xe88e2ed95f05728a
+forbid 0 3 SENDEVENTGLOBALNODE

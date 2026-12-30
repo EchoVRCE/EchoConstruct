@@ -1,0 +1,5 @@
+# GOALFLASH-R GF-9: a material glows now when the brightest channel of what it emits as authored (tint x intensity x
+# emissivescale, linear, as the shader law reads it) is above lit_above. The Goal flash picker ticks the objects drawing
+# such a material by default; objects whose materials only have an emissive parameter are listed unticked.
+# key	value	why
+lit_above	0.001	of 1008 stock materials with an emissive tint, 752 emit exactly 0 and none emit between 0 and 0.001 (census in goal_flash_tests)

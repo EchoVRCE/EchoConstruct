@@ -1,0 +1,6 @@
+# SV3's end-round graph: the force-end request is sent 120 s after start, and not before (sv3.graph).
+# SendEventGlobalNode's event port is named `name` by its Bind.
+seconds 121
+expect 0 0.1 DEBUGPRINTNODE message=EMK2-SV3-ARMED
+expect 119.9 120.1 SENDEVENTGLOBALNODE name=0x6eb64549b82e85ae
+forbid 0 119.8 SENDEVENTGLOBALNODE

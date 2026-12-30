@@ -1,0 +1,20 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3e800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	2	\0
+node	5	SendEventGlobalNode	600	0
+lit	5	name	2	6eb64549b82e85ae	\0
+node	6	R15NetInt	100	200
+lit	6	instanced	4	0	\0
+lit	6	localvars	4	0	\0
+lit	6	componentname	2	ffffffffffffffff	\0
+lit	6	name	2	1c97052a21e09f11	\0
+lit	6	actorname	2	ffffffffffffffff	\0
+data	6	value_out	4	a
+data	4	result	3	condition
+link	1	0	2
+link	2	0	3
+link	3	0	5

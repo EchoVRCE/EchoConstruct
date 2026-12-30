@@ -1,0 +1,38 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x06ba26cd65793f46	LevelLoadingExpression	expression	free	yes	yes	levelname:2	output:1 output2:4		no value of its inputs can do harm
+0x0ebd0e710c1e81d2	R15InteractOutputExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x118b90c9744d51dc	R15ButtonInteractExpression	expression	free	yes	yes	actor:7 component:2	maxpressdistance:1 maxpressdistancepercent:1 notpressedpos.x:1 notpressedpos.y:1 notpressedpos.z:1 pressingarm:0 pressmovement:1 pressvelocity:1 requiredpressdistance:1 requiredpressdistancepercent:1		no value of its inputs can do harm
+0x11aaf1d7455cf8bf	R15EnableComponentGhostNode	step	free	yes	yes	actor:7 component:2 enable:4 type:2			no value of its inputs can do harm
+0x16081d6fe0472daf	EnableComponentNode	step	free	yes	yes	actor:2 component:2 enable:4 gamespace:2 type:2			no value of its inputs can do harm
+0x21a208274ee6a937	RemoveCollisionExclusionNode	step	free	yes	yes	actornodeid:7 component:2 otheractornodeid:7 othercomponent:2			no value of its inputs can do harm
+0x22cb031729f4eb19	EnableActorNode	step	free	yes	yes	actor:7 enable:4			no value of its inputs can do harm
+0x2cf1d68de78d5a6b	LoadLevelNode	step	checked	yes	yes	channel:0 levels.0.levelname:2 levels.0.startdisabled:4 levels.1.levelname:2 levels.1.startdisabled:4 levels.10.levelname:2 levels.10.startdisabled:4 levels.11.levelname:2 levels.11.startdisabled:4 levels.12.levelname:2 levels.12.startdisabled:4 levels.13.levelname:2 levels.13.startdisabled:4 levels.2.levelname:2 levels.2.startdisabled:4 levels.3.levelname:2 levels.3.startdisabled:4 levels.4.levelname:2 levels.4.startdisabled:4 levels.5.levelname:2 levels.5.startdisabled:4 levels.6.levelname:2 levels.6.startdisabled:4 levels.7.levelname:2 levels.7.startdisabled:4 levels.8.levelname:2 levels.8.startdisabled:4 levels.9.levelname:2 levels.9.startdisabled:4 levels.padding:0 levels.used:0 waitonactiveonly:4 waitonload:4		channel=0..1 levels.used=0..14 step=count:loads	the host checks these before the step runs
+0x324a440fb3799550	R15TouchInteractHeldIfChildIsHeldExpression	expression	free	yes	yes	actor:7 component:2	output:4		no value of its inputs can do harm
+0x3abfd0cb53c1e328	R15ObjectiveExpression	expression	free	yes	yes	objectivename:2	complete:4 completedependenciescomplete:4 description:6 markerposition.x:1 markerposition.y:1 markerposition.z:1 markervisible:4 shown:4 title:6 uiviewed:4 uivisible:4		no value of its inputs can do harm
+0x4659df231c2ef3b9	EnableComponentsNode	step	free	yes	yes	actor:2 enable:4 type:2			no value of its inputs can do harm
+0x5b0cfcd162457df4	R15NetTouchInteractExpression	expression	free	yes	yes	component:2 actor:2	held:4 heldbylocal:4 heldbyremote:4 lastheldposition.x:1 lastheldposition.y:1 lastheldposition.z:1 lastowneralignment:0 owneralignment:0 ownerid:0 timesincelastheld:1		no value of its inputs can do harm
+0x5c897542ea84a4e5	EnableCollisionNode	step	free	yes	yes	actor:7 affectqueries:4 dynamics:4 enable:4 model:2 statics:4			no value of its inputs can do harm
+0x60141ff1a579e92e	R15NetTouchInteractObjectiveHoldersExpression	expression	free	yes	yes	component:2 actor:2 alignment:0	holderscount:0		no value of its inputs can do harm
+0x6810532f53f26feb	R15EnableGrabNode	step	checked	yes	yes	bodytype:0 enable:4 hand:0 reason:0		bodytype=0..1 hand=0..2 reason=0..8	the host checks these before the step runs
+0x6c008b1181cd3592	R15NetTouchInteractHoldersExpression	expression	checked	yes	yes	actor:2 component:2 alignment:0	holderscount:0	alignment=-1..3	the host checks these before the step runs
+0x6da7db4ea6220982	LevelVisibleExpression	expression	free	yes	yes	levelname:2	output:4		no value of its inputs can do harm
+0x70f6e5e0841807b6	LevelEnabledExpression	expression	free	yes	yes	levelname:2	output:1 output2:4		no value of its inputs can do harm
+0x7167b173f04ad943	SetQueryCollisionNode	step	free	yes	no	actor:2 arg1:4 arg2:4 model:2			no value of its inputs can do harm
+0x7b10ade0f7889ec2	R15TouchInteractHeldExpression	expression	free	yes	yes	actor:7 component:2	output:1 left:4 right:4		no value of its inputs can do harm
+0x7eaacd7cc596e584	R15TouchInteractTimeSinceLastHeldExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0x844ac00876d3323a	R15IsSocketPlugLinkedExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x8f3a560138304efc	ComponentEnabledExpression	expression	free	yes	yes	actor:7 component:2 type:2	output:1 output2:4		no value of its inputs can do harm
+0x91e1b5962d1ada43	EnableLevelSceneSetNode	step	checked	yes	yes	behavior:0 enable:4 exclusive:4 level:2 name:2 viewportmask:0		viewportmask=0..255	the host checks these before the step runs
+0x9544bb9ef01c978c	ActorEnabledExpression	expression	free	yes	yes	actor:7	output:4		no value of its inputs can do harm
+0x9aadda797f7f8983	SetTwoStatePositionBehaviorNode	step	free	yes	yes	actor:7 behaviorname:2 componentname:2 elementname:2 immediate:4 on:4			no value of its inputs can do harm
+0x9ce51069b7b96967	AddCollisionExclusionNode	step	checked	yes	yes	actornodeid:7 component:2 distance:1 otheractornodeid:7 othercomponent:2 recoverable:4		step=count:entries	the host checks these before the step runs
+0xb2167b6d1db1888b	R15NetTouchInteractSetStealNode	step	free	yes	yes	actor:2 component:2 oncontact:4 ongrab:4			no value of its inputs can do harm
+0xb5ca4e82e80c8d5b	EnableIntegrationNode	step	free	yes	yes	actor:7 enable:4			no value of its inputs can do harm
+0xb6118470023cf296	LevelLoadedExpression	expression	free	yes	yes	levelname:2	output:1 output2:4		no value of its inputs can do harm
+0xc10bad50068e5aad	R15ObjectiveNagConditionNode	step	free	yes	yes	dialogueactor:2 initialdelay:1 maxnags:0 nagcondition:4 objectivename:2 requiretimesincedialogue:4 timebetweengrowth:1 timebetweennags:1 timesincedialogue:1			no value of its inputs can do harm
+0xc39aebfe4cf7223f	ShowLevelNode	step	checked	yes	yes	levelname:2 recursive:4 show:4		step=count:loads	the host checks these before the step runs
+0xc677d70a3e9c7d37	R15TouchInteractSetCantMovePlayerNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0xd65d33ff880badff	EnableScriptActorComponentNode	step	free	yes	yes	actor:7 component:2 enable:4 type:2			no value of its inputs can do harm
+0xf26ebb527ac06fd5	ShowLevelLightNode	step	checked	yes	yes	hex:4 level:2 light:2 show:4		step=count:loads	the host checks these before the step runs
+0xf83d848dd781ae8b	EnableLevelNode	step	checked	yes	yes	enable:4 levelname:2		step=count:loads	the host checks these before the step runs
+0xfcc19c7c7e1d793f	R15ButtonInteractSetLockedDownNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm

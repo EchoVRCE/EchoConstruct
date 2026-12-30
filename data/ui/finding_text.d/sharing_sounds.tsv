@@ -1,0 +1,15 @@
+# Families of the small file for friends, EVR-Runtime, the file for game servers and imported sounds.
+# key<TAB>title<TAB>goto<TAB>flags
+CHANGES.	-
+OBJECT.	-
+RUNTIME.	-
+SERVER_FILE.	-
+SERVER_MAP.	-
+SND.	-
+SND.BANK.	Something went wrong inside the editor while packing your sounds. Your map is safe. Copy the details and report it.		internal
+SND.BANK.AUDIO	One of your sounds can't be used in the game. Save it as a mono or stereo WAV file and import it again.
+SND.BANK.DISTANCE	One of your sounds plays from a place in the map but has no distance. Set how far it can be heard.
+SND.BANK.SIZE	Your sounds are too large for the game together. Shorten some of them or take some out.
+SND.EVENT.	Something went wrong inside the editor while packing your sounds. Your map is safe. Copy the details and report it.		internal
+SND.HIRC.	Something went wrong inside the editor while reading a sound file of the game. Your map is safe. Copy the details and report it.		internal
+SND.WEM.	One of your sounds is too long for the game. Shorten it and import it again.

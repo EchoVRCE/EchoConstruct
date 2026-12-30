@@ -1,0 +1,95 @@
+{
+ "label": "Starter arena",
+ "steps": [
+  {
+   "say": "Light over the blue goal",
+   "op": {
+    "op": "create",
+    "from": {
+     "light": {
+      "kind": "point",
+      "intensity": 2
+     }
+    },
+    "at": [
+     0,
+     10,
+     -42
+    ]
+   }
+  },
+  {
+   "say": "Light over the orange goal",
+   "op": {
+    "op": "create",
+    "from": {
+     "light": {
+      "kind": "point",
+      "intensity": 2
+     }
+    },
+    "at": [
+     0,
+     10,
+     42
+    ]
+   }
+  },
+  {
+   "say": "Light over the left side",
+   "op": {
+    "op": "create",
+    "from": {
+     "light": {
+      "kind": "point",
+      "intensity": 2
+     }
+    },
+    "at": [
+     -15,
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "say": "Light over the right side",
+   "op": {
+    "op": "create",
+    "from": {
+     "light": {
+      "kind": "point",
+      "intensity": 2
+     }
+    },
+    "at": [
+     15,
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "say": "First to five goals",
+   "op": {
+    "op": "mode.template",
+    "key": "first_to_n",
+    "family": "arena"
+   }
+  },
+  {
+   "say": "Five goals to win",
+   "op": {
+    "op": "mode.setting",
+    "key": "target_score",
+    "value": 5
+   }
+  },
+  {
+   "say": "The match rules script",
+   "op": {
+    "op": "mode.build"
+   }
+  }
+ ]
+}

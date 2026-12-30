@@ -1,0 +1,8 @@
+    "import_exit_stock_ordinal",   // import: a node whose routed pins stock numbers its own way keeps the entry's pins under stock's numbers (off: refused)
+    "import_unnamed_exit",         // import: a step's only exit that stock compiled without a name keeps that (off: refused)
+    "import_play_timeline_own_exit",   // import: a Play Timeline that leaves through a pin of its own name keeps that pin (off: the link is carried raw)
+    "import_actor_table_const",    // import: an actor input the compiler kept in its constant table is the 8 bytes of that actor's id (off: refused)
+    "import_rotation_variable",    // import: a rotation variable opens as an editor variable (off: carried raw, its reads and writes Raw)
+    "import_call_text_wire",       // import: a call's text argument computed by a text node is a wire into the parameter (off: the call is carried Raw)
+    "import_end_named_pin",        // import: an End that leaves through a named pin keeps the name as its 'pin' literal (off: refused)
+    "import_on_event_pin_groups",  // import: a gating On Event keeps stock's pin per event when its pins lead to several targets (off: refused)

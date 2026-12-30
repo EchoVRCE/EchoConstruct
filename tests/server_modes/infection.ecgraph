@@ -1,0 +1,273 @@
+ecgraph 1
+object	1460	mpl_mode_infection/actor_7F6DED8DA0F37FE5_(2)
+graph
+emk2-graph 2
+var	sick	int
+var	one	int
+var	healthy	int
+node	1	OnStart	32	72
+node	2	R15NetGameExpression	262	102
+node	3	Branch	514.5	102
+node	4	DelayNode	812	132
+lit	4	time	1	40a00000	\0
+node	5	GetVariable	1072	786
+nvar	5	one
+node	6	R15NetUserSlotToUserIdExpression	1262	760
+node	7	R15NetUserExpression	1572	162
+node	8	Branch	1807	162
+node	9	GetVariable	2104.5	338
+nvar	9	one
+node	10	AddIntegers	2294.5	338
+lit	10	b	0	1	\0
+node	11	BitwiseAndIntegers	2492	338
+lit	11	b	0	f	\0
+node	12	SetVariable	2749.5	338
+nvar	12	one
+node	13	DelayNode	3017	368
+lit	13	time	1	3dcccccd	\0
+node	14	GetVariable	2309.5	218
+nvar	14	one
+node	15	ShiftLeftInteger	2499.5	192
+lit	15	a	0	1	\0
+node	16	SetVariable	2749.5	192
+nvar	16	sick
+node	17	DelayNode	3017	222
+lit	17	time	1	3e800000	\0
+node	18	ForLoop	3277	252
+lit	18	count	0	10	\0
+node	19	ForLoopIndex	3544.5	334
+node	20	SetVariable	3749.5	282
+nvar	20	one
+node	21	GetVariable	4267	936
+nvar	21	one
+node	22	R15NetUserSlotToUserIdExpression	4457	910
+node	23	R15NetUserExpression	4774.5	312
+node	24	GetVariable	4267	1022
+nvar	24	sick
+node	25	GetVariable	4017	1134
+nvar	25	one
+node	26	ShiftLeftInteger	4207	1108
+lit	26	a	0	1	\0
+node	27	BitwiseAndIntegers	4509.5	1022
+node	28	NotEqualInteger	4767	996
+lit	28	b	0	0	\0
+node	29	And	5009.5	312
+node	30	Branch	5207	312
+node	31	ForLoop	6959.5	342
+lit	31	count	0	10	\0
+node	32	ForLoopIndex	7332	1496
+node	33	R15NetUserSlotToUserIdExpression	7537	970
+node	34	R15NetUserExpression	7892	372
+node	35	GetVariable	7657	1082
+nvar	35	one
+node	36	NotEqualInteger	7884.5	1056
+node	37	GetVariable	7347	1168
+nvar	37	sick
+node	38	ShiftLeftInteger	7287	1254
+lit	38	a	0	1	\0
+node	39	BitwiseAndIntegers	7589.5	1168
+node	40	NotEqualInteger	7884.5	1194
+lit	40	b	0	0	\0
+node	41	Not	8247	510
+node	42	GetVariable	7347	1392
+nvar	42	one
+node	43	R15NetUserSlotToUserIdExpression	7537	1470
+node	44	R15NetUserIdToActorExpression	7847	1444
+node	45	R15NetUserSlotToUserIdExpression	7537	1358
+node	46	R15NetUserIdToActorExpression	7847	1332
+node	47	DistanceExpression	8127	622
+lit	47	component	2	abfe651c8d260515	\0
+lit	47	sourcejointorrefpoint	2	ffffffffffffffff	\0
+lit	47	sourcemodel	2	ffffffffffffffff	\0
+lit	47	sourcetype	0	0	\0
+lit	47	targetcomponent	2	abfe651c8d260515	\0
+lit	47	targetjointorrefpoint	2	ffffffffffffffff	\0
+lit	47	targetmodel	2	ffffffffffffffff	\0
+lit	47	targettype	0	0	\0
+lit	47	usesquaredistance	4	0	\0
+node	48	LessNumber	8474.5	510
+lit	48	b	1	3fc00000	\0
+node	49	And	8277	372
+node	50	And	8474.5	372
+node	51	And	8672	372
+node	52	Branch	8869.5	372
+node	53	GetVariable	9257	402
+nvar	53	sick
+node	54	ShiftLeftInteger	9197	488
+lit	54	a	0	1	\0
+node	55	BitwiseOrIntegers	9447	402
+node	56	SetVariable	9697	402
+nvar	56	sick
+node	57	SetVariable	3749.5	428
+lit	57	value	0	0	\0
+nvar	57	healthy
+node	58	ForLoop	5207	1254
+lit	58	count	0	10	\0
+node	59	ForLoopIndex	5504.5	2054
+node	60	R15NetUserSlotToUserIdExpression	6217	1882
+node	61	R15NetUserExpression	6527	1284
+node	62	GetVariable	5769.5	1942
+nvar	62	sick
+node	63	ShiftLeftInteger	5709.5	2028
+lit	63	a	0	1	\0
+node	64	BitwiseAndIntegers	5959.5	1942
+node	65	NotEqualInteger	6284.5	1994
+lit	65	b	0	0	\0
+node	66	Not	6534.5	1968
+node	67	And	6762	1284
+node	68	Branch	6959.5	1284
+node	69	GetVariable	8482	1590
+nvar	69	healthy
+node	70	AddIntegers	8672	1590
+lit	70	b	0	1	\0
+node	71	SetVariable	8869.5	1590
+nvar	71	healthy
+node	72	GetVariable	6769.5	2330
+nvar	72	sick
+node	73	R15NetSetInt	6959.5	2174
+lit	73	actorname	2	ffffffffffffffff	\0
+lit	73	componentname	2	ffffffffffffffff	\0
+lit	73	instanced	4	0	\0
+lit	73	localvars	4	0	\0
+lit	73	name	2	3fe392283af6876d	inf_sick
+node	74	GetVariable	8679.5	2360
+nvar	74	healthy
+node	75	R15NetSetInt	8869.5	2204
+lit	75	actorname	2	ffffffffffffffff	\0
+lit	75	componentname	2	ffffffffffffffff	\0
+lit	75	instanced	4	0	\0
+lit	75	localvars	4	0	\0
+lit	75	name	2	96f2d97598e9f1f9	inf_healthy
+node	76	GetVariable	9279.5	2234
+nvar	76	healthy
+node	77	GreaterInteger	9469.5	2234
+lit	77	b	0	0	\0
+node	78	Branch	9697	2234
+node	79	R15NetSetInt	9994.5	2290
+lit	79	actorname	2	ffffffffffffffff	\0
+lit	79	componentname	2	ffffffffffffffff	\0
+lit	79	instanced	4	0	\0
+lit	79	localvars	4	0	\0
+lit	79	name	2	3fe3922826e98174	inf_over
+lit	79	value	0	1	\0
+node	80	R15NetPeerExpression	10322	2346
+node	81	R15NetSendEventNode	10514.5	2320
+lit	81	excludepeer	2	ffffffffffffffff	\0
+lit	81	name	2	5bfc8b02cbd92a6a	\0
+lit	81	relay	4	0	\0
+node	82	R15NetInt	1072	2986
+lit	82	actorname	2	ffffffffffffffff	\0
+lit	82	componentname	2	ffffffffffffffff	\0
+lit	82	instanced	4	0	\0
+lit	82	localvars	4	0	\0
+lit	82	name	2	96f2d97598e9f1f9	inf_healthy
+node	83	OnStart	32	2740
+node	84	DelayNode	262	2770
+lit	84	time	1	3f000000	\0
+node	85	R15NetGameExpression	522	2800
+node	86	Branch	774.5	2800
+node	87	inttostring	1359.5	2960
+lit	87	numleadingzeros	0	0	\0
+node	88	ConcatenateText	1662	2934
+lit	88	a	6	0	HEALTHY: 
+node	89	SetText2Node	1897	2856
+lit	89	actorname	7	5b4	\0
+lit	89	componentname	2	35ec9a0128ec916f	CanvasUI
+lit	89	uiitemname	2	41d2c9281721020c	number
+link	8	1	12
+link	12	0	13
+link	13	0	8
+link	1	0	3
+link	3	0	4
+link	4	0	8
+link	8	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	20
+link	20	0	30
+link	30	0	31
+link	31	0	52
+link	52	0	56
+link	18	1	57
+link	57	0	58
+link	58	0	68
+link	68	0	71
+link	58	1	73
+link	73	0	75
+link	75	0	78
+link	78	0	17
+link	78	1	79
+link	79	0	81
+link	83	0	84
+link	84	0	86
+link	86	1	89
+link	89	0	84
+data	2	isserver	3	condition
+data	5	value	6	userslot
+data	6	userid	7	userid
+data	7	isplayer	8	condition
+data	9	value	10	a
+data	10	result	11	a
+data	11	result	12	value
+data	14	value	15	b
+data	15	result	16	value
+data	19	result	20	value
+data	21	value	22	userslot
+data	22	userid	23	userid
+data	25	value	26	b
+data	24	value	27	a
+data	26	result	27	b
+data	27	result	28	a
+data	23	isplayer	29	a
+data	28	result	29	b
+data	29	result	30	condition
+data	32	result	33	userslot
+data	33	userid	34	userid
+data	32	result	36	a
+data	35	value	36	b
+data	32	result	38	b
+data	37	value	39	a
+data	38	result	39	b
+data	39	result	40	a
+data	40	result	41	value
+data	32	result	43	userslot
+data	43	userid	44	userid
+data	42	value	45	userslot
+data	45	userid	46	userid
+data	44	actor	47	actor
+data	46	actor	47	targetactor
+data	47	output	48	a
+data	34	isplayer	49	a
+data	36	result	49	b
+data	49	result	50	a
+data	41	result	50	b
+data	50	result	51	a
+data	48	result	51	b
+data	51	result	52	condition
+data	32	result	54	b
+data	53	value	55	a
+data	54	result	55	b
+data	55	result	56	value
+data	59	result	60	userslot
+data	60	userid	61	userid
+data	59	result	63	b
+data	62	value	64	a
+data	63	result	64	b
+data	64	result	65	a
+data	65	result	66	value
+data	61	isplayer	67	a
+data	66	result	67	b
+data	67	result	68	condition
+data	69	value	70	a
+data	70	result	71	value
+data	72	value	73	value
+data	74	value	75	value
+data	76	value	77	a
+data	77	result	78	condition
+data	80	allpeers	81	peer
+data	85	isserver	86	condition
+data	82	value_out	87	value_in
+data	87	value_out	88	b
+data	88	result	89	text
+comment	90	0	0	10779	2564	On Start	l
+comment	91	0	2668	2176.5	1364	On Start	l

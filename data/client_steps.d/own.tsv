@@ -1,0 +1,231 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x008207c7c27acc11	R15PlayerGripNode	step	checked	yes	yes	all:4 arm:0 collision:4 danger:4 dynamics:4 grip:4 level:4 statics:4 touches:4		arm=0..1	the host checks these before the step runs
+0x00b8508538206d2d	R15SetPlayerBatteryNode	step	free	yes	no	actor:2 arg1:1 arg2:4 component:2			no value of its inputs can do harm
+0x018b85d1677b99de	R15NetPurchaseExpression	expression	free	yes	yes	id:2	purchased:4		no value of its inputs can do harm
+0x023152a68c191db9	R15NetRemoveNewlyUnlockedItemNode	step	free	yes	yes	name:2 removeall:4			no value of its inputs can do harm
+0x03b3108f3556e636	R15MoverDistanceToDestExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0x0448a4f18085f42e	R15NetBattlePassTierFromItemIdExpression	expression	free	yes	yes	itemid:2	tier:0 valid:4		no value of its inputs can do harm
+0x0452f87a615ef562	R15NetBattlePassTierRewardExpression	expression	free	yes	yes	rewardidx:0 tieridx:0	itemid:2 valid:4		no value of its inputs can do harm
+0x06b370be35dba019	R15ForceBrakeNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x091d953fa9379492	R15NetTotalXpToLevelExpression	expression	checked	yes	yes	level:0	xp:0	level=-1..65535	the host checks these before the step runs
+0x09e3c805400e676d	R15NetRequestProfileNode	step	checked	yes	yes	xplatformid:6		xplatformid=text:63	the host checks these before the step runs
+0x0a4d881f2b25dbfa	R15NetIsPartyMemberExpression	expression	checked	yes	yes	xplatformid:6	output:4 index:0	xplatformid=text:63	the host checks these before the step runs
+0x0aa09eccec641e1a	CosExpression	expression	free	yes	yes	input:1 indegrees:4	output:1		no value of its inputs can do harm
+0x0b214233b520fb3c	R15NetEarlyQuitFeatureFlagExpression	expression	free	yes	yes	index:0	output:4		no value of its inputs can do harm
+0x0c63e904af586fd2	R15HeadsetConnectedExpression	expression	free	yes	yes		output:4		no value of its inputs can do harm
+0x0d569c304c63962c	R15CollisionPointExpression	expression	free	yes	no	actor:2 component:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x0d616d4c2fce892b	R15NetEnableFriendlyFireNode	step	free	yes	yes	enable:4			no value of its inputs can do harm
+0x0dac894c3e893eac	R15NetPartyMemberExpression	expression	free	yes	yes	index:0	ishost:4 islocal:4 name:6 xplatformid:6		no value of its inputs can do harm
+0x0dae2d2cd2326b4e	R15NetCurrentDestinationExpression	expression	free	yes	yes		index:0 valid:4		no value of its inputs can do harm
+0x0db6f1b803060067	R15NetMetricsPushSimpleNode	step	checked	yes	yes	includematchinfo:4 message:6		message=text:63	the host checks these before the step runs
+0x0ebf91377806fecc	ActorLookingAtShapeExpression	expression	free	yes	yes	actor:2 jointname:2 component:2 shapename:2	output:1		no value of its inputs can do harm
+0x0f053bd4848c55e1	R15NetEnablePersonalBubbleNode	step	free	?	yes				no value of its inputs can do harm
+0x0f3c3686c72e2676	R15NetErrorMessageExpression	expression	free	yes	yes		line1:6 line2:6 line3:6 line4:6 multiline:4		no value of its inputs can do harm
+0x0fdbb5bc83b8ada2	R15DistanceFromNearestHandToJointExpression	expression	free	yes	yes	actor:2 component:2 jointname:2	output:1		no value of its inputs can do harm
+0x118b586f96db79b1	R15NetSetProfileIntNode	step	checked	yes	yes	key:6 val:0		key=text:63	the host checks these before the step runs
+0x144ce838b63166f8	R15NetDocumentIntExpression	expression	free	yes	yes	type:2 key:2 defval:0	output:0 exists:4		no value of its inputs can do harm
+0x16e36a4b96660a47	R15NetJoinFoundMatchNode	step	free	?	yes				no value of its inputs can do harm
+0x18e21c0bf11de9e1	R15SetDampenerNode	step	free	yes	yes	actorname:2 angular:1 componentname:2 linear:1 setangular:4 setlinear:4			no value of its inputs can do harm
+0x1a51f709b9d219d8	R15NetTotalUnlocksExpression	expression	free	yes	yes	gamemode:2 level:0	count:0		no value of its inputs can do harm
+0x1a7c178b81188473	R15NetSetInPersonalSpaceNode	step	free	yes	yes	actor:7 componentname:2 enable:4 reason:0			no value of its inputs can do harm
+0x1a9139f90b9c15af	R15NetSetProfileFlagNode	step	checked	yes	yes	key:6 val:4		key=text:63	the host checks these before the step runs
+0x1b65ca6c3e7dcee8	R15MenuRayLengthExpression	expression	free	yes	no		output:1		no value of its inputs can do harm
+0x1ba2c11733e1532b	R15CheckpointNode	step	free	yes	yes	actor:2 spawnpoint:2			no value of its inputs can do harm
+0x1c2fa937b0287525	R15AddObjectiveToComputerNode	step	checked	yes	yes	objectivename:2		step=count:entries	the host checks these before the step runs
+0x1cd6c23c8785d16e	R15NetPartyMemberIdExpression	expression	free	yes	yes		output:6		no value of its inputs can do harm
+0x1d05489d56f817c7	R15NetCreateOfflineMatchNode	step	checked	yes	yes	settings.aidifficulty:0 settings.gametype:2 settings.levelname:2 settings.lobbytype:0 settings.teams.0:0 settings.teams.1:0 settings.teams.10:0 settings.teams.11:0 settings.teams.12:0 settings.teams.13:0 settings.teams.14:0 settings.teams.2:0 settings.teams.3:0 settings.teams.4:0 settings.teams.5:0 settings.teams.6:0 settings.teams.7:0 settings.teams.8:0 settings.teams.9:0 settings.teams.padding:0 settings.teams.used:0		settings.lobbytype=0..2 settings.teams.0=-1..4 settings.teams.1=-1..4 settings.teams.10=-1..4 settings.teams.11=-1..4 settings.teams.12=-1..4 settings.teams.13=-1..4 settings.teams.14=-1..4 settings.teams.2=-1..4 settings.teams.3=-1..4 settings.teams.4=-1..4 settings.teams.5=-1..4 settings.teams.6=-1..4 settings.teams.7=-1..4 settings.teams.8=-1..4 settings.teams.9=-1..4 settings.teams.used=0..15	the host checks these before the step runs
+0x1d2a0693851e27e3	R15NetIAPPurchaseBattlePassTiersNode	step	checked	yes	yes	basesku:6 context.0.key:5:must context.0.val:6 context.1.key:5:must context.1.val:6 context.2.key:5:must context.2.val:6 context.3.key:5:must context.3.val:6 context.4.key:5:must context.4.val:6 context.5.key:5:must context.5.val:6 context.6.key:5:must context.6.val:6 context.7.key:5:must context.7.val:6 context.padding:0 context.used:0 from:5:must tierdelta:0 tierprice:0 tierstart:0		basesku=text:63 context.0.key=text:1023 context.0.val=text:63 context.1.key=text:1023 context.1.val=text:63 context.2.key=text:1023 context.2.val=text:63 context.3.key=text:1023 context.3.val=text:63 context.4.key=text:1023 context.4.val=text:63 context.5.key=text:1023 context.5.val=text:63 context.6.key=text:1023 context.6.val=text:63 context.7.key=text:1023 context.7.val=text:63 context.used=0..8 from=text:1023	the host checks these before the step runs
+0x1d501c4ac6ba96d7	R15RenamePOINode	step	checked	yes	yes	actorname:2 componentname:2 text:6		text=text:63	the host checks these before the step runs
+0x1de9c8f3a39faa0c	ActorInEventExpression	expression	free	yes	yes	actor:2 eventactor:2 eventcomponent:2	output:4		no value of its inputs can do harm
+0x1f6d73fc72666c9f	R15StandardPOIEnableAlwaysVisibleNode	step	free	yes	yes	actor:7 componentname:2 enable:4			no value of its inputs can do harm
+0x1fddcd5dbdd2b65e	R15NetSocialModMsgShownExpression	expression	free	yes	yes		output:4		no value of its inputs can do harm
+0x213f4aebf26d7fcd	R15StoreItemSetDataNode	step	free	yes	yes	actor:7 behaviorname:2 componentname:2 element:2 featured:4 slotidx:0			no value of its inputs can do harm
+0x25a82af8fa896d0c	R15NetKillTickerPeekExpression	expression	free	yes	yes	actor:7 dequeue:4 component:2	killedid:0 killerid:0 weapon:6		no value of its inputs can do harm
+0x25d4f8e55c829aec	R15NetRewardsExpression	expression	free	yes	yes		matchcomplete:0 mvp:0 win:0		no value of its inputs can do harm
+0x267ec8c86a0fc582	R15HeadsetTypeExpression	expression	free	yes	yes		link:4 quest:4 rift:4 rifts:4		no value of its inputs can do harm
+0x26be99960afcdbfa	R15PointerHandExpression	expression	free	yes	yes	actor:7 component:2	hand:0		no value of its inputs can do harm
+0x27d18695446e5194	EqualExpression	expression	free	yes	yes	inputb:1 inputa:1	output:1		no value of its inputs can do harm
+0x2a37a621163f4e90	ResolveActorAliasExpression	expression	free	yes	yes	actor_in:2	alias:4 gamespace:2 actor_out:2		no value of its inputs can do harm
+0x2ba9638db93aa193	R15LayoutForwardEventNode	step	checked	yes	yes	actor:7 componentname:2 eventname:2		step=count:events	the host checks these before the step runs
+0x2c71951a11e8f306	ListContainsActorExpression	expression	free	yes	yes	actor:7 component:2 actorval:7	contains:4		no value of its inputs can do harm
+0x2d2ebda5fb8bf5e6	Real3JointLocalToWorldExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 offset:1:12 jointtype:0	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x2d5cc5484891e316	R15SocketLinkedObjectNodeIDExpression	expression	free	yes	no	actor:2 component:2	output:2		no value of its inputs can do harm
+0x301554de38f43654	R15NetEarlyQuitPenaltyExpression	expression	free	yes	yes		lockoutcountdownactive:4 lockoutcountdownsec:0 lockoutexpiretimestamp:0 numsteadyearlyquits:0 numsteadymatches:0 prevnumsteadyearlyquits:0 prevnumsteadymatches:0 prevsteadyplayerlevel:0 showearlyquitwarning:4 steadyplayerlevel:0		no value of its inputs can do harm
+0x317eddd6ed647cc4	R15NetFriendExpression	expression	free	yes	yes	index:0	invitable:4 joinable:4 name:6 partyid:2 xplatformid:6		no value of its inputs can do harm
+0x31af2e0f8671d413	R15SetTriggerHandNode	step	free	yes	no	actor:2 arg1:0 component:2			no value of its inputs can do harm
+0x364c89ec1516beac	R15NetPartyRealExpression	expression	checked	yes	yes	key:6 defval:1	output:1 exists:4	key=text:63	the host checks these before the step runs
+0x371e74508e7f919f	R15NetSetInSharedSpaceNode	step	free	yes	yes	actor:7 componentname:2 enable:4 reason:0			no value of its inputs can do harm
+0x378aa4dd5f85b30a	R15NetMatchmakerQueueExpression	expression	free	yes	yes		estimatedwaittime:0 position:0		no value of its inputs can do harm
+0x37c593d056bf363e	SinExpression	expression	free	yes	yes	input:1 indegrees:4	output:1		no value of its inputs can do harm
+0x384fbbb1b757bd1a	R15NetMatchmakingStatusExpression	expression	free	yes	yes	status:0	creating:4 error:4 finding:4 joining:4 joininglobby:4 lobbyjoinqueued:4 matchmaking:4 queued:4		no value of its inputs can do harm
+0x3b733f2a2738ed11	R15SetPlayerRespawnPointNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x3b7cd610c1b4c111	R15EnableHeadlookNode	step	free	?	yes	actorname:2 componentname:2 enable:4 ignoremaxextent:4 playertargetposition:0 targetactor:2 targetactorgs:2 targetjoint:2 targetplayer:4 targettype:0 useblinks:4 useupperbody:4			no value of its inputs can do harm
+0x3b8372056e3f776f	R15NetInviteUsersNode	step	checked	yes	yes	method:0 xplatformid:6		xplatformid=text:63	the host checks these before the step runs
+0x3bc94e0f023f882f	R15POIAddReportNode	step	checked	yes	yes	actorname:2 componentname:2 scenename:2 text:6		text=text:63 step=count:entries	the host checks these before the step runs
+0x3c09b8e8d8515910	R15NetFriendsExpression	expression	free	yes	yes		n:0 noffline:0 nonline:0		no value of its inputs can do harm
+0x3c43dd10c6f91bb0	IsRightExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 targetactor:7 targetcomponent:2 targetjointname:2 angle:1	output:1		no value of its inputs can do harm
+0x3c5858a724033b0a	R15ActorCollisionNormalExpression	expression	free	yes	yes	actor:2 thrownactor:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x3e154a93a7adf3c6	R15PlatformClosestPointExpression	expression	free	yes	yes	actor:2 component:2 pos:1:12	tval:1 outpos.x:1 outpos.y:1 outpos.z:1		no value of its inputs can do harm
+0x3e1eeb9c30df3ed0	R15NetMatchmakingStatsExpression	expression	free	yes	yes		matchtimeaverageseconds:1		no value of its inputs can do harm
+0x41506cbbd77d9c81	R15NetBeginOnlineMultiplayerNode	step	free	?	yes				no value of its inputs can do harm
+0x41ecd3e65cfdebbd	R15NetSetPersonalBubbleModeNode	step	free	yes	yes	mode:0			no value of its inputs can do harm
+0x43d8624594e732e4	R15StoreItemBehaviorExpression	expression	free	yes	yes	actor:7 component:2 behaviorname:2 element:2	overriddenitem:2 overridesitem:4 valid:4		no value of its inputs can do harm
+0x4431a253ba6916b0	RotateVectorExpression	expression	free	yes	yes	vector:1:12 eulerangles:1:12	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x44b6a3e3b9b754cc	IsBelowExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 targetactor:7 targetcomponent:2 targetjointname:2 angle:1	output:1		no value of its inputs can do harm
+0x45116879a6377f01	R15PauseModeSetOverrideNode	step	free	yes	yes	pausemodeoverride:0			no value of its inputs can do harm
+0x45c535e5e0799cfe	R15MoverDistanceFromOrigExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0x473d722418407407	R15NetAddFriendNode	step	checked	yes	yes	xplatformid:6		xplatformid=text:63	the host checks these before the step runs
+0x4af9b31f170336d9	R15EnableInputNode	step	checked	?	yes	disablecategory:0 enable:4 inputall:4 inputanalogleft:4 inputanalogright:4 inputbrake:4 inputbumpers:4 inputdetach:4 inputgrableft:4 inputgrabright:4 inputironmanleft:4 inputironmanright:4 inputrecenter:4 inputspeedboost:4 inputsync:4		disablecategory=0..8	the host checks these before the step runs
+0x4bdb363622d0eb64	R15NetPartyInviteCountExpression	expression	free	yes	yes		output:0		no value of its inputs can do harm
+0x4c024380846d080d	R15LeaveMPGameNode	step	checked	?	yes			step=count:loads	the host checks these before the step runs
+0x4c0da32366181254	R15NetCurrencyExpression	expression	free	yes	yes		balance:0 valid:4		no value of its inputs can do harm
+0x4c1273e8ef5f2f28	SphericalToCartesianCoordinatesExpression	expression	free	yes	yes	radius:1 theta:1 phi:1 degrees:4	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x4ec426d9924596ee	R15NetRichPresenceExpression	expression	free	yes	yes		hasgrouppresence:4 hasgrouppresencev2:4		no value of its inputs can do harm
+0x4ec77b1ee52492a9	R15NetSetPersonalSpaceModeNode	step	free	yes	yes	mode:0			no value of its inputs can do harm
+0x4f0a3c282e9f3b43	R15NetRefreshFriendsNode	step	free	yes	yes	wait:4			no value of its inputs can do harm
+0x4f128c9ef68b0fcf	R15NetSaveNewUnlocksNode	step	free	?	yes				no value of its inputs can do harm
+0x50f6dd9decedf50e	ShapeSphereExpression	expression	free	yes	yes	actor:7 component:2 space:0 shapename:2	radius:1 center.x:1 center.y:1 center.z:1		no value of its inputs can do harm
+0x51b11d8e82fccac8	ForwardToEulerOrientationExpression	expression	free	yes	yes	forward:1:12	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x52fa6442f57462a1	R15SetActivePlayerActorNode	step	free	yes	yes	actorname:2			no value of its inputs can do harm
+0x54611dbb21deaef6	IsAboveExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 targetactor:7 targetcomponent:2 targetjointname:2 angle:1	output:1		no value of its inputs can do harm
+0x58b57da2e692e8d2	R15NumActivePrimaryObjectivesExpression	expression	free	yes	no		output:0		no value of its inputs can do harm
+0x59421b377ca536f1	R15NetMetricsPushNode	step	checked	yes	yes	includematchinfo:4 jsonidx:0 message:6		message=text:63	the host checks these before the step runs
+0x5a2854c37fb8066c	R15NetBattlePassTierExpression	expression	free	yes	yes	tieridx:0	isfree:4 numrewards:0 premiumsku:6 tiersku:6 valid:4 xpamount:0 xpamounttotal:0		no value of its inputs can do harm
+0x5a73e76318255d6a	R15NetProfileStatRealExpression	expression	checked	yes	yes	xplatformid:6 key:6 group:6 defval:1	output:1 exists:4	xplatformid=text:63 key=text:63 group=text:63	the host checks these before the step runs
+0x5b37837cd2d732a8	R15NetMetricsGenerateIdExpression	expression	free	yes	yes		id:0		no value of its inputs can do harm
+0x5bf4e6192ae76792	R15NetKillTickerIsEmptyExpression	expression	free	yes	no	actor:7 component:2	output:4		no value of its inputs can do harm
+0x5f0350fb1f4481c6	R15PrimaryObjectiveByIndexExpression	expression	free	yes	yes		complete:4 completedependenciescomplete:4 description:6 markerposition.x:1 markerposition.y:1 markerposition.z:1 markervisible:4 name:2 numsecondaries:0 shown:4 title:6 uiviewed:4 uivisible:4		no value of its inputs can do harm
+0x5f54a80018155c6e	R15NetClientProfileFlagExpression	expression	checked	yes	no	xplatformid:6 key:6 defval:4 which:0	output:4 exists:4	xplatformid=text:63 key=text:63	the host checks these before the step runs
+0x5fad90957e2b9521	R15RemoveObjectiveFromComputerNode	step	free	yes	yes	objectivename:2			no value of its inputs can do harm
+0x5ffcd408177d045e	Real3WorldToLocalExpression	expression	free	yes	yes	actor:7 component:2 offset:1:12	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x62432195828c5ef5	R15NetApplyItemNode	step	free	yes	yes	actor:7 item:2 itemslot:2			no value of its inputs can do harm
+0x654c2166dc576dfa	FirstEnabledComponentExpression	expression	free	yes	yes	type:2 actor:2	componentname:2 valid:4		no value of its inputs can do harm
+0x675036d05613b418	R15NetStoreIAPLastPurchasedStatusExpression	expression	free	yes	yes		status:6 success:4 valid:4		no value of its inputs can do harm
+0x68a704f4018ccdd8	R15NetPartyExpression	expression	free	yes	yes		count:0 creating:4 enabled:4 hostindex:0 id:2 insamelobby:4 ishost:4 joinable:4 joining:4 lobbyunjoinable:4 ready:4		no value of its inputs can do harm
+0x68c85ece2093878e	R15NetBattlePassBonusesExpression	expression	checked	yes	yes	userid:0	dailygame:4 weeklywin:4	userid=user	the host checks these before the step runs
+0x6c099bf83a169f5e	R15MenuRayUseRightHandExpression	expression	free	yes	no		output:4		no value of its inputs can do harm
+0x6e9ff062922bc408	R15NetStoreExpression	expression	free	yes	yes	actor:7	endtimestamp:0 entrynumber:0 featuredendtimestamp:0 featuredentrynumber:0 featuredid:2 featuredmarketinglobbyposterstarttexture:2 featuredmarketinglobbyposterupselltexture:2 featuredmarketingmenustorepanelstarttexture:2 featuredmarketingmenustorepanelupselltexture:2 featurednumslots:0 featuredstarttimestamp:0 featuredtimeremaining:0 featuredtimeremainingstr:6 featuredtype:2 featureduistorepanelheaderstarttext:6 featureduistorepanelheaderupselltext:6 featuredupsellactive:4 hasfeatured:4 id:2 marketinglobbyposterstarttexture:2 marketinglobbyposterupselltexture:2 marketingmenustorepanelstarttexture:2 marketingmenustorepanelupselltexture:2 numslots:0 starttimestamp:0 timeremaining:0 timeremainingstr:6 type:2 uistorepanelheaderstarttext:6 uistorepanelheaderupselltext:6 upsellactive:4 valid:4		no value of its inputs can do harm
+0x6f34edd0668a74a3	R15StartCoreTutorialsNode	step	free	?	yes				no value of its inputs can do harm
+0x6fc08d22d65432a5	R15IgnoreTeleportRecalibrationNode	step	free	yes	yes	ignore:4			no value of its inputs can do harm
+0x728cfc561491ac0e	ShapeTransformExpression	expression	free	yes	yes	actor:7 component:2 space:0 shapename:2	scale:1 position.x:1 position.y:1 position.z:1 rotation.x:1 rotation.y:1 rotation.z:1 rotation.w:1		no value of its inputs can do harm
+0x733b261d2141a88c	R15NetSocketLinkedObjectNodeIDExpression	expression	free	yes	no	actor:2 component:2	output:2		no value of its inputs can do harm
+0x737a9ae380e8b241	CheckpointNode	step	free	yes	yes	actor:2 checkpoint:2			no value of its inputs can do harm
+0x744f6d96ef0b81a0	ScriptRunningExpression	expression	free	yes	yes	actor:2 component:2	output:1		no value of its inputs can do harm
+0x78347b1067e05fe8	R15HasInputFocusExpression	expression	free	yes	yes		output:4		no value of its inputs can do harm
+0x796a590fd556ae39	R15NetSocialModMsgShownNode	step	free	yes	yes	groupidx:0			no value of its inputs can do harm
+0x7a35fcbc6eb75230	ShapeBoxExpression	expression	free	yes	yes	actor:7 component:2 space:0 shapename:2	center.x:1 center.y:1 center.z:1 orientation.x:1 orientation.y:1 orientation.z:1 orientation.w:1 extends.x:1 extends.y:1 extends.z:1		no value of its inputs can do harm
+0x7b8caa5bf8341633	R15NetPartyLeaveNode	step	free	?	yes				no value of its inputs can do harm
+0x7ce28c52d042462b	R15BattlePassTierProgressBarSetTierNode	step	free	yes	yes	actor:7 behaviorname:2 componentname:2 element:2 tier:0			no value of its inputs can do harm
+0x7cef8b990d946352	R15NetUnlockRewardIdExpression	expression	free	yes	yes	gamemode:2 level:0 unlockidx:0	itemid:2		no value of its inputs can do harm
+0x7df792ab7b05f3dd	R15NetIAPReconcileNode	step	free	?	yes				no value of its inputs can do harm
+0x7fe28596089206fc	R15NetGoalTypeStringExpression	expression	free	yes	yes		goaltypestring:6		no value of its inputs can do harm
+0x82d6892a23f32464	R15NetDocumentExpression	expression	free	yes	yes	type:2	isunread:4 received:4 refreshing:4		no value of its inputs can do harm
+0x834d2c7cd5dfa2ac	R15NetPartyIntExpression	expression	checked	yes	yes	key:6 defval:0	output:0 exists:4	key=text:63	the host checks these before the step runs
+0x84de4038f7d87c1a	R15NetIsProductExpression	expression	free	yes	yes	id:2	output:4 index:0		no value of its inputs can do harm
+0x8675fef081ea99b4	ResourceLoadedExpression	expression	free	yes	yes	assettype:2 assetname:2	output:4		no value of its inputs can do harm
+0x8745d44bf6e92e7d	R15NetStoreMetricsSendNode	step	checked	yes	yes	bundleprice:0 eventdetail:6 eventtype:6 isbundle:4 isfeatured:4 itemid:2 itemprice:0 message:6 panelid:6 sku:6 storeslot:0 userid:0		eventdetail=text:63 eventtype=text:63 message=text:63 panelid=text:63 sku=text:63 userid=user	the host checks these before the step runs
+0x879e860a23f6e35c	ShapePointExpression	expression	free	yes	yes	actor:7 component:2 space:0 shapename:2	point.x:1 point.y:1 point.z:1		no value of its inputs can do harm
+0x87c53de51f6dec69	R15NetMetricsWriteNode	step	checked	yes	yes	fval:4 islocation:4 ival:0 jsonidx:0 key:6 rval:1 strval:6 symval:2 type:0 v2val.x:1 v2val.y:1 v3val.x:1 v3val.y:1 v3val.z:1 v4val.w:1 v4val.x:1 v4val.y:1 v4val.z:1		key=text:63 strval=text:63	the host checks these before the step runs
+0x890f313194de4616	R15NetClientSettingsInt	expression	free	yes	yes	name:2 defval:0	output:0 valid:4		no value of its inputs can do harm
+0x897c198fc12408ef	R15NetCustomizationMetricsSendNode	step	checked	yes	yes	eventdetail:6 eventtype:6 itemid:2 message:6 panelid:6 userid:0		eventdetail=text:63 eventtype=text:63 message=text:63 panelid=text:63 userid=user	the host checks these before the step runs
+0x8cad1fc4e2067237	R15NetBeginMultiplayerNode	step	free	?	yes				no value of its inputs can do harm
+0x8cec851e05e1443c	R15NetPartyLobbyExpression	expression	free	yes	yes		id:6 matchtype:2 team:0		no value of its inputs can do harm
+0x8e710c2bfba8235b	R15NetBeginLoginNode	step	free	?	yes				no value of its inputs can do harm
+0x8f49b846f42a16e2	Real3BezierExpression	expression	free	yes	yes	t:1 p0:1:12 p1:1:12 p2:1:12 p3:1:12 usearclength:4	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x8f6beba9f4424692	R15NetPartyPermissionsExpression	expression	free	yes	yes		combat:4 pub:4		no value of its inputs can do harm
+0x8fb618f372b367c4	BitFieldGetBitExpression	expression	free	yes	yes	actor:7 component:2 bitname:2	output:4		no value of its inputs can do harm
+0x8ffd7dec2bda5a88	OutputValueExpression	expression	free	yes	yes	actor:7 component:2	output:1		no value of its inputs can do harm
+0x900f61296ad83df9	R15NetAddDebugPartyMemberNode	step	free	?	yes				no value of its inputs can do harm
+0x90b2799c0560ed71	R15POIRemoveReportsNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0x914b63b21afaf4ca	GamespaceTimeExpression	expression	free	yes	yes	gsname:2	output:1		no value of its inputs can do harm
+0x9282bc9b6ebd97ef	R15PlatformSetIsBoosterNode	step	free	yes	no	actor:2 component:2 arg1:4			no value of its inputs can do harm
+0x938ffe5c7fa5d80d	RequestPermissionNode	step	free	yes	yes	microphone:4 readstorage:4 writestorage:4			no value of its inputs can do harm
+0x93ba47c2dfbf5405	R15NetRefreshProductsNode	step	free	?	yes				no value of its inputs can do harm
+0x93ef718cf98f96c0	LevelHasSceneSetExpression	expression	free	yes	yes	levelname:2 setname:2	output:1		no value of its inputs can do harm
+0x9485a04716027372	R15ActorPointOfCollisionExpression	expression	free	yes	yes	actor:2 thrownactor:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x9517dd31f6dd2be2	R15SocketLinkedObjectMaskExpression	expression	free	yes	yes	actor:2 component:2	output:1		no value of its inputs can do harm
+0x985f825ea725e1ce	R15PlayerMaxPowerExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x98a00541053b5641	R15NetPartyRefreshInvitesNode	step	free	yes	yes	wait:4			no value of its inputs can do harm
+0x9bbc3d125d80fe2d	JointSetPositionNode	step	checked	yes	yes	actorname:2 componentname:2 jointname:2 mode:0 position.x:1 position.y:1 position.z:1		position.x=finite position.y=finite position.z=finite	the host checks these before the step runs
+0x9c689aa3a35240a4	R15IsActorTargetOfGestureExpression	expression	free	yes	yes	actor:2	output:4		no value of its inputs can do harm
+0xa0000d8b1c8e30e4	lerpcolorExpression	expression	free	yes	yes	from:1:12 alpha:1 to:1:12 type:0	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xa060b6a72f2be237	R15NetPartyKickNode	step	free	yes	yes	index:0			no value of its inputs can do harm
+0xa0d656e5a2103324	R15StuckExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xa11c65c229d76f82	Real2BezierExpression	expression	free	yes	yes	t:1 p2:1:8 p3:1:8 p0:1:8 p1:1:8 usearclength:4	output.x:1 output.y:1		no value of its inputs can do harm
+0xa35aa7b74a68c0ea	R15NetIsItemNewlyUnlockedExpression	expression	free	yes	yes		unlocked:4		no value of its inputs can do harm
+0xa397168f087cd38d	R15NetPlatformPurchaseNode	step	checked	yes	yes	context.0.key:5:must context.0.val:6 context.1.key:5:must context.1.val:6 context.2.key:5:must context.2.val:6 context.3.key:5:must context.3.val:6 context.4.key:5:must context.4.val:6 context.5.key:5:must context.5.val:6 context.6.key:5:must context.6.val:6 context.7.key:5:must context.7.val:6 context.8.key:5:must context.8.val:6 context.padding:0 context.used:0 from:5:must sku:6:must		context.0.key=text:1023 context.0.val=text:63 context.1.key=text:1023 context.1.val=text:63 context.2.key=text:1023 context.2.val=text:63 context.3.key=text:1023 context.3.val=text:63 context.4.key=text:1023 context.4.val=text:63 context.5.key=text:1023 context.5.val=text:63 context.6.key=text:1023 context.6.val=text:63 context.7.key=text:1023 context.7.val=text:63 context.8.key=text:1023 context.8.val=text:63 context.used=0..9 from=text:1023 sku=text:63	the host checks these before the step runs
+0xa4371f2ab36e5ae2	R15PlayerInputEnabledExpression	expression	free	yes	yes	actor:2	analogleft:4 analogright:4 boost:4 brake:4 bumpers:4 detach:4 grableft:4 grabright:4 ironmanleft:4 ironmanright:4 recenter:4 sync:4		no value of its inputs can do harm
+0xa52aa2ec4e131698	R15NetTetherExpression	expression	free	yes	yes	actor:2 component:2	hastarget:4 target:7		no value of its inputs can do harm
+0xa6c6992e30c6674f	R15NetLogClickEventMetricsSymbolNode	step	checked	yes	yes	eventname:6 message:6 panelname:6 paneltype:2 storeslot:0 storeslotfeatured:4 storeslotoverride:4 symboleventdata.0.data:2 symboleventdata.0.name:5:must symboleventdata.1.data:2 symboleventdata.1.name:5:must symboleventdata.2.data:2 symboleventdata.2.name:5:must symboleventdata.3.data:2 symboleventdata.3.name:5:must symboleventdata.padding:0 symboleventdata.used:0		eventname=text:63 message=text:63 panelname=text:63 symboleventdata.0.name=text:1023 symboleventdata.1.name=text:1023 symboleventdata.2.name=text:1023 symboleventdata.3.name=text:1023 symboleventdata.used=0..4	the host checks these before the step runs
+0xa6e72880321f0558	R15NetIAPIdExpression	expression	free	yes	yes		output:2		no value of its inputs can do harm
+0xa726ac348600f149	R15NetPartyPassOwnershipNode	step	free	yes	yes	index:0			no value of its inputs can do harm
+0xa9aa0a14931fd88a	Real3ProjectOnPlaneExpression	expression	free	yes	yes	normal:1:12 vector:1:12	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xaa36f6be541b48d4	GenerateUniqueNameExpression	expression	free	yes	yes	prefix:2	output:2		no value of its inputs can do harm
+0xaba92234a90a7f39	R15NetCreateMatchNode	step	checked	yes	yes	settings.aidifficulty:0 settings.gametype:2 settings.levelname:2 settings.lobbytype:0 settings.teams.0:0 settings.teams.1:0 settings.teams.10:0 settings.teams.11:0 settings.teams.12:0 settings.teams.13:0 settings.teams.14:0 settings.teams.2:0 settings.teams.3:0 settings.teams.4:0 settings.teams.5:0 settings.teams.6:0 settings.teams.7:0 settings.teams.8:0 settings.teams.9:0 settings.teams.padding:0 settings.teams.used:0		settings.lobbytype=0..2 settings.teams.0=-1..4 settings.teams.1=-1..4 settings.teams.10=-1..4 settings.teams.11=-1..4 settings.teams.12=-1..4 settings.teams.13=-1..4 settings.teams.14=-1..4 settings.teams.2=-1..4 settings.teams.3=-1..4 settings.teams.4=-1..4 settings.teams.5=-1..4 settings.teams.6=-1..4 settings.teams.7=-1..4 settings.teams.8=-1..4 settings.teams.9=-1..4 settings.teams.used=0..15	the host checks these before the step runs
+0xabec26b47d6c7742	R15NetPartySymbolExpression	expression	checked	yes	yes	key:6 defval:2	output:2 exists:4	key=text:63	the host checks these before the step runs
+0xad072be84cc00612	LookupStringExpression	expression	free	yes	yes	stringtable:2 stringid:2	valid:4 outstr:6		no value of its inputs can do harm
+0xadcfaf758e93ddca	R15NetBattlePassStatsExpression	expression	checked	yes	yes	userid:0	premiumunlocked:4 tier:0 valid:4 xpindividualmultiplier:1 xppartymultiplier:1 xptotal:0	userid=user	the host checks these before the step runs
+0xb1daf6234a73be6d	R15NetLogClickEventMetricsNode	step	checked	yes	yes	eventname:6 message:6 panelname:6 paneltype:2 stringeventdata.0.data:6 stringeventdata.0.name:5:must stringeventdata.1.data:6 stringeventdata.1.name:5:must stringeventdata.2.data:6 stringeventdata.2.name:5:must stringeventdata.3.data:6 stringeventdata.3.name:5:must stringeventdata.padding:0 stringeventdata.used:0		eventname=text:63 message=text:63 panelname=text:63 stringeventdata.0.data=text:63 stringeventdata.0.name=text:1023 stringeventdata.1.data=text:63 stringeventdata.1.name=text:1023 stringeventdata.2.data=text:63 stringeventdata.2.name=text:1023 stringeventdata.3.data=text:63 stringeventdata.3.name=text:1023 stringeventdata.used=0..4	the host checks these before the step runs
+0xb2d0026db5b8c8f0	IsLeftExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 targetactor:7 targetcomponent:2 targetjointname:2 angle:1	output:1		no value of its inputs can do harm
+0xb5458a17773784d0	RefPointExpression	expression	free	yes	yes	actor:7 component:2 refpointname:2	valid:4 position.x:1 position.y:1 position.z:1 rotation.x:1 rotation.y:1 rotation.z:1 rotation.w:1 scale.x:1 scale.y:1 scale.z:1 right.x:1 right.y:1 right.z:1 up.x:1 up.y:1 up.z:1 forward.x:1 forward.y:1 forward.z:1		no value of its inputs can do harm
+0xb5d4ba0544aed377	R15NetPartySetUnjoinableLobbyNode	step	free	?	yes				no value of its inputs can do harm
+0xb619fc180645554f	R15TeleportVRNode	step	free	yes	yes				no value of its inputs can do harm
+0xb6be54d102553084	R15NetDocumentStringExpression	expression	checked	yes	yes	defval:6 type:2 key:2	output:6 exists:4	defval=text:63	the host checks these before the step runs
+0xb7f553180df0a405	R15NetEnableSocialFeatureNode	step	free	yes	yes	enable:4 feature:0			no value of its inputs can do harm
+0xb909fea48ce0e290	R15TouchConnectedExpression	expression	free	yes	yes	index:0	output:4		no value of its inputs can do harm
+0xb97278cc9a854b31	R15NetPartySendInviteNode	step	checked	yes	yes	xplatformid:6		xplatformid=text:63	the host checks these before the step runs
+0xba4c6e71e063340d	R15NetPartyRespondToInviteNode	step	free	yes	yes	accept:4 index:0			no value of its inputs can do harm
+0xba76a12e28dda6ef	R15EnableMovementNode	step	checked	yes	yes	disablecategory:0 enable:4		disablecategory=0..4	the host checks these before the step runs
+0xbd8591fa6bc9c906	PointInConeExpression	expression	free	yes	yes	point:1:12 tippos:1:12 direction:1:16 radius:1 length:1	output:4		no value of its inputs can do harm
+0xbd88e6bbd9182b5e	DebugSymbolToStringExpression	expression	free	yes	yes	input:2	output:6		no value of its inputs can do harm
+0xc11b60844c3015a6	R15IsNetSocketLinkedExpression	expression	free	yes	no	actor:2 component:2	output:4		no value of its inputs can do harm
+0xc2f3dd627583a82c	R15NetMetricsReadExpression	expression	checked	yes	yes	key:6 strdef:6 fdef:4 symdef:2 rdef:1 v3def:1:12 v2def:1:8 v4def:1:16 type:0 idef:0 jsonidx:0	foutput:4 ioutput:0 routput:1 stroutput:6 symoutput:2 v2output.x:1 v2output.y:1 v3output.x:1 v3output.y:1 v3output.z:1 v4output.w:1 v4output.x:1 v4output.y:1 v4output.z:1	key=text:63 strdef=text:63	the host checks these before the step runs
+0xc4f2f0045583f765	R15NetTimeBubbleActivateNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc62328cbc37b17b8	JointScaleExpression	expression	free	yes	yes	component:2 jointname:2 actor:2	x:1 y:1 z:1		no value of its inputs can do harm
+0xc6bfa8a434370db0	R15DampeningExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xc73e8ccd8ced477f	R15NetTimeBubbleDeactivateNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc7c11b12ed014a22	FrameNumberExpression	expression	free	yes	yes		output:0		no value of its inputs can do harm
+0xc9c0fec743468230	R15NetEquippedItemExpression	expression	free	yes	yes	loadoutinstance:2 itemslot:2	item:2		no value of its inputs can do harm
+0xca93e591a842c2b0	InputExpression	expression	checked	yes	yes	inputname:2 component:2 actor:2 inputdevice:2 deviceidx:0	output:1	deviceidx=-1..7	the host checks these before the step runs
+0xcc66db08df5d0350	CartesianToSphericalCoordinatesExpression	expression	free	yes	yes	input:1:12 degrees:4	radius:1 theta:1 phi:1		no value of its inputs can do harm
+0xcc7d1c47aeb82ff6	R15NetProfileStatIntExpression	expression	checked	yes	yes	xplatformid:6 key:6 group:6 defval:0	output:0 exists:4	xplatformid=text:63 key=text:63 group=text:63	the host checks these before the step runs
+0xcd3b96a26eb8b1a0	R15NetIsItemActuallyUnlockedExpression	expression	free	yes	yes	name:2	unlocked:4		no value of its inputs can do harm
+0xcddf37be457719af	OpenHyperlinkNode	step	checked	yes	yes	link:6		link=text:63 link=https	the host checks these before the step runs
+0xd03fb1b30dba5480	R15HeadsetMountedExpression	expression	free	yes	yes		output:4		no value of its inputs can do harm
+0xd0a37a98e862f126	R15NetRewardItemExpression	expression	free	yes	yes	itemid:2	archivepreview:2 assignmentcategory:2 assignmentstr:6 assignmentsubcategory:2 description:6 displayname:6 equippable:4 fanfare2d:3 fanfare3d:3 icontexture:2 id:2 previewtypeoverride:2 rarity:2 raritystr:6 titlecontent:6 type:2 typestr:6 valid:4		no value of its inputs can do harm
+0xd2320cf106a6be5d	R15NetClientSettingsFlag	expression	free	yes	yes	defval:4 name:2	output:4 valid:4		no value of its inputs can do harm
+0xd2320cf112afbe56	R15NetClientSettingsReal	expression	free	yes	yes	name:2 defval:1	output:1 valid:4		no value of its inputs can do harm
+0xd23220b3c5ac258c	R15TrackerCountExpression	expression	free	yes	yes		connected:0 total:0		no value of its inputs can do harm
+0xd27973d25dc3d240	R15NetMaxLevelExpression	expression	free	yes	yes		maxlevel:0		no value of its inputs can do harm
+0xd32e80e3b275cc42	R15NetDestinationExpression	expression	free	yes	yes	index:0	id:2 name:6		no value of its inputs can do harm
+0xd34b66ceb84d2d88	R15NetIsFriendExpression	expression	checked	yes	yes	xplatformid:6	output:4 index:0	xplatformid=text:63	the host checks these before the step runs
+0xd583871fa486dfe6	R15NetClientProfileIntExpression	expression	checked	yes	no	xplatformid:6 key:6 which:0 defval:0	output:0 exists:4	xplatformid=text:63 key=text:63	the host checks these before the step runs
+0xd65a22fb7f10efe8	IsStateTransitioningExpression	expression	free	yes	yes	component:2 actor:2	output:4		no value of its inputs can do harm
+0xd99633aa424adf22	R15PointerInteractStateExpression	expression	free	yes	yes	actor:7 component:2 behaviorname:2 element:2	currentstate:2 prevstate:2		no value of its inputs can do harm
+0xdd2d7c6b2df71742	R15GameExpression	expression	free	yes	yes		demo:4 ismultiplayerapp:4 tutorial:4 usemppause:4 usinglowspec:4 vrenabled:4		no value of its inputs can do harm
+0xddd06d7ac33d5b7c	R15IsSocketLinkedExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xdee3463649a69fcf	R15NetPurchaseStoreBundleNode	step	game	yes	yes	featured:4 slotidx:0		slotidx=0..15	no check of slotidx against the number of shop slots was found in the game
+0xe04d1c3c99fc4d52	R15NetIsItemUnlockedExpression	expression	free	yes	yes	name:2	unlocked:4		no value of its inputs can do harm
+0xe08f473084ddca4e	CurrentBlenderValueExpression	expression	free	yes	yes	actor:2 component:2 blendername:2	output:1		no value of its inputs can do harm
+0xe1fa66123e1913b4	R15NetUserStatusExpression	expression	free	yes	yes	index:0 usertype:0	status:6		no value of its inputs can do harm
+0xe6e2e169536770a8	R15NetworkPingExpression	expression	free	yes	yes		packetlossratio:1 ping:1 timesince:1		no value of its inputs can do harm
+0xe7ee04bd330dc017	R15NetEquipItemNode	step	free	yes	yes	instanceid:2 itemname:2 itemslot:2			no value of its inputs can do harm
+0xe8b0f8463f7ba91e	R15NetServerProfileExpression	expression	checked	yes	no	xplatformid:6 which:0	received:4 refreshing:4	xplatformid=text:63	the host checks these before the step runs
+0xe95479c812df42c0	IsBehindExpression	expression	free	yes	yes	actor:7 component:2 jointname:2 targetactor:7 targetcomponent:2 targetjointname:2 angle:1	output:1		no value of its inputs can do harm
+0xe9e22278ffc3f754	R15NetStatusExpression	expression	free	yes	yes		newsmsg:6 servicesavailable:4 servicesmsg:6		no value of its inputs can do harm
+0xea4e578cec5c43a4	R15NetBattlePassExpression	expression	free	yes	yes		description:6 endtime:0 id:2 marketinglobbyposterstarttexture:2 marketinglobbyposterupselltexture:2 marketingmenuseasonpanelstarttexture:2 marketingmenuseasonpanelupselltexture:2 numtiers:0 offseason:4 pricepremium:0 pricetier:0 seasonnumber:0 seasonnumbersym:2 starttime:0 timeremaining:0 timeremainingstr:6 title:6 type:2 uiicontexture:2 uioffseasonstartdatetext:6 uioffseasontierunlockedtext:6 uioffseasontimetonextseasontext:6 uiseasonprogressionupselltext:6 uiseasontrackheaderstarttext:6 uiseasontrackheaderupselltext:6 upsellactive:4 valid:4 xploss:0 xpwin:0		no value of its inputs can do harm
+0xea7d32ef669ce3e7	R15SetHandPredictionStrengthNode	step	free	yes	no	actor:2 arg1:4 arg2:1 arg3:1 arg4:1 component:2			no value of its inputs can do harm
+0xed9303f8dc279342	R15NetIsMatchLevelAllowedExpression	expression	free	yes	yes	matchtype:2 levelname:2	output:4		no value of its inputs can do harm
+0xee190eef0034051c	R15GetPlayerHandGestureExpression	expression	checked	yes	yes	gestureselection:0 armselection:0	output:4	armselection=0..1	the host checks these before the step runs
+0xee6d984e713c0470	R15PlayerBoosterExpression	expression	free	yes	yes	actor:7 component:2	output:7		no value of its inputs can do harm
+0xeefa75df4d784e7b	R15RocketManTellMeHowFastYouWannaGoNode	step	free	yes	no	actor:2 component:2 arg1:1			no value of its inputs can do harm
+0xf18144f0670bedec	R15CollisionNormalExpression	expression	free	yes	no	actor:2 component:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xf25fa360578c9cf6	R15NetPartyInviteExpression	expression	free	yes	yes	index:0	sender:6 senttime:0		no value of its inputs can do harm
+0xf399efe0cf3a3bf6	R15NetXPToNextExpression	expression	checked	yes	yes	level:0	xptonext:0	level=-1..65535	the host checks these before the step runs
+0xf62963da1379140e	R15NetProductExpression	expression	free	yes	yes	index:0	description:6 id:2 name:6 price:6 sku:6		no value of its inputs can do harm
+0xf7c8301675d7b359	R15ChangePointerInteractStateNode	step	free	yes	yes	actor:7 behaviorname:2 componentname:2 elementname:2 newstate:2			no value of its inputs can do harm
+0xf7d11b79c4e72758	R15NetHasNewUnlocksExpression	expression	free	yes	yes		hasnewunlocks:4 numnewunlocks:0		no value of its inputs can do harm
+0xf84f4b5bfacdce7e	R15NetItemUnlockLevelExpression	expression	free	yes	yes	item:2	arenalevel:0 combatlevel:0 level:0		no value of its inputs can do harm
+0xfe1327fd0468f580	CheckPermissionExpression	expression	free	yes	yes		microphone:4 readstorage:4 writestorage:4		no value of its inputs can do harm
+0xfe41a1ba3c208294	Real3LocalToWorldExpression	expression	free	yes	yes	actor:7 component:2 offset:1:12	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xff2352359d603847	R15NetIAPPurchaseItemNode	step	checked	yes	yes	context.0.key:5:must context.0.val:6 context.1.key:5:must context.1.val:6 context.2.key:5:must context.2.val:6 context.3.key:5:must context.3.val:6 context.4.key:5:must context.4.val:6 context.5.key:5:must context.5.val:6 context.6.key:5:must context.6.val:6 context.7.key:5:must context.7.val:6 context.padding:0 context.used:0 from:5:must price:0 sku:6		context.0.key=text:1023 context.0.val=text:63 context.1.key=text:1023 context.1.val=text:63 context.2.key=text:1023 context.2.val=text:63 context.3.key=text:1023 context.3.val=text:63 context.4.key=text:1023 context.4.val=text:63 context.5.key=text:1023 context.5.val=text:63 context.6.key=text:1023 context.6.val=text:63 context.7.key=text:1023 context.7.val=text:63 context.used=0..8 from=text:1023 sku=text:63	the host checks these before the step runs

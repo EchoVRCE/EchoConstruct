@@ -1,0 +1,140 @@
+# privacy_check.py allow-list. One entry per line:
+#   host <name>                     URLs to this host or its subdomains are fine
+#   scheme <name>                   URLs with this scheme are not URLs to anywhere (engine resource ids)
+#   allow <rule> <path-glob> <regex>  excuse a hit of <rule> in files matching <path-glob> whose matched
+#                                   text matches <regex>. user-name hits cannot be excused.
+scheme raduri
+host localhost
+host 127.0.0.1
+host example.com
+host example.org
+host example.invalid
+host echo-test.invalid
+host github.com
+host github.io
+host githubusercontent.com
+host gist.github.com
+host evr.echo.taxi
+host fixture.invalid
+host wikipedia.org
+host wiktionary.org
+host microsoft.com
+host aka.ms
+host msftconnecttest.com
+host dearimgui.com
+host dearimgui.org
+host stackoverflow.com
+host cppreference.com
+host blogspot.com
+host medium.com
+host bit.ly
+host zendesk.com
+host proggyfonts.net
+host ietf.org
+host google.com
+host gnu.org
+host godbolt.org
+host sil.org
+host johno.se
+host mollyrocket.com
+host lolengine.net
+host nngroup.com
+host musl-libc.org
+host geometrictools.com
+host bunka.go.jp
+host moj.go.jp
+host creativecommons.org
+host upperboundsinteractive.com
+host halt.software
+host bjk5.com
+host apple.com
+host realtimecollisiondetection.net
+host echovrce.com
+
+# The engine logs a user it has not resolved as ovr-org-<UINT64_MAX>: no one's id.
+allow ovr-id * (?i)ovr-org.{1,4}18446744073709551615$
+# Upstream sources keep their own reference links.
+allow url-host third_party/* .
+# The Android NDK's licence page, which the install offer links before a download.
+allow url-host src/scripting/include/echo/scripting/toolchain_install.hpp ^https?://developer\.android\.com/ndk/downloads$
+# The same page for adb, which the headset install offers to download.
+allow url-host src/scripting/include/echo/scripting/toolchain_install.hpp ^https?://developer\.android\.com/tools/releases/platform-tools$
+# Where to get Rust, and the made-up and sample links that the map loader's link checks are tested with.
+allow url-host docs/BUILDING.md ^https[:]//rustup\.rs\.$
+allow url-host loader/script-check/src/step_list.rs ^https[:]//(www\.youtube\.com/watch\?v=dQw4w9WgXcQ&t=42s|a|a:b|-a)$
+allow url-host loader/script-host/link.hpp ^https[:]//,$
+allow url-host loader/test/host_maploader_test.cpp ^https[:]//(www\.youtube\.com/watch\?v=dQw4w9WgXcQ&t=42s|a|a/|a/%PATH%)$
+# Licence and notice texts quote Apache-2.0 verbatim: its header and appendix links, nothing else.
+# THIRD_PARTY_NOTICES.txt in the repo and the package; licenses/<component>/ in the package.
+allow url-host THIRD_PARTY_NOTICES.txt ^https?://www\.apache\.org/licenses/(LICENSE-2\.0)?$
+allow url-host licenses/*/LICEN[CS]E* ^https?://www\.apache\.org/licenses/(LICENSE-2\.0)?$
+allow url-host licenses/*/NOTICE* ^https?://www\.apache\.org/licenses/(LICENSE-2\.0)?$
+
+# The checker's own docstring and self-test fixtures.
+allow profile-path tools/privacy_check.py .
+allow url-host tools/privacy_check.py .
+allow url-userinfo tools/privacy_check.py .
+allow url-param tools/privacy_check.py .
+allow secret tools/privacy_check.py .
+allow ovr-id tools/privacy_check.py .
+
+# The example address in the guide to hosting a match, with the server's own placeholder for the password.
+host 192.168.1.20
+allow url-param docs/creator/share.md CHANGE_ME
+# Broken links that the script check and the map loader must refuse.
+allow url-host loader/script-check/src/step_list.rs ^https?[:]/{2}(\?a|a|a:b|-a|server|,)?$
+allow url-host loader/script-check/src/step_list.rs ^(file|steam|oculus|intent|content|market)[:]/{2}
+allow url-host loader/test/host_maploader_test.cpp ^(file|steam|oculus|intent|content|market)[:]/{2}
+
+# CDN upload: one file each, exact literals only; none names an account, a key or a person. A justification heads each entry.
+# credentials.cpp: locals named `secret` that hold a SecretString, never a literal.
+allow secret src/publish/credentials.cpp ^secret[ ]= (zeroed|env_secret|SecretString)$
+# ec_publish usage text: the endpoint argument's "host" is the placeholder for the user's endpoint.
+allow url-host src/publish/ec_publish_main.cpp ^https:/{2}host$
+# remote.hpp: a comment showing describe()'s shape; x is a placeholder host.
+allow url-host src/publish/include/echo/publish/remote.hpp ^https:/{2}x$
+# remote_s3.cpp: refusal messages naming the required scheme (must start with the https scheme, or be just scheme and host).
+allow url-host src/publish/remote_s3.cpp ^https:/{2}(\.|host)$
+# publish_cdn_panel.cpp: the typed Secret access key's buffer is a local named `secret`.
+allow secret src/shell-ui/app/publish_cdn_panel.cpp ^secret[ ]= publish$
+# publish_cdn_panel.cpp: the Endpoint field's hint text.
+allow url-host src/shell-ui/app/publish_cdn_panel.cpp ^https:/{2}\.\.\.$
+# publish_cdn.hpp: the comment that says credentials never live in the ini.
+allow secret src/shell-ui/include/ui/publish_cdn.hpp ^secret[:] credentials$
+# publish_cdn.cpp: the host presets' public endpoint templates (s3.<region>...), cut at the placeholder, and the
+# refusal messages' scheme-only text.
+allow url-host src/shell-ui/publish_cdn.cpp ^https:/{2}(s3\.|\.\.\.)$
+# ec_publish_main.cpp: `password` is the optional SecretString typed at the console for an encrypted minisign key, never a literal.
+allow secret src/publish/ec_publish_main.cpp ^password[ ](=[ ]read_password|:[ ]nullptr)$
+# fixtures/keys/README.txt: the published passwords of throwaway test keys (tools/make_key_fixtures.py); no one signs with them.
+allow secret tests/cdn/fixtures/keys/README.txt ^password:[ ]fixture$
+# check_package.ps1: a made-up r2.dev public URL (counting hex) that the package check's mutant plants; no bucket has it.
+allow url-host tools/check_package.ps1 ^https:/{2}pub-0a1b2c3d4e5f60718293a4b5c6d7e8f9\.r2\.dev/$
+
+# Example and fixture literals. One file each, exact literal only; none names a person or an account.
+# Agent op examples: "me" is the placeholder user in the example paths.
+allow profile-path docs/agent/project.md ^C:\\\\User[s]\\\\me$
+allow profile-path src/shell-ui/app/agent/ops_graph.cpp ^C:/User[s]/me$
+allow profile-path src/shell-ui/app/agent/ops_share.cpp ^C:/User[s]/me$
+# menu_selftest.cpp: the selftest's made-up home folder, planted so the log scrubber is seen to mask it.
+allow profile-path src/shell-ui/app/menu_selftest.cpp ^(C:\\\\User[s]\\\\echo_selftest_home|c:/user[s]/ECHO_SELFTEST_HOME)$
+# publish_cdn_panel.cpp: the typed signing-key password's buffer is a local named `password` (a SecretString).
+allow secret src/shell-ui/app/publish_cdn_panel.cpp ^password[ ]= publish$
+# The Khronos headers (third_party/spirv-cross) and their notice name the registry page.
+host khronos.org
+# The download page of Google's Android tools.
+host developer.android.com
+# online_page.cpp: the hint inside the empty Endpoint box.
+allow url-host src/shell-ui/app/online_page.cpp ^https:/{2}\.\.\.,$
+# share_files_main.cpp: names of another computer that must be refused; .invalid exists nowhere.
+host echo-test.invalid
+# RFC 2606: .example belongs to nobody. evr_runtime_main.cpp and play_job_main.cpp use it for links that must be refused.
+host example
+# play_job_main.cpp: a start option that must be refused; x is a placeholder host.
+allow url-host tests/play_job_main.cpp ^ws:/{2}x$
+# dummy_game.cpp: a made-up login line in the stand-in game's log; Play must not show its password.
+allow url-param tools/echo_play/dummy_game.cpp ^ws:/{2}game\.example/login\?discordid[=]1&password[=]hunter2$
+allow secret tools/echo_play/dummy_game.cpp ^password[=]hunter2$
+# tools/server-map: where to get Rust, and the name of the JSON schema's own standard.
+host rustup.rs
+host json-schema.org

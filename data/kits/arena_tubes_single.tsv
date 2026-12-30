@@ -1,0 +1,46 @@
+kit	arena_tubes_single
+title	Arena launch tube
+description	One of the arena's launch tubes with its door, launcher scripts, sounds and the screens' shared canvas host.
+source	mpl_arena_a
+objective	
+mode	arena
+requires	arena_match
+gametype	echo_arena
+anchor	0	0	0	1	0.19206491	-3.4000392	0.342767	1	1	1
+member	8c9739920ccca1ab	keep	placed	root:launcher	-
+member	eef10dcd5c2f8ceb	keep	placed	root:launcher	-
+member	5fe05c204e841485	keep	placed	root:launcher	-
+member	24e63fb00306916d	keep	placed	root:launcher	-
+member	3e73e2397c274081	keep	placed	root:launcher	-
+member	f4377d9d41b54c69	mint	placed	root:sound-host	-
+member	f4377d9d41b54c6b	mint	placed	root:sound-host	-
+member	f4377d9d41b54c6d	mint	placed	root:sound-host	-
+member	cc090310089c3b76	keep	placed	root:launcher	-
+member	bfb955ed73fafeb3	keep	placed	root:launcher	-
+member	92d7c9da295fe34d	keep	placed	child-of	-
+member	f47c994c2d51d543	mint	placed	parent-of	-
+member	f72d6bb6873daf6d	mint	placed	parent-of	-
+member	0ce870eb0093badd	mint	placed	parent-of	-
+member	5f3aabbf6ffc33cf	keep	placed	child-of	-
+alias	a10f4a84cfafc570	cc090310089c3b76
+alias	b700627c89359ee1	8c9739920ccca1ab
+script	cea83dc626035076	8c9739920ccca1ab	keep
+script	39978d1add3719db	8c9739920ccca1ab	keep
+script	d7e665463dc19334	8c9739920ccca1ab	keep
+script	31166977834d8960	eef10dcd5c2f8ceb	keep
+script	9a69cb25110dbd29	24e63fb00306916d	keep
+script	cd05418b0922cb6c	f4377d9d41b54c69	keep
+script	cd05418b0922cb6c	f4377d9d41b54c6b	keep
+script	cd05418b0922cb6c	f4377d9d41b54c6d	keep
+script	31166977834d8960	bfb955ed73fafeb3	keep
+script	e67361bf7e375883	f47c994c2d51d543	keep
+script	e67361bf7e375883	f72d6bb6873daf6d	keep
+script	e67361bf7e375883	0ce870eb0093badd	keep
+drop	f507d0dae2c64f2f	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	b3a37b2e6a26cc0d	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	9f0010f9d9e700e5	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	2f905782c8fbb95f	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	4c23b04b3cf21a2d	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	d126bcaa892dc009	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	61b6fbd1983179b3	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	4d1590062bf0b55b	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3

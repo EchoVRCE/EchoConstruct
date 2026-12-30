@@ -1,0 +1,12 @@
+# The kiosks the Library offers, one per kind. kiosk: comes with its scripts and works by itself. picture: its look only.
+level	actor	kind	name	note
+mpl_combat_combustion	e075433b237dfe38	kiosk	Match podium	Buttons change team, ready up, ask for a restart and set the scores and the clock. Needs Combat rules in the map; with Arena rules only team, ready and restart work.
+mpl_combat_combustion	68edcf8d15d1d3f5	kiosk	Loadout podium	Buttons pick the player's weapon, grenade and ability. Needs Combat rules in the map.
+mpl_arena_a	85e862909281f035	kiosk	Arena rules podium	Buttons change team, ready up, ask for a restart and turn the rules pages. Needs Arena rules in the map.
+mpl_combat_fission	9f3bc51ec9b19b85	kiosk	Test button	Shows a label and sends one event when pressed. Works in any map.
+mpl_arena_a	8542af5bd6f685e5	picture	Matchmaking panel (picture only)	Only a picture. Finding a match needs the game's own lobby, so its buttons are left out.
+r14_glb_global_mp	7d3d02f79af5d321	picture	Player profile page (picture only)	Only a picture. In the game this page belongs to the tablet on the player's arm.
+r14_glb_global_mp	bedd89349a5c23f1	picture	Player actions page (picture only)	Only a picture. In the game this page belongs to the tablet on the player's arm.
+r14_glb_global_mp	0e3444a528a0ff05	picture	Yes or no page (picture only)	Only a picture. In the game this page belongs to the tablet on the player's arm.
+r14_glb_global_mp	61c4b2b9153a12b7	picture	Social page (picture only)	Only a picture. In the game this page belongs to the tablet on the player's arm.
+r14_glb_global_mp	20207787fbccf88d	picture	Connection message (picture only)	Only a picture. In the game this page belongs to the tablet on the player's arm.

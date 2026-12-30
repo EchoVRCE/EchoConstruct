@@ -1,0 +1,182 @@
+# F9 G2 gamemode presets (F9_FULL_DESIGN 4.2, 5.2): our own recipes, read by ui/gamemode_presets.cpp.
+# Real values are not defined here: every cited event is checked against the user's data/scripts/event_roles.tsv
+# (every row carrying its name), every cited node type against the node catalogue, every rule key against the rules
+# file of the family. Object and screen arguments stay unset: the Gamemode page asks for them.
+# mode <key> <family> <submode|-> <starter|-> <title> <sentence>
+# rule <mode> <rules key> <literal>
+#   A time limit of 4000 and a lead of 999 are "off" (game_rules.cpp says why).
+# part <mode> <pattern> <name=literal;...|->
+# need <mode> <requirements.tsv id> <min> <sentence>
+# cite <mode> event <event name or 0x hash> <table>/<subject> of an event_roles.tsv row
+# cite <mode> node <node type> <why>
+# note <mode> <limit sentence>
+# waive <mode> <requirements.tsv id> <U-id> <IG-id>: the checklist skips the row on the mode's family on the static
+#   claim U-id; MODE.WAIVED.UNCHECKED stands until the in-game check IG-id is in ingame_checked.tsv
+#   (design N4). None ships: U18 failed, so the arena rules still need their goals and disc.
+# button <mode>: the events its parts wait for are a button's presses; without it use_ready_mode places a zone per team
+# kind <mode> <stock|modified|custom>: the mode's kind, set as given and never derived from its parts (custom_empty)
+#   A mode of family * applies on every family; it is an empty Custom preset.
+mode	first_to_n	arena	-	first_to_n	First to N	The first team to reach the target score wins. No time limit, and a lead doesn't end it early. Each team's score shows on a screen.
+rule	first_to_n	round_rules|round_count	1
+rule	first_to_n	round_rules|round_count_private	1
+rule	first_to_n	round_rules|round_time	4000
+rule	first_to_n	round_rules|round_time_private	4000
+rule	first_to_n	mercy_win_point_spread	999
+rule	first_to_n	mercy_win_point_spread_private	999
+part	first_to_n	score_text	team=blue
+part	first_to_n	score_text	team=orange
+need	first_to_n	ARENA.GOALS	2	The map needs both goals.
+need	first_to_n	ARENA.DISC	1	The map needs a disc.
+cite	first_to_n	event	nevt_force_end_round	request/arena
+cite	first_to_n	node	R15NetInt	the score the stock rules publish (blue_score, red_score)
+cite	first_to_n	node	inttostring	the score as text
+cite	first_to_n	node	SetText2Node	writes the score on the screen
+mode	rounds_arena	arena	-	-	Rounds	A match of three rounds of five minutes; goals score, each team's score shows on a screen, and the stock rules decide the match.
+rule	rounds_arena	round_rules|round_count	3
+rule	rounds_arena	round_rules|round_count_private	3
+rule	rounds_arena	round_rules|round_time	300
+rule	rounds_arena	round_rules|round_time_private	300
+part	rounds_arena	score_text	team=blue
+part	rounds_arena	score_text	team=orange
+need	rounds_arena	ARENA.GOALS	2	The map needs both goals.
+need	rounds_arena	ARENA.DISC	1	The map needs a disc.
+note	rounds_arena	The stock arena rules run every round and decide the match; that three rounds play out is checked in game (IG9).
+cite	rounds_arena	node	R15NetInt	the score the stock rules publish (blue_score, red_score)
+cite	rounds_arena	node	inttostring	the score as text
+cite	rounds_arena	node	SetText2Node	writes the score on the screen
+mode	custom_empty	*	-	-	Custom (empty)	A custom mode with no parts yet: the stock rules of the map's family run until you add parts or a rules graph.
+kind	custom_empty	custom
+note	custom_empty	Add parts from Scoring and Display, or choose a rules graph; until then the map plays its family's stock rules.
+mode	timed_round	arena	-	-	Timed round	One round that ends when the round time runs out; the round clock shows on a screen.
+rule	timed_round	round_rules|round_count	1
+rule	timed_round	round_rules|round_count_private	1
+rule	timed_round	round_rules|round_time	300
+rule	timed_round	round_rules|round_time_private	300
+part	timed_round	clock_text	-
+note	timed_round	The stock arena rules end the round at the round time, so the clock on the screen and the round end agree.
+cite	timed_round	node	R15NetReal	the round clock the arena rules publish (game_timer)
+cite	timed_round	node	inttostring	the clock as text
+cite	timed_round	node	SetText2Node	writes the clock on the screen
+mode	timed_round_combat	combat	-	-	Timed combat round	Each combat round lasts the round length set here; the round clock shows on a screen and the stock rules keep spawns and loadouts.
+rule	timed_round_combat	round_timers|start	600
+rule	timed_round_combat	round_timers|overtime	0
+part	timed_round_combat	clock_text	-
+note	timed_round_combat	When the round length (round_timers|start) is over, the objective's script names the winner. On a map with no capture point or payload the match ends too, and the team with more kills wins; equal kills are a draw.
+note	timed_round_combat	One round is the whole match on a map with no capture point or payload.
+cite	timed_round_combat	node	R15NetReal	the round clock the combat rules publish (game_timer)
+cite	timed_round_combat	node	inttostring	the clock as text
+cite	timed_round_combat	node	SetText2Node	writes the clock on the screen
+mode	timed_score_combat	combat	-	first_to_n	Timed combat with score screens	Each combat round lasts the round length set here. The round clock and each team's score show on screens. Kills don't count toward the score: with no capture point or payload it stays 0, and the team with more kills wins when the time is up.
+rule	timed_score_combat	round_timers|start	600
+rule	timed_score_combat	round_timers|overtime	0
+part	timed_score_combat	clock_text	-
+part	timed_score_combat	score_text	team=blue
+part	timed_score_combat	score_text	team=orange
+note	timed_score_combat	The combat rules count a team's score in round wins, never in kills. With no capture point or payload no team reaches the target, and the match ends when the time is up.
+note	timed_score_combat	The end request is the one the combat rules hear (nevt_force_start_end); that it ends the match on every headset is not yet checked in game.
+note	timed_score_combat	Only the server sends the end request; it reads the scores the combat rules publish and never writes them.
+cite	timed_score_combat	event	nevt_force_start_end	request/combat
+cite	timed_score_combat	node	R15NetInt	the score the combat rules publish (blue_score, red_score)
+cite	timed_score_combat	node	R15NetReal	the round clock the combat rules publish (game_timer)
+cite	timed_score_combat	node	inttostring	the scores and the clock as text
+cite	timed_score_combat	node	SetText2Node	writes the clock and the scores on the screens
+mode	sudden_death	arena	-	-	Sudden death	A tied round goes to sudden death: the next goal wins.
+rule	sudden_death	round_rules|enable_sudden_death	true
+rule	sudden_death	round_rules|sudden_death_round_time	120
+rule	sudden_death	round_rules|round_time	300
+rule	sudden_death	round_rules|round_time_private	300
+note	sudden_death	Tuning only: the stock arena rules run the round; no graph is built.
+mode	bonus_zones	arena	-	-	Bonus zones	Goals count as usual, and each visit to a team's zone repeats the last goal's points for that team: 0 before the first goal, then 2 or 3. For exactly one point a visit choose Zone points.
+rule	bonus_zones	round_rules|round_time	300
+rule	bonus_zones	round_rules|round_time_private	300
+part	bonus_zones	score_on_event	team=blue
+part	bonus_zones	score_on_event	team=orange
+cite	bonus_zones	event	nevt_increment_score_blue	request/arena
+cite	bonus_zones	event	nevt_increment_score_red	request/arena
+note	bonus_zones	Each zone is a trigger volume on the level: pick the event each zone sends when something enters it.
+note	bonus_zones	Each visit adds as many points as the last goal gave, nothing before the first goal, and play stops as after a goal. Zone points counts one point a visit instead.
+note	bonus_zones	A zone counts anything that enters it, not a player of one team.
+note	bonus_zones	Not checked on a server with several players (N6).
+mode	zone_points	arena	-	-	Zone points	Going into a team's zone gives that team a point. The first team to 3 points wins, or the round ends after two minutes.
+rule	zone_points	round_rules|round_count	1
+rule	zone_points	round_rules|round_count_private	1
+rule	zone_points	round_rules|round_time	120
+rule	zone_points	round_rules|round_time_private	120
+rule	zone_points	mercy_win_point_spread	999
+rule	zone_points	mercy_win_point_spread_private	999
+rule	zone_points	round_rules|enable_sudden_death	false
+part	zone_points	team_counter	team=blue;value_name=points
+part	zone_points	team_counter	team=orange;value_name=points
+part	zone_points	team_wins_at_n	points=3;team=blue;value=own:points
+part	zone_points	team_wins_at_n	points=3;team=orange;value=own:points
+part	zone_points	value_text	value=own:points_blue
+part	zone_points	value_text	value=own:points_orange
+part	zone_points	clock_text	-
+part	zone_points	win_message	points=3;team=blue;text=BLUE WINS;value=own:points
+part	zone_points	win_message	points=3;team=orange;text=ORANGE WINS;value=own:points
+cite	zone_points	event	nevt_force_end_round	request/arena
+cite	zone_points	node	R15NetSetInt	the points this mode counts itself (points_blue, points_orange)
+cite	zone_points	node	R15NetInt	the points this mode counts itself
+cite	zone_points	node	R15NetReal	the round clock the rules publish (game_timer)
+cite	zone_points	node	inttostring	the points and the clock as text
+cite	zone_points	node	SetText2Node	writes the points, the clock and the winner on the screen
+note	zone_points	A zone counts anything that enters it, not a player of one team.
+note	zone_points	The points show on this mode's own screen. The game's scoreboard and its winner count goals.
+note	zone_points	Not checked on a server with several players (N6).
+mode	zone_points_combat	combat	-	-	Zone points	Going into a team's zone gives that team a point. The first team to 3 points wins, or the round ends after two minutes.
+rule	zone_points_combat	round_timers|start	120
+rule	zone_points_combat	round_timers|overtime	0
+part	zone_points_combat	team_counter	team=blue;value_name=points
+part	zone_points_combat	team_counter	team=orange;value_name=points
+part	zone_points_combat	team_wins_at_n	points=3;team=blue;value=own:points
+part	zone_points_combat	team_wins_at_n	points=3;team=orange;value=own:points
+part	zone_points_combat	value_text	value=own:points_blue
+part	zone_points_combat	value_text	value=own:points_orange
+part	zone_points_combat	clock_text	-
+part	zone_points_combat	win_message	points=3;team=blue;text=BLUE WINS;value=own:points
+part	zone_points_combat	win_message	points=3;team=orange;text=ORANGE WINS;value=own:points
+cite	zone_points_combat	event	nevt_force_start_end	request/combat
+cite	zone_points_combat	node	R15NetSetInt	the points this mode counts itself (points_blue, points_orange)
+cite	zone_points_combat	node	R15NetInt	the points this mode counts itself
+cite	zone_points_combat	node	R15NetReal	the round clock the rules publish (game_timer)
+cite	zone_points_combat	node	inttostring	the points and the clock as text
+cite	zone_points_combat	node	SetText2Node	writes the points, the clock and the winner on the screen
+note	zone_points_combat	A zone counts anything that enters it, not a player of one team.
+note	zone_points_combat	The points show on this mode's own screen. The game's scoreboard and its winner count rounds.
+note	zone_points_combat	Not checked on a server with several players (N6).
+mode	button_points	arena	-	-	Button points	Select a button first: each press of it gives blue a point. At 5 points blue wins, or the round ends after two minutes.
+button	button_points
+rule	button_points	round_rules|round_count	1
+rule	button_points	round_rules|round_count_private	1
+rule	button_points	round_rules|round_time	120
+rule	button_points	round_rules|round_time_private	120
+rule	button_points	mercy_win_point_spread	999
+rule	button_points	mercy_win_point_spread_private	999
+rule	button_points	round_rules|enable_sudden_death	false
+part	button_points	team_counter	team=blue;value_name=points
+part	button_points	team_wins_at_n	points=5;team=blue;value=own:points
+part	button_points	value_text	value=own:points_blue
+part	button_points	clock_text	-
+part	button_points	win_message	points=5;team=blue;text=BLUE WINS;value=own:points
+cite	button_points	event	nevt_force_end_round	request/arena
+cite	button_points	node	R15NetSetInt	the points this mode counts itself (points_blue, points_orange)
+cite	button_points	node	R15NetInt	the points this mode counts itself
+cite	button_points	node	R15NetReal	the round clock the rules publish (game_timer)
+cite	button_points	node	inttostring	the points and the clock as text
+cite	button_points	node	SetText2Node	writes the points, the clock and the winner on the screen
+note	button_points	Select the button that counts before you choose the mode; the Library has one.
+note	button_points	Any player's press gives blue the point: a press is not tied to a team.
+note	button_points	Not checked on a server with several players (N6).
+mode	capture_point	combat	capture_point	-	Capture point	Teams fight over a capture zone; holding it scores until one team reaches the points to win.
+rule	capture_point	capture_point|points_to_win	100
+rule	capture_point	capture_point|time_to_capture	10
+rule	capture_point	capture_point|capture_point_lock_time	5
+need	capture_point	CAPTURE_POINT.ZONE	1	The map needs a capture zone.
+note	capture_point	Capture scoring is the game's own; no graph is built.
+mode	payload	combat	payload	-	Payload	Attackers escort the cart along its track; checkpoints add time.
+rule	payload	round_timers|checkpoint_1	60
+rule	payload	round_timers|checkpoint_2	60
+rule	payload	round_timers|overtime	30
+need	payload	PAYLOAD.CART	1	The map needs the payload cart.
+need	payload	PAYLOAD.PATH	1	The map needs the cart's track.
+note	payload	The stock rules decide the winner; no graph is built.

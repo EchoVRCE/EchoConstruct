@@ -1,0 +1,9 @@
+   3.208  tag_it = 2
+  10.008  event tag_passed
+  10.008  tag_it = 5
+  12.108  event tag_passed
+  12.108  tag_it = 2
+  20.308  tag_it = 5
+  63.008  tag_loser = 5
+  63.008  event tag_over
+end, fault None, dropped events 0, moves 0

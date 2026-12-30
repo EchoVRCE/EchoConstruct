@@ -1,0 +1,11 @@
+Zydis v4.1.1 (MIT), amalgamated into Zydis.c / Zydis.h by the release's own assets/amalgamate.py.
+Unmodified apart from that script.
+
+zydis   https://github.com/zyantific/zydis       tag v4.1.1
+        codeload tar.gz sha256 45c6d4d499a1cc80780f7834747c637509777c01dca1e98c5e7c0bfaccdb1514
+zycore  https://github.com/zyantific/zycore-c    commit 0b2432ced0884fd152b471d97ecf0258ff4d859f
+        (the dependencies/zycore submodule of v4.1.1)
+        codeload tar.gz sha256 698e4623e661db312eb9da327519f53f0a9dd7fbbfacf02159687bca62369467
+
+To regenerate: unpack both tarballs, put zycore at zydis-4.1.1/dependencies/zycore, run
+`python assets/amalgamate.py` and copy amalgamated-dist/Zydis.{c,h} here.

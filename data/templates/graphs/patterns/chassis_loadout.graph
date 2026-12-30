@@ -1,0 +1,14 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	R15NetPlayerEquipmentSetWeaponSlotNode	250	0
+node	3	R15NetPlayerEquipmentSetAbilitySlotNode	500	0
+node	4	R15NetPlayerEquipmentSetGrenadeSlotNode	750	0
+node	5	R15NetApplyLoadoutToActorNode	1000	0
+lit	5	loadout	2	ffffffffffffffff	\0
+node	6	R15NetLoggedInUserExpression	750	200
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+data	6	userid	5	userid
+comment	100	-20	-120	1100	90	Chassis loadout: when the player spawns (or enters a combat land zone), sets the player's weapon, tactical mod and ordnance slots to gear picked by name from mp_equipment, then applies the player's own loadout (user id from the local player). Attach it to the player.

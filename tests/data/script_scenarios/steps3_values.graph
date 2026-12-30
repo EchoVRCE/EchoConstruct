@@ -1,0 +1,103 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	SetOutputNode	200	0
+lit	2	actor	7	0	\0
+lit	2	component	2	ffffffffffffffff	\0
+node	3	SetShapeTransformNode	400	0
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	angle	1	3f800000	\0
+lit	3	axis.x	1	3f800000	\0
+lit	3	axis.y	1	3f800000	\0
+lit	3	axis.z	1	3f800000	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	nonuniform	4	1	\0
+lit	3	nuscale.x	1	3f800000	\0
+lit	3	nuscale.y	1	3f800000	\0
+lit	3	nuscale.z	1	3f800000	\0
+lit	3	pitch	1	3f800000	\0
+lit	3	roll	1	3f800000	\0
+lit	3	rotation.w	1	3f800000	\0
+lit	3	rotation.x	1	3f800000	\0
+lit	3	rotation.y	1	3f800000	\0
+lit	3	rotation.z	1	3f800000	\0
+lit	3	rotationmode	0	1	\0
+lit	3	scale	1	3f800000	\0
+lit	3	shapename	2	ffffffffffffffff	\0
+lit	3	space	0	1	\0
+lit	3	yaw	1	3f800000	\0
+node	4	SetFullScreenGradingNode	600	0
+lit	4	offsethigh.x	1	3f800000	\0
+lit	4	offsethigh.y	1	3f800000	\0
+lit	4	offsethigh.z	1	3f800000	\0
+lit	4	offsetlow.x	1	3f800000	\0
+lit	4	offsetlow.y	1	3f800000	\0
+lit	4	offsetlow.z	1	3f800000	\0
+lit	4	offsetmid.x	1	3f800000	\0
+lit	4	offsetmid.y	1	3f800000	\0
+lit	4	offsetmid.z	1	3f800000	\0
+lit	4	restore	4	1	\0
+node	5	R15SocketSetPlugVisibleNode	800	0
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	component	2	ffffffffffffffff	\0
+node	6	SetText2Node	1000	0
+lit	6	actorname	7	0	\0
+lit	6	componentname	2	ffffffffffffffff	\0
+lit	6	uiitemname	2	ffffffffffffffff	\0
+node	7	R15PlatformSetDirectionNode	1200	0
+lit	7	actor	2	ffffffffffffffff	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	SetMaterialPropertyNode	1400	0
+lit	8	colorspace	0	1	\0
+lit	8	duration	1	3f800000	\0
+lit	8	materialname	2	ffffffffffffffff	\0
+lit	8	model	2	ffffffffffffffff	\0
+lit	8	propertyname	2	ffffffffffffffff	\0
+lit	8	realval	1	3f800000	\0
+lit	8	type	0	1	\0
+lit	8	val.w	1	3f800000	\0
+lit	8	val.x	1	3f800000	\0
+lit	8	val.y	1	3f800000	\0
+lit	8	val.z	1	3f800000	\0
+node	9	IsRightExpression	1600	200
+lit	9	actor	7	0	\0
+lit	9	component	2	ffffffffffffffff	\0
+lit	9	jointname	2	ffffffffffffffff	\0
+lit	9	targetactor	7	0	\0
+lit	9	targetcomponent	2	ffffffffffffffff	\0
+lit	9	targetjointname	2	ffffffffffffffff	\0
+lit	9	angle	1	3f800000	\0
+node	10	R15CollisionPointExpression	1800	200
+lit	10	actor	2	ffffffffffffffff	\0
+lit	10	component	2	ffffffffffffffff	\0
+node	11	R15StuckExpression	2000	200
+lit	11	actor	2	ffffffffffffffff	\0
+lit	11	component	2	ffffffffffffffff	\0
+node	12	R15GetPlayerHandGestureExpression	2200	200
+lit	12	gestureselection	0	1	\0
+lit	12	armselection	0	1	\0
+node	13	real3tostring	2400	200
+node	14	GenerateUniqueNameExpression	2600	200
+lit	14	prefix	2	ffffffffffffffff	\0
+node	15	symboltoactor	2800	200
+node	16	CameraExpression	3000	200
+lit	16	actor	2	ffffffffffffffff	\0
+node	17	ResolveActorAliasExpression	3200	200
+lit	17	actor_in	2	ffffffffffffffff	\0
+data	9	output	2	value
+data	10	output.x	3	position.x
+data	10	output.y	3	position.y
+data	10	output.z	3	position.z
+data	11	output	4	offsetcenter
+data	12	output	5	arg1
+data	16	position	13	value_in
+data	13	value_out	6	text
+data	14	output	7	arg1
+data	17	actor_out	15	value_in
+data	15	value_out	8	actor
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8

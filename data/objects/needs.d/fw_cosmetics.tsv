@@ -1,0 +1,4 @@
+# FW-COSMETICS (FEATURES_MASTER_DESIGN 3.6, FWR-67): needs rows for cosmetic displays. Grammar: data/objects/needs.tsv
+# (FW-NEEDS); resource-key and kind any are FWR-67's additions (object_needs.hpp ResourceKeyFieldRegistration).
+kind	id	check	subject	severity	fix	fix_arg	evidence	sentence
+any	COS.PICK.RESOLVES	resource-key	cosmetic-slot-picks	warning	open-panel	inspector	R	A display slot shows an item that is neither one of the game's items nor one of this map's copies; pick another item for it in Details.

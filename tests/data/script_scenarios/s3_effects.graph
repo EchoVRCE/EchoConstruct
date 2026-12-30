@@ -1,0 +1,116 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	PlatformSetTNode	200	0
+lit	2	actor	2	ffffffffffffffff	\0
+lit	2	arg1	1	3f800000	\0
+lit	2	component	2	ffffffffffffffff	\0
+node	3	R15PlatformSetTNode	400	0
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	t	1	3f800000	\0
+node	4	R15PlatformSetBoostModifierNode	600	0
+lit	4	actor	2	ffffffffffffffff	\0
+lit	4	arg1	1	3f800000	\0
+lit	4	component	2	ffffffffffffffff	\0
+node	5	R15PlatformSetAddedBoostNode	800	0
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	arg1	1	3f800000	\0
+lit	5	component	2	ffffffffffffffff	\0
+node	6	R15PlatformEnableUpdateNode	1000	0
+lit	6	actorname	2	ffffffffffffffff	\0
+lit	6	componentname	2	ffffffffffffffff	\0
+lit	6	enable	4	1	\0
+node	7	R15LinearPositionConstraintLockToPosNode	1200	0
+lit	7	actor	2	ffffffffffffffff	\0
+lit	7	arg1	1	3f800000	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	R15LinearPositionConstraintUnlockNode	1400	0
+lit	8	actor	2	ffffffffffffffff	\0
+lit	8	component	2	ffffffffffffffff	\0
+node	9	ParticleEffectSetRealNode	1600	0
+lit	9	actor	2	ffffffffffffffff	\0
+lit	9	arg1	2	6eb64549b82e85ae	\0
+lit	9	arg2	1	3f800000	\0
+lit	9	component	2	ffffffffffffffff	\0
+node	10	ParticleEffectSetReal2Node	1800	0
+lit	10	actor	2	ffffffffffffffff	\0
+lit	10	arg1	2	6eb64549b82e85ae	\0
+lit	10	arg2.x	1	3f800000	\0
+lit	10	arg2.y	1	3f800000	\0
+lit	10	component	2	ffffffffffffffff	\0
+node	11	ParticleEffectSetReal3Node	2000	0
+lit	11	actor	2	ffffffffffffffff	\0
+lit	11	arg1	2	6eb64549b82e85ae	\0
+lit	11	arg2.x	1	3f800000	\0
+lit	11	arg2.y	1	3f800000	\0
+lit	11	arg2.z	1	3f800000	\0
+lit	11	component	2	ffffffffffffffff	\0
+node	12	ParticleForceSetRadiusNode	2200	0
+lit	12	actor	2	ffffffffffffffff	\0
+lit	12	arg1	1	3f800000	\0
+lit	12	component	2	ffffffffffffffff	\0
+node	13	ParticleForceSetMagnitudeNode	2400	0
+lit	13	actor	2	ffffffffffffffff	\0
+lit	13	arg1	1	3f800000	\0
+lit	13	component	2	ffffffffffffffff	\0
+node	14	ParticleForceSetHeightNode	2600	0
+lit	14	actor	2	ffffffffffffffff	\0
+lit	14	arg1	1	3f800000	\0
+lit	14	component	2	ffffffffffffffff	\0
+node	15	ParticleForceSetKillRadiusNode	2800	0
+lit	15	actor	2	ffffffffffffffff	\0
+lit	15	arg1	1	3f800000	\0
+lit	15	component	2	ffffffffffffffff	\0
+node	16	ParticleSetAlphaScaleNode	3000	0
+lit	16	actor	2	ffffffffffffffff	\0
+lit	16	arg1	1	3f800000	\0
+lit	16	component	2	ffffffffffffffff	\0
+node	17	ParticleSetColorScaleNode	3200	0
+lit	17	actor	2	ffffffffffffffff	\0
+lit	17	arg1.w	1	3f800000	\0
+lit	17	arg1.x	1	3f800000	\0
+lit	17	arg1.y	1	3f800000	\0
+lit	17	arg1.z	1	3f800000	\0
+lit	17	component	2	ffffffffffffffff	\0
+node	18	ParticleSetEmissionRateScaleNode	3400	0
+lit	18	actor	2	ffffffffffffffff	\0
+lit	18	arg1	1	3f800000	\0
+lit	18	component	2	ffffffffffffffff	\0
+node	19	ParticleSetEmitterScaleNode	3600	0
+lit	19	actor	2	ffffffffffffffff	\0
+lit	19	arg1.x	1	3f800000	\0
+lit	19	arg1.y	1	3f800000	\0
+lit	19	arg1.z	1	3f800000	\0
+lit	19	component	2	ffffffffffffffff	\0
+node	20	ParticleSetParticleScaleNode	3800	0
+lit	20	actor	2	ffffffffffffffff	\0
+lit	20	arg1.x	1	3f800000	\0
+lit	20	arg1.y	1	3f800000	\0
+lit	20	arg1.z	1	3f800000	\0
+lit	20	component	2	ffffffffffffffff	\0
+node	21	ParticleSetForceScaleNode	4000	0
+lit	21	actor	2	ffffffffffffffff	\0
+lit	21	arg1.x	1	3f800000	\0
+lit	21	arg1.y	1	3f800000	\0
+lit	21	arg1.z	1	3f800000	\0
+lit	21	component	2	ffffffffffffffff	\0
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15
+link	15	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	19
+link	19	0	20
+link	20	0	21

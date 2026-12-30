@@ -1,0 +1,7 @@
+# LIGHTING-FIT-SHIP: the codes of a lighting fit attempt (a level's line in the ship batch's attempts file).
+# The producer's sentence, which names the level, stays as the first details line.
+# key<TAB>title<TAB>goto<TAB>flags
+
+FIT.	-
+FIT.OK	EchoConstruct solved this level's lighting from the game's own finished lighting.		neutral
+FIT.SOLVED_LIGHTING	This level's lighting ships already solved with EchoConstruct, so no lighting fit runs for it.		neutral

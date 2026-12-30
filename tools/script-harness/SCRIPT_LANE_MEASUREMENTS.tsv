@@ -1,0 +1,217 @@
+section	metric	value	denominator
+sweep	scripts_seen	567	SR-SCRIPT-DLL-COUNT (567)
+sweep	scripts_assembled	566	567
+sweep	scripts_refused	1	567
+sweep	exit_table_entries_emitted	123522	lifted 123698
+sweep	authored_execution_edges	61761	lifted 61849
+sweep	edges_with_arbitrary_pin_pairing	4067	61761
+sweep	node_instances	100398	
+sweep	node_instances_without_an_execute_body	38667	100398
+sweep	dangling_execution_targets_OPEN_L1	1427	100398
+sweep	instances_whose_type_the_lift_did_not_recover	47543	100398
+sweep	node_ids_with_nonzero_slot	14434	100398
+sweep	node_ids_with_negative_slot	391	100398
+sweep	data_edges_wires	4048	lifted 4049
+sweep	derived_bindings_not_wires	823	lifted 826
+sweep	variable_port_edges	14130	lifted 14171
+sweep	variable_writes	17951	lifted 18036
+sweep	literal_port_bindings	115031	lifted 115244
+sweep	expression_roots	2086	lifted 2102
+sweep	referents	6114	
+sweep	referents_that_are_not_variables	155	6114
+sweep	rotation_variables	5	6114
+sweep	constants_above_INT64_MAX	28717	lifted 115244
+sweep	summary_vs_list_mismatches	0	567
+residue	bodies_with_anonymous_typed_frame_slots	1471	
+residue	anonymous_typed_frame_slots_unmodelled	1627	
+residue	pdb_wired_port_records_not_read_by_the_model	39703	
+roundtrip_A_table_identity	SUPPORTS	re-emission is lossless; NOT that the lift is correct	
+roundtrip_A_table_identity	entries_compared	123522	
+roundtrip_A_table_identity	differences	0	123522
+roundtrip_B_resolution	SUPPORTS	every emitted row resolves through the lookup; NOT that the row is right	
+roundtrip_B_resolution	entries_resolved	123522	
+roundtrip_B_resolution	mis_resolutions	0	123522
+roundtrip_C_sinks	SUPPORTS	a node with no emitted edge answers 'no successor'; NOT that it has none	
+roundtrip_C_sinks	probes	1583061	
+roundtrip_C_sinks	false_successors	0	1583061
+sweep_refusals	SCR.LIFT.BINDING_ONTO_CAPTURE	1	567
+key_space	max_ordinal_pin	31	
+key_space	min_name_hash_pin	64704712519188280	
+key_space	ordinal_ceiling_in_use	64	
+key_space	distinct_pin_keys_per_script_summed	9052	
+key_space	distinct_name_hash_pins_with_bit63_set	2172	
+key_space	scripts_with_a_negative_slot_node	9	567
+key_space	scripts_with_a_bit63_name_hash_pin	403	567
+ablation:unsigned-node-order	scripts_broken	9	564
+ablation:unsigned-node-order	scripts_it_could_not_break	555	564
+ablation:unsigned-node-order	entries_misresolved	780	123522
+ablation:unsigned-node-order	verdict	DISCRIMINATES	
+ablation:signed-pin-order	scripts_broken	403	564
+ablation:signed-pin-order	scripts_it_could_not_break	161	564
+ablation:signed-pin-order	entries_misresolved	8682	123522
+ablation:signed-pin-order	verdict	DISCRIMINATES	
+ablation:ordinal-encoding-only	scripts_broken	564	564
+ablation:ordinal-encoding-only	scripts_it_could_not_break	0	564
+ablation:ordinal-encoding-only	entries_misresolved	61761	123522
+ablation:ordinal-encoding-only	verdict	DISCRIMINATES	
+ablation:hash-encoding-only	scripts_broken	564	564
+ablation:hash-encoding-only	scripts_it_could_not_break	0	564
+ablation:hash-encoding-only	entries_misresolved	61761	123522
+ablation:hash-encoding-only	verdict	DISCRIMINATES	
+ablation:u32-instance-id	scripts_broken	8	564
+ablation:u32-instance-id	scripts_it_could_not_break	556	564
+ablation:u32-instance-id	entries_misresolved	217	123522
+ablation:u32-instance-id	verdict	DISCRIMINATES	
+ablation:drop-one-edge	scripts_broken	564	564
+ablation:drop-one-edge	scripts_it_could_not_break	0	564
+ablation:drop-one-edge	entries_misresolved	564	564
+ablation:drop-one-edge	verdict	DISCRIMINATES	
+ablation:derived-as-wire	scripts_broken	161	161
+ablation:derived-as-wire	scripts_it_could_not_break	0	161
+ablation:derived-as-wire	entries_misresolved	161	161
+ablation:derived-as-wire	verdict	DISCRIMINATES	
+frozen_contract	graphs_that_convert_without_loss	566	566
+frozen_contract	RETIRED: node_ids_a_u32_would_have_merged	28505	100398
+frozen_contract	RETIRED: node_ids_with_nonzero_slot	14434	100398
+frozen_contract	RETIRED: targets_negative_as_int64	164	
+frozen_contract	RETIRED: data_facts_a_narrowed_IR_had_no_field_for	154069	
+guard:SCR.EXEC.SINGLE_ENCODING	fired	564	564
+guard:SCR.EXEC.SINGLE_ENCODING	population	shipped scripts with >=1 execution edge	
+guard:SCR.EXEC.SINGLE_ENCODING	accept_control	PASS	
+guard:SCR.EXEC.CONFLICTING_TARGET	fired	554	554
+guard:SCR.EXEC.CONFLICTING_TARGET	population	shipped scripts with >=2 execution edges	
+guard:SCR.EXEC.CONFLICTING_TARGET	accept_control	PASS	
+guard:SCR.EXEC.DUPLICATE_EDGE	fired	564	564
+guard:SCR.EXEC.DUPLICATE_EDGE	population	shipped scripts with >=1 execution edge	
+guard:SCR.EXEC.DUPLICATE_EDGE	accept_control	PASS	
+guard:SCR.EXEC.UNKNOWN_ENDPOINT	fired	564	564
+guard:SCR.EXEC.UNKNOWN_ENDPOINT	population	shipped scripts with >=1 execution edge	
+guard:SCR.EXEC.UNKNOWN_ENDPOINT	accept_control	PASS	
+guard:SCR.NODE.DUPLICATE_ID	fired	564	564
+guard:SCR.NODE.DUPLICATE_ID	population	shipped scripts with >=1 node	
+guard:SCR.NODE.DUPLICATE_ID	accept_control	PASS	
+guard:SCR.PORT.MULTIPLE_SOURCES	fired	555	555
+guard:SCR.PORT.MULTIPLE_SOURCES	population	shipped scripts with >=1 literal binding	
+guard:SCR.PORT.MULTIPLE_SOURCES	accept_control	PASS	
+guard:SCR.PORT.UNKNOWN_NODE	fired	555	555
+guard:SCR.PORT.UNKNOWN_NODE	population	shipped scripts with >=1 literal binding	
+guard:SCR.PORT.UNKNOWN_NODE	accept_control	PASS	
+guard:SCR.VAR.NOT_A_VARIABLE	fired	30	30
+guard:SCR.VAR.NOT_A_VARIABLE	population	shipped scripts with >=1 non-variable referent	
+guard:SCR.VAR.NOT_A_VARIABLE	accept_control	PASS	
+guard:SCR.DATA.WIRE_WITHOUT_SOURCE_PORT	fired	256	256
+guard:SCR.DATA.WIRE_WITHOUT_SOURCE_PORT	population	shipped scripts with >=1 wire	
+guard:SCR.DATA.WIRE_WITHOUT_SOURCE_PORT	accept_control	PASS	
+guard:SCR.EXEC.PIN_KEY_SPACE	fired	564	564
+guard:SCR.EXEC.PIN_KEY_SPACE	population	shipped scripts with >=1 execution edge	
+guard:SCR.EXEC.PIN_KEY_SPACE	accept_control	PASS	
+guard:SCR.FUNC.UNKNOWN_START	fired	564	564
+guard:SCR.FUNC.UNKNOWN_START	population	shipped scripts with >=1 node	
+guard:SCR.FUNC.UNKNOWN_START	accept_control	PASS	
+guard:SCR.LIFT.DEFAULT_EXIT_UNSUPPORTED	fired	566	566
+guard:SCR.LIFT.DEFAULT_EXIT_UNSUPPORTED	population	shipped fact sets	
+guard:SCR.LIFT.DEFAULT_EXIT_UNSUPPORTED	accept_control	PASS	
+guard:SCR.LIFT.PIN_ENCODING_IMBALANCE	fired	564	564
+guard:SCR.LIFT.PIN_ENCODING_IMBALANCE	population	shipped fact sets with >=1 table entry	
+guard:SCR.LIFT.PIN_ENCODING_IMBALANCE	accept_control	PASS	
+guard:SCR.LIFT.UNRECOGNISED_LOCAL	fired	564	564
+guard:SCR.LIFT.UNRECOGNISED_LOCAL	population	shipped fact sets with >=1 body	
+guard:SCR.LIFT.UNRECOGNISED_LOCAL	accept_control	PASS	
+guard:SCR.LIFT.TYPE_CLASS_CONFLICT	fired	555	555
+guard:SCR.LIFT.TYPE_CLASS_CONFLICT	population	shipped fact sets with >=1 typed local	
+guard:SCR.LIFT.TYPE_CLASS_CONFLICT	accept_control	PASS	
+guard:SCR.LIFT.CAPTURE_WITHOUT_SUBJECT	fired	564	564
+guard:SCR.LIFT.CAPTURE_WITHOUT_SUBJECT	population	shipped fact sets with >=1 body	
+guard:SCR.LIFT.CAPTURE_WITHOUT_SUBJECT	accept_control	PASS	
+guard:SCR.LIFT.UNRECOGNISED_REFERENT	fired	493	493
+guard:SCR.LIFT.UNRECOGNISED_REFERENT	population	shipped fact sets with >=1 variable edge	
+guard:SCR.LIFT.UNRECOGNISED_REFERENT	accept_control	PASS	
+guard:SCR.LIFT.UNRECOGNISED_NODE_REF	fired	555	555
+guard:SCR.LIFT.UNRECOGNISED_NODE_REF	population	shipped fact sets with >=1 constant	
+guard:SCR.LIFT.UNRECOGNISED_NODE_REF	accept_control	PASS	
+guard:SCR.SIZE.NODESIZE_UNREAD	fired	1	1
+guard:SCR.SIZE.NODESIZE_UNREAD	population	1 constructed case	
+guard:SCR.SIZE.NODESIZE_UNREAD	accept_control	PASS	
+guard:SCR.PALETTE.NOT_OFFERABLE	fired	2	2
+guard:SCR.PALETTE.NOT_OFFERABLE	population	2 constructed cases	
+guard:SCR.PALETTE.NOT_OFFERABLE	accept_control	PASS	
+ledger	type_classes_named_by_the_shipped_corpus	852	913 (SR-SCRIPT-CATALOG)
+ledger	typehash_LOCKED	0	913
+ledger	schema_LOCKED	0	913
+ledger	palette_usable	0	913
+ledger	assembled_graphs_refused_for_editing	564	566
+ledger	graphs_placing_a_node_of_unrecovered_type	564	566
+pdb_cross_check	wired_port_records	39594	
+pdb_cross_check	distinct_ports_the_pdb_names	19491	39594
+pdb_cross_check	ports_carrying_more_than_one_source_tag	13580	19491
+pdb_cross_check	pdb_ports_our_model_gives_a_named_source	5377	19491
+pdb_cross_check	pdb_ports_with_no_source_in_our_model	14114	19491
+pdb_cross_check	covered_by_our_derived	183	5377
+pdb_cross_check	covered_by_our_literal	1273	5377
+pdb_cross_check	covered_by_our_root	1981	5377
+pdb_cross_check	covered_by_our_variable	1940	5377
+no_silent_degradation	missing-toolchain BLOCKED	566	566
+no_silent_degradation	unsupported-node BLOCKED	564	564
+no_silent_degradation	failed-compile BLOCKED	566	566
+no_silent_degradation	ACCEPT-CONTROL: emitted with a full catalogue	566	566
+no_silent_degradation	graphs with no node at all (excluded above)	2	566
+no_silent_degradation	graphs whose every instance type the lift recovered	2	566
+pdb_port_table	distinct (class, port, disk value) rows	5377	
+stage2_cpp	containers_seen	567	SR-SCRIPT-DLL-COUNT (567)
+stage2_cpp	containers_that_closed_at_EOF_and_parsed	567	567
+stage2_cpp	modules_exporting_exactly_setup_bindings	567	567
+stage2_cpp	execute_node_symbols	61901	PDB census 61901
+stage2_cpp	expression_port_symbols	19652	PDB census 19652
+stage2_cpp	next_node_lifted	567	567
+stage2_cpp	full_instruction_coverage	567	567
+stage2_cpp	instructions_decoded	548071	
+stage2_cpp	paths_enumerated	183095	
+stage2_cpp	table_entries_lifted	123698	spike 123698
+stage2_cpp	no_successor_leaves	59397	
+stage2_cpp	default_exits_found	0	spike 0
+stage2_cpp	open_paths_found	0	spike 0
+stage2_cpp	scripts_compared_against_the_python_lift	565	567
+stage2_cpp	scripts_where_the_two_lifters_DISAGREE	0	565
+stage2_cpp	entries_in_the_symmetric_difference	0	123698
+stage2_cpp	lifted_but_no_python_table_to_compare	0	567
+stage2_control	ACCEPT: backward rel8 lifts to (7,3)->0x2a	PASS	1 constructed body
+stage2_control	REFUSE: branch into the middle of an instruction	PASS	1 constructed body
+stage2_control	REFUSE: an opcode outside the whitelist	PASS	1 constructed body
+stage2_control	REFUSE: a dispatch body whose CFG has a cycle	PASS	1 constructed body
+stage2_control	ACCEPT: the unmutated container opens	PASS	1 shipped container
+stage2_control	REFUSE: truncated to 10 bytes	PASS	1 shipped container
+stage2_control	REFUSE: dll_size overruns the file	PASS	1 shipped container
+stage2_control	REFUSE: the declared sizes do not close at EOF	PASS	1 shipped container
+stage2_control	REFUSE: the payload is not an MZ image	PASS	1 shipped container
+stage2_control	REFUSE: the debug database is not MSF 7.00	PASS	1 shipped container
+stage2_control	byte 8 swept exhaustively (all 256 values)	255	255
+stage2_control	   of those: lifted	0	255
+stage2_control	   of those: REFUSED by name	255	255
+stage2_control	   of those: refused as CYCLIC	2	255
+stage2_control	   of those: exceeded the 20 s budget	0	255
+stage2_control	byte-flips of a real next_node	848	
+stage2_control	   of those: lifted	464	848
+stage2_control	   of those: REFUSED by name	384	848
+stage2_control	   of those: exceeded the 20 s budget	0	848
+stage2_control_byteflip	SCR.LIFT.INCOMPLETE_COVERAGE	6	384
+stage2_control_byteflip	SCR.LIFT.SYMBOLIC_ARITHMETIC	8	384
+stage2_control_byteflip	SCR.LIFT.SYMBOLIC_TARGET	6	384
+stage2_control_byteflip	SCR.LIFT.TARGET_NOT_A_BOUNDARY	29	384
+stage2_control_byteflip	SCR.LIFT.TWO_SYMBOLIC_OPERANDS	3	384
+stage2_control_byteflip	SCR.LIFT.UNDEFINED_OPERAND	34	384
+stage2_control_byteflip	SCR.LIFT.UNSUPPORTED_INSTRUCTION	282	384
+stage2_control_byteflip	SCR.LIFT.UNSUPPORTED_TEST	16	384
+field_equal	fields_whose_change_is_DETECTED	22	22
+field_equal	fields_whose_change_is_MISSED	0	22
+field_equal	ACCEPT-CONTROL: an untouched copy compares EQUAL	PASS	1 document pair
+field_equal	ACCEPT-CONTROL: a document equals itself	PASS	1 document
+field_equal	documents_that_failed_to_build	0	
+open_l8	declared_nodes_with_a_non_zero_slot	14434	100398
+open_l8	of_those_with_a_NEGATIVE_slot	391	14434
+open_l8	of_those_sharing_a_low_dword_with_a_slot0_node_in_the_same_graph	14214	14434
+open_l8	of_those_whose_type_nothing_states	14297	14434
+open_l8	execution_edges_whose_SOURCE_has_a_non_zero_slot	281	61761
+open_l8	execution_edges_whose_TARGET_has_a_non_zero_slot	15632	61761
+open_l8	edges_whose_pin_key_is_0xFFFFFFFFFFFFFFFF	254	61761
+open_l8	of_those_on_a_negative_slot_source	254	254
+run	wall_clock_ms	8824	

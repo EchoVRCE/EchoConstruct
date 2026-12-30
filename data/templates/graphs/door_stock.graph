@@ -1,0 +1,177 @@
+emk2-graph 1
+var	door_open	flag
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	Branch	220	0
+node	3	GetVariable	100	150
+nvar	3	door_open
+node	4	SetVariable	440	0
+lit	4	value	4	1	\0
+nvar	4	door_open
+node	5	EnablePlatformNode	660	0
+lit	5	component	2	52cf6567aec114f1	\0
+lit	5	enable	4	0	\0
+lit	5	gamespace	2	ffffffffffffffff	\0
+lit	5	type	2	e2821ac0e8dc978c	\0
+node	6	EnablePlatformNode	880	0
+lit	6	component	2	226f59e3a6111642	\0
+lit	6	enable	4	1	\0
+lit	6	gamespace	2	ffffffffffffffff	\0
+lit	6	type	2	e2821ac0e8dc978c	\0
+node	7	Branch	1100	0
+node	8	GreaterNumber	980	150
+lit	8	a	1	00000000	\0
+lit	8	b	1	00000000	\0
+node	9	DelayNode	1320	0
+lit	9	time	1	00000000	\0
+node	10	OnEvent	0	300
+lit	10	event	2	0000000000000000	\0
+node	11	Branch	220	300
+node	12	GetVariable	100	450
+nvar	12	door_open
+node	13	SetVariable	440	300
+lit	13	value	4	0	\0
+nvar	13	door_open
+node	14	EnablePlatformNode	660	300
+lit	14	component	2	226f59e3a6111642	\0
+lit	14	enable	4	0	\0
+lit	14	gamespace	2	ffffffffffffffff	\0
+lit	14	type	2	e2821ac0e8dc978c	\0
+node	20	EnableCollisionNode	660	-150
+lit	20	affectqueries	4	1	\0
+lit	20	dynamics	4	1	\0
+lit	20	enable	4	0	\0
+lit	20	model	2	5b8cc538e22ad937	\0
+lit	20	statics	4	1	\0
+node	21	EnableCollisionNode	1100	300
+lit	21	affectqueries	4	1	\0
+lit	21	dynamics	4	1	\0
+lit	21	enable	4	1	\0
+lit	21	model	2	5b8cc538e22ad937	\0
+lit	21	statics	4	1	\0
+node	15	EnablePlatformNode	880	300
+lit	15	component	2	52cf6567aec114f1	\0
+lit	15	enable	4	1	\0
+lit	15	gamespace	2	ffffffffffffffff	\0
+lit	15	type	2	e2821ac0e8dc978c	\0
+node	22	OnEvent	0	450
+lit	22	event	2	0000000000000000	\0
+node	100	Branch	220	750
+node	101	R15NetGameExpression	100	900
+node	102	R15NetSetFlag	440	750
+lit	102	actorname	2	ffffffffffffffff	\0
+lit	102	componentname	2	ffffffffffffffff	\0
+lit	102	instanced	4	0	\0
+lit	102	localvars	4	0	\0
+lit	102	name	7	0000000000000000	door_open
+lit	102	value	4	1	\0
+node	103	Branch	880	750
+node	104	R15NetSetFlag	1100	750
+lit	104	actorname	2	ffffffffffffffff	\0
+lit	104	componentname	2	ffffffffffffffff	\0
+lit	104	instanced	4	0	\0
+lit	104	localvars	4	0	\0
+lit	104	name	7	0000000000000000	door_open
+lit	104	value	4	0	\0
+node	110	OnStart	0	1100
+node	111	DelayNode	220	1100
+lit	111	time	1	3dcccccd	\0
+node	112	WaitUntil	440	1100
+node	113	R15NetFlag	330	1250
+lit	113	actorname	2	ffffffffffffffff	\0
+lit	113	componentname	2	ffffffffffffffff	\0
+lit	113	instanced	4	0	\0
+lit	113	localvars	4	0	\0
+lit	113	name	7	0000000000000000	door_open
+node	120	WaitUntil	440	1450
+node	121	Not	330	1600
+node	114	Branch	660	1100
+node	115	GetVariable	550	1250
+nvar	115	door_open
+node	116	SetVariable	880	1100
+lit	116	value	4	1	\0
+nvar	116	door_open
+node	117	EnableCollisionNode	1100	1100
+lit	117	affectqueries	4	1	\0
+lit	117	dynamics	4	1	\0
+lit	117	enable	4	0	\0
+lit	117	model	2	5b8cc538e22ad937	\0
+lit	117	statics	4	1	\0
+node	118	EnablePlatformNode	1320	1100
+lit	118	component	2	52cf6567aec114f1	\0
+lit	118	enable	4	0	\0
+lit	118	gamespace	2	ffffffffffffffff	\0
+lit	118	type	2	e2821ac0e8dc978c	\0
+node	119	EnablePlatformNode	1540	1100
+lit	119	component	2	226f59e3a6111642	\0
+lit	119	enable	4	1	\0
+lit	119	gamespace	2	ffffffffffffffff	\0
+lit	119	type	2	e2821ac0e8dc978c	\0
+node	123	Branch	660	1450
+node	125	SetVariable	880	1450
+lit	125	value	4	0	\0
+nvar	125	door_open
+node	126	EnablePlatformNode	1100	1450
+lit	126	component	2	226f59e3a6111642	\0
+lit	126	enable	4	0	\0
+lit	126	gamespace	2	ffffffffffffffff	\0
+lit	126	type	2	e2821ac0e8dc978c	\0
+node	127	EnablePlatformNode	1320	1450
+lit	127	component	2	52cf6567aec114f1	\0
+lit	127	enable	4	1	\0
+lit	127	gamespace	2	ffffffffffffffff	\0
+lit	127	type	2	e2821ac0e8dc978c	\0
+node	128	EnableCollisionNode	1540	1450
+lit	128	affectqueries	4	1	\0
+lit	128	dynamics	4	1	\0
+lit	128	enable	4	1	\0
+lit	128	model	2	5b8cc538e22ad937	\0
+lit	128	statics	4	1	\0
+link	1	0	2
+link	2	1	4
+link	20	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	9
+link	9	0	11
+link	10	0	11
+link	11	0	13
+link	4	0	100
+link	100	0	102
+link	100	1	20
+link	102	0	20
+link	13	0	103
+link	103	0	104
+link	103	1	14
+link	104	0	14
+link	110	0	111
+link	111	0	112
+link	112	0	114
+link	114	0	120
+link	114	1	116
+link	116	0	117
+link	117	0	118
+link	118	0	119
+link	119	0	120
+link	120	0	123
+link	123	0	125
+link	123	1	111
+link	125	0	126
+link	126	0	127
+link	127	0	128
+link	128	0	111
+link	14	0	15
+link	15	0	21
+link	22	0	11
+data	101	isserver	100	condition
+data	101	isserver	103	condition
+data	113	value_out	112	condition
+data	113	value_out	121	value
+data	121	result	120	condition
+data	115	value	114	condition
+data	115	value	123	condition
+data	3	value	2	condition
+data	12	value	11	condition
+data	8	result	7	condition
+comment	131	-20	630	1500	90	Players who join later: the server keeps in a shared value whether it is open. Every game reads that value when it starts and whenever it changes, and opens or closes by it. The value is named after the object, so each has its own.
+comment	16	-20	-120	1500	90	Door or platform (stock form): the Animated mover with a second close listener (node 22), as the battleschool doors close on both round restart and round reset. Every headset hears the open and both close events itself, as the stock tube doors do, and runs the object's platform rows (Make into), which slide it by the offset over the duration. door_open guards all three: a repeated open, or the second of two close events, does nothing. Auto close above 0 closes it that many seconds after the open. The game never moves a static body, so with Collision off while open (a door) the collision is off from the open until after the close (EnableCollisionNode); without it (a platform) it stays on.

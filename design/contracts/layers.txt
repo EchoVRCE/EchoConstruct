@@ -1,0 +1,76 @@
+# SR-LAYER-GRAPH — the single declarative module dependency graph.
+# This file's sha256 is pinned in the registry. Widening any allowed set is a DESIGN CHANGE that is
+# re-audited (13 §7); there is no token that waves it through.
+# Format: <module> : <comma-separated allowed dependencies>   ("-" = stdlib only)
+# layer-check (link-level), include-graph (#include graph) and firewall are generated FROM this file.
+
+foundation      : -
+platform        : foundation
+spec-registry   : foundation
+document-model  : foundation, spec-registry
+codecs          : foundation, spec-registry, document-model
+bakes           : foundation, document-model, codecs
+visbuild        : foundation, spec-registry, document-model, codecs
+scripting       : foundation, spec-registry, document-model, codecs
+capture         : foundation
+persistence     : foundation, document-model, codecs
+importers       : foundation, document-model, codecs, scripting, persistence
+assembler       : foundation, document-model, codecs, bakes, scripting, platform, visbuild
+renderer        : foundation, document-model, codecs, bakes, capture
+distribution    : foundation, assembler, platform
+quest           : foundation, spec-registry, document-model, platform, codecs, scripting, assembler, distribution
+mcp             : -
+shell-ui        : foundation, spec-registry, document-model, codecs, bakes, scripting, capture, persistence, importers, assembler, renderer, distribution, platform, quest, mcp
+
+# bakes -> codecs (BAKE design 4.6, design decision 2026-09-28): a bake emits the game's encoded formats
+# (BC6H/BC5/BC4 blocks, lightmap/probe resources), so it links the codecs that write them. The reverse edge
+# stays closed: codecs does not list bakes, and layer-check fails a codecs -> bakes link.
+
+# shell-ui -> mcp (MCP_DESIGN 15.1, MCP_A2): the editor hosts the in-process agent server, so the shell's agent
+# code (src/shell-ui/app/agent*) speaks the mcp tool layer. mcp stays a stdlib-only leaf: it lists nothing, and
+# no module but the shell may include it.
+
+# Additional link constraints that are NOT expressible as module edges:
+!forbid importers -> symbol:BakeStore        # closes the seed-the-cache fork (04 §3.1)
+!forbid assembler -> symbol:getenv           # ambient-input-ban
+!forbid bakes     -> symbol:getenv
+!forbid codecs    -> symbol:getenv
+!forbid *         -> header:ui/*             # no core module may include a UI header
+!forbid *_except_codecs -> header:codec_bytes/*   # the byte-level firewall
+
+# ★ THE IDENTITY FIREWALL (04 §5, ruling R5). model::LevelToken's only constructor is private and
+# friended to echo::IdentityFactory, which is DEFINED IN `persistence`. These three edges make that
+# mint unreachable from the export path, so `if (doc.identity.self == mint("mpl_arena_a"))` is a LINK
+# ERROR rather than a code-review finding. Note assembler/bakes/codecs do not depend on `persistence`
+# in the module graph above either; the !forbid lines make the omission INTENTIONAL and checkable,
+# so a future widening of the module row cannot silently re-open the channel.
+!forbid assembler -> symbol:IdentityFactory
+!forbid bakes     -> symbol:IdentityFactory
+!forbid codecs    -> symbol:IdentityFactory
+!forbid renderer  -> symbol:IdentityFactory
+# The human-readable level name lives only in persist::ProjectSettings and the shell. The export path
+# may not link the type that carries it.
+# ** THE assembler -> persistence OMISSION IS LOAD-BEARING, AND IT IS ALREADY ENFORCED.
+# `persist::ProjectSettings` and `persist::RawProject::snapshot_bytes` carry the level NAME as a
+# plain string, and `rad_hash` is a public free function -- so anyone holding a RawProject or a
+# LoadedProject can compute a token's value without ever touching the opaque LevelToken. What closes
+# that path is the module rows above: `assembler`, `bakes` and `codecs` do not list `persistence`.
+#
+# I tried to state that as `!forbid assembler -> persistence` and it was WRONG TWICE OVER.
+#   1. The parser accepts only `symbol:` and `header:` targets (tools/gates/layers.py), so a bare
+#      module target RAISES and takes layer-check, include-graph, lane-manifest and scope-census
+#      with it. A config line is a change to its reader's input.
+#   2. It was redundant. This exact edge is the DEMONSTRATED CATCH of two of layer-check's own
+#      controls: `widened-set` adds `target_link_libraries(assembler PRIVATE persistence)` to
+#      CMakeLists.txt, and `out-of-set-link` calls `echo::modules::persistence()` from
+#      src/assembler/assembler.cpp. Both must fire for the gate to be admissible, so the omission is
+#      a rule that is exercised on every run -- not an accident waiting to be widened.
+# The comment stays because the REASON the omission matters is not derivable from the rows.
+!forbid assembler -> symbol:persist::ProjectSettings
+!forbid bakes     -> symbol:persist::ProjectSettings
+!forbid codecs    -> symbol:persist::ProjectSettings
+# The registry's plaintext symbol pool (02 §2.1) resolves any 64-bit hash to a name. That is an
+# identity oracle in library form, so the export path may not link it (no-identity-literals' partner).
+!forbid assembler -> symbol:registry::symbol_pool_lookup
+!forbid bakes     -> symbol:registry::symbol_pool_lookup
+!forbid codecs    -> symbol:registry::symbol_pool_lookup

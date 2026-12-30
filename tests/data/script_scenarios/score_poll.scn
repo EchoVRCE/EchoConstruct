@@ -1,0 +1,8 @@
+# Graph D's poll on the team-score read SC0 found (R15NetInt name=blue_score; red_score is the other team):
+# blue scores at 10 s and 20 s, red holds 9 throughout. The round-end request goes out after blue's second goal.
+seconds 25
+value 0 R15NetInt value_out 9 in:name=red_score
+value 10 R15NetInt value_out 1 in:name=blue_score
+value 20 R15NetInt value_out 2 in:name=blue_score
+expect 20 20.3 SENDEVENTGLOBALNODE name=nevt_force_end_round
+forbid 0 19.9 SENDEVENTGLOBALNODE

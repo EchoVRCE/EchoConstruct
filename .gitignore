@@ -1,0 +1,49 @@
+# Crash/dump artifacts
+*.stackdump
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Build output
+build/
+/out/*
+# ...except the gate report, which 13 s2.2 requires to be committed with the merge: merge.ps1
+# refuses a report that is stale relative to the branch head, and a report nobody can commit is a
+# procedure nobody can follow.
+!/out/gate_report.json
+!/out/controls_report.json
+
+# Compiled build artifacts, wherever they land (e.g. recon spike out/ dirs)
+*.dll
+*.obj
+*.lib
+*.pdb
+*.exp
+*.ilk
+*.exe
+!/loader/prebuilt/EvrMapLoader.dll
+
+# Misc
+*.tmp
+*.log
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local tool state (not project content)
+.claude/scheduled_tasks.lock
+
+# L1 map outputs (l1_maps, rekey_tests a1): large .kfclvl files, never committed
+tools/echo_play/batches/*_maps/
+
+# Crash dumps carry the machine's user name and profile paths (tools/privacy_check.py).
+*.dmp
+
+# EchoLoader fetched at its pinned commit; never committed while it has no licence
+third_party/echoloader/upstream/

@@ -1,0 +1,120 @@
+EchoConstruct - NOTICE
+
+Echo VR, its game assets, its data formats, its names and its trademarks belong
+to their respective owners. EchoConstruct claims no ownership of any of them.
+EchoConstruct is an independent community project. It is not affiliated with,
+endorsed by or sponsored by the owners of Echo VR.
+
+This repository includes no game files. Stock game data is read at run time
+from the user's own Echo VR installation. Names recovered from the game and
+descriptions of its file formats are included for interoperability only.
+
+echo_symbols.tsv holds hash names from echo-symbols
+(github.com/Dualgame/echo-symbols), data CC0 1.0, used as the editor's
+lowest-priority name source.
+
+The MIT licence in LICENSE covers EchoConstruct's own original code and
+documentation only. It does not grant any rights in Echo VR or anything derived
+from it, including the adapted game shaders listed below.
+
+Light-solver values
+
+data/solved_lighting/*.tsv holds light parameters for 15 stock levels. They are not copies of game files.
+EchoConstruct's own light solver fitted them by comparing its preview with the game's lighting, so they are
+approximate: a derivation, not the game's values. Releases install them at bake/solved_lighting, where a stock
+import applies them. They are excluded from the MIT licence in LICENSE. EchoConstruct claims no ownership of
+Echo VR's assets or of anything in these files that derives from them.
+
+Lighting fits
+
+bake/derived_lighting/*.lighting holds lighting parameters for the stock levels, listed in
+bake/derived_lighting/fits.tsv. They are not copies of game files. EchoConstruct's own lighting fit computed them by
+comparing its bakes with each stock level's lightmap, so they are approximate: our fitted numbers, keyed by the stock
+lightmap's digest, not the game's values. They are excluded from the MIT licence in LICENSE. EchoConstruct claims no
+ownership of Echo VR's assets or of anything in these files that derives from them.
+
+Adapted game shaders
+
+The shader files below are adapted from Echo VR's own shaders, solely for interoperability: so that the editor's
+preview draws materials the way the game does. They are not original EchoConstruct work. All rights in them
+belong to their respective owners, Echo VR's developer and publisher. EchoConstruct claims no ownership of them
+and is not affiliated with or endorsed by those owners. They are excluded from the MIT licence in LICENSE, which
+grants no rights in them. They will be removed on a rights holder's request. Each file carries this notice in its
+first lines.
+
+  src/renderer/shaders/programs/*.hlsli  (all 492 files in that folder)
+  src/bakes/gi_fit.cpp
+  src/bakes/include/echo/bakes/bake_types.hpp
+  src/bakes/include/echo/bakes/gi_fit.hpp
+  src/codecs/include/echo/codecs/material_law.hpp
+  src/codecs/material_law.cpp
+  src/renderer/baked_gi.cpp
+  src/renderer/frame_graph.cpp
+  src/renderer/include/echo/renderer/baked_gi.hpp
+  src/renderer/include/echo/renderer/look_constants.hpp
+  src/renderer/include/echo/renderer/material_scene.hpp
+  src/renderer/include/echo/renderer/preview.hpp
+  src/renderer/include/echo/renderer/probe_scene.hpp
+  src/renderer/include/echo/renderer/runtime_lights.hpp
+  src/renderer/shaders/ambient_spec_term.hlsli
+  src/renderer/shaders/backdrop_programs_emissive.hlsli
+  src/renderer/shaders/backdrop_programs_lit.hlsli
+  src/renderer/shaders/backdrop_programs_unlit.hlsli
+  src/renderer/shaders/bloom.hlsl
+  src/renderer/shaders/cascade_term.hlsli
+  src/renderer/shaders/gi_term.hlsli
+  src/renderer/shaders/material_law.hlsli
+  src/renderer/shaders/runtime_direct_term.hlsli
+  src/renderer/shaders/scene.hlsl
+  src/renderer/shaders/translucent_lighting.hlsli
+
+Third-party software vendored under third_party/ (each keeps its own licence
+file in its folder; exact versions are pinned in third_party/pins.tsv; the full
+licence texts are collected in THIRD_PARTY_NOTICES.txt):
+
+  Dear ImGui            MIT           third_party/imgui (carries a small local patch)
+  ImGuizmo              MIT           third_party/imguizmo
+  imgui-node-editor     MIT           third_party/imgui-node-editor
+  DirectXTex            MIT           third_party/directxtex
+  xatlas                MIT           third_party/xatlas
+  meshoptimizer         MIT           third_party/meshoptimizer
+  miniz                 MIT           third_party/miniz
+  yyjson                MIT           third_party/yyjson
+  Zydis + Zycore        MIT           third_party/zydis (amalgamated, see VERSION)
+  zstd (decompressor)   BSD           third_party/zstd (see its LICENSE)
+  astc-encoder          Apache-2.0    third_party/astcenc (see its LICENSE.txt and VERSION)
+  bc7e                  MIT           third_party/bc7e (MIT or Unlicense, used as MIT; see its LICENSE)
+  ispc standard library BSD-3-Clause  third_party/ispc (compiled into bc7e; the compiler is not shipped)
+  nevr-runtime SDK      Apache-2.0    third_party/nevr-sdk (the plugin header only; LICENSE and NOTICE)
+  Echo-RS (map tables)  MIT and Apache-2.0        third_party/echo-rs (LICENSE, LICENSE-APACHE and NOTICE)
+  Monocypher            BSD-2-Clause or CC0-1.0   third_party/monocypher (see LICENCE.md)
+  SPIRV-Cross           Apache-2.0    third_party/spirv-cross (see its LICENSE and VERSION)
+  Lucide icon font      ISC           third_party/lucide
+  Inter font            SIL OFL 1.1   third_party/fonts
+  JetBrains Mono font   SIL OFL 1.1   third_party/fonts
+
+The release zip also holds the Microsoft Visual C++ runtime DLLs (msvcp140*.dll, vcruntime140*.dll and concrt140.dll).
+They are Microsoft's redistributable files, unmodified, under the distributable-code terms of the Visual Studio
+licence. The MIT licence in LICENSE doesn't cover them.
+
+nevr-runtime SDK: Copyright 2025-2026 Andrew Bates. Licensed under the Apache
+License, Version 2.0; its NOTICE file (third_party/nevr-sdk/NOTICE) reads:
+
+  nevr-runtime
+  Copyright 2025-2026 Andrew Bates <a@sprock.io>
+
+The Wwise sound bank writer (src/codecs/wwise_bank_write.cpp and .hpp) and the WAV reader
+(src/codecs/wav_read.cpp) are adapted, with changes, from nevr-runtime's
+tools/internal/wwisebank, under the same licence.
+
+nevr-runtime itself is not bundled.
+
+The start of a map's server file (src/distribution/server_map_stock.cpp: network ids, start values and events of
+the game's six maps) is converted from Echo-RS's src/engine/data, Copyright (c) 2026 he_is_the_cat, MIT licence.
+Some of those files come from nevr-server-rs, Copyright 2026 EchoTools, Apache License 2.0. Echo-RS itself is not
+bundled. These licences cover their authors' work, not Echo VR itself.
+
+Custom maps run on EVR-Runtime by heisthecat31 and contributors
+(https://github.com/echo-vrce/EVR-Runtime), under the Apache License 2.0 with the
+EVR-Runtime Credit Condition. It is not bundled. When you agree, the editor
+downloads its signed releases from that address.

@@ -1,0 +1,3 @@
+# Trigger zones of projects made with 0.2.
+# key<TAB>title<TAB>goto<TAB>flags
+VAL.ZONE.PLACE_UNSURE	The zone of {object} works where the map view shows it now. If it should stand around its object, say so here.

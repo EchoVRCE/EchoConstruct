@@ -1,0 +1,646 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "echo-server-map.schema.json",
+ "title": "Echo server map, version 1",
+ "description": "Shape only. FORMAT.md has the rules a schema can't say: references, unique handles, expression types, sizes and budgets. Unknown fields are allowed on purpose (a reader warns and goes on), so a spelling mistake in an optional field passes; the checker reports it.",
+ "type": "object",
+ "required": ["format", "version", "requires", "map", "ids", "vars", "modes"],
+ "properties": {
+  "format": {"const": "echo-server-map"},
+  "version": {"const": 1},
+  "note": {"$ref": "#/$defs/text"},
+  "requires": {"$ref": "#/$defs/capabilities"},
+  "uses": {"$ref": "#/$defs/capabilities"},
+  "map": {
+   "type": "object",
+   "required": ["name", "version", "level", "net_fingerprint", "clients"],
+   "properties": {
+    "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$", "maxLength": 63},
+    "title": {"$ref": "#/$defs/text"},
+    "author": {"$ref": "#/$defs/text"},
+    "version": {"type": "string", "minLength": 1, "maxLength": 32},
+    "level": {"$ref": "#/$defs/hash"},
+    "made_with": {"$ref": "#/$defs/text"},
+    "net_fingerprint": {"$ref": "#/$defs/sha256"},
+    "clients": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 2,
+     "items": {
+      "type": "object",
+      "required": ["platform", "level"],
+      "properties": {
+       "platform": {"enum": ["pc", "quest"]},
+       "level": {"$ref": "#/$defs/hash"},
+       "sublevels": {"type": "object", "maxProperties": 16, "additionalProperties": {"$ref": "#/$defs/hash"}},
+       "entries": {
+        "type": "object",
+        "maxProperties": 16,
+        "additionalProperties": {"type": "array", "maxItems": 2048, "items": {"$ref": "#/$defs/entry"}}
+       }
+      }
+     }
+    },
+    "check": {"type": "object", "required": ["symbol", "module"], "properties": {"symbol": {"$ref": "#/$defs/hash"}, "module": {"$ref": "#/$defs/hash"}}}
+   }
+  },
+  "ids": {
+   "type": "object",
+   "required": ["levels"],
+   "properties": {
+    "levels": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 16,
+     "items": {
+      "type": "object",
+      "required": ["id", "level"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "name": {"$ref": "#/$defs/text"},
+       "level": {"$ref": "#/$defs/hash"},
+       "use": {"type": "string", "maxLength": 63},
+       "entries": {
+        "type": "array",
+        "maxItems": 2048,
+        "items": {"$ref": "#/$defs/entry"}
+       }
+      },
+      "oneOf": [{"required": ["entries"]}, {"required": ["use"]}]
+     }
+    },
+    "targets": {
+     "type": "object",
+     "maxProperties": 1024,
+     "additionalProperties": {"anyOf": [{"$ref": "#/$defs/entry_ref"}, {"type": "array", "minItems": 1, "maxItems": 64, "items": {"$ref": "#/$defs/entry_ref"}}]}
+    },
+    "disc": {
+     "type": "object",
+     "required": ["level", "entry"],
+     "properties": {
+      "level": {"$ref": "#/$defs/name"},
+      "entry": {"type": "integer", "minimum": 0, "maximum": 127},
+      "touch_entry": {"type": "integer", "minimum": 0, "maximum": 65535},
+      "name": {"$ref": "#/$defs/hash"}
+     }
+    },
+    "others": {"type": "array", "maxItems": 2048, "items": {"$ref": "#/$defs/other"}}
+   }
+  },
+  "vars": {
+   "type": "object",
+   "required": ["level", "streams"],
+   "properties": {
+    "level": {"$ref": "#/$defs/name"},
+    "streams": {
+     "type": "array",
+     "maxItems": 8,
+     "items": {
+      "type": "array",
+      "maxItems": 1024,
+      "items": {
+       "type": "object",
+       "required": ["key", "type", "writer"],
+       "properties": {
+        "key": {"$ref": "#/$defs/hash"},
+        "type": {"enum": ["int", "real", "bool", "hash", "raw"]},
+        "writer": {"enum": ["none", "core", "mode"]},
+        "part": {"$ref": "#/$defs/piece"},
+        "raw": {"$ref": "#/$defs/hash"},
+        "start": {"$ref": "#/$defs/literal"},
+        "versioned": {"type": "boolean"},
+        "of": {"type": "object", "required": ["target", "var"], "properties": {"target": {"$ref": "#/$defs/name"}, "var": {"$ref": "#/$defs/hash"}, "component": {"$ref": "#/$defs/hash"}}},
+        "label": {"$ref": "#/$defs/text"}
+       },
+       "oneOf": [{"required": ["raw"]}, {"required": ["start"]}],
+       "if": {"required": ["part"]},
+       "then": {"properties": {"writer": {"const": "core"}}}
+      }
+     }
+    }
+   }
+  },
+  "events": {
+   "type": "object",
+   "properties": {
+    "send": {
+     "type": "array",
+     "maxItems": 512,
+     "items": {
+      "type": "object",
+      "required": ["id", "symbol", "module", "target", "filter"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "symbol": {"$ref": "#/$defs/hash"},
+       "module": {"$ref": "#/$defs/hash"},
+       "target": {"$ref": "#/$defs/name"},
+       "filter": {"enum": [5, 13]}
+      }
+     }
+    },
+    "lists": {
+     "type": "array",
+     "maxItems": 64,
+     "items": {
+      "type": "object",
+      "required": ["id", "symbols", "module", "target", "filter"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "symbols": {"type": "array", "minItems": 1, "maxItems": 64, "items": {"$ref": "#/$defs/hash"}},
+       "module": {"$ref": "#/$defs/hash"},
+       "target": {"$ref": "#/$defs/name"},
+       "filter": {"enum": [5, 13]}
+      }
+     }
+    },
+    "client": {
+     "type": "array",
+     "maxItems": 256,
+     "items": {
+      "type": "object",
+      "required": ["symbol", "module", "then"],
+      "properties": {
+       "symbol": {"$ref": "#/$defs/hash"},
+       "module": {"$ref": "#/$defs/hash"},
+       "target": {"$ref": "#/$defs/name"},
+       "then": {"enum": ["relay", "answer", "mode"]},
+       "answer": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"$ref": "#/$defs/name"}},
+       "per_second": {"type": "integer", "minimum": 1, "maximum": 20}
+      }
+     }
+    },
+    "reflexes": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["on", "key", "raw"],
+      "properties": {
+       "on": {
+        "oneOf": [
+         {
+          "type": "object",
+          "required": ["symbol", "module"],
+          "properties": {"symbol": {"$ref": "#/$defs/hash"}, "module": {"$ref": "#/$defs/hash"}, "target": {"$ref": "#/$defs/name"}}
+         },
+         {"type": "object", "required": ["track_point"], "properties": {"track_point": {"type": "integer", "minimum": 0}}}
+        ]
+       },
+       "key": {"$ref": "#/$defs/hash"},
+       "raw": {"$ref": "#/$defs/hash"}
+      }
+     }
+    }
+   }
+  },
+  "balance": {
+   "type": "object",
+   "required": ["docs"],
+   "properties": {
+    "docs": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 64,
+     "items": {"type": "object", "required": ["name", "json"], "properties": {"name": {"type": "string", "maxLength": 127}, "json": {"type": "object"}}}
+    }
+   }
+  },
+  "places": {
+   "type": "object",
+   "properties": {
+    "goals": {
+     "type": "array",
+     "maxItems": 64,
+     "items": {
+      "type": "object",
+      "required": ["id", "defended_by", "box"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "defended_by": {"enum": ["blue", "orange", "none"]},
+       "scored_by": {"oneOf": [{"const": "any"}, {"type": "array", "minItems": 1, "maxItems": 128, "items": {"$ref": "#/$defs/object"}}]},
+       "target": {"$ref": "#/$defs/object"},
+       "box": {"$ref": "#/$defs/box"},
+       "zone_centre": {"$ref": "#/$defs/vec3"},
+       "zones_from_m": {"type": "array", "maxItems": 7, "items": {"type": "number", "minimum": 0, "maximum": 1000}}
+      }
+     }
+    },
+    "disc_spawns": {
+     "type": "array",
+     "maxItems": 256,
+     "items": {"type": "object", "required": ["value", "at"], "properties": {"value": {"type": "integer", "minimum": 0, "maximum": 255}, "at": {"$ref": "#/$defs/near"}}}
+    },
+    "zones": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["id", "positions"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "on": {"type": "boolean"},
+       "positions": {"type": "array", "minItems": 1, "maxItems": 32, "items": {"$ref": "#/$defs/shape"}},
+       "target": {"$ref": "#/$defs/object"},
+       "component": {"$ref": "#/$defs/hash"},
+       "says": {"type": "object", "minProperties": 1, "properties": {"enter": {"$ref": "#/$defs/hash"}, "leave": {"$ref": "#/$defs/hash"}}},
+       "notices": {"type": "array", "uniqueItems": true, "items": {"enum": ["players", "discs"]}}
+      }
+     }
+    },
+    "capture": {
+     "type": "object",
+     "required": ["shapes"],
+     "properties": {
+      "shapes": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"$ref": "#/$defs/shape"}},
+      "lock_ms": {"$ref": "#/$defs/ms"},
+      "convert_ms": {"$ref": "#/$defs/ms"},
+      "points_per_second": {"$ref": "#/$defs/factor"},
+      "points_per_second_empty": {"$ref": "#/$defs/factor"},
+      "points_to_win": {"type": "integer", "minimum": 1, "maximum": 10000},
+      "rounds_to_win": {"type": "integer", "minimum": 1, "maximum": 100}
+     }
+    },
+    "track": {
+     "type": "object",
+     "required": ["points"],
+     "properties": {
+      "touch_entry": {"type": "integer", "minimum": 0, "maximum": 127},
+      "points": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 1024,
+       "items": {
+        "type": "object",
+        "required": ["n", "m", "at"],
+        "properties": {
+         "n": {"type": "integer", "minimum": 0, "maximum": 65535},
+         "m": {"type": "number", "minimum": 0, "maximum": 10000},
+         "at": {"$ref": "#/$defs/vec3"},
+         "kind": {"enum": ["checkpoint", "stop", "end"]},
+         "says": {"$ref": "#/$defs/hash"}
+        }
+       }
+      },
+      "speed_mps": {"$ref": "#/$defs/factor"},
+      "attacker_factor": {"type": "array", "maxItems": 16, "items": {"$ref": "#/$defs/factor"}},
+      "accel_mps2": {"$ref": "#/$defs/factor"},
+      "back_after_ms": {"$ref": "#/$defs/ms"},
+      "back_factor": {"$ref": "#/$defs/factor"},
+      "back_per_defender": {"$ref": "#/$defs/factor"},
+      "auto_mps": {"$ref": "#/$defs/factor"},
+      "checkpoint_adds_ms": {"$ref": "#/$defs/ms"}
+     }
+    },
+    "breakables": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["id", "slot", "target", "health", "box"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "slot": {"type": "integer", "minimum": 0, "maximum": 255},
+       "target": {"$ref": "#/$defs/name"},
+       "level": {"$ref": "#/$defs/name"},
+       "health": {"type": "number", "exclusiveMinimum": 0, "maximum": 100000},
+       "back_after_ms": {"$ref": "#/$defs/ms"},
+       "box": {"$ref": "#/$defs/box"},
+       "offset_z": {"type": "number", "minimum": -100, "maximum": 100},
+       "key": {"$ref": "#/$defs/hash"},
+       "up_raw": {"$ref": "#/$defs/hash"},
+       "down_raw": {"$ref": "#/$defs/hash"}
+      }
+     }
+    },
+    "stations": {
+     "type": "array",
+     "maxItems": 512,
+     "items": {
+      "type": "object",
+      "required": ["target", "kind", "keys"],
+      "properties": {
+       "target": {"$ref": "#/$defs/name"},
+       "kind": {"enum": ["gear", "ability"]},
+       "keys": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"$ref": "#/$defs/hash"}}
+      }
+     }
+    }
+   }
+  },
+  "collision": {
+   "type": "object",
+   "required": ["layout", "packing", "bodies", "triangles", "size", "sha256", "data"],
+   "properties": {
+    "layout": {"const": "tri-cm16/1"},
+    "packing": {"const": "zstd+base64"},
+    "bodies": {"type": "integer", "minimum": 1, "maximum": 256},
+    "triangles": {"type": "integer", "minimum": 1, "maximum": 600000},
+    "size": {"type": "integer", "minimum": 36, "maximum": 8388608},
+    "sha256": {"$ref": "#/$defs/sha256"},
+    "objects_pass": {"type": "array", "maxItems": 256, "items": {"type": "integer", "minimum": 0}},
+    "objects": {
+     "type": "array",
+     "maxItems": 64,
+     "items": {
+      "type": "object",
+      "required": ["body", "target"],
+      "properties": {"body": {"type": "integer", "minimum": 0, "maximum": 255}, "target": {"$ref": "#/$defs/object"}, "on": {"type": "boolean"}}
+     }
+    },
+    "data": {"type": "string", "maxLength": 11200000}
+   }
+  },
+  "match": {"type": "array", "maxItems": 16, "items": {"type": "object", "properties": {"gametypes": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"type": "string", "maxLength": 63}}, "waits": {"$ref": "#/$defs/condition"}, "plays": {"$ref": "#/$defs/condition"}, "over": {"$ref": "#/$defs/condition"}, "own_goals": {"$ref": "#/$defs/condition"}, "rules_screen": {"$ref": "#/$defs/condition"}, "state": {"$ref": "#/$defs/hash"}, "clock": {"$ref": "#/$defs/hash"}, "rounds_played": {"$ref": "#/$defs/hash"}, "score": {"type": "object", "required": ["blue", "orange"], "properties": {"blue": {"$ref": "#/$defs/hash"}, "orange": {"$ref": "#/$defs/hash"}}}, "rounds": {"type": "object", "required": ["blue", "orange"], "properties": {"blue": {"$ref": "#/$defs/hash"}, "orange": {"$ref": "#/$defs/hash"}}}, "events": {"type": "object", "properties": {"goal_for": {"type": "object", "required": ["blue", "orange"], "properties": {"blue": {"$ref": "#/$defs/hash"}, "orange": {"$ref": "#/$defs/hash"}}}, "won_by": {"type": "object", "required": ["blue", "orange"], "properties": {"blue": {"$ref": "#/$defs/hash"}, "orange": {"$ref": "#/$defs/hash"}}}, "over": {"$ref": "#/$defs/hash"}, "restart": {"$ref": "#/$defs/hash"}}}, "locks": {"type": "array", "maxItems": 129, "items": {"type": "object", "required": ["object", "when"], "properties": {"object": {"type": "string"}, "when": {"$ref": "#/$defs/condition"}, "loose_after": {"$ref": "#/$defs/condition"}}}}}}},
+  "motions": {
+   "type": "array",
+   "maxItems": 1024,
+   "items": {
+    "type": "object",
+    "required": ["target", "part", "from", "to", "speed_mps"],
+    "properties": {
+     "target": {"$ref": "#/$defs/object"},
+     "part": {"$ref": "#/$defs/hash"},
+     "from": {"$ref": "#/$defs/vec3"},
+     "to": {"$ref": "#/$defs/vec3"},
+     "speed_mps": {"type": "number", "exclusiveMinimum": 0, "maximum": 10000},
+     "repeat": {"enum": ["once", "back_and_forth", "again"]},
+     "wait_ms": {"$ref": "#/$defs/ms"},
+     "spin": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "minimum": -36000, "maximum": 36000}},
+     "on": {"type": "boolean"}
+    }
+   }
+  },
+  "objects": {
+   "type": "object",
+   "required": ["loose"],
+   "properties": {
+    "loose": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 256,
+     "items": {
+      "type": "object",
+      "required": ["id", "level", "entry", "places"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "level": {"$ref": "#/$defs/name"},
+       "entry": {"type": "integer", "minimum": 0, "maximum": 127},
+       "touch_entry": {"type": "integer", "minimum": 0, "maximum": 65535},
+       "disc": {"type": "boolean"},
+       "seen_by_zones": {"type": "boolean"},
+       "target": {"$ref": "#/$defs/object"},
+       "places": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 32,
+        "items": {"type": "object", "required": ["at"], "properties": {"at": {"$ref": "#/$defs/near"}, "rotation": {"$ref": "#/$defs/quat"}}}
+       },
+       "hull": {"type": "array", "minItems": 4, "maxItems": 64, "items": {"$ref": "#/$defs/near"}},
+       "home_after_ms": {"$ref": "#/$defs/ms"}
+      }
+     }
+    }
+   }
+  },
+  "scripts": {
+   "type": "object",
+   "required": ["run"],
+   "properties": {
+    "programs": {
+     "type": "array",
+     "maxItems": 512,
+     "items": {
+      "type": "object",
+      "required": ["id", "packing", "size", "sha256", "data"],
+      "properties": {
+       "id": {"$ref": "#/$defs/name"},
+       "language": {"enum": ["graph"]},
+       "from": {
+        "type": "object",
+        "required": ["script", "changed"],
+        "properties": {"script": {"$ref": "#/$defs/hash"}, "changed": {"type": "boolean"}}
+       },
+       "packing": {"const": "zstd+base64"},
+       "size": {"type": "integer", "minimum": 2, "maximum": 1048576},
+       "sha256": {"$ref": "#/$defs/sha256"},
+       "data": {"type": "string"}
+      }
+     }
+    },
+    "missing": {
+     "type": "array",
+     "maxItems": 512,
+     "items": {
+      "type": "object",
+      "required": ["script", "targets", "why", "text"],
+      "properties": {
+       "script": {"$ref": "#/$defs/hash"},
+       "targets": {"type": "array", "minItems": 1, "maxItems": 1024, "items": {"$ref": "#/$defs/object"}},
+       "why": {"enum": ["no_graph", "unread_step"]},
+       "steps": {"type": "array", "maxItems": 64, "items": {"type": "string", "maxLength": 16}},
+       "text": {"type": "string", "maxLength": 1000}
+      }
+     }
+    },
+    "run": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["program", "module", "target"],
+      "properties": {
+       "program": {"$ref": "#/$defs/name"},
+       "module": {"$ref": "#/$defs/hash"},
+       "target": {"$ref": "#/$defs/object"},
+       "optional": {"type": "boolean"},
+       "gametypes": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"type": "string", "maxLength": 63}},
+       "set": {"type": "object", "maxProperties": 256, "additionalProperties": {"$ref": "#/$defs/plain_input"}}
+      }
+     }
+    },
+    "parts": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["object", "has"],
+      "properties": {
+       "object": {"$ref": "#/$defs/hash"},
+       "has": {
+        "type": "array",
+        "maxItems": 256,
+        "items": {"type": "object", "required": ["type", "name"], "properties": {"type": {"$ref": "#/$defs/hash"}, "name": {"$ref": "#/$defs/hash"}}}
+       }
+      }
+     }
+    },
+    "locals": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["object", "name", "start"],
+      "properties": {"object": {"$ref": "#/$defs/hash"}, "name": {"$ref": "#/$defs/hash"}, "start": {"$ref": "#/$defs/plain_input"}}
+     }
+    },
+    "lists": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["object", "component", "type", "most"],
+      "properties": {
+       "object": {"$ref": "#/$defs/hash"},
+       "component": {"$ref": "#/$defs/hash"},
+       "type": {"$ref": "#/$defs/hash"},
+       "most": {"type": "integer", "minimum": 0, "maximum": 65535},
+       "start": {"type": "array", "maxItems": 1024, "items": {"$ref": "#/$defs/plain_input"}}
+      }
+     }
+    },
+    "bits": {
+     "type": "array",
+     "maxItems": 1024,
+     "items": {
+      "type": "object",
+      "required": ["object", "component", "names"],
+      "properties": {
+       "object": {"$ref": "#/$defs/hash"},
+       "component": {"$ref": "#/$defs/hash"},
+       "names": {"type": "array", "maxItems": 32, "items": {"$ref": "#/$defs/hash"}}
+      }
+     }
+    }
+   }
+  },
+  "modes": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 16,
+   "items": {
+    "type": "object",
+    "required": ["gametypes", "flow"],
+    "properties": {
+     "gametypes": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"type": "string", "maxLength": 63}},
+     "flow": {"$ref": "#/$defs/flow"},
+     "instead": {"enum": ["relay", "arena", "arena_private", "combat_capture", "combat_payload", "social"]},
+     "parts": {"type": "array", "maxItems": 8, "uniqueItems": true, "items": {"enum": ["disc", "goals", "gear", "breakables", "loose_objects"]}},
+     "takes": {"type": "array", "maxItems": 5, "uniqueItems": true, "items": {"$ref": "#/$defs/piece"}},
+     "start": {
+      "type": "array",
+      "maxItems": 1024,
+      "items": {"type": "object", "required": ["key", "raw"], "properties": {"key": {"$ref": "#/$defs/hash"}, "raw": {"$ref": "#/$defs/hash"}}}
+     },
+     "team_size": {"type": "integer", "minimum": 1, "maximum": 16}
+    }
+   }
+  },
+  "not_for": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 16,
+   "items": {
+    "type": "object",
+    "required": ["gametypes", "text"],
+    "properties": {
+     "gametypes": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"type": "string", "maxLength": 63}},
+     "text": {"$ref": "#/$defs/text"}
+    }
+   }
+  }
+ },
+ "$defs": {
+  "condition": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"type": "object", "required": ["key"], "properties": {"key": {"$ref": "#/$defs/hash"}, "is": {"type": "array", "minItems": 1, "maxItems": 32, "items": {"anyOf": [{"type": "boolean"}, {"type": "integer"}, {"$ref": "#/$defs/hash"}]}}, "is_not": {"type": "array", "minItems": 1, "maxItems": 32, "items": {"anyOf": [{"type": "boolean"}, {"type": "integer"}, {"$ref": "#/$defs/hash"}]}}, "unlike": {"$ref": "#/$defs/hash"}}, "oneOf": [{"required": ["is"]}, {"required": ["is_not"]}, {"required": ["unlike"]}]}},
+  "hash": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+  "handle": {"type": "string", "pattern": "^[0-9a-f]{4}$"},
+  "entry": {
+   "type": "object",
+   "required": ["name", "handles"],
+   "properties": {
+    "name": {"$ref": "#/$defs/hash"},
+    "handles": {"type": "array", "minItems": 1, "maxItems": 256, "items": {"$ref": "#/$defs/handle"}},
+    "note": {"$ref": "#/$defs/text"},
+    "position": {"$ref": "#/$defs/vec3"},
+    "rotation": {"$ref": "#/$defs/quat"},
+    "scale": {"$ref": "#/$defs/vec3"},
+    "parent": {"$ref": "#/$defs/hash"}
+   }
+  },
+  "other": {
+   "type": "object",
+   "required": ["name", "level"],
+   "properties": {
+    "name": {"$ref": "#/$defs/hash"},
+    "level": {"$ref": "#/$defs/name"},
+    "note": {"$ref": "#/$defs/text"},
+    "position": {"$ref": "#/$defs/vec3"},
+    "rotation": {"$ref": "#/$defs/quat"},
+    "scale": {"$ref": "#/$defs/vec3"},
+    "parent": {"$ref": "#/$defs/hash"}
+   }
+  },
+  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+  "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$", "maxLength": 63},
+  "object": {"type": "string", "maxLength": 100, "pattern": "^([a-z][a-z0-9_]{0,62}|actor/[0-9a-f]{16}(/[a-z][a-z0-9_]{0,62})?)$"},
+  "text": {"type": "string", "maxLength": 1000},
+  "entry_ref": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,62}/[0-9]{1,4}(#[0-9]{1,3})?$"},
+  "object_ref": {"type": "object", "required": ["level", "entry"], "properties": {"level": {"$ref": "#/$defs/name"}, "entry": {"type": "integer", "minimum": 0, "maximum": 127}}},
+  "ms": {"type": "integer", "minimum": 0, "maximum": 86400000},
+  "factor": {"type": "number", "minimum": 0, "maximum": 1000},
+  "vec3": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "minimum": -10000, "maximum": 10000}},
+  "near": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "minimum": -250, "maximum": 250}},
+  "half": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "exclusiveMinimum": 0, "maximum": 10000}},
+  "quat": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": -1.001, "maximum": 1.001}},
+  "literal": {"type": ["number", "boolean", "string"]},
+  "piece": {"enum": ["clock", "score", "rounds", "respawn", "teams"]},
+  "plain_input": {
+   "type": "object",
+   "minProperties": 1,
+   "maxProperties": 1,
+   "additionalProperties": false,
+   "properties": {
+    "i": {"type": "integer", "minimum": -2147483648, "maximum": 2147483647},
+    "r": {"type": "number"},
+    "b": {"type": "boolean"},
+    "s": {"$ref": "#/$defs/hash"},
+    "a": {"$ref": "#/$defs/hash"},
+    "t": {"type": "string", "maxLength": 63},
+    "v": {"type": "array", "minItems": 2, "maxItems": 4, "items": {"type": "number"}}
+   }
+  },
+  "capabilities": {"type": "array", "maxItems": 32, "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z_]+/[0-9]+$"}},
+  "program_start": {
+   "$comment": "One row of 'starts' in an unpacked program (FORMAT.md 10.3). Programs are packed in the file, so nothing here points to it.",
+   "type": "object",
+   "required": ["on", "step"],
+   "properties": {
+    "on": {"enum": ["init", "start", "event"]},
+    "step": {"type": "integer", "minimum": 0},
+    "event": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+    "actor": {"type": "object", "minProperties": 1, "maxProperties": 1},
+    "component": {"type": "object", "minProperties": 1, "maxProperties": 1},
+    "limit": {"type": "object", "required": ["i"], "maxProperties": 1, "properties": {"i": {"type": "integer"}}},
+    "once": {"type": "object", "required": ["b"], "maxProperties": 1, "properties": {"b": {"type": "boolean"}}},
+    "shouldexecute": {"type": "object", "minProperties": 1, "maxProperties": 1}
+   }
+  },
+  "flow": {"enum": ["scripts", "relay", "arena", "arena_private", "combat_capture", "combat_payload", "social"]},
+  "box": {
+   "type": "object",
+   "required": ["centre", "half"],
+   "properties": {"centre": {"$ref": "#/$defs/vec3"}, "rotation": {"$ref": "#/$defs/quat"}, "half": {"$ref": "#/$defs/half"}}
+  },
+  "sphere": {
+   "type": "object",
+   "required": ["centre", "radius"],
+   "properties": {"centre": {"$ref": "#/$defs/vec3"}, "radius": {"type": "number", "exclusiveMinimum": 0, "maximum": 1000}}
+  },
+  "shape": {
+   "oneOf": [
+    {"type": "object", "required": ["box"], "properties": {"box": {"$ref": "#/$defs/box"}}},
+    {"type": "object", "required": ["sphere"], "properties": {"sphere": {"$ref": "#/$defs/sphere"}}}
+   ]
+  },
+  "event_ids": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"$ref": "#/$defs/name"}}
+ }
+}

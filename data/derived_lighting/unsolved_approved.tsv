@@ -1,0 +1,5 @@
+# Stock levels approved to ship with no lighting fit (LIGHTING-FIT-SHIP 4.2). Rows are added by hand;
+# no tool does it. law_key is fits.tsv's #law_key at the approval: a new law voids the approval.
+# tools/check_package.ps1 fails a package with an unsolved level not listed here, or a row here whose level is not
+# unsolved. The normal fix for an unsolved level is re-running tools/ship_lighting_fits.ps1.
+level	law_key	approved_on	reason

@@ -1,0 +1,3 @@
+# FW-GUIDE (design 3.5): the Getting started step that counts objects still to set up.
+start.finish_setup	Finish setting up objects
+start.finish_setup.tip	Selects the next object with an unmet need; Details lists what it needs, each with its fix.

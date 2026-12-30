@@ -1,0 +1,8 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	R15NetFlagEnableScoring	300	0
+lit	2	component	2	2fc5decb5878568d	\0
+lit	2	arg1	4	0	\0
+link	1	0	2
+comment	100	-20	-120	800	90	Goal scoring on an event: when the event happens, sets the disc's flag component R14Flag scoring on or off (arg1), as the stock disc script does. While it is off, a goal does not score.

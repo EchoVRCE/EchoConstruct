@@ -1,0 +1,18 @@
+mode	objective	id	kind	subject	min	severity	sentence	kit
+arena		ARENA.GOALS	role	goal	2	blocking	This arena map needs two goals, one for each team. The game looks both up while it loads an arena map, and crashes without them. If your mode has no goals, put them out of reach.	arena_match
+arena		ARENA.DISC	identity	the disc	1	warning	This arena map has no disc, so there is nothing to score with.	arena_match
+arena		ARENA.RULES	role	rules-actor	1	warning	This map has no Arena rules, so the game starts no round and counts no points.	arena_match
+arena		ARENA.NETSETTINGS	role	netsettings	1	warning	The settings that an arena match's screens read are missing from this map.	arena_match
+arena		ARENA.SPAWNS	role	spawn	1	blocking	This arena map has no spawn points. Without one the game never gets past loading it.	arena_match
+arena		ARENA.CAMERA	role	spectator-camera	1	blocking	This arena map has no spectator camera. Without one a match with other players crashes.	arena_match
+arena		ARENA.TUBES	role	launcher	60	warning	Some of the arena's launch tubes, or the exits they lead to, are missing. Players ride the tubes into the arena. If yours get in another way, try the map with Play first.	arena_tubes
+combat	capture_point	CAPTURE_POINT.ZONE	role	capture-volume	1	warning	Capture point needs a capture zone: the area a team stands in to take the point.	combat_capture_point
+combat		COMBAT.RULES	role	rules-actor	1	warning	This map has no Combat rules, so the game starts no round and counts no points.	combat_match
+combat		COMBAT.MODE_LOGIC	script	d15781bbaa4a767f	1	warning	The script that runs a combat match is missing from this map.	combat_match
+combat		COMBAT.LOADOUT	role	loadout-terminal	1	warning	This combat map has no Loadout podium, so players can't change weapons.	combat_match
+combat		COMBAT.PARENT	level-fact	parent=mpl_combat_war_room	1	warning	This map's parent level isn't the combat war room, which gives both teams their spawn points. The map then needs its own.	combat_match
+combat	payload	PAYLOAD.CART	role	payload	1	warning	There is no cart to push yet. It is in the Library as Payload cart and track.	combat_payload
+combat	payload	PAYLOAD.PATH	role	track-point	2	warning	The payload cart needs a track with at least two track points: a start and an end.	combat_payload
+combat		COMBAT.WEAPONS	balance-owner	03f1465abde345a2	1	warning	This combat map has no weapons, because the settings that hold them are missing.	combat_weapons
+social		SOCIAL.SPAWNS	role	spawn	1	blocking	This social map has no spawn points. Without one the game never gets past loading it.	social_spawns
+social		SOCIAL.CAMERA	role	spectator-camera	1	blocking	This social map has no spectator camera. Without one a match with other players crashes.	social_spawns

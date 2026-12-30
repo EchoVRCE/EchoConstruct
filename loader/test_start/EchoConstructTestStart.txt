@@ -1,0 +1,23 @@
+EchoConstructTestStart.dll 1.0.0
+Part of EchoConstruct. Copyright (c) 2026 EchoConstruct contributors. MIT License, see LICENSE beside EchoConstruct.exe.
+
+Play puts this file into EVR-Runtime's plugins\local folder for one map test and takes it out again afterwards. It starts
+the game offline on the map. In every other start of the game it does nothing, unless a test was interrupted and its test
+map is still there: then it deletes that one file and closes the game, so that the map never gets into an online match.
+
+It is built from these files of EchoConstruct's source, and from nothing else but the C++ and Windows libraries:
+  loader/test_start/CMakeLists.txt
+  loader/test_start/EchoConstructTestStart.rc
+  loader/test_start/test_start_entry.cpp
+  loader/test_start/left_over.cpp, left_over.hpp
+  loader/plugin/command_line.cpp, command_line.hpp
+  loader/plugin/engine_limits.cpp, engine_limits.hpp, engine_limits_pins.hpp
+  loader/plugin/log_sink.hpp
+  loader/plugin/map_manifest.hpp
+  loader/plugin/offline_launch.cpp, offline_launch.hpp
+  loader/plugin/vtable_slot.cpp, vtable_slot.hpp
+  loader/common/echo_hook.cpp, echo_hook.hpp
+  loader/common/echo_pin.hpp
+  loader/common/hook_sites.hpp
+  loader/common/prologue_guard.hpp, prologue_guards.hpp
+  src/distribution/include/echo/distribution/kfclvl_format.hpp, nevr_layout.hpp, play_test_files.hpp

@@ -1,0 +1,99 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x02e67a8dbe5ae652	R15NetBulletFiredFromNetworkExpression	expression	free	yes	no	magazinecomponent:2 actor:2	output:4		no value of its inputs can do harm
+0x03bdcf2429c6e652	AnimTriggerExpression	expression	free	yes	yes	actor:7 component:2 triggername:2	valid:4 active:4 hasfired:4 juststarted:4 justfinished:4 justchanged:4 progress:1		no value of its inputs can do harm
+0x075e3aca956b472c	R15NetHealBubbleTargetExpression	expression	free	yes	yes	actor:2 component:2	targetactivated:4		no value of its inputs can do harm
+0x0896e8aa8adc991b	R15NetExplosionSetNearDamageRadiusNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x0b6ca59157e7d44d	R15NetHealBubbleSetMinHealAmountNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x0f14334b78ccac26	R15NetPropertyModifierValueExpression	expression	free	yes	yes	component:2 actor:2 modtype:2 defaultval:1	output:1		no value of its inputs can do harm
+0x0f79374a32ff369d	R15NetPropertyModifierRemoveNode	step	checked	yes	yes	actor:7 componentname:2 modhandle:0 modtype:2		modhandle=-1..2147483647	the host checks these before the step runs
+0x163a8ca71f18f0a9	R15NetExplosionSetDamageFalloffExponentNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x1740c58861282854	R15NetGunIsOwnerDeadExpression	expression	free	yes	no	actor:2 component:2	output:4		no value of its inputs can do harm
+0x18fe347ff5328fc8	R15NetMagazinePouchExpression	expression	free	yes	yes	actor:7 component:2	alivemagtype:2 canspawnlefthand:4 canspawnleftshoulder:4 canspawnrighthand:4 canspawnrightshoulder:4 cdstarttime:1 cooldownactive:4 lastmagalive:4 lenable:4 magcount:0 renable:4		no value of its inputs can do harm
+0x1a99644679ec6a0d	R15NetExplosionSetOwnerDamageModifierNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x1c5d2fa4a5f6ee6c	R15NetBulletGunTypeExpression	expression	free	yes	yes	actor:2 component:2	output:2		no value of its inputs can do harm
+0x1eb1cec06e367ded	R15NetExplosionSetUseOcclusionNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x23b129c54c02de9b	R15NetPropertyModifierMutateNode	step	free	yes	yes	actorname:2 componentname:2 modtype:2 modhandle:0 newval:1			no value of its inputs can do harm
+0x2c1c9ac74c5d2fe5	R15NetModifyAimAssistNode	step	free	yes	yes	actor:7 componentname:2 modifyenterangle:4 modifyentertime:4 modifyexitangle:4 modifyexitime:4 newenterangle:1 newentertime:1 newexitangle:1 newexittime:1			no value of its inputs can do harm
+0x2c51db79dee74d3d	R15NetGrenadePullPinNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x2cfa9212f42fed83	R15NetQueryExplosionNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x2fd8aec9760d7db5	R15NetExplosionCollectTargetsNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x311678b6c3246ee4	R15NetPropertyModifierHasTypeExpression	expression	free	yes	yes	actor:7 component:2 modifier:2	output:4		no value of its inputs can do harm
+0x370b1624a7362e13	R15NetBulletDestroyNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x38010a4a4a014417	R15NetExplosionSetFarDamageRadiusNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x3bf614fda425208e	R15NetMagazineOwnerExpression	expression	free	yes	yes	actor:7 component:2	output:7		no value of its inputs can do harm
+0x41214ad3aeb19c15	R15NetExplosionSetNearForceRadiusNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x45f5593b1e8b1f13	R15NetHealBubbleSetMaxHealingNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x47528fc61ca2200b	R15NetMagazinePouchResetNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0x4790ff5c8774f535	R15NetGunFinalizeDisconnectNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x4799a9176812d7c2	R15NetExplosionExpression	expression	free	yes	yes	component:2 actor:2	neardamageradius:1 nearestdamageposition.x:1 nearestdamageposition.y:1 nearestdamageposition.z:1 nearesthitactor:7 targetcount:0 validhitactor:4		no value of its inputs can do harm
+0x4a26723e8776a03d	R15NetAutoTargetSetBulletSpeedNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x4b5f7bf7a89b5be0	R15NetSensorRadiusExpression	expression	free	yes	no	magazinecomponent:2 actor:2	output:1		no value of its inputs can do harm
+0x4c49f8a1642321a9	R15NetAutoTargetSetBulletDamageNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x4ccff25e065dc17d	R15NetHealBubbleSetHealAmountNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x5045352772cda7ae	R15NetMaxMagazinesExpression	expression	free	yes	no	actor:2 component:2	output:0		no value of its inputs can do harm
+0x504817104dffd765	R15NetGunSetAttachNode	step	free	yes	no	actorname:2 arg1:2 arg2.x:1 arg2.y:1 arg2.z:1 arg3.x:1 arg3.y:1 arg3.z:1 componentname:2			no value of its inputs can do harm
+0x533be1b3181f9d68	R15NetHealBubbleExpression	expression	free	yes	yes	actor:2 component:2	bubbleactive:4 radius:1		no value of its inputs can do harm
+0x5958d104d0f0d494	R15TriggerExpression	expression	free	yes	yes	actor:7 component:2	active:4 triggerhand:0		no value of its inputs can do harm
+0x5e67a0dabc2ca375	R15NetEnableMagazinePouchNode	step	free	yes	yes	actor:2 changeleft:4 changeright:4 component:2 enableleft:4 enableright:4			no value of its inputs can do harm
+0x5e823b01e8ef36a4	R15NetMagazineGetStateExpression	expression	free	yes	no	magazinecomponent:2 selfactor:2	output:2		no value of its inputs can do harm
+0x5ec6c562af64b3c1	R15NetSetLoadoutNumberNode	step	checked	yes	yes	actor:7 body:4 localplayer:4 number:0		number=0..15	the host checks these before the step runs
+0x60bb75da611e2f74	R15NetLoadoutNumberExpression	expression	free	yes	yes		number:0		no value of its inputs can do harm
+0x60d1efc080597598	R15NetBulletDamageExpression	expression	free	yes	no	magazinecomponent:2 actor:2	output:1		no value of its inputs can do harm
+0x60d8c2b478c6568f	R15NetGunSetSpreadDistributionNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x65bf7fa2eb14fdb0	R15NetGunOwnerUserIdExpression	expression	free	yes	no	component:2 actor:2	output:0		no value of its inputs can do harm
+0x676b5b87b99d47e9	R15NetMagazineSetStateNode	step	free	yes	yes	magazinecomponent:2 selfactor:2 statesymbol:2			no value of its inputs can do harm
+0x67e499aab9d3e3c8	R15MagazinePouchLastCreatedAliveExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0x6e391512d371e846	R15NetMagazinePouchIsCooldownActiveExpression	expression	free	yes	yes	actor:7 component:2	cdactive:4		no value of its inputs can do harm
+0x7b1102bec5dbb20d	R15NetAutoTargetSetFireRateNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x7bccc3ced9e993dc	R15NetLocalBulletExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0x7cc52b144bc521cf	R15NetApplyLoadoutToActorNode	step	checked	yes	yes	actor:7 ignoresfx:4 loadout:2 playemote:4 userid:0		userid=user	the host checks these before the step runs
+0x7d82bc6a8be95b90	R15NetHealRadiusExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x8559bcbc446a8c14	R15NetMagazinePouchTypeExpression	expression	free	yes	no	actor:2 component:2	output:2		no value of its inputs can do harm
+0x865f944fe4700cd0	R15NetGunLocalOwnerExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0x89d95d1f46221c08	R15NetGunTypeExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0x8bd62d32ac149afc	R15NetBulletLastDamageTypeExpression	expression	free	yes	no	actor:2 component:2	output:2		no value of its inputs can do harm
+0x8d343441c2903273	R15NetGunFireNode	step	checked	yes	yes	actorname:2 componentname:2 damage:1 velocity.x:1 velocity.y:1 velocity.z:1		velocity.x=finite velocity.y=finite velocity.z=finite	the host checks these before the step runs
+0x8dea61c7583a3e37	R15NetExplosionSetFarDamageNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x908e8abcdc64d2ae	R15NetHealBubbleLinkExpression	expression	checked	yes	yes	slot:0 selfactor:2 component:2	linkactive:4 targetposition.x:1 targetposition.y:1 targetposition.z:1	slot=0..3	the host checks these before the step runs
+0x911a018a479fecdb	R15NetExplosionSetFarForceImpulseNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x9432d8f2b884045e	R15GunSpreadExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0x9912f4e4db833bb4	R15NetPlayerEquipmentAbilitySlotExpression	expression	free	yes	yes	actor:7 component:2	output:2		no value of its inputs can do harm
+0x9a3171ba505fe9a1	R15NetPlayerEquipmentSetAbilitySlotNode	step	free	yes	no	actor:2 arg1:2 component:2			no value of its inputs can do harm
+0x9e8b4ed53d2a4195	R15NetHealBubbleSetHealDurationNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x9f7f8a0e7081d861	R15NetExplosionSetFarForceRadiusNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa18de36a874231d7	R15NetExplosionSetNearForceImpulseNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa5aec34b8ccd9ab1	R15NetAutoTargetSetMaxTargetDistanceNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa6ca7d383cf1f57f	R15NetHealBubbleSetTimeToMaxHealNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa77374ce794d8fc9	R15NetSetMagazinePouchSpawnType	step	free	yes	no	actor:2 component:2 arg1:2			no value of its inputs can do harm
+0xa92f8aee8cd0b215	R15NetPropertyModifierAddNode	step	checked	yes	yes	actor:7 combotype:0 componentname:2 duration:1 hasduration:4 hasowner:4 modtype:2 network:4 outscriptvarname:2 owner:7 val:1		combotype=0..3 step=count:entries	the host checks these before the step runs
+0xabe2c6b1c8c65016	R15NetBulletMovementDirExpression	expression	free	yes	no	actor:2 component:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xad77d8e77e92ad8c	R15NetHealBubbleSlotActiveExpression	expression	checked	yes	yes	component:2 selfactor:2 slot:0	isactive:4	slot=0..3	the host checks these before the step runs
+0xb32aa9c633f81143	R15NetExplosionSetNearDamageNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xb389dae4a96b8c44	R15NetDamageableLastHitGunTypeExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0xb56575c077bd5255	R15NetHealBubbleSetSelfHealMultiplierNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xb714028decd659b3	R15NetGunSetSpreadNode	step	free	yes	yes	actorname:2 componentname:2 spread:1			no value of its inputs can do harm
+0xb72ed32ca7815510	R15NetSensorTargetIsDetectedExpression	expression	free	yes	yes	actor:7 component:2	output:4		no value of its inputs can do harm
+0xb7fcefc1eb517441	R15NetSensorReportTriggerNode	step	checked	yes	yes	pos.x:1 pos.y:1 pos.z:1		pos.x=finite pos.y=finite pos.z=finite	the host checks these before the step runs
+0xbd97ec2fd8d1119a	R15NetBulletCollisionNormalExpression	expression	free	yes	no	actor:2 component:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0xc066c2a3cd812eb5	R15NetGrenadeResetNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc1f0badb9973162d	R15NetHealBubbleActivateNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc5482e4be8f853e3	R15NetSensorPingNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc7ee76d0ac2cfe58	R15NetBulletAlignmentExpression	expression	free	yes	no	component:2 actor:2	output:0		no value of its inputs can do harm
+0xcaf6421565b079f5	R15NetSaveLoadoutNode	step	free	?	yes				no value of its inputs can do harm
+0xd1ff6d29d085e0d8	R15NetCurrentMagazinesExpression	expression	free	yes	no	component:2 actor:2	output:0		no value of its inputs can do harm
+0xd58acb97c936f3f3	R15NetHealBubbleSetUniqueHealingOnlyNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0xd6cee8e600dbc4c5	R15NetGunFireVolumeNode	step	checked	yes	yes	actorname:2 componentname:2 damage:1 damagetype:2 dir.x:1 dir.y:1 dir.z:1 distance:1 endradius:1 falloffexp:1 startradius:1		endradius=finite startradius=finite step=count:objects	the host checks these before the step runs
+0xdb2aea933dcbd74e	R15NetMagazineTypeExpression	expression	free	yes	yes	componentname:2 actor:2	output:2 soutput:6		no value of its inputs can do harm
+0xdb2d8efc1d9869a0	R15NetHealBubbleSlotPositionExpression	expression	checked	yes	yes	component:2 selfactor:2 slot:0	slotposition.x:1 slotposition.y:1 slotposition.z:1	slot=0..3	the host checks these before the step runs
+0xdcbfc5309c929295	R15NetDestroyMagazineNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xe6a5d765ee7a687a	R15NetPlayerEquipmentGrenadeSlotExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0xe9620d0ecbadfd55	R15NetHealBubbleSetHealRadiusNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xea335499a0d36765	R15NetAbilityCooldownNode	step	checked	yes	yes	activated:4 reset:4 setcooldown:4 userid:0		userid=user step=count:network	the host checks these before the step runs
+0xf097fbc04563d3de	R15NetGunAlignmentExpression	expression	free	yes	no	component:2 actor:2	output:0		no value of its inputs can do harm
+0xf274b84deb7e9011	R15NetExplosionSetForceFalloffExponentNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xf45d8fa35162e479	R15NetIntegratedGunFireNode	step	checked	yes	no	actor:2 arg1:1 arg2.x:1 arg2.y:1 arg2.z:1 arg3:1 arg4:4 component:2		step=count:objects	the host checks these before the step runs
+0xfc181564ec88130f	R15NetPlayerEquipmentSetGrenadeSlotNode	step	free	yes	no	actor:2 arg1:2 component:2			no value of its inputs can do harm
+0xfc6a84f58c7a64e4	R15ScannerExpression	expression	free	yes	yes	component:2 actor:2	lastactorgamespace:2 lastactornodeid:2 lastradiation:1 lastscandescription:6 lastscanlabel:6 leftequipped:4 progress:1 rightequipped:4 targetoffsetls.x:1 targetoffsetls.y:1 targetoffsetls.z:1 targetws.x:1 targetws.y:1 targetws.z:1		no value of its inputs can do harm
+0xfcfe2636660a2e92	R15MagazinePouchLastCreatedTypeExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0xfd2825c3505cac7a	R15NetGunOwnerExpression	expression	free	yes	yes	actor:7 component:2	output:7		no value of its inputs can do harm
+0xfdf5bcdfbf37186f	R15NetActivateExplosionNode	step	checked	yes	no	actor:2 arg1:1 arg2:4 arg3.x:1 arg3.y:1 arg3.z:1 component:2		step=count:effects	the host checks these before the step runs

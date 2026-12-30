@@ -1,0 +1,4 @@
+versions.note	Says what changed in this version. Players see it in the changelog of the package for players.
+assets.used_by	Selects the objects that use this model and frames them.
+release.show_exported	Opens the folder with the exported map file selected.
+release.package	Writes a .zip for players beside the exported map: the map, a readme from the map info and the changelog from your version notes. It never contains game files, so it can't be made for a map that starts from New map or a game level.

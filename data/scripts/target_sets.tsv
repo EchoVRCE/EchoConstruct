@@ -1,0 +1,17 @@
+# Target-set expansion rules (GOALFLASH-V3 §4.2, §4.7), read by echo::script::expand_rules at each expansion.
+# max_nodes: one graph's expanded node cap (SCR.SET.TOO_LARGE above it), so one graph compiles inside the 20 s edit budget.
+# GF-EXPAND #4 (cache-timed, 2 workers): 999 nodes 7.9 s, 1499 nodes 14.9 s, 1799 nodes 18.8 s, 2399 nodes 26.1 s, 4095 nodes 52.4 s;
+# the earlier run was up to 1.4x slower (999 nodes 11.1 s). 1200 is about 11 s here and 15 s at the slower run.
+# A large arena map's objects graph (about 1796 nodes, 15.9 s whole) is over it, so it is sharded like the lights: 1 of 3 is 600 nodes, 3.9 s.
+# shard_max_nodes: the largest light shard the Goal flash makes. GF-EXPAND step 1 (cache-timed, 2 workers): 300 nodes 2.9 s,
+# 600 nodes 4.8 s, 1000 nodes 11.1 s; at 600, 138 lights x 6 blinks is 3 shards + core + objects = 3 rounds, about 15 s cold
+# and 5 s per edit, inside 60 s / 20 s even at GF-P0's 3x slower export-derived slope.
+# lights_max: keep only the strongest N runtime lights (0 = all); the §4.7 fallback ladder's first step.
+# light_restore_scale: a light's OFF colour = its authored colour x this; 1.0 measured in game to return both arena rooms to their own baseline (GF-DIAG #3/#4).
+max_nodes	1200
+shard_max_nodes	600
+lights_max	0
+light_restore_scale	1.0
+# unsupported_path <path> <reason>: rows on that path are never emitted, at instantiate or export, and a warning names them
+# (ruling §16; flash_proof.tsv lists the same path as unsupported, with the evidence).
+unsupported_path	instance_model	props can't change colour in game yet

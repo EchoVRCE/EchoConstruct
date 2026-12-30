@@ -1,0 +1,28 @@
+[package]
+name = "script-check"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Reads and checks a map's script program (docs/formats/client_script.md) before the loader's host runs it."
+publish = false
+build = "build.rs"
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+expect_used = "deny"
+indexing_slicing = "deny"
+panic = "deny"
+string_slice = "deny"
+unreachable = "deny"
+unwrap_used = "deny"
+
+# A number that overflows in spite of everything is a refusal, never a wrapped size.
+[profile.release]
+overflow-checks = true
+codegen-units = 1
+lto = true

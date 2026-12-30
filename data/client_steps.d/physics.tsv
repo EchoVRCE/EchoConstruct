@@ -1,0 +1,41 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x00849852b5e56997	R15PhysicsEnableExclusionMaskNode	step	free	?	yes	actorname:2 animated:4 bullet:4 characterdriver:4 componentname:2 componenttype:2 container:4 enable:4 fury:4 npc:4 player:4 prop:4 ragdoll:4 scannable:4 scanningtool:4 shield:4 socketableitem:4 spore:4 teamblue:4 teamred:4 touchray:4 weldable:4			no value of its inputs can do harm
+0x07478a146f3d21d5	R15EchoUnitSetVelocityNode	step	checked	yes	yes	actor:7 velocity.x:1 velocity.y:1 velocity.z:1		velocity.x=finite velocity.y=finite velocity.z=finite	the host checks these before the step runs
+0x10256f8096788a7c	PhysicsBoundingSphereExpression	expression	free	yes	yes	actor:7 component:2	radius:1 center.x:1 center.y:1 center.z:1		no value of its inputs can do harm
+0x155b5c21e7fbb235	PhysicsSetLocalAngularVelocityNode	step	checked	yes	yes	actorname:7 allownonintegrating:4 angle:1 axis.x:1 axis.y:1 axis.z:1 component:2 useradians:4		angle=finite axis.x=finite axis.y=finite axis.z=finite	the host checks these before the step runs
+0x17ee637e12072c1a	R15ObjectCollidedWithActorExpression	expression	free	yes	yes	thrownonly:4 usedynamics:4 usestatics:4 actor:2 thrownactor:2	output:4		no value of its inputs can do harm
+0x1e1c66731e497e7e	R15NetPhysicsExpression	expression	free	yes	no	component:2 actor:2	output.x:1 output.y:1 output.z:1		no value of its inputs can do harm
+0x24f71e9b635371e5	R15NetResetTimeSinceHeldNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0x275c083ed482dc99	SetPhysicsPriorityNode	step	checked	yes	yes	actor:7 component:2 priority:1		priority=finite	the host checks these before the step runs
+0x29354a8626be119c	R15DetectedThrownObjectActorNameExpression	expression	free	yes	yes		output:2		no value of its inputs can do harm
+0x2b47dc6bfd1d717e	R15ThrownObjectIsFrontExpression	expression	free	yes	yes	actor:2 throwncomponent:2 component:2 jointname:2 thrownactorgs:2 thrownactor:2 angle:1	output:4		no value of its inputs can do harm
+0x49863b4bb86ee167	R15FrisbeeSetLightColorNode	step	checked	yes	no	actor:2 arg1.x:1 arg1.y:1 arg1.z:1 component:2		arg1.x=finite arg1.y=finite arg1.z=finite	the host checks these before the step runs
+0x4a96663bfc8ba168	R15IsPlayerGrabbingActorExpression	expression	checked	yes	yes	actor:2 arm:0	output:1	arm=0..3	the host checks these before the step runs
+0x4aaa39cadae09201	PhysicsWarpInPlaceNode	step	free	yes	yes	actor:7 component:2 freeze:4			no value of its inputs can do harm
+0x520bcef961ef8f9f	R15SetFrisbeeSlowOnGrabNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x593dd5bba8530df5	R15SetPlayerVelocityNode	step	checked	yes	yes	velocity.x:1 velocity.y:1 velocity.z:1		velocity.x=finite velocity.y=finite velocity.z=finite	the host checks these before the step runs
+0x5b7e1a3f6923604d	PhysicsSetScaleNode	step	checked	yes	yes	actor:2 physicscomponent:2 scale:1		scale=finite	the host checks these before the step runs
+0x65fa3f263d78fc8e	R15ObjectThrownAtActorExpression	expression	free	yes	yes	actor:2 thrownactor:2	output:4		no value of its inputs can do harm
+0x67c4eb836a22086b	SetPhysicsBodyModeNode	step	free	yes	yes	actor:7 physics:2 mode:0			no value of its inputs can do harm
+0x6d4026a379e11880	R15HeldObjectActorNodeIdExpression	expression	checked	yes	yes	playeractor:2 armidx:0	actornodeid:2	armidx=0..1	the host checks these before the step runs
+0x703b6c9e1cdd1bf6	PhysicsBoundingBoxExpression	expression	free	yes	yes	component:2 actor:2	center.x:1 center.y:1 center.z:1 depth:1 height:1 surfacearea:1 volume:1 width:1		no value of its inputs can do harm
+0x7b235c5fcfcc737c	R15FrisbeeExpression	expression	free	yes	yes	actorname:2	positionscored.x:1 positionscored.y:1 positionscored.z:1 spawnposition.x:1 spawnposition.y:1 spawnposition.z:1 speed:1		no value of its inputs can do harm
+0x85e980ab93aa277c	R15DetectedThrownObjectActorGameSpaceExpression	expression	free	yes	yes		output:2		no value of its inputs can do harm
+0x86f58e1a0f41006b	R15FrisbeeSetLightIntensityNode	step	checked	yes	no	actor:2 arg1:1 component:2		arg1=finite	the host checks these before the step runs
+0x92cc37404f5b9ca7	PhysicsSetWorldAngularVelocityNode	step	checked	yes	yes	actorname:7 allownonintegrating:4 angle:1 axis.x:1 axis.y:1 axis.z:1 component:2 useradians:4		angle=finite axis.x=finite axis.y=finite axis.z=finite	the host checks these before the step runs
+0x93024bcf1a1bb3ef	R15ApplyVelocityTowardPlayerNode	step	checked	yes	yes	actorname:2 duration:1		duration=finite	the host checks these before the step runs
+0x952ab89621aaa453	PhysicsSetCannotSleepNode	step	free	yes	yes	actorname:2 cannotsleep:4 componentname:2			no value of its inputs can do harm
+0x9a235d2282274053	PhysicsSetWorldVelocityNode	step	checked	yes	yes	actor:7 allownonintegrating:4 component:2 velocity.x:1 velocity.y:1 velocity.z:1		velocity.x=finite velocity.y=finite velocity.z=finite	the host checks these before the step runs
+0x9fe1999e208b57ea	R15DetectedThrownNearObjectActorNameExpression	expression	free	yes	yes		output:2		no value of its inputs can do harm
+0xa16be54d6ac61d98	PhysicsExpression	expression	free	yes	yes	actor:7 component:2 tfcomponent:2 space:0 angvelrep:0	angularvelocity.x:1 angularvelocity.y:1 angularvelocity.z:1 anywarppending:4 centerofmass.x:1 centerofmass.y:1 centerofmass.z:1 dynamic:4 integrates:4 isstatic:4 linearvelocity.x:1 linearvelocity.y:1 linearvelocity.z:1 mass:1 priority:1 warped:4		no value of its inputs can do harm
+0xa6544611ba71f4a3	R15SetFrisbeeVelocityNode	step	checked	yes	no	actor:2 arg1.x:1 arg1.y:1 arg1.z:1 arg2.x:1 arg2.y:1 arg2.z:1 component:2		arg1.x=finite arg1.y=finite arg1.z=finite arg2.x=finite arg2.y=finite arg2.z=finite	the host checks these before the step runs
+0xabe4caa416fe00f8	R15ObjectThrownNearActorExpression	expression	free	yes	yes	actor:2 thrownactor:2	output:4		no value of its inputs can do harm
+0xad7a44f83ecdc183	R15NetChangeGrabbableNode	step	checked	yes	yes	actor:7 bodytargets.0:2 bodytargets.1:2 bodytargets.10:2 bodytargets.11:2 bodytargets.12:2 bodytargets.13:2 bodytargets.14:2 bodytargets.15:2 bodytargets.2:2 bodytargets.3:2 bodytargets.4:2 bodytargets.5:2 bodytargets.6:2 bodytargets.7:2 bodytargets.8:2 bodytargets.9:2 bodytargets.padding:0 bodytargets.used:0 component:2 enable:4 targetbodies:4		bodytargets.used=0..16	the host checks these before the step runs
+0xb997a45117102cc7	R15NetTransferOwnershipNode	step	checked	yes	yes	actorname:2 componentname:2 toownerid:0		toownerid=user step=count:network	the host checks these before the step runs
+0xc3fc8d0393e40834	R15PlayerHandVelocityExpression	expression	checked	yes	yes	worldspace:4 useaveraging:4 armselection:0	output.x:1 output.y:1 output.z:1	armselection=0..1	the host checks these before the step runs
+0xce415eaff40c3b8b	PhysicsSetLocalVelocityNode	step	checked	yes	yes	actor:7 allownonintegrating:4 component:2 velocity.x:1 velocity.y:1 velocity.z:1		velocity.x=finite velocity.y=finite velocity.z=finite	the host checks these before the step runs
+0xd3132b7e087029c5	R15ForceHoldReleaseNode	step	checked	yes	yes	allowregrab:4 hand:0		hand=0..2	the host checks these before the step runs
+0xd9476f939a938fa0	PhysicsIsDynamicExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xd9f98b27c010686c	R15ThrownObjectIsLeftExpression	expression	free	yes	yes	actor:2 throwncomponent:2 component:2 jointname:2 thrownactorgs:2 thrownactor:2 angle:1	output:4		no value of its inputs can do harm
+0xe7a7511c936cabd8	R15ThrownObjectIsAboveExpression	expression	free	yes	yes	actor:2 component:2 jointname:2 thrownactor:2 thrownactorgs:2 throwncomponent:2 angle:1	output:4		no value of its inputs can do harm
+0xf41c4c67e3de0153	R15NetFrisbeeTrailSetReal4Node	step	checked	yes	no	actor:2 arg1:2 arg2.w:1 arg2.x:1 arg2.y:1 arg2.z:1 component:2		arg2.w=finite arg2.x=finite arg2.y=finite arg2.z=finite	the host checks these before the step runs

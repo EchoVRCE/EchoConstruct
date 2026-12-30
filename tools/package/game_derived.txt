@@ -1,0 +1,39 @@
+# Files taken from game data that must never ship in the release zip. tools/check_package.ps1 fails a package holding any of them; CMakeLists.txt's install() rules
+# leave them out. Recovered NAME tables (hashes -> names, class names, roster names) are interop data
+# and are not listed here. The light-solver tables (data/solved_lighting) ship at
+# bake/solved_lighting: approximate values our solver fitted, not game files (NOTICE);
+# tools/check_package.ps1 allow-lists exactly those paths. The lighting fits (data/derived_lighting) ship at
+# bake/derived_lighting: our fitted numbers keyed by stock lightmap digests; check_package.ps1
+# allow-lists exactly the files their manifest names.
+# pattern (package-relative; * = within one folder, ** = any depth)	reason
+data/scripts/home_pairs.tsv	stock script positions: literal world positions compiled into the stock scripts
+script/scripts/home_pairs.tsv	same file in the script/ copy
+data/scripts/imported/**	stock script graphs lifted from the game with their literal values (animation, actor and asset ids)
+script/scripts/imported/**	same graphs in the script/ copy
+**/level_data/**	a project's level-keyed tables, scripts and rules copied from a stock or Quest level (QUEST_IMPORT_DESIGN 9.5)
+**/platform_originals/**	the native Quest bytes a Quest import keeps for exact re-export
+**/*.kfclvl	level files carry stock geometry and component values
+**/*.echopkg	package files carry stock assets
+**/*.i64	IDA database of the game executable
+**/*.idb	IDA database of the game executable
+**/*.log	logs may quote game output and the user's paths
+**/*.dmp	crash dumps hold game memory
+data/templates/*.tsv	map templates: stock placements, room boxes and lighting; made on the user's PC (ui/generated_content)
+templates/*.tsv	the same templates in the top-level copy
+data/templates/starters/*.tsv	the starter templates: the same stock placements under a starter's key; their *.ops.json steps ship and make_templates writes the .tsv on the user's PC
+data/templates/evidence/**	tables a tool wrote from one stock level (stock_volume_events: world positions, actor ids, event and script ids); nothing reads them at run time
+data/ui/button_census.tsv	counts over the stock levels' button actors; a developer census nothing reads at run time
+data/scripts/flow_kind_exceptions.tsv	rows lifted from stock scripts' machine code, with their values; only script_flow_facts_tests reads it
+script/scripts/flow_kind_exceptions.tsv	same file in the script/ copy
+data/ui/hex_allowlist.tsv	a developer list; only the checks read it
+data/ui/kit_exempt.tsv	a developer list; only the checks read it
+data/ui/label_wrappers.tsv	a developer list; only the checks read it
+data/ui/feature_homes.tsv	a developer list of controls; only a test reads it
+data/ui/feature_homes.d/**	the same list's fragments
+data/ui/inventory_*.tsv	a developer list of controls; only a test reads it
+data/ui/inventory_*.d/**	the same list's fragments
+data/evidence/prefw_templates.tsv	names of our own starters and patterns, nothing from the game; only the build's data check reads them (public copy: yes)
+data/scripts/residue_census.tsv	a census of the stock gamemode scripts' refusals; nothing reads it at run time
+script/scripts/residue_census.tsv	same file in the script/ copy
+data/quest/**	Quest census tables (twins, sizes, rosters, field diffs of the game's files); tools/quest_census.py writes them to the app cache on the user's PC
+data/audio/**	the game's sound list (event ids, banks, stock distances); made on the user's PC (ui/audio_parts)

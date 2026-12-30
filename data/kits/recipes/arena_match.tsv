@@ -1,0 +1,32 @@
+# Recipe for make_kits (data/kits/recipes; plan §10.2, §10.4). Records: key title description source mode
+# objective requires parent gametype rules_source required_level_name, then
+#   root	<role>	<selector>[	reparent][	placed]   selectors: actor:<nodeid> table:<CR type> script-hosts:<asset>
+#                                       script-targets:<host>:<asset> shared-with:<level>,<level>...
+#   script	<asset>	<host>        the per-host script allow-list (K-4)
+#   drop	<selector>	<evidence>   parent_provided	<selector>   balance_naming	<nodeid>	keep|mint
+#   require	<mode>	<id>	<kind>	<subject>	<min>	<severity>	<sentence>   a data/modes/requirements.tsv row
+key	arena_match
+title	Arena match
+description	Goals, disc, arena rules, netsettings, spawns, spectator camera and the game-state scripts of an arena match.
+source	mpl_arena_a
+mode	arena
+gametype	echo_arena
+root	goal	table:CR15FlagBaseCRWin10
+root	disc	table:CR15NetFrisbeeTrailCRWin10
+root	netsettings	table:CR15NetUISettingsCRWin10
+root	rules-actor	script-hosts:08317e89cc3ae611
+root	swap-host	script-hosts:b1c34d3531053305
+root	script-host	script-hosts:12220d6560c7f5d3
+root	spawn	table:CR15SpawnPointCRWin10
+root	spectator-camera	table:CR15NetSpectatorCameraCRWin10
+root	balance-owner	table:CR15NetBalanceSettingsCRWin10
+# Refs-in from logic (KITS_K0 §K0a-4): scripts on non-members that name kit members. Not followed.
+drop	actor:1df6455a4e706d30	refs-in: #212, a second disc-like actor (CR15Bounce), script 38965d90 names kit members
+drop	actor:5bc88cf6b46fc6f4	refs-in: #669, script 92868016 names the disc
+drop	actor:5f8497ed918c8ac5	refs-in: #670, script 92868016 names the disc
+require	arena	ARENA.GOALS	role	goal	2	blocking	This arena map needs two goals, one for each team. The game looks both up while it loads an arena map, and crashes without them. If your mode has no goals, put them out of reach.
+require	arena	ARENA.DISC	identity	the disc	1	warning	This arena map has no disc, so there is nothing to score with.
+require	arena	ARENA.RULES	role	rules-actor	1	warning	This map has no Arena rules, so the game starts no round and counts no points.
+require	arena	ARENA.NETSETTINGS	role	netsettings	1	warning	The settings that an arena match's screens read are missing from this map.
+require	arena	ARENA.SPAWNS	role	spawn	1	blocking	This arena map has no spawn points. Without one the game never gets past loading it.
+require	arena	ARENA.CAMERA	role	spectator-camera	1	blocking	This arena map has no spectator camera. Without one a match with other players crashes.

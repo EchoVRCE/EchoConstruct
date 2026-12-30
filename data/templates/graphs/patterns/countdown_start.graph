@@ -1,0 +1,22 @@
+emk2-graph 1
+var	begun	flag
+node	1	OnEvent	0	0
+lit	1	event	2	17b3c424de4dcd68	\0
+node	2	DelayNode	660	0
+lit	2	time	1	41200000	\0
+node	3	SendEventGlobalNode	880	0
+lit	3	actor	2	ffffffffffffffff	\0
+lit	3	component	2	ffffffffffffffff	\0
+lit	3	name	2	f859c5bae9beb9e6	\0
+node	4	Branch	220	0
+node	5	GetVariable	110	150
+nvar	5	begun
+node	6	SetVariable	440	0
+lit	6	value	4	1	\0
+nvar	6	begun
+link	1	0	4
+link	4	1	6
+link	6	0	2
+link	2	0	3
+data	5	value	4	condition
+comment	100	-20	-120	1200	90	Countdown before round start: waits the set seconds after the first player's game is in the map (delegate_onlobbymemberspawned), then asks the rules to start the round (nevt_force_start_round). It runs once; players who come later don't start it again.

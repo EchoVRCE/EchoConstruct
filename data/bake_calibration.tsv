@@ -1,0 +1,13 @@
+# BAKE design 4.3.6, SKYLAW, ENVRAD: the global lighting law, one row,
+# "*", for every map, stock and custom. No per-level row exists or is read; a per-level row here is refused.
+# The constants are ONE joint fit over the 22 stock levels with a readable stock lightmap (bake_calib_tests --fit-only:
+# unit-source DXR bakes at bounces 3, the stock E(N_geom) on the even-hash charts, mean over levels of the per-texel
+# log + chroma objective; class flags searched once, then held). Per-map variation comes only from the map's authored
+# content: its lights, emissive materials, albedo, geometry, its environment light, and its sky through
+# sky_law=Exposure: the bake lights with ambient_radiance / exp2(exposure), where exposure is the map's own tonemap
+# exposure (its look settings, CGFullScreenEffectSettings +156). ambient_radiance is therefore display-referred. A map
+# that authors an environment light (LevelFacts::sky; stock dyson's, from its reflection cubes) bakes its ambient with
+# that radiance instead, and the fit holds it so. Leave-one-out keeps the ambient luminance within 0.0189-0.0208 and
+# the emissive scale within 2.20-2.66 (EMITLAW refit).
+level	status	assignment
+*	Uncalibrated	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,bounce;overrides=;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0217088815,0.0189257637,0.0194414612;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Uncalibrated;sky_law=Exposure;source=*|9ff5aad120cd89e6bb6612ea2661d3840e690a322e8ac1b0f0723f7858cefe7b

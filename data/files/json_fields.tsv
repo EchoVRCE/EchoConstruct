@@ -1,0 +1,47 @@
+# FW-FILES (design 2.3): Form rows for the level JSON files. Columns: file, path, label, unit, kind, min, max, tooltip.
+# Labels come from the stock keys (scan of the 21 stock CJsonResourceWin10 bodies). Ranges are left empty (unbounded)
+# until a sourced range exists: none is invented. The rules files take their labels and ranges from model::rules.
+mp_shared_movement	detatch_force	Detach force		real			How hard a player is pushed off a surface they let go of.
+equip_slots	equipslotconfigs/*/equipslot	Equip slot > Slot name		text			
+equip_slots	equipslotconfigs/*/component	Equip slot > Canvas		text			
+equip_slots	equipslotconfigs/*/localcomponent	Equip slot > Own-view canvas		text			
+equip_slots	equipslotconfigs/*/alignmentrequirement	Equip slot > Team alignment required		int			-1, 0 or 1 in the game's copy.
+mp_equipment	gear_table/weapons/*/name	Gear > weapons > Internal name		text			
+mp_equipment	gear_table/weapons/*/display_name	Gear > weapons > Display name		text			The name players see.
+mp_equipment	gear_table/ordnances/*/name	Gear > ordnances > Internal name		text			
+mp_equipment	gear_table/ordnances/*/display_name	Gear > ordnances > Display name		text			The name players see.
+mp_equipment	gear_table/tacmods/*/name	Gear > tacmods > Internal name		text			
+mp_equipment	gear_table/tacmods/*/display_name	Gear > tacmods > Display name		text			The name players see.
+mp_equipment	gear_table/weapons/*/aliases/*	Gear > weapons > Alias		text			
+mp_weapon_settings	damage_table/*/head	Damage multiplier > head	times	real			
+mp_weapon_settings	damage_table/*/arm	Damage multiplier > arm	times	real			
+mp_weapon_settings	damage_table/*/leg	Damage multiplier > leg	times	real			
+mp_weapon_settings	damage_table/*/torso	Damage multiplier > torso	times	real			
+mp_weapon_settings	damage_table/*/ordnance	Damage multiplier > ordnance	times	real			
+mp_weapon_settings	damage_table/*/barrier	Damage multiplier > barrier	times	real			
+mp_weapon_settings	damage_table/*/ssi	Damage multiplier > ssi	times	real			
+mp_weapon_settings	weapon_properties/*/heat_per_shot	Weapon > Heat per shot		real			
+mp_weapon_settings	weapon_properties/*/heat_per_second	Weapon > Heat per second		real			
+mp_weapon_settings	weapon_properties/*/heat_cooldown_delay	Weapon > Heat cooldown delay	seconds	real			
+mp_weapon_settings	weapon_properties/*/refire_delay	Weapon > Refire delay	seconds	real			
+mp_weapon_settings	weapon_properties/*/heat_cooling_rate	Weapon > Heat cooling rate	per second	real			
+mp_weapon_settings	weapon_properties/*/heat_overheat_venting_rate	Weapon > Overheat venting rate	per second	real			
+mp_weapon_settings	weapon_properties/*/heat_venting_rate	Weapon > Venting rate	per second	real			
+mp_weapon_settings	weapon_properties/*/projectile_velocity	Weapon > Projectile speed	metres per second	real			
+mp_weapon_settings	weapon_properties/*/projectile_damage	Weapon > Projectile damage		real			
+mp_weapon_settings	weapon_properties/*/fire_delay	Weapon > Fire delay	seconds	real			
+mp_weapon_settings	weapon_properties/*/min_spread	Weapon > Minimum spread		real			
+mp_weapon_settings	weapon_properties/*/max_spread	Weapon > Maximum spread		real			
+mp_weapon_settings	weapon_properties/*/spread	Weapon > Spread		real			
+mp_weapon_settings	weapon_properties/*/fire_count	Weapon > Shots per burst		int			
+mp_weapon_settings	weapon_properties/*/explosion_damage	Weapon > Explosion damage		real			
+mp_weapon_settings	grenade_properties/*/cooldown	Ordnance > Cooldown	seconds	real			
+mp_weapon_settings	grenade_properties/*/radius	Ordnance > Radius	metres	real			
+mp_weapon_settings	grenade_properties/*/use_occlusion	Ordnance > Blocked by walls		bool			
+mp_weapon_settings	ability_properties/*/duration	Tactical > Duration	seconds	real			
+mp_weapon_settings	ability_properties/*/primeable	Tactical > Can be primed		bool			
+mp_weapon_settings	ability_properties/*/cancellable	Tactical > Can be cancelled		bool			
+mp_weapon_settings	ability_properties/*/activate_while_stunned	Tactical > Usable while stunned		bool			
+mp_weapon_settings	player_properties/update_velocity_on_buff_change	Player > Update speed when a buff changes		bool			
+mp_weapon_settings	player_properties/disable_arm_grab_team	Player > No arm grabs on teammates		bool			
+mp_weapon_settings	player_properties/disable_arm_grab_enemy	Player > No arm grabs on enemies		bool			

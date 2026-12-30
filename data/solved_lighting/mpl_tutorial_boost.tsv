@@ -1,0 +1,8 @@
+# The light solver's fitted values for mpl_tutorial_boost. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_tutorial_boost
+lights	0
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,bounce;punocc_punctual=RuntimePunOcc,bounce;overrides=;emissive=InGi,bounce;emissive_scale=2.18207502;bounces=3;ambient=ConstantSky;ambient_radiance=0.0253173932,0.0251240507,0.0246785879;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=00488f38d79039fe:65.888649,101.055054,1|3d011ea7f7e89438:18.2656593,23.4103012,26.4494057|3da258d711428142:2.75831556,5.9869504,26.6384869|402fbb3f31ba37c7:0,0,0|4ee6b4121744c2cf:0,0,1|548ff48f5058d426:0,0,1|5c78b58acdfd2642:0,0,1|6679c202bfca1f3e:110.998848,103.793655,5012.12891|871599be48ce5fc1:16.1126347,3.18742824,1|97f3457de6f4f409:0.440084875,2.27281499,4.3066988|b4ef7195fbe20a63:1,0,0|e09279fd60a17fb8:0,0,0|fce12627cf162a13:0,0,0;source=fitted|mpl_tutorial_boost
+sky	1	0.795702	0.74488693	0.033281993

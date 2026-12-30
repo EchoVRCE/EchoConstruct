@@ -1,0 +1,323 @@
+# The one wording table for findings: the Issues panel, the Play/Export gate and the MCP all show these words.
+# key<TAB>title<TAB>goto<TAB>flags
+# key: an exact code (EXPORT.MODEL.STREAMING) or a family prefix ending in '.' (MODE.). Longest match wins for goto.
+# title: an exact code's, or a family's for every code of it with no exact row; the producer's sentence stays as the first details line. A top family (MODE.) takes a title only with the internal flag.
+# goto: map_name | Gamemode | LevelRules | Graph | Material | Inspector | Content | Select | - ; empty = none
+#       (the mode family, MODE. VAL.MODE. VAL.SPAWN. VAL.GOAL. VAL.DISC. VAL.COMBAT. RULES., goes to Gamemode when empty)
+# {object} in a title is the user's name for the finding's objects ("Wall 3 and 2 more").
+# flags: "note" (nobody can fix it: one sentence under Good to know, never a problem), "log" (only the log has it),
+#        "internal" (the editor failed, not the user's map), on an exact or a family row
+# Never key an acknowledge code (SCR.UNCHECKED_PARTS): the gate shows those words every time, unchanged.
+# Checked by tools/check_finding_text.py.
+
+# Export refusals (the export job's report, shown in Issues)
+EXPORT.MODEL.HEADER	A model in this map cannot be read back, so the game could not load it. The map was not written.
+EXPORT.MODEL.LIGHTMAP	A model in this map points at lighting that neither the map nor the game has. The map was not written.
+EXPORT.MODEL.MATERIAL	A model in this map uses a material that is in no game level and not in this map. The map was not written. Give the model another look in Details > Look.
+EXPORT.MODEL.SHADERSET_COUNT	A placed model has a different number of material slots from the model itself. The map was not written.
+EXPORT.MODEL.STREAMING	A model in this map is missing the texture detail data the game needs to load it. The map was not written.
+EXPORT.MODEL.STREAMING_TEXTURE	A model in this map lists a texture that neither the map nor the game has. The map was not written.
+EXPORT.MODEL.STREAMING_SCALE	A model in this map would always show its textures at their lowest detail. The map was not written.
+EXPORT.MODEL.MATERIAL_ROW	A model is drawn in a way no game material is, so the editor cannot check what it needs. The map was not written.
+EXPORT.MODEL.MATERIAL_CONSTANTS	A model's material settings are not ones the game accepts. The map was not written.
+EXPORT.MODEL.MATERIAL_FLAGS	A model's material settings are not ones the game accepts. The map was not written.
+EXPORT.MODEL.MATERIAL_INPUTS	A model's material settings are not ones the game accepts. The map was not written.
+EXPORT.MODEL.DYNAMIC_MISSING	A moving object draws a model that is in no game level and not in this map. The map was not written. Delete the object, or import the model again.
+EXPORT.MODEL.MOVABLE_AND_STATIC	One model is drawn by both a moving object and a still one, which the game cannot load. The map was not written.
+EXPORT.MODEL.MOVABLE_CLASS	A moving object draws a model built for still objects, which the game cannot load. The map was not written.
+EXPORT.MODEL.MOVABLE_SHADERSET	A moving object's model uses a material that neither the map nor the game has. The map was not written.
+EXPORT.MODEL.NOT_PLACED	A model ships with the map but nothing places it, so the game cannot tell how to load it. The map was not written.
+EXPORT.MODEL.NOT_PROVIDED	A placed model is in no game level and not in this map, so the game could not load it. The map was not written. Delete the objects that draw it, or import the model again.
+EXPORT.MODEL.STATIC_INSTANCES	Something went wrong inside the editor while checking the placed models it wrote. Copy details and report it.		internal
+EXPORT.MODEL.DYNAMIC_TABLE	Something went wrong inside the editor while checking the moving objects' models. Copy details and report it.		internal
+EXPORT.MODEL_LIST.UNREADABLE	Something went wrong inside the editor while checking that each placed object draws its own model. Copy details and report it.		internal
+EXPORT.MODEL_LIST.INDEX	Something went wrong inside the editor: placed objects ended up drawing the wrong models. Copy details and report it.		internal
+
+# Bake, scripts and the level (these pass through the preflight check)
+LIGHTING.FIT.FAILED	Something went wrong inside the editor while fitting the level's lighting. Copy details and report it.		internal
+PROBE.FIT.FAILED	Something went wrong inside the editor while placing the reflection points. Copy details and report it.		internal
+PROBE.CHECK.FAILED	Something went wrong inside the editor while checking the reflection points. Copy details and report it.		internal
+BAKE.PROBE.BIND	Something went wrong inside the editor while saving the finished reflections. Copy details and report it.		internal
+SCR.IMPORT.NOT_IMPORTED	This game script has no editable copy yet, so it cannot be opened.
+SCR.IMPORT.UNREAD_VARIABLE	A game script sets a value that none of its parts use, so its editable copy leaves the value out.
+PRE.VIS.NO_CULLING	Every object is drawn from everywhere, which makes the map a bit slower. Nothing goes missing.	Visibility	note
+VIS.BUILT	The map only draws what its visibility areas let players see.
+VIS.VACATED	Where you changed the original map, everything is drawn, even behind walls. Nothing goes missing.	Select	note
+VIS.DYNAMIC_ESCAPES	{object} can vanish in the game, because it moves out of its visibility areas. Make it always visible.	Select
+PLAY.MAP_NAME	-	map_name
+MAP.	-	Select
+VAL.LEVEL.NO_NAME	-	LevelRules
+VAL.SPAWN.PRIMARY	-	Select
+VAL.SPAWN.BAD_ID	{object} has a number the game doesn't use for spawn points, so nobody starts there. Give it a free one.	Inspector
+PRE.PROP.NO_MODEL	{object} has no model, so nothing shows there. Pick a model in Details, or delete the object.	Inspector
+PRE.OBJECT.MISSING_COMPONENT	{object} is missing a part it needs to work. Add the missing part.	Inspector
+PRE.GOAL.UNEVEN_SCALE	{object} is stretched, so the place that scores is bigger than the goal looks. Give it the same scale on every side.	Inspector
+SCN.SHAPES.PARTLY_FOLLOWS	One of {object}'s zones or points can't fully follow how it was stretched. Give it the same scale on every side.	Inspector
+SCN.SHAPES.SCALE	{object} is stretched, and its zone can't follow, so the map can't be exported. Give it the same scale on every side.	Inspector
+
+# The material editor (MATED): Quest verdicts, recipes, tiling and the material library
+MAT.QUEST.STANDIN	On Quest this material is drawn as a stand-in.	Material
+MAT.QUEST.CONVERTED	On Quest some settings become part of the material's pictures.	Material
+MAT.QUEST.LOSS	Some of this material's settings do not draw on Quest.	Material
+MAT.QUEST.CLIPPED	This material's glow is dimmer on Quest.	Material
+MAT.QUEST.NONE	Quest has no stand-in for this material, so it may not draw there.	Material
+MAT.QUEST.UNKNOWN	The Quest check needs the Quest game files.	Material
+MAT.RECIPE.ARGS	A painted map's layers are not valid.	Material
+MAT.RECIPE.LIMIT	A painted map has too many layers or is too large.	Material
+MAT.RECIPE.SOURCE_MISSING	An image a painted map uses is missing from the project.	Material
+MAT.RECIPE.STALE	The edit a painted map was made for was undone, so nothing changed.	Material
+MAT.RECIPE.SIDECAR	The project's material layers could not be read; the maps stay as they are.	Material
+MAT.UV.NO_ROTATION	This material can't turn its pictures.	Material
+MAT.UV.NO_SCROLL	This material can't make its pictures scroll.	Material
+MAT.UV.NONE	This material cannot tile its maps here.	Material
+MAT.UV.STOCK_UNTILED	Game props using this material stay untiled.	Material
+MAT.FILE.FORMAT	This material file cannot be read.	Material
+MAT.FILE.BASE_MISSING	This material file starts from a game material this editor does not have.	Material
+MAT.FILE.UNSAFE	This material file holds a path outside its own folder, so it was not opened.	Material
+MAT.FILE.TOO_BIG	This material file is too large to open.	Material
+MAT.FILE.SOCKET_SKIPPED	A setting in this material file does not exist on its base and was skipped.	Material
+MAT.FILE.REENCODED	A map from this material file was converted for this level.	Material
+MAT.FILE.MAP_MISSING	This material file uses a game map that this game version does not have.	Material
+MAT.FILE.REMADE	A map from this material file was remade from its layers.	Material
+MAT.LIB.EXISTS	The material library already has a material with this name.	Material
+MAT.LIB.NAME	That name cannot be used for a library material.	Material
+MAT.LIB.IO	The material library folder could not be read or written.	Material
+MAT.LIB.OUTSIDE	Only a material file inside a library folder can be removed here.	Material
+
+# Families: where to go by hand. Titles never go on a family row.
+VAL.PARENT.	-	Select
+VAL.REF.	-	Inspector
+SCR.	-	Graph
+NET.GRAPH.	-	Graph
+MAT.	-	Material
+TEX.	-	Material
+
+# Every other code family: no shared place to go; listed so a new family is a decision, not a gap (F5)
+ASM.	-	
+AUDIO.	-	
+BAKE.	-	
+BC.	-	
+BUTTON.	-	
+BVH.	Something went wrong inside the editor while building the level's collision. Your map is safe. Copy the details and report it.		internal
+CANVAS.	-	
+CAPTURE.	-	
+CB.	-	
+CODEC.	-	
+COMPONENT.	-	
+DIST.	Something went wrong inside the editor while packing the map for the game. Your map is safe. Copy the details and report it.		internal
+MAP.CHECK.FAILED	One of the checks stopped with an error, so problems may be missing from this list. Save the map and start the editor again. If it comes back, copy the details and report it.	-
+DM.MESH.SPLIT_ROOT	{object} is a copy, and the model it was made from is gone, so the map can't be exported. Save the map and open it again: that repairs it.	Select
+DM.ACTOR.DANGLING_PARENT	{object} moves with an object that is no longer in the map, so the map can't be exported. Choose another object for it to move with, or none.	Select
+DM.ACTOR.PARENT_CYCLE	{object} moves with an object that moves with it in turn, so the map can't be exported. Choose another object for it to move with, or none.	Select
+DM.ACTOR.DUP_NODEID	{object} has the same inner name as another object, so the map can't be exported. Delete it and copy the other one again.	Select
+DM.	Something went wrong inside the editor while checking the map's objects. Your map is safe. Copy the details and report it.		internal
+E1.	-	
+EXP.	-	
+EXPORT.	-	
+FILES.	-	
+FMT.	Something went wrong inside the editor while reading or writing the level's files. Your map is safe. Copy the details and report it.		internal
+FND.	-	
+GAME.	-	
+GAMEPLAY.	-	
+GLR.	Something went wrong inside the editor while writing the level's files. Your map is safe. Copy the details and report it.		internal
+GLTF.	-	
+GM.	-	
+GW.	-	
+IH.	-	
+IMP.	-	
+INSPECT.	-	
+JSON.	-	
+KEYS.	-	
+KFCLVL.	-	
+KIOSK.	-	
+KIT.	-	
+LAYERS.	-	
+LEVEL.	-	
+LIGHT.	-	
+LIGHTING.	-	
+LIGHTMAP.	Something went wrong inside the editor while keeping the level's finished lighting. Your map is safe. Copy the details and report it.		internal
+LOADER.	-	
+LS0.	-	
+MATBVH.	Something went wrong inside the editor while building the level's collision. Your map is safe. Copy the details and report it.		internal
+MCP.	-	
+MESH.	Something went wrong inside the editor while writing a model. Your map is safe. Copy the details and report it.		internal
+MODE.	-	
+MODEL.	-	
+NET.	-	
+NEWMAP.	-	
+PER.	-	
+PHYS.	Something went wrong inside the editor while writing an object's physics. Your map is safe. Copy the details and report it.		internal
+PLAY.	-	
+PLC.	-	
+POST.	-	
+PRE.	-	
+PRJ.	-	
+PROBE.	-	
+PROJ.	-	
+QUEST.	-	
+REG.	Something went wrong inside the editor while reading the editor's part layouts. Your map is safe. Copy the details and report it.		internal
+RENDER.	-	
+RND.	Something went wrong inside the editor while drawing the viewport. Your map is safe. Copy the details and report it.		internal
+RULES.	-	
+SCN.	Something went wrong inside the editor while building the level's scene. Your map is safe. Copy the details and report it.		internal
+SCREEN.	-	
+SETUP.	-	
+SHARE.	-	
+SHADERSET.	-	
+SHAPELIST.	Something went wrong inside the editor while writing the level's shapes. Your map is safe. Copy the details and report it.		internal
+SHOT.	-	
+SHP.	Something went wrong inside the editor while writing the level's shapes. Your map is safe. Copy the details and report it.		internal
+SOLVED.	-	
+SOLVER.	-	
+TEMPLATE.	-	
+TEXSTREAM.	Something went wrong inside the editor while streaming a texture. Your map is safe. Copy the details and report it.		internal
+TRACK.	-	
+TRI.	-	
+UI.	-	
+VAL.	-	
+VIS.	-	Visibility
+XLEVEL.	-	
+
+# Editor-internal sub-families (ERRFIX-1): every code reads the editor-failed sentence; details keep the producer's
+ASM.INTEGRITY.	Something went wrong inside the editor while assembling the map. Your map is safe. Copy the details and report it.		internal
+ASM.SELFINVERSE.	Something went wrong inside the editor while assembling the map. Your map is safe. Copy the details and report it.		internal
+ASM.IDENTITY.	Something went wrong inside the editor while assembling the map. Your map is safe. Copy the details and report it.		internal
+MODEL.DERIVE.	Something went wrong inside the editor while making a copy of a model. Your map is safe. Copy the details and report it.		internal
+TEX.BODY.	Something went wrong inside the editor while writing a texture. Your map is safe. Copy the details and report it.		internal
+TEX.STACK.	Something went wrong inside the editor while writing a texture. Your map is safe. Copy the details and report it.		internal
+SCR.LIFT.	Something went wrong inside the editor while reading a game script. Your map is safe. Copy the details and report it.		internal
+SCR.PE.	Something went wrong inside the editor while reading the game's script code. Your map is safe. Copy the details and report it.		internal
+SCR.PDB.	Something went wrong inside the editor while reading the game's script code. Your map is safe. Copy the details and report it.		internal
+SCR.PATCH.	Something went wrong inside the editor while writing a script. Your map is safe. Copy the details and report it.		internal
+SCR.NEXTNODE.	Something went wrong inside the editor while writing a script. Your map is safe. Copy the details and report it.		internal
+SCR.EXEC.	Something went wrong inside the editor while writing a script. Your map is safe. Copy the details and report it.		internal
+SCR.PORT.	Something went wrong inside the editor while writing a script. Your map is safe. Copy the details and report it.		internal
+
+# Families with no place to go yet (each code keeps its producer's words)
+CONFIG.	-
+COS.	-
+FRAME.	-
+INSTALLER.	-
+JOURNAL.	-
+LEGACY.	-
+NEVR.	-
+OLD_ROOT.	-
+P7.	-
+PARTICLE.	-
+QI.	-
+QS.	-
+QSH.	-
+X.	-
+
+# --- W5-OBJECTS
+CANVAS.ADD.NAME	-	Select	neutral
+CANVAS.TEXT_TOO_LONG	-	Select	neutral
+CANVAS.TEXT_NUL_DROPPED	-	Select	neutral
+CANVAS.NOT_PROVEN	A change to a screen element was left out, because this game's version of the screen does not have that setting.	Select	
+CANVAS.NO_RECEIVER	A screen shown on a model needs a picture receiver on the same object. Fix adds it.	Select	
+CANVAS.DUPLICATE_ELEMENT	Two elements of this game screen share a name, so the editor cannot tell which one to change.	Select	shipped_data
+UI.SPLIT.FACE	A selected face is no longer part of the prop's model. Select the faces again.	Select	
+UI.SPLIT.FACE_NEAREST	A face picked on a farther detail level was moved to the closest face up close.	Select	neutral
+UI.SPLIT.DONE	-	Select	neutral
+UI.SPLIT.DELETED	-	Select	neutral
+UI.CUT.DONE	-	Select	neutral
+UI.SPLIT.NONE	-	-	neutral
+UI.SPLIT.NOTHING	Select the faces to split off first.	-	neutral
+UI.COLLISION.WHOLE_MODEL	-	Inspector	neutral
+UI.COLLISION.NOT_A_PART	This prop is not a split part, so it collides with its whole model.	Inspector	
+UI.LIT.NOTHING	-	-	neutral
+UI.LIT.DONE	-	-	neutral
+KIT.REQUIRES	This piece needs another piece; the editor adds it first.	-	
+KIT.REQUIRES.ADDED	-	-	neutral
+KIT.REQUIRES.CYCLE	These two pieces each need the other, so neither can be added on its own.	-	
+KIT.FRAMES.PARSE	-	-	shipped_data
+KIT.SINGLETONS.PARSE	-	-	shipped_data
+KIT.WHY.UNKNOWN	-	-	shipped_data
+KIT.FRAME_UNKNOWN	This piece can't be placed tilted; turn it only about the vertical axis.	-	
+KIT.CLOSURE.ROOT_MISSING	-	-	shipped_data
+KIT.CLOSURE.SHAPE_UNOWNED	-	-	shipped_data
+KIT.CARRIED.DECODE	-	-	shipped_data
+UI.TEMPLATE.LOADING	The object's template is still loading; ask again in a moment.	-	
+LAYERS.LOADING	The level's layers are still loading. Try again in a moment.	-	
+
+# --- W5-TEMPLATES
+TEMPLATE.STALE	This template does not match your game files	-	
+TEMPLATE.STARTER_STEP_SKIPPED	A starter step was skipped	-	
+TEMPLATE.STARTER_STEPS	The starter's steps did not run	-	
+TEMPLATE.SAVED	Saved as a template	-	neutral
+TEMPLATE.SAVE.UNSAVED_MAP	Some files are not in the template	-	neutral
+TEMPLATE.SAVE.DIRTY	Unsaved changes are in the template	-	neutral
+TEMPLATE.USER.MISSING	The template is gone	-	
+# --- W6-IMPORT
+IMP.GLTF.IMAGE_MISSING	A texture file is missing, so a grey stand-in is used	-	
+IMP.GLTF.IMAGE_UNREADABLE	A texture could not be read, so a grey stand-in is used	-	
+IH.ZONE_TIDIED	A sound zone's shape was tidied; the zone covers the same space	-	
+IH.ZONE_SHAPE	A sound zone is not a closed shape. Give it at least four sides that meet	Inspector	
+IH.UNCHANGED	-	-	neutral
+IH.NONE	-	-	neutral
+IH.NO_SCENE	This level's scene could not be read. Open the level again from the game files	-	
+IH.KIT_UNKNOWN	A piece this level uses is missing. Put the kit file back and reopen the level	-	
+IH.NO_TABLE	This version of the editor cannot remove these sounds. Nothing was removed	-	
+CB.SI.ABSENT	This level has no prop table, so props from other levels cannot go in it. Open the level again from the game files	-	
+CB.LOADLIST.NONE	The level's list of files to load is missing from the project. Open the level again from the game files	-	
+CB.LOADLIST.NO_DONOR	A placed model is not one any game level loads. Change that prop to another model, or remove it	Select	
+CB.LOADLIST.CORPUS	The game's files could not be read. Check that the game folder in Settings is right	-	
+CB.LOADLIST.DEPENDENCY	The game's files are incomplete. Repair the game install, then export again	-	
+CB.LOADLIST.IDENTITY	This game version lays out its levels in a way this editor does not know. Update the editor	-	
+CB.LOADLIST.NO_STAMP	Something went wrong inside the editor while listing the files this map loads. Your map is safe. Copy the details and report it	-	internal
+CB.LOADLIST.SI_RUN	Something went wrong inside the editor while listing the files this map loads. Your map is safe. Copy the details and report it	-	internal
+MODEL.STALE_BASE	The game model this copy was made from changed in a game update. Make the copy again	Select	
+MODEL.ROOT.MISSING	The game model this copy was made from is no longer in the game files. Change the prop to another model	Select	
+IMP.OWN.LOAD_LIST	This map's list of files to load is missing or damaged. Export the map again from its project	-	
+IMP.OWN.UNLISTED	This map uses a texture that its files and the game's levels do not list, so it was not opened	-	
+IMP.OWN.MISSING	A file this map needs is not in its data folder. Copy the map's files back, then open it again	-	
+IMP.NOLEVEL	No level file with that name is in the game folder. Check the level name and the game folder in Settings	-	
+IMP.PARENT.MISMATCH	The project names a different parent level than the level itself. Pick the parent the level was made from	-	
+IMP.STOCK.STACK_DOC	Something went wrong inside the editor while opening the level. Copy the details and report it	-	internal
+
+# --- W6-UI
+UI.OPEN.GRAPH_UNREADABLE	-	-	doc=issues-and-fixes#common-problems
+PRJ.JOURNAL.ENTRIES_SKIPPED	Some undo steps could not be restored. The map itself opened whole.	-	note
+BAKE.CANCELLED	-	-	neutral
+KIT.ALREADY_HAS	-	-	neutral
+KIT.NOTHING_TO_ADD	-	-	neutral
+TEMPLATE.NOTHING_MISSING	-	-	neutral
+E1.REPARENT.UNCHANGED	-	-	neutral
+SCR.GRAPH.EMPTY	-	-	neutral
+PLAY.EXITED	-	-	neutral
+UI.NEW.CANCELLED	-	-	neutral
+E1.OMIT.STALE	-	-	reopen
+KIT.GRAMMAR.KEY_MISMATCH	-	-	shipped_data
+KIT.GRAMMAR.NOT_A_KIT	-	-	shipped_data
+KIT.GRAMMAR.NO_FOLDER	-	-	shipped_data
+KIT.GRAMMAR.PARSE	-	-	shipped_data
+KIT.GRAMMAR.UNREADABLE	-	-	shipped_data
+MODE.DATA.HEADER	-	-	shipped_data
+MODE.DATA.MISSING	-	-	shipped_data
+MODE.DATA.RECIPE	-	-	shipped_data
+MODE.DATA.ROLE	-	-	shipped_data
+MODE.DATA.ROW	-	-	shipped_data
+MODE.DATA.SPAWNS	-	-	shipped_data
+MODE.DATA.SUBMODES	-	-	shipped_data
+KIT.FACTS.RULES_SOURCE	-	-	shipped_data
+CDN.	-	
+DUP.	-	
+LOCALMAP.	-	
+NEVRMAP.	-	
+OP.	-	
+PUBLISH.	-	
+STOCK.	-	
+# --- W6b-UI-3
+PRJ.JOURNAL.UNJOURNALABLE_BODY	Something went wrong inside the editor: it could not record this change, so the change was not made. Your map is unchanged. Copy details and report it.	-	internal
+PRJ.CANVAS_EDIT.KEY	Something went wrong inside the editor: a screen change did not say what to change. Nothing was changed. Copy details and report it.	-	internal
+PRJ.SCRIPT_CONST.KEY	Something went wrong inside the editor: a script value change did not say which value. Nothing was changed. Copy details and report it.	-	internal
+PRJ.STOCK_EDIT.KIND	Something went wrong inside the editor: it made a change to a game script that it can't record. Nothing was changed. Copy details and report it.	-	internal
+PRJ.BODY.UNNAMED_SPEC	Something went wrong inside the editor: the map holds an item it can't save. The previous save is untouched. Copy details and report it.	-	internal
+PRJ.BODY.UNWRITABLE	Something went wrong inside the editor: the map holds an item it can't save. The previous save is untouched. Copy details and report it.	-	internal
+MCP.TOKEN_EMPTY	Something went wrong inside the editor: the agent server could not start. Copy details and report it.	-	internal
+MCP.LIMITS	Something went wrong inside the editor: the agent server could not start. Copy details and report it.	-	internal
+MCP.TOOL_DUPLICATE	Something went wrong inside the editor: the agent server could not start. Copy details and report it.	-	internal
+MCP.SCHEMA_INVALID	Something went wrong inside the editor: the agent server could not start. Copy details and report it.	-	internal
+CONFIG.VALIDATE	Something went wrong inside the editor: its change to the game's config.yaml failed its own check, so the file was left as it was. Copy details and report it.	-	internal
+PRJ.CANVAS_EDIT.NONE	-	-	neutral
+PRJ.SCRIPT_CONST.NONE	-	-	neutral

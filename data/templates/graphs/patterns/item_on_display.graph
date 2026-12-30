@@ -1,0 +1,6 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	R15NetApplyItemNode	250	0
+lit	2	itemslot	2	ffffffffffffffff	\0
+link	1	0	2
+comment	100	-20	-120	500	90	Show an item on a display: when the level starts, puts the picked game catalogue item on the picked display object. The slot is left unset, as stock leaves an unset symbol.

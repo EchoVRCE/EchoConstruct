@@ -1,0 +1,47 @@
+# Flow D: a whole arena session undone one step at a time back to the start, then redone (E2E-2).
+open blank
+mark start
+call ec_job {"op":"start","kind":"import_model","file":"${src}/tests/e2e_flow/floor.obj","name":"e2e_floor","at":[0,-0.2,0]}
+sleep 4000
+call ec_job {"op":"status","job":"j:1"}
+expect state = done
+call ec_edit {"label":"E2E spawns","ops":[{"op":"create","from":{"spawn":"blue"},"at":[0,0,-20],"key":"e2e_sp_b","as":"$b"},{"op":"mirror","ids":["$b"],"mode":"rotate_180","swap_team":true,"center":[0,0,0]}]}
+call ec_edit {"label":"E2E goal zone","ops":[{"op":"create","from":{"trigger":{}},"at":[0,1,0],"key":"e2e_goal_trig"}]}
+call ec_edit {"label":"E2E preset","ops":[{"op":"mode.create","preset":"first_to_n","family":"arena"}]}
+call ec_read {"reads":[{"k":"gamemode"}]}
+let scr results.0.value.screens.0.actor
+call ec_edit {"label":"E2E parts","ops":[{"op":"mode.part.set","id":1,"args":{"team":"blue","screen":"${scr}"}},{"op":"mode.part.set","id":2,"args":{"team":"orange","screen":"${scr}"}},{"op":"mode.part.add","pattern":"score_on_event","args":{"team":"blue","event":"e2e_goal"}}]}
++reopen save d_proj/e2e_d.emk2
++reopen reload d_proj/e2e_d.emk2
+call ec_edit {"label":"E2E bind goal","ops":[{"op":"validate.fix","intent":"export","code":"MODE.PART.EVENT"}]}
+scoreboard ${scr}
+screentext ${scr} 0xeebef70d403dde96 Équipe ブ
+call ec_edit {"label":"E2E fix tubes","ops":[{"op":"validate.fix","intent":"export","code":"VAL.MODE.ARENA.TUBES"}]}
+call ec_edit {"label":"E2E build","ops":[{"op":"validate.fix","intent":"export","code":"MODE.GRAPH.STALE"}]}
+blocking 0
+mark full
+echo D1 undo everything, one step at a time
+undoall
+let steps undone
+expect undone >= 9
+same start
+call ec_read {"reads":[{"k":"gamemode"}]}
+expect results.0.value.parts.# = 0
+echo D2 redo everything
+redoall
+expect redone = ${steps}
+same full
+blocking 0
+echo D3 version.restore over unsaved mode changes, more undo steps before it than after it: this once closed the editor
+save d_proj/e2e_d.emk2
+call ec_edit {"label":"E2E version","return":"full","ops":[{"op":"version.save","label":"full"}]}
+expect ops.0.value.kind = manual
+let version ops.0.value.file
+call ec_edit {"label":"E2E goal 7","ops":[{"op":"mode.setting","key":"target_score","value":7}]}
+expect ok = true
+call ec_edit {"label":"E2E goal 8","ops":[{"op":"mode.setting","key":"target_score","value":8}]}
+expect ok = true
+call ec_edit {"label":"E2E restore","ops":[{"op":"version.restore","file":"${version}"}]}
+expect ok = true
+call ec_edit {"label":"E2E goal 9","ops":[{"op":"mode.setting","key":"target_score","value":9}]}
+expect ok = true

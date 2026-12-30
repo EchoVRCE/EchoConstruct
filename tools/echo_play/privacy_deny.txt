@@ -1,0 +1,8 @@
+# The deny rule: a launch runner never prints or writes a line holding any of these (case-insensitive).
+http
+://
+?
+token
+auth
+account
+user

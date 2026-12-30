@@ -1,0 +1,21 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x0ce37673305c7823	R15NetPayloadSetSpoofedAttackersNode	step	checked	yes	no	actor:7 arg1:0 component:2		arg1=0..4	the host checks these before the step runs
+0x36d08a1b4e01cb63	R15NetPayloadResetMaxMPSNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x43d17a3d0c6fc4c4	R15NetPayloadLockedExpression	expression	free	yes	no	actor:7 component:2	output:4		no value of its inputs can do harm
+0x4cb1131fff41d581	R15NetPayloadSetMaxMPSNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x525b3d142e6da264	R15NetPayloadNumAttackersClaimingExpression	expression	free	yes	no	actor:7 component:2	output:0		no value of its inputs can do harm
+0x53f974c804a566f8	R15NetPayloadDistAlongTrackExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x5fb5f4fa501ccaba	R15NetPayloadNumDefendersClaimingExpression	expression	free	yes	no	actor:7 component:2	output:0		no value of its inputs can do harm
+0x66f83856b7c184ec	R15NetPayloadDirectionMovementStateExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0x67d0334e1f541253	R15NetPayloadSetIrreversibleNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x7641eb199b1dad6e	R15NetPayloadCurrentDirectionExpression	expression	free	yes	no	component:2 actor:2	output:2		no value of its inputs can do harm
+0xa40fd887b1680486	R15NetPayloadClaimStateExpression	expression	free	yes	no	actor:7 component:2	output:2		no value of its inputs can do harm
+0xab9297cc6883603e	R15TrackPointDistanceAlongTrackExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0xac1f7a845ad0c033	R15NetPayloadSetAutoDriveNode	step	free	yes	no	actor:2 arg1:4 arg2:1 component:2			no value of its inputs can do harm
+0xbe7dc9023947b4df	R15NetPayloadResetToStartNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc54dc58b8adf835a	R15TrackPointTrackLengthExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0xc8be4d9f46625354	R15NetPayloadIsAutodriveExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0xd7d621b39ddb298c	R15NetPayloadIsPausedExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0xe388202540e90c03	R15NetPayloadSetLockedNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0xe503a7e5d760e2c9	R15NetPayloadSetSpoofedDefendersNode	step	checked	yes	no	actor:2 arg1:0 component:2		arg1=0..4	the host checks these before the step runs
+0xebbafd0b580f587b	R15NetPayloadSetPausedNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm

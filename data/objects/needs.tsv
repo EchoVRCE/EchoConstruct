@@ -1,0 +1,23 @@
+# What each object kind needs to work (FW design 2.1). Census rows (required components) are derived at run time
+# and never typed here. Subjects name card fields; load refuses an unknown one as NEEDS.DATA.SUBJECT with file:line.
+# kind pending:<what the user does meanwhile>: a need the editor cannot bind to objects yet. It is never evaluated
+# per object; Problems lists it once as Info with that sentence, only on levels its check applies to (a script
+# check: levels with scripts, FWR-37). The evidence and the fix path are a comment above the row (FWR-29).
+kind	id	check	subject	severity	fix	fix_arg	evidence	sentence
+CEventCR	TRIGGER.SHAPE	owns-shape		warning	open-panel	inspector	V	It has no zone, so nothing can enter it. Give it a size in Details.
+CEventCR	TRIGGER.LISTENER	listener	CEventCR.enterevent+exitevent	warning	pick	event	V	Nothing happens when a player goes in. Pick what should happen, or delete it.
+CCheckpointCR	CHECKPOINT.SHAPE	owns-shape		warning	open-panel	inspector	V	It has no zone, so players can't reach it. Give it a size in Details.
+CR15KillVolCR	KILL.SHAPE	owns-shape		warning	open-panel	inspector	V	It has no zone, so it never hurts anyone. Give it a size in Details.
+CR15KillVolCR	KILL.DPS	field-set	CR15KillVolCR.dps	warning	set-default	100	V	It does no damage. Set the damage above zero.
+CR15FlagBaseCR	GOAL.TEAM	field-set	CR15FlagBaseCR.teamid	warning	pick	team	V	It belongs to no team, so nobody scores there. Pick its team.
+CR15FlagBaseCR	GOAL.DISC	level-role	disc:1	warning	place-kit	arena_match	R	The map has no disc to score with. Add one.
+CR15NetCaptureVolumeCR	CAPTURE.SHAPE	owns-shape		warning	open-panel	inspector	V	It has no zone, so nobody can take it. Give it a size in Details.
+CAmbientSoundCR	AMBIENT.SOUND	field-set	CAmbientSoundCR.soundevent	warning	pick	sound	V	It has no sound to play. Pick one.
+CPlatformCR	PLATFORM.SCRIPT	script		warning	attach-graph	moving_platform	A	Nothing makes it move. Give it a script that does.
+CR15ButtonInteractCR	BUTTON.LISTENER	listener	CR15ButtonInteractCR.pressedevent	warning	pick	event	V	Nothing happens when a player presses it. Pick what should happen, or delete it.
+# TELEPORT.DESTINATION evidence: no component in the game marks a teleport. The cards and the game's type list
+# (data/echo_symbols.tsv) have no CR15TeleportCR; stock levels move players with R15TeleportPlayerNode script nodes.
+# The Teleport an object starter (data/templates/graphs/starters.tsv) keeps its destination in x, y and z on node 3,
+# but a placed copy carries no record of that starter, so the editor cannot tell which scripts are teleports.
+# Fix path: record the starter key when a starter is placed, then make this row starter-param teleport.x+y+z on it.
+pending:The editor cannot tell yet which scripts are teleports, so check each teleport's destination yourself: set x, y and z on its script in the Graph panel.	TELEPORT.DESTINATION	starter-param	teleport.x+y+z	warning	pick	point	A	A teleport needs a destination in the level.

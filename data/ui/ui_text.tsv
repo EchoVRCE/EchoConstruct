@@ -1,0 +1,785 @@
+# EchoConstruct UI text: key<TAB>text[<TAB>shortcut]. Every tooltip, hint and menu help line comes from here.
+# Plain language for players who make maps, not engine developers.
+menu.file.open_level	Open one of the game's own levels as the starting point for a new map.
+menu.file.open_level.none	No levels found. Check the game data folder.
+menu.file.open_project	Open a map you saved earlier.	Ctrl+O
+menu.file.import_model	Bring in a model made in Blender or another tool: .glb, .gltf, .obj, or .blend when Blender is installed.
+menu.file.save	Save the map.	Ctrl+S
+menu.file.save_as	Save the map under a new name.	Ctrl+Shift+S
+menu.file.exit	Close the editor. If you have unsaved changes, you are asked about them first.	Alt+F4
+menu.edit.undo	Undo the last change.	Ctrl+Z
+menu.edit.redo	Redo the change you just undid.	Ctrl+Y
+menu.edit.duplicate	Make a copy of the selection and select the copy.	Ctrl+D
+menu.edit.delete	Delete the selection. Undo brings it back.	Del
+menu.view.frame	Move the camera to the selection, or to the whole level when nothing is selected.	F
+menu.view.reset_layout	Put Scene, Details and the Library back and close the other windows.
+menu.view.layout_simple	Show only the panels a first map needs: Viewport, Scene, Inspector, Getting started and Problems. The View menu opens any other.
+menu.view.layout_full	Show every panel: the scripting, gamemode, content and console panels as well.
+menu.file.new_template	Start a new map from one of the game's levels. It gets its own name, so the original level is not replaced.	Ctrl+N
+menu.file.recent	Open a map you saved recently.
+menu.file.export	Make the map file for the game, for PC, Quest or both.	Ctrl+E
+menu.file.play	Build the map and start Echo VR in it.	Ctrl+P
+menu.edit.cut	Copy the selection and delete it. Paste puts it back.	Ctrl+X
+menu.edit.copy	Copy the selection, with everything attached to it.	Ctrl+C
+menu.edit.paste	Paste what you copied, in the same place it was.	Ctrl+V
+menu.edit.select_all	Select every object that is not hidden.	Ctrl+A
+menu.edit.deselect	Clear the selection. During a drag, cancel the drag instead.	Esc
+menu.help.shortcuts	List every keyboard shortcut.	F1
+menu.help.about	What this editor is.
+menu.help.user_guide	Open the guide: every job in the editor, step by step.
+menu.level_name	The name your map is exported and played under. Leave it empty to use the project's name. It never renames the level you started from.
+menu.level_name.stock	This is one of the game's own level names: the exported map would replace that level for everyone who installs it.
+newmap.intro	Pick a level to start from. Your map gets its own name, so the original stays as it is.
+newmap.missing	Not found in the game data folder.
+newmap.name	The new map's name: lower-case letters, digits and _, starting with a letter.
+newmap.copy	The game level you pick, with everything in it, under your map's name.
+newmap.no_templates	No blank map templates were found beside the editor (templates folder).
+newmap.parent	The level the game loads first, under your map. global_mp suits arena, combat and social maps.
+newmap.host	A stock level that loads your map as one of its sections. Play starts that level, and it loads your map in place of the section you choose.
+newmap.replaces	The section of the host level your map takes the place of. The host loads your map wherever it loaded this section.
+newmap.host_copy	The default. Your map ships under its own name with a custom copy of the host (and of the host's other sections) that loads it. The game's own host stays untouched, and Play starts the copy.
+newmap.replace_in_place	Your map ships under the section's stock name, so every load of the stock host gets your map in place of that section, for everyone who installs it.
+about.text	A map and game-mode editor for Echo VR, made for its community.
+menu.view.volumes	Show the box around the whole level in the viewport.
+menu.view.cycle_visibility	Switch the viewport between In-game, Editor and Everything.	G
+view.mode.in_game	Exactly what the game draws in a match: no markers, gizmos or selection outlines. Captures always use it.
+view.mode.editor	What the game draws, plus the markers, reflection points and areas switched on below.
+view.mode.everything	Editor, plus the objects the game does not draw at rest, striped pink so they are never taken for game content.
+view.layer.backdrop	The level's own scene meshes around the play space (strips, panels, sky). Click one to see what it is; Game View always shows them.
+view.layer.markers	The grid, the axes and a box for every object without a mesh: spawn points, triggers, lights.
+view.layer.reflection_probes	A cross where each reflection point sits.
+view.layer.lighting_volumes	The box of each area with finished lighting.
+view.layer.volumetric_lights	The wire box of every soft light block. The selected one keeps its wire box when this is off.
+view.layer.light_shafts	The light in the air that soft light blocks make, drawn the way the game draws it. Game View always shows them.
+view.layer.dim_layers	Draws the level's read-only layers (the war room under a combat map) greyed and darker, so the level's own content stands out. Off: every layer looks as in game.
+view.layer.hidden_in_game	Objects the game only shows when a script or animation drives them. Only in Everything, striped pink.
+hierarchy.hidden_in_game	Not drawn in the game at rest (a script or animation shows it). The viewport shows it only in Everything, striped pink.
+help.fly	Fly the camera	Right mouse + W A S D, Q E down/up
+help.orbit	Orbit around the view centre	Alt + left mouse
+help.pan	Pan the camera	Middle mouse
+help.zoom	Zoom in and out (fly speed while flying)	Mouse wheel
+help.frame	Frame the selection, or the level when nothing is selected	F
+help.tools	Move, rotate, scale tool	W, E, R
+help.select	Select; add to the selection; add or remove	Click, Shift+click, Ctrl+click
+help.faces	Cut faces: pick faces to split off or delete	T
+help.measure	Measure the distance between two points	M
+help.edit	Duplicate, delete	Ctrl+D, Del
+help.cancel	Cancel a drag and put things back	Esc
+help.undo	Undo, redo	Ctrl+Z, Ctrl+Y
+help.save	Save	Ctrl+S
+toolbar.undo	Undo the last change.	Ctrl+Z
+toolbar.redo	Redo the change you just undid.	Ctrl+Y
+toolbar.move	Move tool: drag the arrows in the viewport to move the selection.	W
+toolbar.rotate	Rotate tool: drag the rings in the viewport to turn the selection.	E
+toolbar.scale	Scale tool: drag the handles in the viewport to resize the selection.	R
+toolbar.faces	Face mode: click a prop, then pick its faces to split off or delete.	T
+toolbar.measure	Measure: click two points in the viewport to see the distance between them, in metres.	M
+toolbar.space	Switch between moving along the world axes and the object's own axes.
+toolbar.snap	Snap moves, turns and resizes to fixed steps.
+toolbar.volumes	Show every trigger, checkpoint and kill volume, not just the selected actor's.
+toolbar.add_trigger	Add a trigger zone in front of the camera. Pick what happens in Details.
+toolbar.snap_move	Move step, in metres. Drag or double-click to type.
+toolbar.snap_angle	Rotation step, in degrees. Drag or double-click to type.
+toolbar.snap_scale	Scale step. Drag or double-click to type.
+toolbar.visibility	What the viewport shows: In-game, Editor or Everything, and which markers.	G
+toolbar.frame	Move the camera to the selection, or to the whole level when nothing is selected.	F
+toolbar.export	Save the map as one .kfclvl file for the game.
+toolbar.play	Export the map, install it and start Echo VR offline, straight into it.
+status.bake_needed	These objects were added, moved or edited since the lighting was last finished. Click to select them; Finish lighting brings them up to date.
+status.no_level	No level open. Use File > Open Level to start.
+viewport.empty	Start a new map from one of the game's levels, open a map you saved, or import a model to place in a new map.
+viewport.controls_hint	Click to select  ·  W E R to move, rotate, scale  ·  Right mouse + WASD to fly  ·  Alt + left mouse to orbit  ·  Middle mouse to pan  ·  F to frame
+hierarchy.empty	Open a level to see everything in it listed here.
+hierarchy.search	Type part of a name or a kind (for example "prop") to find matching objects.
+hierarchy.no_match	Nothing matches the search.
+inspector.empty	Select something in the Scene or the Viewport to see its settings.
+inspector.advanced	Also show engine details: the object's internal id and every component field, including fields with no friendly name yet.
+level_rules.empty	Open a level or project to set its name, parent level and game mode.
+level_rules.name	The map's name: what Export and Play use. It is the same name as in the menu bar.
+level_rules.parent	The level this map loads under. Multiplayer maps use r14_glb_global_mp: it carries the player bodies, HUD and network objects.
+level_rules.parent_other	Stock combat maps sit under the War Room. Anything else is only for maps you know need it.
+level_rules.mode	The game mode Play starts and the map file lists first.
+level_rules.variant	Which version of the mode the game starts: public, private, tournament, with AI players and so on. Pick Own game type... to type any other name.
+level_rules.custom	Any game type name the game accepts, for example echo_arena_private. Letters, digits, _ and . only. Press Enter to use it; clear it to go back to the public mode.
+level_rules.custom_known	Known game type:
+level_rules.custom_novel	EXPERIMENTAL: the game takes an unknown game type for none of arena, combat or social; matchmaking will not find it. Use it for private or offline play, and pick the family it should behave as.
+level_rules.custom_invalid	A game type uses only letters, digits, _ and . (at most 63 characters).
+level_rules.mode_inferred	Not chosen yet: picked from what the map contains (goals mean Arena, a trigger binding means Combat).
+level_rules.spawns	Spawn points per team, up to 16 each. Add more from Library > Gameplay.
+level_rules.pieces	What the game mode looks for in the map. Click a row to select it.
+level_rules.score	Score limit and round time are not stored in the level. The game mode reads them from balance files: Combat from <map name>_map_settings, Arena from mp_arena_rules. Values changed here ship inside the map file; hover a name for what it does.
+content.empty	Props you can place will be listed here. Drag one into the viewport to add it.
+content.search	Show only the props whose name or level contains these letters.
+content.category	Show one kind of prop, or every kind.
+content.scope	Show props from every level, only the open level, or only the other levels.
+console.empty	Messages from the editor appear here.
+console.no_corpus	The editor has no copy of the game's files yet. Click File, New map to make one.
+issues.empty	Problems with the map will be listed here, each with a button that shows you where.
+issues.clean	No problems found. Export and Play are ready.
+issues.no_match	No problem matches the search and filters.
+issues.fix	Fix this problem. One Undo takes the fix back.
+issues.go_to	Open the place where you fix this by hand.
+issues.copy	Copy the problem's code, its words and every detail, to paste into a report.
+issues.check_again	Check the map again now. Problems are listed for the Export or Play choice beside this button.
+issues.filter.errors	Show or hide errors. Export and Play stay blocked while any error is listed.
+issues.filter.warnings	Show or hide warnings: things that work but may not look or play as you expect.
+issues.filter.info	Show or hide notes about the map that need no action.
+issues.search	Show only problems whose text contains this.
+issues.show_me	Select the objects this problem is about and frame them in the viewport. Clicking the sentence does the same.
+fix.add_spawns	Add spawn points
+fix.restore_kit	Restore
+fix.add_components	Add missing parts
+fix.prop_collision	Make it solid
+fix.reload_texture	Reload picture
+fix.delete_unused_materials	Delete unused
+fix.audio_distance	Set distance
+fix.build_mode_graph	Build
+fix.unbuild_mode_graph	Remove old rules
+fix.remove_part	Remove part
+fix.add_server_gate	Let only the host count it
+fix.move_to_top	Move to top
+fix.make_movable	Make movable
+fix.give_free_spawn_ids	Give free ids
+fix.send_event	Send the event
+fix.remove_script_node	Remove node
+toolbar.play_status	What Play or Export is doing now. Click it for the steps; the Log in Help has the details.
+play.stop	Close the game that Play started.
+export.full_rebake	Off (default): Export finishes the lighting only for objects that changed and keeps the rest; with nothing changed it uses the lighting as it is. On: Export lights every surface again. Objects set to Keep original lighting keep the game's lighting either way.
+play.bake_before_play	On: Play first finishes the lighting if your changes made it out of date (a quick look never reaches the game). Off: Play starts at once with your last finished lighting while it still fits the placed props, else the original lighting; a blank map, or a map with an import that is not baked yet, still bakes first.
+play.cancel	Stop after the current step. Nothing is launched once you cancel.
+play.without_bake	Another program (a test run, or your other editor window) is using the GPU, so finishing the lighting waits. Play now with your last finished lighting instead; lighting the map can't do without still waits.
+play.map_name	The name players see and load. Lowercase letters, numbers and _, starting with a letter. Give a changed stock level a new name so it never replaces the original.
+play.map_name_invalid	Use lowercase letters, numbers and _, starting with a letter (up to 63 characters).
+play.map_name_override	This is the stock level's own name: while this map is the active one it replaces that level in the game.
+play.game_mode	The game mode Play starts. Social needs no teams or goals.
+play.idle	Press Play to export the map, install it and start Echo VR in it. Export saves the map file only.
+play.failed_hint	Check map says what went wrong, and the Log in Help has the game's own lines.
+play.show_in_folder	Copy the exported map's full path to the clipboard.
+play.no_game	Echo VR was not found on this PC. Set its folder in Settings.
+play.install_loader	Copy the editor's own map loader into the game. You are asked first.
+play.install_loader_confirm	Copy EchoMapLoader.dll into the game's plugins folder now.
+play.install_loader_cancel	Leave the game unchanged. Play needs the map loader, so it stays off until it is installed.
+play.check_again	Look at the game folder again, after installing something.
+play.empty	Open a level to play it or export it.
+settings.game	The Echo VR folder, the one that holds bin\win10\echovr.exe. Leave it empty to use the one the Oculus app installed.
+settings.maps	Export copies maps here and EVR-Runtime loads them from here: bin\win10\plugins\echomaps\maps in the Echo VR folder. A map's file name must be its level name. The editor creates the folder when it is missing.
+settings.browse	Choose the folder.
+settings.automatic	Go back to the folder found automatically.
+settings.author	Your name, written into every map you export.
+settings.check_game_version	On: Play launches any echovr.exe without asking. Off: Play asks first when echovr.exe differs at a place the map loader hooks in, and names each one (patches elsewhere in the exe pass; another version may not load maps, or may crash).
+settings.allow_unbaked_movables	Experimental. On: when Play doesn't finish the lighting first, imports without finished lighting go in as movable objects; in game they are not lit correctly yet (black or overbright, no texture). Off: Play bakes lighting first whenever an import is not baked.
+settings.launch_args	Extra arguments added to the end of every Play launch, after the editor's own, for example -noovr. Separate them with spaces; put an argument with spaces in double quotes.
+settings.project_launch_args	On: Play adds the options typed here to the ones above, which always count. They are saved with the map. Because maps get passed on, only -noovr, -windowed and -capturevp2 work here; type any other option above.
+console.source_editor	Show the editor's own lines.
+console.source_loader	Show the map loader's lines from the game.
+console.source_game	Show the game's log lines.
+console.follow	Keep the newest line in view.
+console.copy	Copy the lines shown to the clipboard.
+console.clear	Remove every line from the Log.
+hierarchy.no_actors	This level has no objects yet.
+hierarchy.layers	The levels the game loads together with your map. You can look at them here, but not change them, and an export leaves them out.
+hierarchy.layer_eye	Hide it here. The game still loads it, and the sun button decides about its light.
+hierarchy.layer_bake	Let this level cast shadows and bounce light on your map. After a change, finish the lighting again.
+hierarchy.filter	Choose which kinds of objects to list, and whether to group them into folders by kind.
+hierarchy.filter.show	Show these kinds
+hierarchy.group_by_type	Sort top-level objects into a folder per kind. Folders are for browsing only; the game never sees them.
+hierarchy.collapse	Close every folder and every expanded object.
+hierarchy.eye	Hide or show this object and everything under it in the viewport. Editor only: the game still shows it.
+hierarchy.lock	Lock this object so it cannot be moved, renamed or edited by accident. Editor only.
+hierarchy.rename	Give this object a name you will recognise. The name is saved with your project; the game is not affected.	F2
+hierarchy.unparent	Move this object out from under its parent. Its position in the world stays the same.
+hierarchy.duplicate	Make a copy of the selected objects.	Ctrl+D
+hierarchy.delete	Delete the selected objects.	Del
+hierarchy.folder.select	Select every object in this folder.
+hierarchy.mesh_group	Mesh
+hierarchy.reparent.loop	An object cannot be moved under itself or under one of its own children.
+inspector.name	The name shown in the Scene. Type a new one and press Enter; clear it to go back to the automatic name.
+inspector.multi	objects selected; this shows the one picked last.
+inspector.host.game_disc.label	Game disc
+inspector.host.game_disc	The disc the arena's game logic uses (the level's game_frisbee): kick-off, respawn, possession and the spectator camera all follow this one. The game needs it, so it can't be deleted; hide or move it instead.
+inspector.host.level_disc.label	Level disc
+inspector.host.level_disc	A disc this level ships with besides the game disc. The game mode may rely on it, so it can't be deleted; hide or move it instead.
+inspector.host.extra_disc.label	Extra disc (physics copy)
+inspector.host.extra_disc	A physics copy of a disc: it can be grabbed, thrown and bounced, and it is networked in multiplayer. Untested in game: whether a goal scored with this copy counts, and whether kick-off and respawn reset it (the disc's own script decides which disc it is and raises the score event). It deletes like any object.
+inspector.host.required.label	Required by the game mode
+inspector.host.required	The game mode looks this object up when the level loads (a goal or the disc), so it can't be deleted; hide or move it instead.
+inspector.host.copy.label	Copy of a gameplay object
+inspector.host.copy	A copy of a goal or disc. On a server that supports custom maps an added goal counts, and an added disc scores when the map's scripts run the match. Nobody has seen either score in the game itself yet. It deletes like any object.
+inspector.position	Where the object is in the world, in metres (X, Y, Z). Drag a number or double-click to type one.
+inspector.rotation	How the object is turned, in degrees around X, Y and Z.
+inspector.scale	How big the object is along X, Y and Z. 1 is its normal size.
+inspector.parent	The object this one hangs under. Moving the parent moves this one with it.
+inspector.parent.none	None (top level)
+inspector.components.none	Nothing but a position.
+inspector.field.edit	Type a new value and press Enter to apply it.
+inspector.name_source	Where the name shown for this object comes from.
+inspector.source.recovered	The game's own name for it
+inspector.source.generated	Made from its kind and mesh (no name was recovered)
+inspector.source.renamed	Renamed by you in this project
+inspector.make_lods	Makes levels with half, a quarter and an eighth of the triangles, drawn further away. The game sets no rule for the distances: these are our choice, from the size of the model.
+kind.point	A marker with only a position: spawn spots, navigation points and anchors.
+kind.group	Holds other objects. Moving it moves everything under it.
+kind.static_mesh	Level geometry that does not move: walls, floors and trim. Objects that share a mesh number look the same.
+kind.prop	A placed model that can move or be scripted. Objects that share a mesh number look the same.
+kind.model	A full model with its own materials.
+kind.animated_model	A model that plays animations.
+kind.effect	A particle effect such as sparks, glow or smoke.
+kind.script	Game logic that runs in the level.
+kind.event	Sends a game event when something happens.
+kind.list	A list of objects that scripts use.
+kind.disc	The disc players throw.
+kind.camera	A spectator camera.
+kind.grab_point	Something players can grab.
+kind.ui_panel	An in-world screen or menu.
+kind.platform	A surface players stand on or launch from.
+kind.lod_region	Controls how much detail is drawn in an area.
+kind.team	An object that belongs to a team.
+kind.gameplay	A spawn point, goal or other piece the game mode uses.
+menu.gameplay.trigger_volume	Add a trigger zone in front of the camera. Pick what happens in Details, and drag the box handles to size it.
+menu.gameplay.teleport	A teleport pad. It can also be where players appear. It goes in front of the camera: a spawn orb, selected, and the spot it sends players to, 4 m to its side. Move either one with the gizmo.
+menu.gameplay.spawn_blue	Add a blue team spawn point beside an existing one, numbered for you. Move it with the gizmo.
+menu.gameplay.spawn_orange	Add an orange team spawn point beside an existing one, numbered for you. Move it with the gizmo.
+menu.gameplay.spawn_spectator	Add a spectator spawn point beside an existing one, numbered for you. Move it with the gizmo.
+menu.gameplay.spawn_social	Add a social (lobby) spawn point beside an existing one, numbered for you. Move it with the gizmo.
+menu.gameplay.gamemode	Open Map settings > Game mode, where you choose this map's game mode and see what it still needs.
+menu.gameplay.audio	Sounds from the game's own banks: a looping ambient sound, or a silent point that scripts play sounds on.
+menu.gameplay.ambient_sound	A looping sound from the game's own banks, heard within its audible distance. Change the sound or the distance later in its Ambient sound card.
+menu.gameplay.sound_point	An emitter with no sound of its own: a script plays sounds on it (Send Sound Event At Point).
+menu.gameplay.kiosk	A whole kiosk from one of the game's own levels, with its screen, buttons and scripts. The ones named picture only do nothing.
+menu.gameplay.button	A pressable button copied from a stock button in the game's own kiosks, without the kiosk's screen or scripts. Pick its Press event in the Button card, then listen for it with an On Event graph.
+menu.gameplay.screen	An in-world screen copied from one of the game's own screens. Double-click it to add text, boxes and pictures on the Screen page; the first change gives it a page of its own.
+guide.missing	The user guide was not found. Keep the docs folder beside the editor; the guide belongs here:
+guide.unreadable	The user guide is there but could not be read:
+guide.jump	Jump to a section
+guide.jump.tip	Every section of the user guide, in order.
+guide.step_link	Read about this step in the user guide.
+menu.help.setup	Run setup again: the game folder, the game data, the plugins and the script tools.
+setup.welcome	Welcome to EchoConstruct, a map editor for Echo VR. A few steps get you from here to your first map: find Echo VR, copy its game data for the editor, check the plugins Play needs, and pick a map to start from.
+setup.welcome_steps	Setup only reads the game folder; it never changes it without asking. Copying the game data takes a few minutes and needs about 16 GB of free disk space.
+setup.game_missing	Echo VR was not found on this PC. Choose its folder: it is named ready-at-dawn-echo-arena and holds bin\win10\echovr.exe.
+setup.unknown_build	The editor was made for one Echo VR build. Maps may still open, but Play and the map loader may not work with this one.
+setup.browse	Choose the Echo VR folder yourself: the one that holds bin\win10\echovr.exe.
+setup.data_needs_game	Choose the Echo VR folder first; the game data is copied from it.
+setup.data_intro	The editor reads the game's levels, models and textures from its own copy of the game data, kept in the extract folder (the step before). The game folder is only read.
+setup.extract_folder	Choose where the copy of the game data goes. The editor makes a folder named EchoConstruct Extract inside the folder you choose and only ever writes, replaces or deletes inside that one.
+setup.copy_intro	EchoConstruct works on its own copy of Echo VR's files. Your game stays as it is.
+setup.copy_running	You can close this window; the copy goes on. When it is done, this window shows the maps you can start from.
+setup.data_modified	Your Echo VR was changed by a mod or another tool. The copy takes it as it is.
+setup.data_stale	The saved copy was made from different game data (the game was updated or repaired), so it is copied again.
+setup.cancel	Stop copying. Nothing is lost: Continue carries on from where it stopped.
+setup.extract	Copy the game data into the editor's folder. You can keep using the editor while it runs.
+setup.plugins_intro	Play starts Echo VR with your map. That needs EVR-Runtime, which comes from the Echo VR community and is not part of the editor. Settings > Game installs it. Making and exporting maps works without it.
+setup.toolchain_intro	Optional. Only custom scripts on Quest need Microsoft's C++ compiler (the free Build Tools). PC maps don't, with or without scripts.
+setup.skip_toolchain	Skip this. You can install the script tools later in Settings > Game.
+setup.start_needs_data	Copy the game data first (the Game data step); templates are built from it.
+setup.start	You are ready. Start a new map from one of the game's own levels, then save it as your project.
+start.intro	The order of work for a new map. Each step ticks itself when it is done.
+start.panel.tip	The steps from a new map to a map the game can load.
+start.game_data	Copy the game data
+start.game_data.tip	Open Settings: they find Echo VR and copy the game files the editor builds maps from.
+start.open_map	Make or open a map
+start.open_map.tip	Start a new map from one of the game's levels or from scratch.
+start.save_project	Save it as a project
+start.save_project.tip	Choose where the project lives. After that, Save keeps your work there.
+start.place_something	Place something
+start.place_something.tip	Open {panel} to find props to place.
+start.place_hint	Drag a prop from {panel} into the map.
+start.game_mode	Set up the game mode
+start.game_mode.tip	Open {panel}: the mode, its rules and the parts it needs.
+start.game_mode.none	No game mode chosen yet. Click empty space, then pick one under Game mode.
+start.lighting	Finish the lighting
+start.lighting.tip	Finish the map's lighting now. Play and Export do it for you when it is out of date.
+start.lighting.none	Play and Export finish the lighting for you.
+start.lighting.no_dxr	No ray-tracing graphics card: Play uses the level's own lighting.
+start.fix_problems	Fix the problems
+start.fix_problems.tip	Apply every fix that adds or repairs without deleting your work (one undo step), or show the problems that need you.
+start.play	Play it
+start.play.tip	Start Echo VR on this map.
+start.export	Export it
+start.export.tip	Write the map file the game and other players load.
+start.needs_setup	Finish setup first.
+start.needs_map	Make or open a map first.
+setup.link_missing	The download link is not set yet in this build of the editor. Ask in the Echo VR community where to get it.
+url.nevr_releases	https://github.com/EchoTools/nevr-runtime/releases
+menu.file.bake	Finish the lighting and reflections at full quality, so the map looks here the way it will look in the game.	Ctrl+Shift+B
+menu.file.bake_preview	A quick, rougher version to look at here. Play and Export never use it: they finish the lighting at full quality.
+menu.file.fit_probes	Places up to 64 reflection points in the open space of this layout, replacing the level's own. Use it for a new or much-changed layout. Undo brings the previous points back.
+menu.view.stale_lighting	Stripe the objects whose lighting is not finished. New and moved objects look dark until you finish the lighting. Off: no stripes; each shows its last finished lighting.	Ctrl+Shift+H
+toolbar.bake	Finish the lighting and reflections now, at full quality. Moving objects never starts it by itself.	Ctrl+Shift+B
+toolbar.bake_quality	A quick look here only; Play and Export always finish the lighting at full quality.
+toolbar.bake_progress	What finishing the lighting is doing. You can keep editing while it runs.
+toolbar.bake_cancel	Stop finishing the lighting. The map keeps the lighting it had.
+toolbar.lighting_fit_progress	The level's lighting is being matched to the game's own. You can keep editing; finish the lighting again when this is done.
+toolbar.lighting_fit_cancel	Stop the fit. The level keeps the lighting it had, and the next open fits it again.
+toolbar.probe_fit_progress	Reflection points are being placed to fit this layout. You can keep editing; if the layout changes before it finishes, nothing is placed.
+toolbar.probe_check_progress	Checking whether the reflection points cover this layout. Any problem it finds shows in Check map.
+toolbar.probe_job_cancel	Stop placing or checking reflection points. They stay as they were.
+viewport.bake_row	Click to finish the lighting now, at full quality. New and moved objects look dark until then.
+viewport.custom_map_lighting	This map was made from a template, so the game has no lighting of its own for this level to compare with. The finished lighting is up to date: this view, Play and Export all use it. Edits that change the lighting turn this row amber until you bake again.
+toolbar.collision	Show the level's collision: what players and bullets hit. Orange is smoothing collision no object owns; click it to select, move or delete it.
+menu.view.collision	Show the level's collision in the viewport. Orange lines are smoothing collision no object owns; click one to edit it.
+menu.edit.add_smoothing	Add invisible collision that smooths a wall or an edge. It goes in front of the camera, ready to move.
+menu.edit.add_smoothing.box	A solid 1 m block of collision that blocks everything.
+menu.edit.add_smoothing.panel	A thin 2 m by 2 m sheet of collision that blocks everything, facing the camera.
+slab.position	Where its centre is, in metres.
+slab.rotation	How it is turned, in degrees around each axis.
+slab.size	Its width, height and thickness, in metres.
+slab.collision	What it stops. Blocks everything is right for smoothing a wall.
+slab.delete	Remove this collision from the level. Undo brings it back.
+menu.gameplay.objective	Add a stock combat objective: a capture point with its zone, or a payload cart with its track. Right-click the viewport to place one on a surface.
+menu.add_light.point	Add a light that shines in every direction from one point, on the surface you clicked or in front of the camera.
+menu.add_light.spot	Add a light that shines in a cone, like a stage light. Aim it with the rotate gizmo.
+menu.add_light.sun	Add the level's sun: light from one direction that reaches everywhere. A level keeps one sun.
+menu.add_light.directional	Add another light from one direction. The level already has its sun, so this one is a plain directional light.
+menu.viewport.add_probe	Add a reflection point half a metre off the surface you clicked. Finish the lighting to use it; Undo removes it.
+# UI redesign packets append their rows inside their own block.
+# --- P0
+kit.card_more	More actions for this card
+kit.card_help	Open the User Guide at this card
+# --- P0S
+command.search	Search for anything you can do, open or add.	Ctrl+K
+command.add	Add a light, a spawn point, a screen or anything else to the level.	Shift+A
+command.mode_build	Build: place, move and shape the level's objects.	Alt+1
+command.mode_light	Light & Bake: the lights, the reflection probes and baking.	Alt+2
+command.mode_script	Script: the level's script graphs.	Alt+3
+command.mode_screens	Screens: the in-game screens and their buttons.	Alt+4
+command.mode_gamemode	Gamemode: spawns, goals, objectives and the game's rules.	Alt+5
+command.mode_publish	Publish: check the level, then play or export it.	Alt+6
+command.preferences	The editor's own settings: the game folder, the lighting, the camera and the interface.
+# --- PT
+# --- P1
+topbar.menu	Every menu: File, Edit, Gameplay, Add, View and Help.	F10
+topbar.no_level	No level open
+topbar.no_jobs	No jobs running
+topbar.unsaved	Unsaved
+topbar.level	Level settings: name, parent level, launch.
+topbar.guide	Open the User Guide.
+topbar.preferences	Open Preferences.
+toolbar.snap_off	Off
+drawer.toggle	Open or close the drawer under the viewport.
+status.game_folder	The Echo VR game folder. Click to set it in Settings.
+# --- P1B
+toast.show_in_log	Open the Console, where every message stays.
+toast.dismiss	Close this notification. The Console keeps the message.
+# --- P2a
+# --- P2b
+# --- P2c
+# --- P3
+viewport.add	Add a light, spawn point, volume, sound or anything else from the catalog.	Shift+A
+library.import	Bring in a model made in Blender or another tool: .glb, .gltf, .obj, or .blend when Blender is installed.
+# --- P4
+# --- P5
+# --- P6
+# --- P6b
+# --- P7
+checks.no_level	Open or make a map first. Check map lists everything that stops Play or Export, with its fix.
+checks.for_play	List the problems that stop Play: what the game needs to load the map on this PC.
+checks.for_export	List the problems that stop Export: everything a shared map file needs.
+checks.fix_all_safe	Apply every fix that changes nothing you made by hand, as one Undo step.
+checks.no_safe_fix	Nothing listed has a safe fix
+issues.open_graph	Open the script graph at the node this problem is about.
+play.plugin_not_loaded	EVR-Runtime did not load, so the game could not load your map.
+play.plugin_not_loaded_status	EVR-Runtime did not load. Click for the fix in Settings > Game.
+play.fix_plugin_not_loaded	Fix: open Settings > Game and repair EVR-Runtime there, then Play again.
+play.show_setup	Scroll to Game setup, which says what Play still needs.
+# --- P8a
+# --- P8b
+# --- P9
+# --- PS
+# --- PSCR
+# --- P10
+# --- PREFABS
+prefab.make_into	Make this object a door, a platform or a movable object from a ready recipe. One undo step takes it back.
+prefab.save_selection	Save the selected door, platform or movable object, as you set it up, so that Make into lists it. It writes a file and doesn't change the level.
+prefab.apply_selection	Apply this saved object to every selected object, in one undo step. Its triggers can be changed afterwards on the object's Animated mover card.
+library.prefabs	Prefabs: recipes that make a placed or imported model a door, a platform or a movable object.
+graph.remove_variable	Delete this variable. Nodes that read or set it lose their link to it.
+graph.remove_key	Remove this key from the curve. A curve keeps at least one key.
+graph.remove_event	Stop listening for this event. On Event keeps at least one.
+graph.unlink	Remove the wire into this input, so the input uses its typed value again.
+graph.remove_case	Remove this case and its exit from the Switch.
+arrange.mirror	Copy the selection to the other team's side, mirrored or turned. Spawns and goals swap teams. One undo step.
+arrange.mirror.other_side	Turn the copies half a turn about the centre: exact for any model. The usual choice for arenas.
+arrange.mirror.image	Reflect the copies across the line between the two teams' sides.
+arrange.mirror.across_x	Reflect the copies across a plane facing X through the centre.
+arrange.mirror.across_z	Reflect the copies across a plane facing Z through the centre.
+arrange.mirror.turned	Make turned copies evenly round the centre, for three- or four-way levels. Teams are left as they are.
+arrange.mirror.copies	How many pieces make the full turn, the original included.
+arrange.mirror.swap_team	Blue spawns and goals become orange on the copy, and orange become blue.
+arrange.mirror.apply	Make the mirrored copies. Undo removes them in one step.
+arrange.pivot.level	The middle of the level, between the two teams' sides. A level without team sides uses the world origin.
+arrange.pivot.selection	The middle of the selected objects.
+arrange.pivot.origin	The world origin, 0, 0, 0.
+arrange.array	Make a row of copies of the selection, a fixed step apart.
+arrange.array.count	How many in the row, the original included.
+arrange.array.step	How far each copy is from the one before, in metres. Starts at the selection's width, so copies sit side by side.
+arrange.array.turn	Each copy turns this many degrees more than the one before.
+arrange.array.drop	Rest each copy on the floor under it.
+arrange.array.apply	Make the copies. Undo removes them in one step.
+arrange.scatter	Spread copies of the selection over the floor around it, clear of walls and each other.
+arrange.scatter.count	How many copies of each selected object. A crowded area takes as many as fit.
+arrange.scatter.radius	How far from the selection the copies may land, in metres.
+arrange.scatter.turn	Give each copy a random turn.
+arrange.scatter.spacing	The least distance between two copies, in metres.
+arrange.scatter.size	Give each copy a random size in the range below.
+arrange.scatter.size_range	The smallest and largest size, as a multiple of the original.
+arrange.scatter.seed	The same seed gives the same layout again; change it for a different one.
+arrange.scatter.apply	Place the copies. Undo removes them in one step.
+arrange.cancel	Close without changing anything.
+arrange.line_up	Move the selected objects so their sides or centres line up with the selection's outermost one. Needs two or more.
+arrange.spread	Space the selected objects evenly between the two outermost. Needs three or more.
+arrange.grid	Move each selected object onto the move snap grid.
+arrange.drop	Rest each selected object on the surface under it.
+arrange.on_top	Set the other selected objects on top of the one you selected last.
+arrange.beside	Set the other selected objects on the floor next to the one you selected last.
+arrange.replace	Give the other selected props the model of the one you selected last. Their place and turn stay the same.
+arrange.quest.hide	Leave the selected objects out of the Quest build. The PC build keeps them.
+arrange.quest.full	The Quest build draws the selected objects at full detail.
+arrange.quest.lower	The Quest build draws the selected objects one detail level lower, which is lighter to render.
+arrange.quest.lowest	The Quest build draws the selected objects two detail levels lower, the lightest.
+arrange.quest.auto	Clear the selected objects' Quest overrides; the export decides.
+# --- W2-SCENE
+hierarchy.preset.all	Show every object in the Scene list.
+hierarchy.preset.gameplay	Show only gameplay pieces: spawn points, goals and the disc, triggers, teleports and combat objectives.
+hierarchy.preset.lights	Show only the objects that light the level.
+hierarchy.preset.sounds	Show only the objects that play sound.
+hierarchy.material	Show only the objects that draw with one material. Every material the level uses is listed, most used first.
+hierarchy.group_row	Click to select every object in this group. Right-click to ungroup it.
+scene.group	Keep the selected objects together as a named group you can select again with one click. Groups stay with the project and never change the level.	Ctrl+G
+scene.ungroup	Forget the group the selected objects are in. The objects stay where they are.	Ctrl+Shift+G
+scene.similar	Select every object of the same type and model as the selection.
+scene.same_material	Select every object that draws with a material the selection uses.
+view.bookmarks	Saved camera spots. Over the viewport, Ctrl+1 to Ctrl+9 saves the view and 1 to 9 comes back to it.
+view.bookmark.go	Move the camera to this saved spot.
+view.bookmark.save	Save where the camera is now in this slot, with its fly speed.
+view.bookmark.name	Type a name and press Enter to rename this bookmark.
+# --- W2-COST
+status.map_cost	How heavy the map is. PC: against the heaviest level of the game. Quest: against what the Quest export can combine and simplify until a headset runs it. Click for the Map cost window.
+# --- W2-PUBLISH
+publish.save_first	Save the map first: its info and picture are kept beside it, and every Export writes them into the map file.
+publish.title	The map's name for people, with spaces and capitals, at most 64 characters. It goes into the exported files and into the line for EVR-Runtime's list of maps. The file name stays as it is.
+game.team_size	How many players a server lets into each team, at most as many as its host allows. It counts on a server that supports custom maps.
+publish.author	Who made the map. Only what you type here goes into the map file.
+publish.version	The version players see, like 1 or 1.2.
+publish.auto_bump	On: after each finished Export the next one ships the next version (1, 2, 3, or 1.9, 1.10).
+publish.description	A few lines about the map: the mode, how to play, who it is for.
+publish.tags	Words that help players find the map, separated by commas (at most 8).
+publish.use_view	Takes the map's picture from the viewport camera, as the game draws it, and keeps it beside the project.
+publish.choose_picture	Uses a PNG picture of your own as the map's picture (at most 2048 x 2048 pixels).
+settings.layout_classic	The window layout EchoConstruct has always had: the menu bar, the toolbar and docked panels. Takes effect the next time EchoConstruct opens.
+settings.layout_new	The new layout: a top bar with Build, Light & Bake, Script, Screens, Gamemode and Publish modes, and a Home page. Takes effect the next time EchoConstruct opens; choose Classic to go back.
+settings.layout_restart_new	Saved. The new layout starts the next time you open EchoConstruct. Choose Classic to cancel.
+settings.layout_restart_classic	Saved. The classic layout returns the next time you open EchoConstruct. Choose New (preview) to cancel.
+settings.quest	The folder that holds the Quest game's packages. File > Open lists its levels.
+settings.quest_none	None chosen. Browse to the folder that holds the Quest game's packages.
+menu.view.frame_heading	Window layout (on restart)
+home.recent_empty	No recent maps yet. Maps you save or open show up here.
+home.no_game_data	EchoConstruct has no game files yet, so there are no levels to start from. Set up the Echo VR folder first.
+home.setup	Open the setup page: choose the Echo VR folder and extract the game files.
+home.import	Import a 3D model file. With no map open, a new map starts first and the Import window opens on it.
+home.import_pending	The Import window opens once the new map is open.
+home.clear_recent	Forget the recent maps list. The files stay where they are.
+home.preferences	Folders, layout, Play and Export, the script compiler and agents.
+# --- W3-HIDE
+hierarchy.isolate	Show only the selection and what is under it; everything else is hidden until you leave isolate. Editor only.
+hierarchy.show_all	Show every hidden object again and leave isolate. Locks stay. Editor only: the game always shows everything.
+# --- W3-VIEW
+menu.view.top	Look straight down at the selection, or the whole level, with a flat view: no perspective, so distances read true. The wheel zooms; turning the camera goes back to perspective.	Numpad 7
+menu.view.front	Look at the selection, or the whole level, from the front with a flat view.	Numpad 1
+menu.view.side	Look at the selection, or the whole level, from the side with a flat view.	Numpad 3
+menu.view.perspective	Go back to the normal 3D view.	Numpad 5
+menu.view.hide	Hide the selected objects in the editor. They still export and play; the chip in the viewport shows how many are hidden.	H
+menu.view.isolate	Hide everything except the selection, to work on it alone.	Shift+H
+menu.view.show_all	Show every object you hid.	Alt+H
+menu.view.lock	Lock the selected objects: they still show, but clicks in the viewport pass through them. Use it again to unlock.	
+menu.edit.select_similar	Select every object in this level that uses the same model as the selection (or, for objects without one, the same parts).	
+# --- W3-PROBLEMS
+status.problems	Problems that stop Play or Export, and warnings. Click to open Check map.
+# --- W3-LIBRARY
+start.add_screen	Add a screen
+start.add_screen.tip	Place a screen where you are looking, then double-click it to change what it shows.
+start.add_volume	Add a volume
+start.add_volume.tip	Place a trigger zone where you are looking. Library > Gameplay has kill zones and checkpoints too.
+start.add_file	Change a game file
+start.add_file.tip	{panel} changes one of the game's text files for this map, and Export ships your version.
+start.add_cosmetic	Change a cosmetic
+start.add_cosmetic.tip	{panel} changes the cosmetics an object shows.
+start.add_sound_point	Add a sound point
+start.add_sound_point.tip	Place a sound point where you are looking, for a script to play.
+start.add_material	Make a material
+start.add_material.tip	New material... in {panel} starts one of your own.
+start.add_model	Import a model
+start.add_model.tip	{panel} lists the models you import, where each is used and what it costs.
+start.add_tubes	Add launch tubes
+start.add_tubes.tip	Place the arena's ten launch tubes where you are looking.
+start.add_mode_part	Add a game mode part
+start.add_mode_part.tip	{panel} adds parts to this level's game mode.
+start.make_move	Make something move
+start.make_move.tip	Open {panel}: under Movement an object becomes a door, a lift or a moving platform.
+start.make_move.select	Select an object first, then use Make it move under Movement in Details.
+start.make_move.card	Movement in Details has Make it move for the selected object.
+start.add_sound	Add a sound
+start.add_sound.tip	Pick one of the game's sounds and place it where you are looking.
+start.add_script	Add a script
+start.add_script.tip	Open {panel}: a script joins events, timers and objects with the game's own nodes.
+start.add_script.hint	New script in {panel} starts one for this map.
+content.star	Star this prop: it then shows under Favourites.
+content.unstar	Remove the star: it leaves Favourites.
+content.shelf	All props, only the ones you starred, or the last ten you placed from here. Kept with the project.
+content.no_favourites	No favourites yet. Hover a prop and click its star to keep it here.
+content.no_recent	Nothing placed from the Library yet. The last ten props you place show here.
+assets.empty	No imported models yet. Bring in a .glb, .gltf, .obj or .blend file and it is listed here.
+assets.learn	Open the User Guide at importing models and materials.
+# --- W3-POLISH
+toolbar.no_selection	Select something first.
+toolbar.panels_fewer	Fewer panels: Getting started stays docked in every mode. The Panels menu still opens any other panel.
+toolbar.panels_all	All panels: every mode opens its own panels and Getting started opens on demand.
+help.rename	Rename the selected object in the Scene list	F2
+help.fov	Narrow or widen the field of view (over the viewport)	Ctrl+[, Ctrl+]
+help.snap_step	Finer or coarser snap step (over the viewport)	[, ]
+help.snap_invert	Snap on or off for one drag	Hold Ctrl while dragging
+help.app_menu	Open the app menu (new layout)	Alt or F10
+# --- W4-SNAP
+placement.random_turn	Turn each prop you drop by a random amount about its up axis. The Info line says how far.
+placement.turn_step	Turn in steps of this many degrees; 0 turns to any angle.
+placement.random_size	Size each prop you drop at random between Smallest and Largest. The Info line says the size.
+placement.size_min	The smallest random size, as a multiple of the prop's own.
+placement.size_max	The largest random size, as a multiple of the prop's own.
+placement.align	Stand each prop you drop on the surface under it: its up axis follows the slope, wall or ceiling.
+placement.vertex_snap_hint	Hold V while dragging the move handles to snap to the nearest corner under the cursor.
+placement.reset	Turn every placement option off and put the steps back.
+viewport.snap_vertex	Snap: vertex
+viewport.snap_corners	Snap: corners
+viewport.snap_surface	Snap: surface
+# --- W4-FIND
+find.text	Type part of a name to look for. Plain text in any case: * and ? match themselves. Hidden and locked objects are found too.
+find.scope	Where to look: object names, the models they draw, their materials, event names, or all of them.
+find.with	The text that takes the place of the found text.
+find.replace_all	Replace the found text in every match, as one undo step. It changes one kind at a time: Names, Models or Materials.
+find.go_to	Select this object.
+find.rename_pattern	The new name. ## is the number, with as many digits as there are #s. A name with no # gets the number at the end.
+find.rename_start	The first number.
+find.rename_selected	Rename the selected objects, numbered in Scene list order, as one undo step.
+find.rename_found	Rename every object found above, numbered in Scene list order, as one undo step.
+# --- W2-LEVEL
+level.empty	Open a level or project to set its name, parent level and backdrop.
+level.moved	The game mode, its rules, the score and the time are in Map settings > Game mode. Light and fog are in Map settings > Backdrop, sky and fog.
+level.open_gamemode	Open Map settings > Game mode: the mode, its rules, the score and the time.
+level.open_light	Switch to Light & Bake: the level light and fog.
+settings.fov	How much of the map you see at once, up and down, in degrees.
+settings.advanced_everywhere	On: Details shows every Advanced field without opening it.
+settings.experimental	These can make a map fail to load or behave oddly in the game. Leave them off unless you know you need them.
+settings.search	Search preferences
+settings.search_none	No preference matches that search.
+# --- W2-HOME
+home.continue	Opens the map you saved last, where you left it.
+home.new_blank	A level from scratch: an open floor with only what its game mode needs.
+newmap.copy_map	Copies one of your saved maps under a new name, beside it; the original stays as it is.
+home.template	Opens New map with this game mode's blank level picked; you name it there.
+home.game_mode	Opens Map settings at Game mode, where rules, teams and scoring are set.
+home.kits	Opens the Library at its ready-made sets, such as match setups, capture points and weapons.
+home.setup_fix	Opens the place that sets this up.
+home.show_me	Opens the User Guide at Make a map.
+home.welcome	New here? Three steps: start a map from a template below, place a few things, then Play it in the game from Publish. Game setup below shows anything the game still needs.
+home.density	Guided keeps the Getting started checklist beside your map in every mode; Standard opens it only when you ask.
+# --- W2-GAME
+toolbar.add_button	Add a button in front of the camera. Pick the event it sends in Details.
+toolbar.two_player_sheet	Copy the two-player test sheet, and save it beside the export when an export folder is set.
+# --- W2-COSTMENU
+menu.view.map_cost	Show or hide the Map cost window: how heavy the map is on PC and on Quest, against the heaviest stock level of each. The Cost chip in the status bar opens it too.
+# --- W5-TEMPLATES
+home.starter	Start a new map from this starter: a template with its pieces, lights and scripts already placed.
+home.my_template	Start a new map from a map you saved as a template. The template stays as it is.
+home.save_template	Keep this map, as it is on screen, as a template that new maps can start from. Your map is not changed.
+home.templates.rebuilding	Rebuilding templates from your game files...
+home.templates.setup	Templates are made from your game files. Set up the game folder first.
+# --- W5-LIGHT
+lighting.place_probes	Places reflection probes in the open space of this layout, replacing the level's own. Use it for a new or much-changed layout. Undo brings the previous points back.
+lighting.bake_reflections	Places reflection points for this layout, so the map shows its own reflections instead of the original level's. Undo brings the previous points back.
+lighting.keep_reflections	Removes this map's own reflection probes, so it uses the original level's reflections again. Undo brings them back.
+lighting.preview_baked_only	Also draws the lights set to Baked only, which the game shows only through a bake, so you can see them before you bake. Lights the current bake already holds are not drawn twice. Off: the viewport lights as the game does now.
+# --- W6-MENUS
+menu.edit.find_replace	Find objects by name or by what they use, and rename or replace them across the map.	Ctrl+H
+menu.view.placement_options	Random turn and size for the objects you place next, and whether they line up with the surface under them.
+menu.edit.face_mode	Pick single faces of the selected object. Choose Cut faces again to leave it.
+menu.view.baked_only	Show the lights set to "Finished only" here too. In the game they reach the level only once the lighting is finished.
+menu.file.save_template	Save this map as a template, to start new maps from it (File > New map). Only the map's own files are kept; nothing from the game is copied.
+menu.help.copy_diagnostics	Copy the editor's version, GPU, game files status, map name and last 50 log lines for a bug report. Your home folder reads <home>. Nothing is sent anywhere.
+menu.file.save_version	Save a named copy of this map in its Versions, to go back to later. Saving a version never changes the map you are editing.
+menu.file.versions	The versions saved for this map: see when each was made and open one.
+guide.search	Ask something, such as: how do I add a door?
+guide.search.none	No page has all of these words. Try fewer.
+guide.back	Return to the User Guide from this page.
+# --- W4-PLAY
+play.start_from	Where the game puts you when Play starts: the level's spawn points, where the viewport camera is, or a spawn point you pick. Only this Play's copy of the level moves; the project and Export stay as they are.
+play.go_to_problems	Open Check map, where each problem has its fix.
+play.open_game_log	Open the log Echo VR wrote for this Play.
+play.show_exported_file	Open the folder of the exported map with the file selected.
+# --- W4-ADD2
+toolbar.add_goal	Add a goal in front of the camera, made from a stock goal.
+add.vary_props_only	Random turn and size apply to props only. Gameplay objects, lights, sounds, zones, decals and kits place as asked.
+# --- W4-PREFS
+settings.text_size	Text and spacing size for the whole editor. Changes at once; the text is sharpest after the next start.
+settings.colour_blind	Colours that stay apart with red-green colour blindness: OK, warnings and errors, and the X, Y and Z axes. Team blue and orange are unchanged.
+settings.high_contrast	Brighter text and stronger borders.
+settings.mouse_invert_y	Moving the mouse up looks down in the viewport.
+settings.mouse_orbit_speed	How fast the viewport camera turns when you orbit or look around.
+settings.mouse_fly_speed	How fast the viewport camera moves while you fly with the right mouse button.
+settings.keys_intro	Click Rebind, then press the keys. A key another command uses is refused with that command's name. Your keys are saved in the editor's settings.
+settings.keys_press	Press the keys (Esc cancels)
+settings.keys_rebind	Give this command a different key: press it next.
+settings.keys_reset	Back to the key the editor ships with.
+settings.keys_clear	This command keeps no key.
+settings.keys_reset_all	Every command back to the key the editor ships with.
+# --- W4-SHARE
+library.share_export	Write the chosen kit or prefab as a .eckit file to share. Game objects go in by name only, never as files.
+library.share_open	Add a .eckit kit or prefab file someone shared. A kit with models needs a saved project; a taken name gets a number.
+library.save_selection_kit	Keep the selected objects as a kit of your own on the Kits shelf, to place again or share.
+library.save_kit	Save the kit. Objects of your own are left out and named in the log: a kit names the game's objects only.
+assets.remove	Remove this model from the project. Refused while an object or a saved object uses it; undo brings it back.
+menu.light.solve_lighting	Works out this level's original lighting on this PC's graphics card. Takes minutes on a fast card and hours on most. The game's own levels don't need it: theirs comes with EchoConstruct.
+menu.light.stop_solving_lighting	Stops working out the original lighting. You can start it again later.
+# FW-UX-2 lane A: why a greyed control is off (kit::BeginDisabled tips)
+why.assets.no_unused	Every asset in this project is used by the level, so there is nothing to remove.
+why.agent.ship_parts_unchecked	Still checking which script parts this would ship. Approve opens when the check ends.
+why.assets.reimport_blocked	This file can't be reimported now: its source file is missing or another import is running.
+why.card.set_by_game	The game sets this itself. The level's stored data doesn't hold it, so it can't be edited here.
+why.content.no_screen	Select a screen in the level first.
+why.cost.measuring	The level's cost is being measured now. Measure again turns on when it finishes.
+why.decal.busy	This object is locked, or an image import for it is still running.
+why.edit.gated	This part can't be changed in the current state. Its heading says what is needed first.
+why.effect.not_editable	This effect can't be changed here: its object is locked or it is a stock effect.
+why.effect.unverified	The stock values of this effect aren't confirmed yet, so they are shown read only.
+why.export.not_ready	Pick a folder, and wait for the level to finish saving.
+why.faces.busy	A face edit is still running. Wait for it to finish.
+why.faces.no_faces	This object has no faces to cut, or a face edit is still running.
+why.faces.no_material	Pick the faces first, then choose the material to give them.
+why.faces.none_picked	Pick some faces first, and wait for any face edit to finish.
+why.faces.not_ready	Select an imported model's faces first.
+why.field.covered	Another setting on this object decides this value now. Its row says which.
+why.field.no_choices	This setting is read only here, or it has no list of choices.
+why.field.read_only	This setting is read only here: the object is locked or the game sets it.
+why.find.cannot_replace	Nothing found to replace, or the found text can't be replaced in place.
+why.find.rename_found	Search for something first: nothing is found yet.
+why.find.rename_selected	Select objects and type a search text first.
+why.gpu_reset.not_ready	The graphics card is still recovering. Try again turns on once it is back.
+why.grab.not_networked	Only an object shared over the network can be grabbable. Turn on networking first.
+why.graph.arrange_needs_two	Select two or more parts of the graph to arrange them.
+why.graph.pattern_unavailable	This pattern needs parts this level doesn't have.
+why.graph.starter_unavailable	This starter can't be added to this level's game type.
+why.home.level_missing	This level's files aren't on this PC any more.
+why.import.cannot_place	Load the model first, and wait for it to finish preparing.
+why.import.file_sets_up	The file says which way is up, so this choice isn't needed.
+why.import.no_file	Choose a file first, or wait for it to finish loading.
+why.import.no_lods	This file holds no levels of detail to keep.
+why.level.kits_unreadable	The game's sound kit files can't be read, so inherited sounds can't be removed.
+why.level.none_open	Open a level first.
+why.level.parent_from_host	This level is loaded inside a host level, which sets its parent.
+why.list.cannot_add	This list is full, or the object is locked.
+why.list.first	This is already the first in the list.
+why.list.last	This is already the last in the list.
+why.material.entry_unavailable	This choice isn't offered for this material.
+why.material.image_does_not_fit	This image doesn't fit the slot, or another image is still importing.
+why.material.layers_full	This material already has the most paint layers it can hold.
+why.material.map_fixed	This map can't be replaced: the material is stock, or it has no image here.
+why.material.no_target	This material has no channel of that kind to paint into.
+why.material.no_unused	Every material in this level is in use, so there is nothing to delete.
+why.material.no_users	Nothing in the level uses this material.
+why.material.one_sided	This material's shader draws one side only.
+why.material.pass_unavailable	This material's shader has no such pass.
+why.material.pick_first	Pick a material to start from first.
+why.material.preset_unavailable	This preset doesn't fit the material's shader.
+why.material.read_only	This material is stock and read only. Make a copy to change it.
+why.material.section_unavailable	This part of the material can't be edited for its shader.
+why.material.slot_busy	An image import or a recolour is still running for this material.
+why.material.tint_busy	A recolour is still being applied. Wait for it to finish.
+why.material.value_fixed	The shader sets this value itself.
+why.menu.refused	This command is off now. The line shows why.
+why.mesh.none_picked	Select one or more models first.
+why.mode.cannot_build	The game mode can't be built yet. The message above says what is missing.
+why.mode.menu_needs	Select one or more screens first.
+why.mode.offer_unavailable	This game mode part can't be added to this level. Its row says what it needs.
+why.mode.pick_does_not_fit	The selected object isn't the kind this slot takes.
+why.mode.scoreboard_needs	Select a screen, and add the game mode's parts first.
+why.mode.stock_rules	A stock game mode keeps the game's own rules. Make a custom mode to change them.
+why.model.cannot_change	This object is locked, or its model is set by the game and can't be swapped.
+why.name.empty	Type a name first.
+why.object.locked	This object is locked. Unlock it in the hierarchy to change it.
+why.path.max_points	This path already has the most points the game allows.
+why.path.min_points	A path needs at least two points, so this one can't be removed.
+why.placement.size_off	Turn on random size to set its range.
+why.placement.turn_off	Turn on random turning to set its step.
+why.play.running	The game is starting or running. Stop it to change this.
+why.preview.none	This item has no preview to show.
+why.project.cannot_create	The project can't be created yet. The message above says what is missing.
+why.project.command_off	This command can't run now. Open a project, or wait for the current job.
+why.project.no_blank	No blank level is installed with the game files.
+why.project.no_copy	This level can't be copied into a custom host. The message says why.
+why.project.no_levels	No game levels were found. Point the editor at the game's files first.
+why.project.pick_source	Pick a level to copy first.
+why.project.tile_unavailable	This kind of project needs something that isn't here. Its tile says what.
+why.reference.none_to_clear	Nothing is picked here yet, so there is nothing to clear.
+why.reference.none_to_show	Nothing is picked here yet, so there is nothing to show.
+why.rules.bool_range	An on/off setting has no range.
+why.rules.full	This list already has the most entries it can hold.
+why.rules.untimed	This rule has no time limit in this mode.
+why.screen.adding	Open a level, and wait for the screen's level to be found.
+why.screen.not_editable	This item can't be edited on this screen.
+why.screen.order_first	This is already drawn first.
+why.screen.order_last	This is already drawn last.
+why.screen.shared	This screen shares its canvas with others. Make it unique to change only this one.
+why.selection.none	Select an object in the level first.
+why.server.not_ready	The local server isn't set up yet. Its section says what is missing.
+why.settings.automatic	This is already automatic.
+why.settings.autosave_off	Turn on autosave to set how often it saves.
+why.setup.busy	Wait for the files to finish moving.
+why.setup.cannot_open	A project can't be opened while another job is running.
+why.setup.default_in_use	The default folder is already the one in use.
+why.setup.no_back	This is the first page, or files are being extracted or moved.
+why.setup.step_waiting	Finish the step above first.
+why.setup.stopping	Stopping. This takes a moment.
+why.snap.off	Turn on snapping to set its steps.
+why.sound.no_bounds	This zone has no box to place.
+why.sound.no_sends	This zone has no sends to set a level for.
+why.sound.custom_2d	Turn on 3D to fade the sound with distance.
+why.table.new_entry_refused	That entry name can't be used: it is empty or already taken. The message beside it says which.
+why.template.busy	Wait for the template's model to finish importing or moving.
+why.template.needs	Open a level and type a template name first.
+why.track.min_points	A track needs at least two points, so this one can't be removed.
+why.tube.ends_fixed	The tube's ends follow the points it joins. Move those points to change them.
+why.value.name_invalid	Type a name that isn't already used.
+why.value.no_graph	Open a graph first.
+why.version.cannot_save	A version is being written, or the level can't be saved now.
+why.view.in_game	The game view shows the level as the game does, so this view choice is off there.
+why.vis.no_zone	Select a visibility zone first.
+# --- FW-UX-2 why tips: greyed menu items and list rows
+why.menu.no_map	Open or make a map first.
+why.menu.select_first	Select one or more objects first.
+why.menu.select_two	Select two or more objects first. The last one you select is the one the others follow.
+why.menu.select_group	Select a group first.
+why.menu.probe_fit_running	Reflection points are being placed now. Wait for that to finish.
+why.menu.probe_fit_or_map	Open a map, and wait until the reflection points are placed.
+why.menu.command_off	This command needs an open map first, and most commands also need something selected.
+why.menu.game_ui_forced	This run started with the game's UI canvases turned off, so they stay off.
+why.menu.locked	This object is locked. Unlock it in the hierarchy to change it.
+why.menu.no_users	Nothing else in the level uses this yet.
+why.menu.no_maps	This material has no maps yet. Add a map to it first.
+why.menu.no_current_map	No map is bound here yet, so there is no current map to use.
+why.menu.stock_material	Only your own materials can be deleted. The game's materials stay as they ship.
+why.menu.recent_missing	This map is no longer where it was saved.
+why.menu.stock_survey	Open a map first, and wait while the editor finds a stock one to copy.
+why.menu.no_track	There is no track under the click to add a point to.
+why.menu.bookmark_empty	Nothing is saved in this bookmark yet.
+why.menu.volume_not_offered	This volume kind is not offered in this level.
+why.list.component_present	This object already has this component, and it takes only one.
+why.list.pass_not_offered	This material's shader doesn't offer this pass.
+why.list.stock_blocked	No level the editor has read holds this game material's data, so it can't be given to the selected objects.
+why.list.none_to_select	There is nothing of this kind in the level to select yet.
+why.list.last_zone	An object stays in at least one visibility zone, so its last zone can't be taken away.
+why.menu.select_at_least_two	Select two or more objects first.
+why.menu.select_three	Select three or more objects first.
+why.menu.select_one	Select exactly one object first.
+why.menu.no_recent	No map has been opened yet. The maps you open are listed here.
+why.menu.no_branches	This node has no branches to turn off.
+why.graph.select_two_nodes	Select two or more nodes first.
+why.lods.working	The levels are being made. This takes a moment.

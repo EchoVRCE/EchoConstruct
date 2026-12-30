@@ -1,0 +1,11 @@
+# Launch tubes (FW design 3.2). Tab separated; refused as TUBES.DATA.* with file:line.
+#   kit <kit key> <why>: a kit whose members make up tubes (design 3.2)
+#   launcher <script asset> <why>: a script whose host is one tube (rule 1)
+#   shared <kit> <member> <why>: a kit member listed on every tube and moved by none (rule 0)
+kit	arena_tubes	The ten launch tubes of an arena, with their launchers, doors and screens.
+kit	arena_tubes_single	One launch tube, with its launcher, door and screen.
+# [read] arena_tubes.tsv script rows: cea83dc626035076 is hosted once per tube (10 hosts).
+launcher	cea83dc626035076	The launch tube launcher script: each object that runs it is one tube.
+# [read] arena_tubes.tsv:40 keep placed root:launcher; arena_tubes_single.tsv:39-46.
+shared	arena_tubes	bfb955ed73fafeb3	Every tube's screen script names this screen's canvas host, so it belongs to all ten tubes.
+shared	arena_tubes_single	bfb955ed73fafeb3	Every tube's screen script names this screen's canvas host, so it belongs to all ten tubes.

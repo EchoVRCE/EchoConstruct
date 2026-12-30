@@ -1,0 +1,3 @@
+# FW-AUDIO (design 3.11 item 3): the preview button beside a sound picker, once a player is installed.
+audition.play.tip	Plays this sound from the game's own banks, on this PC only. Nothing is copied into the map.
+audition.stop.tip	Stops the sound that is playing.

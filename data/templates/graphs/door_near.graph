@@ -1,0 +1,203 @@
+emk2-graph 1
+var	door_open	flag
+var	inside	int
+var	empty_for	real
+var	near	flag
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	SetVariable	220	0
+nvar	2	inside
+node	3	GetVariable	0	150
+nvar	3	inside
+node	4	AddIntegers	110	150
+lit	4	b	0	1	\0
+node	5	OnEvent	0	350
+lit	5	event	2	0000000000000000	\0
+node	6	Branch	220	350
+node	7	GreaterInteger	110	500
+lit	7	b	0	0	\0
+node	8	GetVariable	0	500
+nvar	8	inside
+node	9	SetVariable	440	350
+nvar	9	inside
+node	10	AddIntegers	330	500
+lit	10	b	0	ffffffff	\0
+node	11	OnStart	0	700
+node	12	DelayNode	220	700
+lit	12	time	1	3dcccccd	\0
+node	13	Branch	1760	700
+node	14	R15NetGameExpression	1650	850
+node	15	Branch	440	700
+node	16	GreaterInteger	330	850
+lit	16	b	0	0	\0
+node	17	GetVariable	220	850
+nvar	17	inside
+node	18	SetVariable	660	600
+lit	18	value	1	00000000	\0
+nvar	18	empty_for
+node	19	SetVariable	880	600
+lit	19	value	4	1	\0
+nvar	19	near
+node	20	R15NetSetFlag	1980	600
+lit	20	actorname	2	ffffffffffffffff	\0
+lit	20	componentname	2	ffffffffffffffff	\0
+lit	20	instanced	4	0	\0
+lit	20	localvars	4	0	\0
+lit	20	name	2	0000000000000000	\0
+lit	20	value	4	1	\0
+node	21	R15NetSetFlag	2200	600
+lit	21	actorname	2	ffffffffffffffff	\0
+lit	21	componentname	2	ffffffffffffffff	\0
+lit	21	instanced	4	0	\0
+lit	21	localvars	4	0	\0
+lit	21	name	2	0000000000000000	\0
+node	22	Branch	660	950
+node	23	SetVariable	880	950
+nvar	23	empty_for
+node	24	AddNumbers	770	1100
+lit	24	b	1	3dcccccd	\0
+node	25	GetVariable	660	1100
+nvar	25	empty_for
+node	26	Branch	1100	950
+node	27	GreaterNumber	990	1100
+lit	27	b	1	40400000	\0
+node	28	GetVariable	880	1100
+nvar	28	empty_for
+node	29	SetVariable	1320	950
+lit	29	value	4	0	\0
+nvar	29	near
+node	30	OnStart	0	1350
+node	31	DelayNode	220	1350
+lit	31	time	1	3dcccccd	\0
+node	32	Branch	550	1350
+node	33	Branch	660	1350
+node	34	GetVariable	550	1500
+nvar	34	door_open
+node	35	SetVariable	880	1350
+lit	35	value	4	1	\0
+nvar	35	door_open
+node	36	EnableCollisionNode	1100	1350
+lit	36	affectqueries	4	1	\0
+lit	36	dynamics	4	1	\0
+lit	36	enable	4	0	\0
+lit	36	model	2	5b8cc538e22ad937	\0
+lit	36	statics	4	1	\0
+node	37	EnablePlatformNode	1320	1350
+lit	37	component	2	52cf6567aec114f1	\0
+lit	37	enable	4	0	\0
+lit	37	gamespace	2	ffffffffffffffff	\0
+lit	37	type	2	e2821ac0e8dc978c	\0
+node	38	EnablePlatformNode	1540	1350
+lit	38	component	2	226f59e3a6111642	\0
+lit	38	enable	4	1	\0
+lit	38	gamespace	2	ffffffffffffffff	\0
+lit	38	type	2	e2821ac0e8dc978c	\0
+node	39	DelayNode	1760	1350
+lit	39	time	1	40000000	\0
+node	40	Branch	660	1700
+node	41	GetVariable	550	1850
+nvar	41	door_open
+node	42	SetVariable	880	1700
+lit	42	value	4	0	\0
+nvar	42	door_open
+node	43	EnablePlatformNode	1100	1700
+lit	43	component	2	226f59e3a6111642	\0
+lit	43	enable	4	0	\0
+lit	43	gamespace	2	ffffffffffffffff	\0
+lit	43	type	2	e2821ac0e8dc978c	\0
+node	44	EnablePlatformNode	1320	1700
+lit	44	component	2	52cf6567aec114f1	\0
+lit	44	enable	4	1	\0
+lit	44	gamespace	2	ffffffffffffffff	\0
+lit	44	type	2	e2821ac0e8dc978c	\0
+node	45	DelayNode	1540	1700
+lit	45	time	1	40000000	\0
+node	46	EnableCollisionNode	1760	1700
+lit	46	affectqueries	4	1	\0
+lit	46	dynamics	4	1	\0
+lit	46	enable	4	1	\0
+lit	46	model	2	5b8cc538e22ad937	\0
+lit	46	statics	4	1	\0
+node	47	R15NetFlag	440	1500
+lit	47	actorname	2	ffffffffffffffff	\0
+lit	47	componentname	2	ffffffffffffffff	\0
+lit	47	instanced	4	0	\0
+lit	47	localvars	4	0	\0
+lit	47	name	2	0000000000000000	\0
+node	48	GetVariable	550	1100
+nvar	48	near
+node	49	Branch	330	1350
+node	50	R15NetFlag	220	1500
+lit	50	actorname	2	ffffffffffffffff	\0
+lit	50	componentname	2	ffffffffffffffff	\0
+lit	50	instanced	4	0	\0
+lit	50	localvars	4	0	\0
+lit	50	name	2	0000000000000000	\0
+node	51	Branch	550	1700
+node	52	GetVariable	440	1850
+nvar	52	near
+node	53	GetVariable	2090	750
+nvar	53	near
+link	1	0	2
+link	5	0	6
+link	6	0	9
+link	11	0	12
+link	12	0	15
+link	15	0	18
+link	18	0	19
+link	19	0	13
+link	15	1	22
+link	22	0	23
+link	22	1	13
+link	23	0	26
+link	26	0	29
+link	26	1	13
+link	29	0	13
+link	13	0	20
+link	13	1	12
+link	20	0	21
+link	21	0	12
+link	30	0	31
+link	31	0	49
+link	49	0	32
+link	49	1	51
+link	32	0	33
+link	32	1	40
+link	51	0	33
+link	51	1	40
+link	33	0	31
+link	33	1	35
+link	35	0	36
+link	36	0	37
+link	37	0	38
+link	38	0	39
+link	39	0	31
+link	40	0	42
+link	40	1	31
+link	42	0	43
+link	43	0	44
+link	44	0	45
+link	45	0	46
+link	46	0	31
+data	3	value	4	a
+data	4	result	2	value
+data	8	value	7	a
+data	7	result	6	condition
+data	8	value	10	a
+data	10	result	9	value
+data	17	value	16	a
+data	16	result	15	condition
+data	48	value	22	condition
+data	25	value	24	a
+data	24	result	23	value
+data	28	value	27	a
+data	27	result	26	condition
+data	14	isserver	13	condition
+data	53	value	21	value
+data	50	value_out	49	condition
+data	47	value_out	32	condition
+data	52	value	51	condition
+data	34	value	33	condition
+data	41	value	40	condition
+comment	60	-20	-120	900	90	Door that opens when somebody comes near. Every game counts who is in the door's zone. A server that runs this script shares its own count with all players, so the door is open for everybody or for nobody, and somebody who joins late sees it as it is.
+comment	61	-20	1230	900	90	Has a server answered? Then its flag moves the door. If not, this game's own count does: a server without the map's scripts, or somebody playing alone. The wait after each slide is the slide's own time: a door sent back in the middle of a slide would jump to the other end first.

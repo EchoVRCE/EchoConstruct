@@ -1,0 +1,32 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3e800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	2	\0
+node	5	R15NetVolumeNumberOfPlayersInVolumeExpression	100	200
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	component	2	ffffffffffffffff	\0
+node	6	R15NetEnableFriendlyFireNode	600	0
+lit	6	enable	4	1	\0
+node	7	R15SetPlayerRespawnPointNode	800	0
+lit	7	actor	2	ffffffffffffffff	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	R15NetDamageableDealDamageNode	1000	0
+lit	8	actor	7	ffffffffffffffff	\0	none
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	damageamount	1	42480000	\0
+lit	8	damagesource	2	6eb64549b82e85ae	\0
+lit	8	bodypart	0	0	\0
+node	9	FreePooledActorNode	1200	0
+lit	9	scriptactor	7	ffffffffffffffff	\0	none
+data	5	output	4	a
+data	4	result	3	condition
+link	1	0	2
+link	2	0	3
+link	3	0	6
+link	3	1	2
+link	6	0	7
+link	7	0	8
+link	8	0	9

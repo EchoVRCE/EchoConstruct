@@ -1,0 +1,7 @@
+# L0 launch batch (end of W1). Run: echo_play --batch L0.tsv --install <staging copy> --out <folder>
+# Map files are looked up in L0_maps/ next to this file (X7 and D2 produce them). Unready rungs are deleted, not waited for.
+# Rungs 3-6 (override probes on the stock level mpl_arena_a, selected by ECHOMAPS_ACTIVE) were retired by A17: a map's overrides apply only while its own level loads. They are in git history.
+# One process per rung; each rung adds one change to the rung before it.
+rung	level	gametype	maps	active	expect	forbid	hold_s	timeout_s	shots	observe	flags	testmap	poses
+0	mpl_arena_a	echo_arena	-	-	cl_args,loading_global,session_start,map_loaded,in_game,spawned	already_loaded,manifest_missing,block_size,crash,vr_init_failed,timeout,exited	20	120	5,15	Control: loader plugin installed, no maps. Stock arena_a reaches in game exactly as without the plugin; EchoMapLoader.log says it found no maps.	-	-	-
+2	emk2_clone_arena	echo_arena	L0_maps/emk2_clone_arena.kfclvl	-	mount_merged,session_start,loading_map,map_loaded,in_game,spawned	already_loaded,manifest_missing,block_size,no_spawnpoints,crash,timeout,exited	20	120	5,15	ADD: the clone mounts (one MERGED line), the unlisted custom name resolves (Starting session with the clone level id), arena_a geometry in game, player spawned.	-	-	-

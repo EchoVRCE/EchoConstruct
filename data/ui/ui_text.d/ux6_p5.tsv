@@ -1,0 +1,20 @@
+# UX packet P5: Play, Export, Check map, Settings and Help. key <TAB> text [<TAB> shortcut]
+ux5.keep_full_size	Off: pictures too big for the headset are made smaller until the map fits. On: nothing is made smaller, and the map may not load.
+ux5.quest_report_file	This same page as a text file beside the Quest version.
+ux5.look_for_ndk	The Android build tools (NDK) are needed for scripts on Quest. Press this after you installed or moved them.
+ux5.online_access_key	Lets the editor upload to your web host. It is kept in Windows Credential Manager, never in the map or a settings file.
+ux5.online_public_url	Where players download from. It is only shown to you and used by Test the connection.
+ux5.online_target_file	A publish_target.json file someone shared: the host, the storage name and the web address. It never holds a password.
+ux5.online_renew	Signs the same maps again with a later end date. Players keep what they have.
+ux5.online_check	Reads every uploaded file again and says which are damaged. Changes nothing. Upload again repairs them.
+ux5.online_pieces	Sends the big files ahead of time. Players see nothing new until you publish.
+ux5.online_dry_run	Does everything but write and upload, and says what would be sent.
+ux5.picture_cap	No picture in the Quest map is larger than this on its longer side. The PC map keeps its own sizes.
+headset.save_log	What EVR-Runtime wrote down since the headset was turned on. Send it along when a map doesn't load.
+ux5.headset_level	Leaves the game's level as it is. This map then loads only from a server that asks for it by name.
+ux5.repair_records	The map file keeps notes on what each object was made from. When they are damaged, this writes them again from the map.
+ux5.test_online	Play then loads the map the way players who download it do. Nothing is uploaded.
+ux5.fix_safe	Does every fix that can't remove anything you made. One undo step.
+ux5.autosave	Writes your unsaved work to a separate file, never over your map, so a crash costs a few minutes at most.
+ux5.unlit_models	Play starts sooner, but your own models look wrong until the lighting is finished.
+ux5.bug_report	Copies the editor's version, your setup and the last Log lines.

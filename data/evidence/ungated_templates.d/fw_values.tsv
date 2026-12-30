@@ -1,0 +1,2 @@
+# FW-VALUES template rows that need no gate of their own (FW design 2.0 item 15): key <TAB> why
+value_seconds	Formats a value; the value's own gate applies (published_values evidence, one mode scanner use per part).

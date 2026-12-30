@@ -1,0 +1,2 @@
+# Door that opens after a wait needs no gate of its own (FW design 2.0 item 15): key <TAB> why
+door_timed	door_stock's own steps with a Delay and two flags before them; both forms drive the arena tube doors' platform rows.

@@ -1,0 +1,11 @@
+# The light solver's fitted values for mpl_combat_fission_pantheon. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_combat_fission_pantheon
+lights	9
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,bounce;overrides=1:InGi,bounce|2:InGi,bounce;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0217088815,0.0189257637,0.0194414612;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=f11255c85971d88f:2.73862982,3.11713958,2.20720601;source=fitted|mpl_combat_fission_pantheon
+sky	1	0.7846299	0.93778116	0.0137410965
+light	2808d9e1349c1baf	0	baked	1	0.5067	0.6698118	0.8512197	3336.2617	8	8	94.782326	4.7822747	0	2	1.365	1	1	0	4095
+light	1144d8f738d9d48b	0	both	0	2.2790046	0	0	0.06887935	3	3	90	360	0	2	0	1	0	0	4093
+light	1d31932a3188a292	0	both	0	0	0.806578	1.8003792	2.1392891	3	3	90	360	0	2	0	1	0	0	4093

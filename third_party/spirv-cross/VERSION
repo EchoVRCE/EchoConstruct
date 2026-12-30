@@ -1,0 +1,4 @@
+SPIRV-Cross vulkan-sdk-1.4.357.0 (commit 6c09849fe88c48eaed08413aa022aaa136a3a057)
+Source: https://github.com/KhronosGroup/SPIRV-Cross/archive/refs/tags/vulkan-sdk-1.4.357.0.tar.gz
+sha256 97c910326afdd44d794ce8561326fa675fd1958b27142f03295403044d639639
+Vendored files: the core parser, CFG, GLSL and HLSL backends and their headers, unmodified. LICENSE: Apache-2.0.

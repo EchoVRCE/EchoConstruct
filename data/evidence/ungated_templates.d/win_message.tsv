@@ -1,0 +1,2 @@
+# Winner on a screen needs no gate of its own (FW design 2.0 item 15): key <TAB> why
+win_message	Team wins at N's test with Message on an event's two screen steps; both parts ship ungated.

@@ -1,0 +1,7 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	R15TeleportPlayerNode	300	0
+lit	2	actor	2	41d2d7311b3a020c	\0
+link	1	0	2
+comment	100	-20	-120	800	90	Teleport player on an event: when the event happens, moves the player who sent it (the stock Player actor) to the picked point (position x, y, z; y is up).

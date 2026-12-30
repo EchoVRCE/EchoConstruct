@@ -1,0 +1,14 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x162e5cd59da77118	R15NetCaptureVolumeConversionTimeExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0x1dee45010bcac81f	R15NetCaptureVolumeResetNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x2910560808d7d310	R15NetCaptureVolumeNumClaimsExpression	expression	free	yes	yes	component:2 actor:2 alignment:0	output:0		no value of its inputs can do harm
+0x520b388cc0a7ae72	R15NetCaptureVolumePossessionExpression	expression	free	yes	yes	component:2 actor:2	output:2		no value of its inputs can do harm
+0x7ac7f2d3430fd700	R15NetCaptureVolumeUncontestedClaimExpression	expression	free	yes	yes	actor:2 component:2 alignment:0	output:4		no value of its inputs can do harm
+0x8e12b3eeca1e18fe	R15NetCaptureVolumeClaimingAlignmentConversionTimeExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xb5f0a88f12a9c59f	R15NetCaptureVolumeSetConversionTimeNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xb7a1d9bc15cfd119	R15NetCaptureVolumeLockNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xbe33d825fe71b6d0	R15NetCaptureVolumeContestedExpression	expression	free	yes	no	component:2 actor:2	output:4		no value of its inputs can do harm
+0xc10265525ae7b296	R15NetCaptureVolumeClaimingAlignmenExpression	expression	free	yes	no	actor:2 component:2	output:0		no value of its inputs can do harm
+0xdb41155269a06282	R15NetCaptureVolumeAlignmentConversionTimeExpression	expression	free	yes	yes	alignment:0 component:2 actor:2	output:1		no value of its inputs can do harm
+0xf85102256a3889cf	R15NetCaptureVolumeSetPossesionNode	step	checked	yes	yes	actor:7 component:2 possession:0		possession=-1..3	the host checks these before the step runs
+0xffb0c61490670c99	R15NetCaptureVolumeUnlockNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm

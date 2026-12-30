@@ -1,0 +1,114 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	SetShapeTransformNode	200	0
+lit	2	actorname	2	ffffffffffffffff	\0
+lit	2	angle	1	3f800000	\0
+lit	2	axis.x	1	3f800000	\0
+lit	2	axis.y	1	3f800000	\0
+lit	2	axis.z	1	3f800000	\0
+lit	2	componentname	2	ffffffffffffffff	\0
+lit	2	nonuniform	4	1	\0
+lit	2	nuscale.x	1	3f800000	\0
+lit	2	nuscale.y	1	3f800000	\0
+lit	2	nuscale.z	1	3f800000	\0
+lit	2	pitch	1	3f800000	\0
+lit	2	position.x	1	3f800000	\0
+lit	2	position.y	1	3f800000	\0
+lit	2	position.z	1	3f800000	\0
+lit	2	roll	1	3f800000	\0
+lit	2	rotation.w	1	3f800000	\0
+lit	2	rotation.x	1	3f800000	\0
+lit	2	rotation.y	1	3f800000	\0
+lit	2	rotation.z	1	3f800000	\0
+lit	2	rotationmode	0	1	\0
+lit	2	scale	1	3f800000	\0
+lit	2	shapename	2	ffffffffffffffff	\0
+lit	2	space	0	1	\0
+lit	2	yaw	1	3f800000	\0
+node	3	R15DetachStickyNode	400	0
+lit	3	actor	2	ffffffffffffffff	\0
+lit	3	component	2	ffffffffffffffff	\0
+node	4	R15PlatformSetDirectionNode	600	0
+lit	4	actor	2	ffffffffffffffff	\0
+lit	4	arg1	2	ffffffffffffffff	\0
+lit	4	component	2	ffffffffffffffff	\0
+node	5	R15RocketManTellMeHowFastYouWannaGoNode	800	0
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	arg1	1	3f800000	\0
+lit	5	component	2	ffffffffffffffff	\0
+node	6	R15StopFacingNode	1000	0
+lit	6	actor	2	ffffffffffffffff	\0
+lit	6	component	2	ffffffffffffffff	\0
+node	7	R15ShowPlayerHuskNode	1200	0
+lit	7	actor	2	ffffffffffffffff	\0
+lit	7	arg1	4	1	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	R15SetInteractOutputNode	1400	0
+lit	8	actor	2	ffffffffffffffff	\0
+lit	8	arg1	1	3f800000	\0
+lit	8	component	2	ffffffffffffffff	\0
+node	9	R15NetExplosionCollectTargetsNode	1600	0
+lit	9	actor	2	ffffffffffffffff	\0
+lit	9	component	2	ffffffffffffffff	\0
+node	10	SetMaterialPropertyNode	1800	0
+lit	10	actor	7	0	\0
+lit	10	colorspace	0	1	\0
+lit	10	duration	1	3f800000	\0
+lit	10	materialname	2	ffffffffffffffff	\0
+lit	10	model	2	ffffffffffffffff	\0
+lit	10	propertyname	2	ffffffffffffffff	\0
+lit	10	realval	1	3f800000	\0
+lit	10	type	0	1	\0
+lit	10	val.w	1	3f800000	\0
+lit	10	val.x	1	3f800000	\0
+lit	10	val.y	1	3f800000	\0
+lit	10	val.z	1	3f800000	\0
+node	11	InstanceModelSetCustomDataReal	2000	0
+lit	11	actor	2	ffffffffffffffff	\0
+lit	11	arg1	1	3f800000	\0
+lit	11	arg2	0	1	\0
+lit	11	component	2	ffffffffffffffff	\0
+node	12	StaticInstanceModelSetCustomDataReal	2200	0
+lit	12	actor	2	ffffffffffffffff	\0
+lit	12	arg1	1	3f800000	\0
+lit	12	arg2	0	1	\0
+lit	12	component	2	ffffffffffffffff	\0
+node	13	SetFullScreenGradingNode	2400	0
+lit	13	offsetcenter	1	3f800000	\0
+lit	13	offsethigh.x	1	3f800000	\0
+lit	13	offsethigh.y	1	3f800000	\0
+lit	13	offsethigh.z	1	3f800000	\0
+lit	13	offsetlow.x	1	3f800000	\0
+lit	13	offsetlow.y	1	3f800000	\0
+lit	13	offsetlow.z	1	3f800000	\0
+lit	13	offsetmid.x	1	3f800000	\0
+lit	13	offsetmid.y	1	3f800000	\0
+lit	13	offsetmid.z	1	3f800000	\0
+lit	13	restore	4	1	\0
+node	14	ClearFSFXNode	2600	0
+lit	14	duration	1	3f800000	\0
+lit	14	priority	0	1	\0
+node	15	SetTextDateNode	2800	0
+lit	15	actor	7	0	\0
+lit	15	componentname	2	ffffffffffffffff	\0
+lit	15	dateformat	0	1	\0
+lit	15	day	0	1	\0
+lit	15	month	0	1	\0
+lit	15	seperator	0	1	\0
+lit	15	stringtable	2	ffffffffffffffff	\0
+lit	15	uiitemname	2	ffffffffffffffff	\0
+lit	15	year	0	1	\0
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15

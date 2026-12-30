@@ -1,0 +1,62 @@
+# Details: lights, look and cut faces. key<TAB>text[<TAB>shortcut]
+ux2.light.brightness	How bright it is. Type *2 to double it.
+ux2.light.reach	How far the light reaches.
+ux2.light.cone	How wide the beam is.
+ux2.light.shadow	Shadows of still objects, added by Finish lighting.
+ux2.light.live_shadow	Shadows that move while playing. The game draws at most 16 spotlights with them.
+ux2.light.still	Walls, floors and other objects that never move, and the players.
+ux2.light.moving	Objects that can be thrown or that move on their own.
+ux2.light.owner	The light keeps its place beside this object when the object moves.
+ux2.light.use	Finished lighting is what Finish lighting saves in the map: soft light and shadows that cost nothing while playing.
+ux2.light.sun	A map has one sun. Turning this on takes it from the other one.
+ux2.light.fade	Where the light is fully gone. It follows Reach until you change it.
+ux2.light.falloff	How fast the light gets weaker further away.
+ux2.light.starts	The light begins this far from the lamp, so it doesn't light the lamp itself.
+ux2.light.inner	Inside this angle the beam is at full strength. It fades from here to the edge of the cone.
+ux2.light.edge	How suddenly the beam ends at its edge.
+ux2.light.fog	The light glows in the map's fog while playing. Set the fog in Map settings.
+ux2.light.shaft	A visible beam in the air while playing. The editor doesn't draw it.
+ux2.light.stock_sun	What the sun of the original level lights.
+ux2.light.other	Groups the game's own levels leave empty.
+ux2.light.group_number	All 16 light groups in one number, as the game stores it. An object is lit when one of its groups is on here too. 0 lights nothing.
+ux2.light.script_id	Scripts call this light by this number. Click it, then Ctrl+C.
+ux2.collision_words	For experts: turn on each thing it stops yourself. The choice above then reads Its own setting.
+ux2.look.shine	0% is matt, 100% is like a mirror.
+ux2.look.alike	On: the colour and shine you pick also go on the other objects that wear this material.
+ux2.look.picture	Puts a picture file of yours on it. You can also drag one from the Library onto the object.
+ux2.look.material	Click to pick another material. You can also drag one here from the Library.
+ux2.look.make	Makes a new material from one of the game's and puts it on what you selected.
+bar.map.paint	Opens the layers of what the selected object wears: colours, pictures, noise and worn edges, with masks.
+ux2.look.paint	Opens this material in the Materials window: every setting, layers, painting, textures and tiling.
+ux2.look.customize	Makes a material of your own that looks like this one, and opens it in the Materials window.
+why.material.no_slots	This object's model has no material you can swap.
+why.material.import_copies	All copies of an imported model share its materials. Choose "Every object that shares it" to change them all.
+why.material.shared_only	Other objects use this material and it can't be split off. Choose "Every object that shares it" to change them all.
+why.material.convert_all	This changes every object that uses the material. Choose "Every object that shares it" at the top first.
+ux2.select_like	Selects every copy like this one, so one change reaches them all.
+ux2.keep_kind	Keeps only these selected.
+ux2.moves_with	This object follows the one you pick when that one moves.
+ux2.solid	What can't pass through it. Loose props pass through walls in most cases.
+why.material.in_use	Something in the map still uses this. Select what uses it and give it another material first.
+why.model.file_missing	Its file is gone. Use Locate the file first.
+why.model.busy	Its file is being read now.
+why.model.not_used	Nothing in the map uses this.
+ux2.echo.type	How a room of this kind sounds.
+ux2.echo.strength	How much echo you hear inside. 0% is none.
+ux2.climb	Players can hold on to it and push off. Off: their hands slide.
+ux2.pick_up	Players can take it in their hands and throw it. Everything it needs is added in one step.
+ux2.moves_when_hit	It drifts and spins when a player or the disc bumps into it, the same for everyone.
+why.object.fixed	This is one of the game's fixed pieces and can't come loose. Use a shape or model of your own, or a loose object from the Library.
+why.object.held	An object players can pick up always moves when hit.
+ux2.give_to_all	Gives this to every selected object, with the usual settings. One undo step.
+ux2.cut_faces	Hide or separate single faces, or give them another material.
+ux2.change_kind	Turns this zone into another kind, such as a kill zone. It keeps its place and size.
+ux2.quest_show	Off: this object is left out of the Quest version. The PC version keeps it.
+ux2.quest_separate	Quest joins objects that never move into fewer pieces, so the map runs faster. On: this one stays its own object.
+ux2.quest_detail	How much simpler this object looks on Quest.
+ux2.quest_model	Quest draws the model you pick in its place. The PC version stays as it is.
+ux2.swap_models	Each keeps its place and direction. Pick from the models this map already has. One undo step.
+ux2.zone_mode	What this zone may hide from the players in it.
+ux2.zone_delete	Objects tied only to this zone are then always drawn. Undo brings the zone back.
+details.object_data	Every part and every value of what is selected, in a window of its own beside the map.
+ux2.areas_reset	Forgets your ticks for this zone. The editor works them out from the openings again.

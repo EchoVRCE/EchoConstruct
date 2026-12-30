@@ -1,0 +1,5 @@
+# MUSTFAIL: teams.scn with the value row's in: pair removed. It answers both teams, so the team-0 print fires.
+seconds 3
+value 0 R15NetTeamMatchStatExpression intval 5
+expect 0.9 1.1 DEBUGPRINTNODE message=EMK2-TEAM1
+forbid 0 3 DEBUGPRINTNODE message=EMK2-TEAM0

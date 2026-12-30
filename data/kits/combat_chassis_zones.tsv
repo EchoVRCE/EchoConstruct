@@ -1,0 +1,10 @@
+kit	combat_chassis_zones
+title	Combat chassis zones
+description	The two event zones that swap the player between the combat and arena chassis.
+source	mpl_lobby_b_combat
+objective	
+mode	any
+requires	combat_weapons
+anchor	0	0	0	1	60.743034	0	0.048377275	1	1	1
+member	79e54fea717049f4	mint	placed	root:event-zone	-
+member	79e54fea717259ee	mint	placed	root:event-zone	-

@@ -1,0 +1,31 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x09a9a83dafb0bb3c	R15NetDamageablePropertiesExpression	expression	free	yes	yes	actor:2 component:2	maxshield:1 maxhealth:1 regenstartdelaytime:1 fullregenduration:1 haslocalhealth:4 hasdamagenumbers:4 takesdamageafterdeath:4 hashumanbodyparts:4 doesntabsorbdamage:4		no value of its inputs can do harm
+0x0dc86f78ad50f143	R15NetPunchableStunNode	step	checked	yes	yes	actor:7 componentname:2 stunlength:1 stunner:0		stunner=user	the host checks these before the step runs
+0x113107c588700873	R15NetPunchEnablePunchingNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x14f960b7517aa2e9	R15NetDamageableHealNode	step	checked	yes	yes	actor:7 component:2 healamt:1 healer:0		healer=user	the host checks these before the step runs
+0x17ef2f3e78032cbe	R15NetDamageableIsDeadExpression	expression	free	yes	yes	actor:7 component:2	output:4		no value of its inputs can do harm
+0x1856d7e7ec1f4186	R15NetDamageableDequeueLocalHitInfoExpression	expression	free	yes	yes	component:2 actor:2	index:0		no value of its inputs can do harm
+0x18fc6c18f529982e	R15NetDamageableExpression	expression	free	yes	yes	actor:7 component:2	currenthealth:1 currentshield:1 dead:4 lastdeathtime:1 lasthittime:1 maxhealth:1 maxshield:1 respawning:4		no value of its inputs can do harm
+0x19702bf5cd102a43	R15NetPunchEnableInfiniteBlockNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x261310b567086e32	R15MaxShieldExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x26c0fd3a78f2e10c	R15MaxHealthExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x2dbeaf679cc39614	R15NetDamageableLastHitBodyPartExpression	expression	free	yes	no	actor:2 component:2	output:0		no value of its inputs can do harm
+0x4a1c9c48874ba519	R15NetDamageableDealDamageNode	step	free	yes	yes	actor:7 bodypart:0 componentname:2 damageamount:1 damagesource:2			no value of its inputs can do harm
+0x5ff1a35b0de1a830	R15NetPunchExpression	expression	free	yes	yes	actor:7 component:2	blocking:4 lefthandpunching:4 righthandpunching:4		no value of its inputs can do harm
+0x787b2035588a33ea	R15CurrentShieldExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x78a8cdba4770bcd4	R15CurrentHealthExpression	expression	free	yes	no	component:2 actor:2	output:1		no value of its inputs can do harm
+0x7b2e5bf5dd1e2759	RxSetInvulnerableNode	step	free	yes	yes	actor:2 health:2 invulnerable:4			no value of its inputs can do harm
+0x8239a9d3024e850d	R15NetPunchEnableBlockingNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x82efc1b726d71491	R15NetPunchableRemoveStunNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x960ea9a5023aab67	R15NetPunchEnablePushBackNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x99574ec29d609f62	R15NetDamageableLastHitShooterExpression	expression	free	yes	no	component:2 actor:2	output:0		no value of its inputs can do harm
+0x9f6ea14c875a0037	R15ResetPlayerShieldsNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xa0d6bb274453fc2f	R15SetPlayerInvulnerableNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0xa2c5c8bbaca684c9	R15DamageableRespawnNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0xab47298c428360ed	R15DeathReasonSwitchNode	step	free	yes	yes				no value of its inputs can do harm
+0xbd864e13ab12b5a5	RxSetMinimumHealthNode	step	free	yes	yes	actor:2 health:2 minhealth:1 enable:4			no value of its inputs can do harm
+0xdaff7c6e3857407c	R15NetDamageableLocalHitInfoExpression	expression	checked	yes	yes	index:0 component:2 actor:2	damage:1 killed:4 position.x:1 position.y:1 position.z:1 valid:4	index=0..65535	the host checks these before the step runs
+0xdbdfe6f3e33730b9	R15NetDamageableSetCurrentShieldNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xdfc4ca75788575da	R15NetDamageableHitInfoExpression	expression	free	yes	yes	actor:2 component:2	position.x:1 position.y:1 position.z:1 velocity.x:1 velocity.y:1 velocity.z:1		no value of its inputs can do harm
+0xf069200da64e17d0	R15NetDamageableRegenRateExpression	expression	free	yes	no	actor:2 component:2	output:1		no value of its inputs can do harm
+0xf0ac29e013c59e5f	R15NetDamageableSetCurrentHealthNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm

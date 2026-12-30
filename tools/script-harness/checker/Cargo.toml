@@ -1,0 +1,18 @@
+[package]
+name = "script-check-any-list"
+version = "0.1.0"
+edition = "2024"
+description = "The player's checker as a library for mod_load, with the step list handed in: the game's own scripts pass, whatever the shipped list says."
+publish = false
+
+[lib]
+name = "script_check_any_list"
+crate-type = ["cdylib"]
+
+[dependencies]
+script-check = { path = "../../../loader/script-check" }
+
+[profile.release]
+overflow-checks = true
+
+[workspace]

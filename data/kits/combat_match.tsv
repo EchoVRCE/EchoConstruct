@@ -1,0 +1,79 @@
+kit	combat_match
+title	Combat match
+description	Combat rules, the mode-logic host, the loadout terminal and its screens, and the team spawns of a combat match.
+source	mpl_combat_dyson
+objective	
+mode	combat
+requires	combat_weapons
+parent	mpl_combat_war_room
+gametype	echo_combat
+rules_source	mpl_combat_dyson
+anchor	0	0	0	1	60.743034	0	0.048377275	1	1	1
+balance	a8adff5786155095	keep	03f14649abfb4fa3
+balance	74dbd6ceee217d1a	keep	56f338e6d9c06227
+balance	ba21571f64a5a81a	keep	d7326dc105afb472,0a08fb3274d1619b,2ba5a5812d1af21a
+member	a8adff5786155095	keep	placed	root:rules-actor	-
+member	b5e090a5da5234b5	keep	fixed	root:mode-logic-host	-
+member	74dbd6ceee217d1a	keep	fixed	root:balance-owner	-
+member	ba21571f64a5a81a	keep	fixed	root:balance-owner	-
+member	3389de374cdbbf85	mint	placed	root:loadout-terminal	-
+member	7d9a807cc5e8fe9d	mint	placed	root:loadout-terminal	-
+member	3a7aef79659a2dd0	mint	placed	root:loadout-terminal	-
+member	2402ee1ab0dfda39	mint	placed	root:loadout-terminal	-
+member	4b4271ffa9c15c1e	mint	placed	root:loadout-terminal	-
+member	553a709c7c84abf7	mint	placed	root:loadout-terminal	-
+member	3f65b8ada8fc85b4	mint	placed	root:loadout-terminal	-
+member	211db9ce7db9725d	mint	placed	root:loadout-terminal	-
+member	80a83c74780f9902	mint	placed	root:loadout-terminal	-
+member	9ed03d17ad4a6eeb	mint	placed	root:loadout-terminal	-
+member	444b351516d9f064	mint	placed	root:loadout-terminal	-
+member	5744da79c023ea00	keep	placed	root:spawn	-
+member	2391418a26d00e98	keep	placed	root:spawn	-
+member	d35eba7f40764ff4	keep	placed	root:spawn	-
+member	cff06944ad765050	keep	placed	root:spawn	-
+member	7b434e3fc0479608	keep	placed	root:spawn	-
+member	c26a04cad4e6ff59	keep	fixed	ref:b5e090a5da5234b5.actordata.actor_name	-
+member	b02671405b7bea31	keep	fixed	ref:b5e090a5da5234b5.actordata.actor_name	-
+member	4d169512934dee5b	keep	placed	ref:3389de374cdbbf85.actordata.actor_name	-
+member	6d63646556faf1ad	keep	placed	ref:3389de374cdbbf85.actordata.actor_name	-
+member	bdeb77c8d40c89e7	keep	placed	ref:3389de374cdbbf85.actordata.actor_name	-
+member	8098a492ded095ac	keep	placed	ref:3389de374cdbbf85.actordata.actor_name	-
+member	32dbc4530527b2e1	keep	placed	ref:3389de374cdbbf85.actordata.actor_name	-
+member	c7295eb51c8e5505	keep	fixed	child-of	-
+member	8b7149dfd66c2e39	keep	fixed	child-of	-
+member	006c22689ea1a831	keep	fixed	ref:b02671405b7bea31.actordata.actor_name	-
+member	0f2c2e34e5c1a2cb	keep	fixed	child-of	-
+alias	f16fc1f8c638e140	d35eba7f40764ff4
+alias	f16fc1f8c638e141	2391418a26d00e98
+alias	f16fc1f8c638e142	7b434e3fc0479608
+alias	f16fc1f8c638e143	cff06944ad765050
+alias	f16fc1f8c638e146	5744da79c023ea00
+alias	2370c16db6a58f05	b5e090a5da5234b5
+script	6fa8cc9cd721a563	a8adff5786155095	keep
+script	c7a0b2702adf162b	a8adff5786155095	keep
+script	03f14657b1f043b3	a8adff5786155095	keep
+script	253eb047258db8e2	a8adff5786155095	keep
+script	d7c272baf783909f	a8adff5786155095	keep
+script	2fc9bd819d5b9acc	a8adff5786155095	keep
+script	d7c76b8bfc8f839c	a8adff5786155095	keep
+script	d959351568f62026	a8adff5786155095	keep
+script	1801bc5b29c2bbf3	a8adff5786155095	keep
+script	d15781bbaa4a767f	b5e090a5da5234b5	keep
+script	e9a57ec3de8f10ac	b5e090a5da5234b5	keep
+script	ed71c77ec459c26b	ba21571f64a5a81a	keep
+script	e0fdfda9a944e8ff	3389de374cdbbf85	keep
+script	69503a2398bf1523	c26a04cad4e6ff59	keep
+script	69503a2398bf1523	b02671405b7bea31	keep
+script	85ff96adf1571381	4d169512934dee5b	keep
+script	85ff96adf1571381	6d63646556faf1ad	keep
+script	85ff96adf1571381	bdeb77c8d40c89e7	keep
+script	d56c95e9f5c64131	8098a492ded095ac	keep
+script	69503a2398bf1523	006c22689ea1a831	keep
+drop	511822c28f234d84	objective-kit
+drop	d754cb7ae01046c8	reparent
+drop	20a1750df05fe9ad	refs-in: a script on a non-member names the mode-logic targets
+drop	586c36fc440460c7	refs-in: a script on a non-member names the mode-logic targets
+drop	ef5df7431a807d11	refs-in: a script on a non-member names the mode-logic targets
+drop	b1f32fd50156703f	refs-in: a script on a non-member names the mode-logic targets
+drop	7291f973e27002e9	refs-in: a script on a non-member names the mode-logic targets
+drop	3b92ded027434a05	refs-in: a script on a non-member names the mode-logic targets

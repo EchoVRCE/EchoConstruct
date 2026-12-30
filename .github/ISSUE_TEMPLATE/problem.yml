@@ -1,0 +1,76 @@
+name: Report a problem
+description: A bug, a crash or something else that doesn't work
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        EchoConstruct is free and comes as it is. There is no support, and no guarantee that a problem gets fixed or answered.
+
+        Look here first: [Fix problems](https://github.com/EchoVRCE/EchoConstruct/blob/main/docs/creator/issues-and-fixes.md),
+        [Known limits](https://github.com/EchoVRCE/EchoConstruct/blob/main/docs/creator/limits.md) and the
+        [issues that are there already](https://github.com/EchoVRCE/EchoConstruct/issues?q=is%3Aissue).
+
+        **An issue is public. Never post Echo VR's own log, its `config.json` (both can hold your password) or files of the game.**
+  - type: checkboxes
+    id: before
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked at the guides, "Fix problems" and "Known limits" (File > Help... in the editor).
+          required: true
+        - label: I looked whether somebody reported it already.
+          required: true
+        - label: There is no password, no log or config.json of Echo VR and no file of the game in this report.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of EchoConstruct
+      description: File > Help..., on the page About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - In the editor
+        - In Echo VR on PC
+        - On a Quest headset
+        - On a game server
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: One by one, from starting the editor to the problem.
+      placeholder: |
+        1. I started a new Arena map.
+        2. I clicked ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: The editor's log
+      description: >-
+        Click "Copy for a bug report" in File > Help... and paste it here. It holds the version, your graphics card, the name of your map
+        and the last 50 lines of the log. Names of folders and files can be in it. Read it before you send it.
+      render: text
+  - type: textarea
+    id: crash
+    attributes:
+      label: After a crash
+      description: >-
+        Press Win+R, open %LOCALAPPDATA%\EchoConstruct\crashes and paste the text of the newest .log file. Don't post the .dmp file beside
+        it: it can hold file names, your Windows user name and parts of your map. Just say that you have one.

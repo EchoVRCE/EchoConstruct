@@ -1,0 +1,2 @@
+# the checker works on exact bytes, and a host allows a file by its SHA-256
+*.json -text

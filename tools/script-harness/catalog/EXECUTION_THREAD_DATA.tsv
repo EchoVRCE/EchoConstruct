@@ -1,0 +1,8 @@
+##  EXECUTION_THREAD_DATA, read from the TPI stream of the shipped WINDOWS PDBs.
+##  seq is the member's index in its own field list -- a (name -> offset) map alone
+##  discards the slot ORDER, which is the property an emitted binder must reproduce.
+##  written_by / read_by: shipped setup_bindings bodies that store to / load from it.
+seq	offset	name	written_by	read_by
+0	0	userdata__	0	555
+1	8	refcount__	0	460
+2	12	while_1fde3834_count__	0	0

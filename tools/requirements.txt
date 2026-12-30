@@ -1,0 +1,3 @@
+# Python deps shared by tools/pose_rig and other offline image/data scripts (no game/editor deps here).
+Pillow==12.2.0
+numpy==2.4.3

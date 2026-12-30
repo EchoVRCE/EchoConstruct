@@ -1,0 +1,67 @@
+emk2-graph 1
+var	last	int
+var	n	int
+var	k	int
+node	1	OnStart	0	0
+node	2	DelayNode	250	0
+lit	2	time	1	3e800000	\0
+node	3	R15NetInt	250	200
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	instanced	4	0	\0
+lit	3	localvars	4	0	\0
+lit	3	name	2	1c97052a21e09f11	\0
+node	4	inttostring	500	200
+lit	4	numleadingzeros	0	0	\0
+node	5	SetText2Node	750	0
+node	6	SetVariable	0	900
+lit	6	value	0	80000000	\0
+nvar	6	last
+node	7	SetVariable	150	900
+lit	7	value	0	0	\0
+nvar	7	n
+node	8	SetVariable	300	900
+nvar	8	k
+node	9	GetVariable	450	900
+nvar	9	k
+node	10	GetVariable	600	900
+nvar	10	last
+node	11	NotEqualInteger	750	900
+node	12	GetVariable	900	900
+nvar	12	n
+node	13	BitwiseAndIntegers	1050	900
+lit	13	b	0	7	\0
+node	14	EqualInteger	1200	900
+lit	14	b	0	0	\0
+node	15	Or	1350	900
+node	16	Branch	1500	900
+node	17	SetVariable	1650	900
+nvar	17	last
+node	18	AddIntegers	1800	900
+lit	18	b	0	1	\0
+node	19	SetVariable	1950	900
+nvar	19	n
+lit	15	a	4	1	\0
+link	1	0	6
+link	2	0	8
+link	5	0	17
+data	9	value	4	value_in
+data	4	value_out	5	text
+data	3	value_out	8	value
+data	9	value	11	a
+data	10	value	11	b
+data	12	value	13	a
+data	13	result	14	a
+data	14	result	15	b
+data	15	result	16	condition
+data	9	value	17	value
+data	12	value	18	a
+data	18	result	19	value
+link	6	0	7
+link	7	0	2
+link	8	0	16
+link	16	0	5
+link	16	1	19
+link	17	0	19
+link	19	0	2
+comment	100	-20	-120	1000	90	A published or own whole-number value on a screen: every quarter second it reads the value; it writes the text only when the shown number changes, and once every two seconds anyway, so a still value costs half a write a second.

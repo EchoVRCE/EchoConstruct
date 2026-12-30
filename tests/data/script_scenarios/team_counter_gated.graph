@@ -1,0 +1,25 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	R15NetInt	100	200
+lit	2	actorname	2	ffffffffffffffff	\0
+lit	2	componentname	2	ffffffffffffffff	\0
+lit	2	instanced	4	0	\0
+lit	2	localvars	4	0	\0
+lit	2	name	2	1c97052a21e09f11	\0
+node	3	AddIntegers	300	200
+lit	3	b	0	1	\0
+node	4	R15NetSetInt	500	0
+lit	4	actorname	2	ffffffffffffffff	\0
+lit	4	componentname	2	ffffffffffffffff	\0
+lit	4	instanced	4	0	\0
+lit	4	localvars	4	0	\0
+lit	4	name	2	1c97052a21e09f11	\0
+node	5	Branch	250	0
+node	6	R15NetGameExpression	150	100
+link	1	0	5
+link	5	0	4
+data	6	isserver	5	condition
+data	2	value_out	3	a
+data	3	result	4	value
+comment	100	-20	-120	900	90	Team counter: when the event happens, the server adds the amount to the team's own networked value.

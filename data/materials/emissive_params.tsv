@@ -1,0 +1,14 @@
+# GOALFLASH-R GF-2: a shader parameter whose name contains one of the `word` rows (case ignored) is an emissive (glow) one.
+# The Goal flash starter's object scan, its flash groups, and ec_read material.params read this file.
+# GOALFLASH-SCALE P-SCAN: Goal flash blinks the tints the shader law says feed a material's glow. When the law splits no
+# such tint out (a shader family it doesn't model), it blinks the first `flash_fallback` tint the material lists, in
+# file order. GOALFLASH-V3: a material listing a `flash_first` colour (under any name, glowing or not) blinks that one
+# alone, in row order: the goal lasers' shader is one the law doesn't model.
+# key	value	why
+word	emissive	emissive_tint, layer0_emissive_tint, layer0.emissive.tint, base_emissive_tint, global_emissive_scale
+word	emi_	emi_tint, emi_int (stock shaders that abbreviate it)
+word	glow	glow parameters some shaders name that way
+flash_fallback	emissive_tint	the tint stock scripts blink (stock 0886713b sets it on the disc)
+flash_fallback	layer0.emissive.tint	layer 0's tint in the layered shaders (on every lit object of mpl_arena_a)
+flash_fallback	base_emissive_tint	the base tint some prop shaders carry
+flash_first	laser_color	the goal laser rigs' colour; the stock goal effect sets it (4d027c6e7133f91b)

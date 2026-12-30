@@ -1,0 +1,21 @@
+# Features that are not rows of a table with its own evidence column.
+# key	evidence (V|R|A)	ig	use (record|mode|display|none)	carry (yes|no)	why
+# V: seen working in the game. R: offered with the note "Not tested in game yet". A: the game cannot do it; off, showing why.
+# After an in-game check, set the cell to V, or to A with the reason in the why column.
+screens.own_pictures	R	IG-FW-07	record	yes	Own pictures on screens are built, but not yet seen drawn in a real match.
+screens.more_shapes	R	IG-FW-08	record	yes	Screens made from donors beyond the checked set are built, but not yet seen in a real match.
+screens.literal_placement	R	IG-FW-18	display	yes	The computed screen placement is drawn in the editor, but not yet compared with the game.
+render.kiosk_model	R	IG-FW-09	display	yes	Kiosk pages drawn on the model are not yet compared with the game.
+cosmetics.copy	R	IG-FW-10	record	yes	Copied reward items are built, but the game has not yet been seen honouring an added reward row.
+models.lods	R	IG-FW-11	record	yes	Detail levels are built, but not yet seen switching in a real match.
+tubes.move_whole	R	IG-FW-16	record	no	Moving a whole launch tube is built, but a moved tube has not yet been seen launching in a real match.
+tubes.flight_path	R	IG-FW-17	record	yes	Edited tube flight points are built, but not yet seen changing the ride in a real match.
+part.level_music	R	IG-FW-12	mode	yes	The Level music part is built, but its sound node has not yet been heard at level start in a real match.
+part.teleport_player_on_event	R	IG-FW-19	mode	yes	The Teleport player part is built, but not yet seen working in a real match.
+part.enable_on_event	R	IG-FW-20	mode	yes	The Enable on event part is built, but not yet seen working in a real match.
+part.disable_on_event	R	IG-FW-21	mode	yes	The Disable on event part is built, but not yet seen working in a real match.
+part.sound_on_event	R	IG-FW-22	mode	yes	The Sound on event part is built, but not yet heard in a real match.
+part.reset_disc_on_event	R	IG-FW-23	mode	yes	The Reset disc part is built, but not yet seen working in a real match.
+part.goal_scoring_on_event	R	IG-FW-29	mode	yes	The Goal scoring on event part is built, but goal scoring has not yet been seen turning off in a real match.
+part.chassis_loadout	R	IG-FW-24	mode	yes	The Chassis loadout part is built, but its loadout slots have not yet been seen on spawn in a real match. It applies the logged-in player's loadout, so the check needs a second player as well as the host.
+part.score_while_held	A	IG-FW-28	mode	yes	Waiting for research FW-R-PROBE Q7.

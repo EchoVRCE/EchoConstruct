@@ -1,0 +1,14 @@
+# C4 (COMBAT-2): the timed_score_combat preset's graph (combat_score_limit.graph, N=3) on the server. Blue's round wins
+# reach 3 at 12 s while red holds 2; the combat end request goes out once within one poll, never before, never again.
+seconds 20
+value 0 R15NetGameExpression isserver true
+value 0 R15NetInt value_out 0 in:name=blue_score
+value 0 R15NetInt value_out 0 in:name=red_score
+value 2 R15NetInt value_out 2 in:name=red_score
+value 4 R15NetInt value_out 1 in:name=blue_score
+value 8 R15NetInt value_out 2 in:name=blue_score
+value 12 R15NetInt value_out 3 in:name=blue_score
+forbid 0 11.9 SENDEVENTGLOBALNODE
+expect 12 12.3 SENDEVENTGLOBALNODE name=nevt_force_start_end
+expect 12 12.3 DEBUGPRINTNODE message=EMK2-STARTER-FIRST-TO-N
+forbid 12.31 20 SENDEVENTGLOBALNODE

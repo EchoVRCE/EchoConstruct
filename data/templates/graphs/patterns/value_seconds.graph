@@ -1,0 +1,79 @@
+emk2-graph 1
+var	last	int
+var	n	int
+var	k	int
+node	1	OnStart	0	0
+node	2	DelayNode	250	0
+lit	2	time	1	3e800000	\0
+node	3	R15NetReal	0	200
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	instanced	4	0	\0
+lit	3	localvars	4	0	\0
+lit	3	name	2	3e766a9afe6c97b0	\0
+node	4	LessNumber	200	350
+lit	4	b	1	0	\0
+node	5	SetText2Node	1500	0
+node	6	SelectNumber	400	200
+lit	6	if true	1	0	\0
+node	7	AddNumbers	600	200
+lit	7	b	1	3f7fbe77	\0
+node	8	NumberToInteger	800	200
+node	9	inttostring	1200	250
+lit	9	numleadingzeros	0	0	\0
+node	10	SetVariable	0	900
+lit	10	value	0	80000000	\0
+nvar	10	last
+node	11	SetVariable	150	900
+lit	11	value	0	0	\0
+nvar	11	n
+node	12	SetVariable	300	900
+nvar	12	k
+node	13	GetVariable	450	900
+nvar	13	k
+node	14	GetVariable	600	900
+nvar	14	last
+node	15	NotEqualInteger	750	900
+node	16	GetVariable	900	900
+nvar	16	n
+node	17	BitwiseAndIntegers	1050	900
+lit	17	b	0	7	\0
+node	18	EqualInteger	1200	900
+lit	18	b	0	0	\0
+node	19	Or	1350	900
+node	20	Branch	1500	900
+node	21	SetVariable	1650	900
+nvar	21	last
+node	22	AddIntegers	1800	900
+lit	22	b	0	1	\0
+node	23	SetVariable	1950	900
+nvar	23	n
+link	1	0	10
+link	2	0	12
+link	5	0	21
+data	3	value_out	4	a
+data	3	value_out	6	if false
+data	4	result	6	condition
+data	6	result	7	a
+data	7	result	8	value
+data	8	result	12	value
+data	13	value	9	value_in
+data	9	value_out	5	text
+data	13	value	15	a
+data	14	value	15	b
+data	16	value	17	a
+data	17	result	18	a
+data	15	result	19	a
+data	18	result	19	b
+data	19	result	20	condition
+data	13	value	21	value
+data	16	value	22	a
+data	22	result	23	value
+link	10	0	11
+link	11	0	2
+link	12	0	20
+link	20	0	5
+link	20	1	23
+link	21	0	23
+link	23	0	2
+comment	100	-20	-120	1000	90	A published or own value counted in seconds on a screen as whole seconds, rounded up (a negative value shows 0): every quarter second it reads the value; it writes the text only when the shown number changes, and once every two seconds anyway, so a still value costs half a write a second.

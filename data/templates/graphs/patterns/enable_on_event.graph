@@ -1,0 +1,39 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	EnableComponentNode	900	0
+lit	2	type	2	96d91a362a75ad76	\0
+lit	2	gamespace	2	ffffffffffffffff	\0
+lit	2	enable	4	1	\0
+node	3	Branch	300	0
+node	4	R15NetGameExpression	180	130
+node	5	R15NetSetInt	600	0
+lit	5	actorname	2	ffffffffffffffff	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	instanced	4	0	\0
+lit	5	localvars	4	0	\0
+lit	5	name	7	0000000000000000	shown
+lit	5	value	0	1	\0
+node	6	OnStart	1500	0
+node	7	DelayNode	1720	0
+lit	7	time	1	3dcccccd	\0
+node	8	WaitUntil	1940	0
+node	9	EqualInteger	1830	130
+lit	9	b	0	1	\0
+node	10	R15NetInt	1610	130
+lit	10	actorname	2	ffffffffffffffff	\0
+lit	10	componentname	2	ffffffffffffffff	\0
+lit	10	instanced	4	0	\0
+lit	10	localvars	4	0	\0
+lit	10	name	7	0000000000000000	shown
+link	1	0	3
+link	3	0	5
+link	3	1	2
+link	5	0	2
+link	6	0	7
+link	7	0	8
+link	8	0	2
+data	4	isserver	3	condition
+data	10	value_out	9	a
+data	9	result	8	condition
+comment	100	-20	-120	1700	90	Enable on an event: when the event happens, switches the picked object's component of the picked kind on (type InstanceModel shows its model). The server keeps that in a shared value named after the object, and a player who joins later gets it from there.

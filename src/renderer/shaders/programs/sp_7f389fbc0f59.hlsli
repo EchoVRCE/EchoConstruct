@@ -1,0 +1,11 @@
+// NOTICE: adapted from Echo VR's shaders, solely for interoperability (an accurate material preview). This is not
+// original EchoConstruct work and is excluded from EchoConstruct's MIT licence. All rights belong to their
+// respective owners (Echo VR's developer and publisher); no ownership is claimed, EchoConstruct is not affiliated
+// with or endorsed by them, and this file will be removed on a rights holder's request. See NOTICE and LICENSE.
+// @program ps=7f389fbc0f59 fn=sp_7f389fbc0f59
+// @held render sanity on mpl_combat_gauss a3 (W08, after lightmask and dirlight): draw 201 (set 62C143348DE957E7, material B2C250C3173BCCCE), 29 px, 62.1 % black where the generic shading is itself near black (max channel <= 23). Attributed by a debug capture: the draw has an irradiance volume, but 25 of its 29 px lie outside that volume's box (uvw outside [0, 1]) and 23 read a zero first tap, so the black is the volume input at the preview's placement of this pooled weapon; whether the engine's pick would give it another volume is not verified; W09: the engine's lookup gives the same answer: the stock PS samples the volume with k_linear_clamp_sampler (s3 space100), and the dynamic pick (level mask -1) takes the nearest box with no distance cap, falling back to the default set only when no level has volumes; the preview already does all three. Its query point is the model render object's +672 (not traced; the preview uses the drawn box centre), so if that picks the same volume the outside taps clamp to the same zero border probes in the game; W10: +672 is traced. An update run every frame writes T + R(q)(S * mesh+392): the mesh box centre under the instance transform. That is volume_query_point's formula, and the preview's centre (the box over every drawn vertex) is the union of the rows' stored AABBs, which match the decoded positions bit-exactly per row. The pick is the engine's, so draw 201 is unchanged. Held until a capture shows the weapon at this pose
+// @slots 21,18,19,22,27,28,31,29,30
+// @oracle set=0AD9C79844AB515D element=0 model=volume live=1
+// G-LIT-LM-VOL-REFL-MP-2T (body 27da528124), the assault rifle: spv_weapon_2t, a dynamic mesh on its irradiance
+// volume, AO0/AO1, probe, clustered lights and the volume's directional light.
+float4 sp_7f389fbc0f59(VSOut i, MaterialPass p) { return spv_weapon_2t(i, p); }

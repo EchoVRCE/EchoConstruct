@@ -1,0 +1,13 @@
+    "call_output_param",                   // FUNCALL: a call inside a function whose output that function returns as its own (off: unrecognized)
+    "call_output_real2",                   // FUNCALL: that output, or one stored in a variable, may be a real2, copied whole (off: refused)
+    "call_output_text",                    // FUNCALL: that output may be a text, copied character by character (off: left out)
+    "call_output_real3",                  // FUNCALL: that output may be a real3, copied one float at a time (off: refused)
+    "listener_symbol_gate",                // listeners: a gate accessor testing a symbol variable against a constant, inlined as that test, is that accessor's node
+    "bind_rotation_lanes",                 // import: a rotation variable bound to an input the catalogue lists only as x, y, z and w lanes (off: refused)
+    "op_inlined_actor_param",              // op_lift: the calling function's actor parameter copied into a node's own actor input is that input (off: the input stays unset)
+    "vector_lane_order",                   // codegen: the parts of a vector stored whole run in the order the graph records (off: x, y, z, w)
+    "op_vector_part_variable",             // op_lift: a number variable stored into one part of an engine node's vector input is recorded (off: the part stays 0)
+    "op_param_actor_word",                 // operator lift: a word of the calling function's parameter block is an actor parameter's word (off: unknown value)
+    "expr_rotation_lane_leaf",             // codegen: one lane of a rotation variable is a real operator leaf, as a real4's is (off: EXPR_OPERATOR_LEAF)
+    "op_leaf_upstream_order",              // operator lift: a later output leaf goes first when its upstream holds an engine node the body evaluates before all the earlier leaf still needs (off: body order)
+    "event_send_name_accessor",           // EVENT_SEND: a send whose name is what the node's own `name` accessor returns, called first (off: unrecognized)

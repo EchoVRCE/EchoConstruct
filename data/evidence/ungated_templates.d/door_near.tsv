@@ -1,0 +1,2 @@
+# Door that opens when somebody comes near needs no gate of its own (FW design 2.0 item 15): key <TAB> why
+door_near	door_stock's platform and collision steps, run by a shared flag the server sets from a trigger zone's enter and exit events.

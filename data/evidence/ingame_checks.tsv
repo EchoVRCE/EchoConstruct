@@ -1,0 +1,30 @@
+# One row per R gate of FW design 1.2 B, plus the listening check. echo_data_check matches gates and checks both ways.
+# ig	table	key	how to check
+IG-FW-01	published_values	countdown	In an arena match, a screen bound to the countdown value counts down with the game clock.
+IG-FW-02	published_values	round_number	In an arena match of several rounds, a screen bound to the round number shows each round.
+IG-FW-03	published_values	overtime	In an arena match that reaches overtime, a screen bound to overtime changes when overtime starts.
+IG-FW-04	volume_kinds	out_of_bounds_return	Enter an out-of-bounds return zone in a match: the player is moved to its return point.
+IG-FW-05	volume_kinds	disc_reset	Throw the disc into a disc reset zone in a match: the disc resets.
+IG-FW-06	volume_kinds	out_of_bounds_respawn	Enter an out-of-bounds respawn zone in an arena match: the player respawns.
+IG-FW-07	features	screens.own_pictures	Load a map with an own picture on a screen: the picture is drawn in game.
+IG-FW-08	features	screens.more_shapes	Load a map with a screen made from a donor beyond the checked set: it draws and works in game.
+IG-FW-09	features	render.kiosk_model	Compare a kiosk page drawn on the model in the editor with the same kiosk in game.
+IG-FW-10	features	cosmetics.copy	Equip a copied reward item in game: the game shows it.
+IG-FW-11	features	models.lods	Walk away from an imported model with LODs in game: the bands switch.
+IG-FW-12	features	part.level_music	Play a map with the Level music part: the music starts at level start.
+IG-FW-13	volume_kinds	object_gravity	Throw the disc and push a prop through an object gravity zone in a match: both are pulled.
+IG-FW-14	volume_kinds	push	Fly through a push zone placed with Add > Volume in a match: the player is pushed.
+IG-FW-15	volume_kinds	push_path	Fly along a push path in a match: the player is carried along the line.
+IG-FW-16	features	tubes.move_whole	Move a launch tube whole and play: the tube still launches.
+IG-FW-17	features	tubes.flight_path	Edit a tube's flight points and play: the ride follows them.
+IG-FW-18	features	screens.literal_placement	Compare the computed screen placement in the editor with the game.
+IG-FW-19	features	part.teleport_player_on_event	Play a map with the Teleport player part: the player is moved when the event fires.
+IG-FW-20	features	part.enable_on_event	Play a map with the Enable on event part: the object turns on when the event fires.
+IG-FW-21	features	part.disable_on_event	Play a map with the Disable on event part: the object turns off when the event fires.
+IG-FW-22	features	part.sound_on_event	Play a map with the Sound on event part: the sound plays when the event fires.
+IG-FW-23	features	part.reset_disc_on_event	Play a map with the Reset disc part: the disc resets when the event fires.
+IG-FW-24	features	part.chassis_loadout	Play a map with the Chassis loadout part: the loadout slots are set on spawn.
+IG-FW-25	volume_kinds	checkpoint_scratch	Enter a checkpoint made from scratch in a match: the player respawns there afterwards.
+IG-FW-27	volume_kinds	player_gravity	Fly into a player gravity zone in a match: the player is pulled.
+IG-FW-29	features	part.goal_scoring_on_event	Play a map with the Goal scoring on event part: after the event fires, a goal no longer scores.
+OL-1	none	sound_audition	Listen to auditioned sounds: they sound as they do in the game.

@@ -1,0 +1,16 @@
+# GOALFLASH-V3 §4.4 / ruling D6: what has been seen to work, per path (glow_paths.tsv, or light) and parameter ("*" = any).
+# Display only: the Goal flash picker groups objects by these rows and ticks a row's objects by default only when its
+# verdict is seen or stock. It never changes what a row sets. Verdicts: seen, stock, unverified, unreachable, unsupported
+# (listed with no checkbox: no script node can change it in game; target_sets.tsv's unsupported_path rows keep it out of every export).
+# path	parameter	verdict	section	says	evidence
+light	*	seen	Room lights	runtime lights flash the team colour (seen in game); they are taken at export	GF-PROBE0 r5 (PC): lit surfaces recolour; GF-P0 S1
+model	laser_color	stock	Goal lasers	(the stock goal effect does this)	stock goal effect 4d027c6e7133f91b
+model	*	unverified	Models	glowing	the engine accepts the key (r5: 49 of 57); GF-SCANFIN step 0b: goal rig a:589/a:819 layer0.emissive.tint red/green left the goal box unchanged (dR 0, dG 0)
+instance_model	*	unsupported	Props	can't change colour in game yet	ruling §16: SetInstanceModelMaterialPropertyRealNode is not in the editor's catalogue and SetInstanceModelMaterialPropertyNode has no binding schema; SetInstanceModelColorNode had no effect in game; GF-SCANFIN step 0b: scoreboard prop a:1304/a:830 unchanged (dR 0, dG 0); the engine logged "Unable to find property" for the key on that instance model
+twin	*	unverified	Neon (overlay)	glowing	P-STATIC: nothing makes a twin yet
+none	*	unreachable	Neon outlines and other static geometry	can't change colour yet	static geometry: no script node (P-STATIC)
+tint	*	seen	Screen tint	seen in game, and used by 10 of the game's scripts	audit m5; GF-P0 S3: red, restore 0, held 4.5 s, white restore 0 clears it
+light	colour_from_variable	seen	Room lights	a real4 variable fed to the light's colour gives the same pixels as the literal	§15, GF-PROBE-V1 (6 games, all after pre_launch_enter, 40x40 lit-core regions fixed beforehand): same pod, same run, variable == literal: blue room (P14, red, R) +65.0 vs literal +65.0 and +65.0 after, x4 games; orange room (P19, green, G) +43.7 vs +43.7, x2; no-change negatives (variable at row x0.5, restore, untouched pod) |d| <= 0.2
+light	port_from_variable	seen	Room lights	a symbol variable fed to the light port picks the light	§15, GF-PROBE-V1 (6 games, after pre_launch_enter): same pod, same run, symbol variable == literal: blue room (P15, R) +64.7 vs literal +64.7, x4 games; orange room (P20, G) +57.9 vs +57.9, x2; no-change negatives (symbol path at row x0.5, restore, untouched pod) |d| <= 0.2
+light	port_from_list	unverified	Room lights	a light taken from a list item	§15: not authorable, so not tried in game: the editor's List card keeps symbol items read only (core_editors.cpp kListSymbolColumns) and no op writes them
+light	two_scripts_one_host	seen	Room lights	two graphs on level_host both run, and detaching one returns its pod to baseline	§15, GF-PROBE-V1 (6 games, after pre_launch_enter): B attached, each script's pod == its same-pod literal: blue room A (P12) +79.5 vs +79.5, B (P13) +78.6 vs +78.6, x2 games; orange room A (P17) +36.4 vs +36.4, B (P18) +47.2 vs +47.2; A-SET and B-SET logged in the same ms. B detached: B's pod at the arm step |d| <= 0.2 (blue x2, orange x1) against its literal +78.6 / +47.2, and no B-SET; A unchanged

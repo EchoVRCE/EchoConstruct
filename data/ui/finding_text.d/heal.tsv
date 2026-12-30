@@ -1,0 +1,93 @@
+# W7-HEAL: an exact title for every script check, attach, build, compiler, export and stage refusal a user can meet.
+# The producer's sentence, which names the graph and the step, stays as the first details line.
+# key<TAB>title<TAB>goto<TAB>flags
+
+# Script checks (the Graph panel's Check; Play and Export refuse the same)
+SCR.GRAPH.ACTOR_MISSING	A script step points at an object that was deleted. Pick the object again, or undo the delete.	Graph
+SCR.GRAPH.MISSING_ACTOR	A script step needs an object that is not in this level. Pick an object that is.	Graph
+SCR.GRAPH.ON_NO_OBJECT	This script is on no object of the level, so the game never runs it. Attach it to an object.	Graph
+SCR.GRAPH.NO_ACTOR	A script step does not say which object it acts on. Pick the object on the step.	Graph
+SCR.GRAPH.SEND_ACTOR	A script step works out its object while the game runs, which this step cannot do. Pick the object on the step, or use an object variable.	Graph
+SCR.GRAPH.UNKNOWN_VARIABLE	A script step reads a variable the script does not have. Create the variable, or pick one that exists.	Graph
+SCR.GRAPH.NO_VARIABLE	A script step that reads or sets a variable has none picked. Pick the variable on the step.	Graph
+SCR.GRAPH.NO_VALUE	A script step that sets a variable has no value to store. Give it a value or a wire.	Graph
+SCR.GRAPH.SET_PARAMETER	A script step is given its value twice. Keep one of the two.	Graph
+SCR.GRAPH.VARIABLE_COMPONENT	A script step reads one axis of a variable that has no such axis. Read the whole variable, or pick an axis it has.	Graph
+SCR.GRAPH.VARIABLE_TEXT	A script variable has a starting text it cannot hold. Shorten the text, or make it a text variable.	Graph
+SCR.GRAPH.VARIABLE_VECTOR	A script variable has starting numbers that do not fit its kind. Set its starting value again in the Variables list.	Graph
+SCR.GRAPH.EXEC_LOOP_NO_WAIT	A script loop never waits, so it would freeze the game. Put a Delay or a Wait A Frame in the loop.	Graph
+SCR.GRAPH.EXPR_CYCLE	A script value depends on its own result. Remove one of the wires that close the circle.	Graph
+SCR.GRAPH.EXPR_INPUT_UNSET	A script value has an empty input. Give the input a value, a wire or a variable.	Graph
+SCR.GRAPH.NO_ENTRY	This script has no On Start or On Event step, so nothing in it would ever run. Add one and wire it to the first step.	Graph
+SCR.GRAPH.NO_EVENT	An event step has no event picked. Pick the event on the step.	Graph
+SCR.GRAPH.NO_CONDITION	A step that chooses a path has nothing to decide by. Wire a true/false value into its condition.	Graph
+SCR.GRAPH.NO_FUNCTION	A step that calls a function does not say which one. Pick the function on the step.	Graph
+SCR.GRAPH.FUNCTION_ENTRY	A script function has no Function step to start from. Add one and wire it to the function's first step.	Graph
+SCR.GRAPH.FUNCTION_NAME	Two script functions share a name. Rename one of them.	Graph
+SCR.GRAPH.CALL_ARGUMENT	A function call is given a value this kind of call cannot pass. Type the value on the step, or pass a variable.	Graph
+SCR.GRAPH.CALL_OUTPUT	A function's result is used where the game cannot deliver it. Store the result in a variable right after the call, then read the variable.	Graph
+SCR.GRAPH.FLOW_OUTPUTS	A step that splits the flow has a number of outputs it cannot use. Type a number of outputs the step accepts.	Graph
+SCR.GRAPH.FOR_COUNT	A loop does not say how many times to run. Type a count, or wire one in.	Graph
+SCR.GRAPH.JOIN_COUNT	A step that waits for several paths does not say how many. Type the count on the step.	Graph
+SCR.GRAPH.SWITCH_PIN	A step that picks one of several paths has a case that leads nowhere it can go. Give it at least one case and wire every case.	Graph
+SCR.GRAPH.LISTEN_LIMIT	An event step allows a number of runs at once that the game cannot keep. Set a limit the step accepts.	Graph
+SCR.GRAPH.LISTENER_START	A step that starts listening for a variable is set up in a way the game cannot run. Start the listener from a Set Variable step of that variable.	Graph
+SCR.GRAPH.STALE_REF	A script step refers to a step that was removed. Delete the leftover step or wire it again.	Graph
+SCR.GRAPH.NEGATE_WIRED	A step's 'negate' switch is wired, and it can only be on or off. Remove the wire and tick the switch.	Graph
+SCR.GRAPH.NETWORK_ADD_NO_DURATION	A networked change has no duration, which the game refuses. Turn on its duration and set one, or turn off networking on the step.	Graph
+SCR.GRAPH.CLIP	A timeline clip is set up in a way the game cannot play. Fix the clip on the step.	Graph
+SCR.GRAPH.PLAYS	A timeline has no clips to play, or too many. Drag its 'plays' pin to each clip, 64 at most.	Graph
+SCR.GRAPH.WIRE	A wire joins two things that do not fit together. Delete the wire.	Graph
+SCR.GRAPH.RAW_WIRE	A wire touches a block kept exactly as the game made it, and those keep their own inputs. Delete the wire.	Graph
+SCR.GRAPH.NODE_UNSUPPORTED	This script uses a step the editor cannot build into a working script yet. Remove the step, or build this part another way.	Graph
+SCR.GRAPH.UNKNOWN_TYPE	This script has a step of a kind this editor does not know. It may come from a newer editor: update the editor, or remove the step.	Graph
+SCR.GRAPH.UNTYPED_NODE	Something went wrong inside the editor while reading a game script. Your map is safe. Copy the details and report it.		internal
+SCR.GRAPH.NOT_EDITABLE	Something went wrong inside the editor while reading a game script. Your map is safe. Copy the details and report it.		internal
+SCR.GRAPH.PARSE	A saved script in this project could not be read, so it was left out. Restore the project from a backup, or build the script again.	Graph
+SCR.GRAPH.CATALOG_MISSING	The editor's list of script steps is missing, so scripts cannot be checked or built. Reinstall the editor.
+SCR.GRAPH.CODEGEN	Something went wrong inside the editor while writing a script. Your map is safe. Copy the details and report it.		internal
+
+# Writing the script's code: never the map's fault. The first details line names the script and the step.
+SCR.CODEGEN.	Something went wrong inside the editor while turning a script step into working code. This is the editor's fault, not your map's: copy the details and report it. Removing the step named in the details lets the map export meanwhile.		internal
+
+# Attaching a script to an object
+SCR.ATTACH.ALREADY	This script is already attached to that object.	Graph
+SCR.ATTACH.NOT_ATTACHED	This script is not attached to that object, so there is nothing to detach.	Graph
+SCR.ATTACH.NO_ACTOR	No object is selected. Select the object the script should run on, then attach.	Graph
+SCR.ATTACH.NO_ASSET_FIELD	Something went wrong inside the editor while attaching a script. Your map is safe. Copy the details and report it.		internal
+SCR.ATTACH.NO_LAYOUT	Scripts cannot be attached in this level with this editor install. Reinstall the editor.
+SCR.ATTACH.NO_SCRIPT_TABLE	Scripts cannot be attached with this editor install. Reinstall the editor.
+SCR.ATTACH.NO_SPACE_KEY	Scripts cannot be attached in this level with this editor install. Reinstall the editor.
+
+# Building scripts for Play and Export
+SCR.BUILD.BACKEND_UNAVAILABLE	The script tools are not ready, so the map's scripts were not built. Install them in Settings > Game, then try again.
+SCR.BUILD.COMPILE_FAILED	Something went wrong inside the editor while building a script. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.LINK_FAILED	Something went wrong inside the editor while building a script. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.EMIT_FAILED	Something went wrong inside the editor while building a script. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.UNSUPPORTED_NODE	A script uses a step the editor cannot build yet. Remove the step named in the details.	Graph
+SCR.BUILD.WORK_DIR	The editor could not write its script build files. Check that the disk has free space and that the editor may write to its own folders.
+SCR.BUILD.NDK_FAILED	The Quest version of a script did not build. Check the script tools in Settings > Game, then export again.
+SCR.BUILD.TIMED_OUT	Building a script ran out of time. Nothing is wrong with your map. Export again, best when your PC is less busy.
+SCR.BUILD.PE_INVALID	Something went wrong inside the editor while building a script. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.ELF_INVALID	Something went wrong inside the editor while building a script for Quest. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.ELF_EXPORTS	Something went wrong inside the editor while building a script for Quest. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.ELF_NEEDED	Something went wrong inside the editor while building a script for Quest. Your map is safe. Copy the details and report it.		internal
+SCR.BUILD.ELF_TEXTREL	Something went wrong inside the editor while building a script for Quest. Your map is safe. Copy the details and report it.		internal
+
+# The script compiler
+SCR.TOOLCHAIN.MISSING	This map has scripts, and the script tools are not installed yet. Install them with one click; everything else keeps working without them.
+SCR.TOOLCHAIN.CHECK_FAILED	The editor could not tell which script tools are installed, so it did not run the installer. Follow the manual steps in the details.
+SCR.TOOLCHAIN.DOWNLOAD_FAILED	The installer of the script tools could not be downloaded. Check the internet connection and try again.
+SCR.TOOLCHAIN.INSTALLER_UNTRUSTED	The downloaded installer was not signed by Microsoft, so the editor did not run it. Nothing was installed. Try again later.
+SCR.TOOLCHAIN.INSTALL_FAILED	The script tools were not installed. The details say why; try again, and allow the administrator prompt when Windows asks.
+SCR.TOOLCHAIN.INSTALL	Something went wrong inside the editor while installing the script tools. Your map is safe. Copy the details and report it.		internal
+
+# Export and staging
+SCR.EXPORT.SCRIPT_MISSING	A script attached in this map was not built, so its object would do nothing. Export again.	Graph
+SCR.EXPORT.SCRIPT_STALE	A script changed after it was built, so the map would run the older version. Export again.	Graph
+SCR.EXPORT.HOST_LEVEL_OWNER	A script is attached to the level's top object, where the game never runs scripts. Detach it and attach it to another object.	Graph
+SCR.EXPORT.VAR_ID_CROSSED	An object's script settings give one variable another variable's id. Set that id to the variable's own, or to 0.	Graph
+SCR.EXPORT.VAR_ROWS	Something went wrong inside the editor while writing a script's variables. Your map is safe. Copy the details and report it.		internal
+SCR.EXPORT.HOST_CHECK	Something went wrong inside the editor while checking a built script. Your map is safe. Copy the details and report it.		internal
+SCR.STAGE.INPUT	An object runs a script this project no longer has. Detach it from the object, or make the script again.	Graph
+SCR.STAGE.MAP_RENAMED	A script belongs to another name of this map, so the game would not find it. Save the map and open it again: the editor links it.	Graph

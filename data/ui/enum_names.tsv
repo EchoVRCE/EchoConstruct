@@ -1,0 +1,15 @@
+# Names for the numbers script pins and Inspector fields hold (W3-PINS, W4-NAMES). Columns: the node type or component,
+# the pin or field, the value, the name shown, and where the name comes from. A component is its registry type without
+# "Win10" (CEventCR), so two types with the same field name keep their own names. A value no source names is left
+# out: the drop-down shows it as "7 (not a stock value)" and keeps it, so a field gains rows only with every value
+# stock levels use. tools/enum_value_scan.py writes those rows from field_layout_dump between its two markers; a
+# value no evidence names gets the label "-" and the source "stock levels: N", and draws as the number with the
+# tooltip "(no name known)". A component value is named only with an engine citation (enum_names_tests
+# names.no_guessed): the game's own code, or an enum the scan found in it.
+class	field	value	label	source
+TeleportNode	mode	0	Locator	the node's own code branches on node data +24: 0 resolves targetlocator
+TeleportNode	mode	1	Actor	the node's own code: 1 resolves targetactor
+TeleportNode	mode	2	Position	the node's own code: 2-5 resolve targetpos
+TeleportNode	mode	3	Position, no gamespace	the node's own code: 3 skips the gamespace
+TeleportNode	mode	4	Position + rotation	the node's own code: 4 and 5 also take targetrot
+TeleportNode	mode	5	Position + rotation, in gamespace	the node's own code: 5 takes targetrot in the gamespace

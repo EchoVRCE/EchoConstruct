@@ -1,0 +1,135 @@
+# Values tools/check_game_tables.py lets a shipped binary hold although a game-derived table also has them:
+# each is an identifier or a name the editor needs to read and write the game's formats, not a copied value.
+# value (hex)	reason (where the source names it)
+01271fc70ec64047	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+01a705a692929f30	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+022e7b6aed7b0bbc	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+027e00021a6d641e	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+039b5a245c43ed2e	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+0b53172e221366bd	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+0b53172e221671aa	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+0c85d89536ef9184	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+10a27372e2e5c944	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+12220d7a60d8f9c3	recovered name table (resource names; interop names)
+1352c85206cff3ef	name of a networked object of Fission in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+14f2121bf4bed3ad	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+16bd029c3d2b65fe	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+174355825c63dd94	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+19079a534e208dc1	recovered name table (stock debug names; interop names)
+190ed14fe6c74dd3	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+19b82cf84ca4a754	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+1df6455a4e706d30	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+1eab10cda9746112	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+20a1750df05fe9ad	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+281168f48df7a3b1	name of a networked object of the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+28d6287cd090c847	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+33b2838d278c4c91	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+35d0fee15b59ef59	name of a networked object of Combustion in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+38965d90a823f03f	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+38ee950426ea8a62	component type key the codecs read and write (file format)
+3a678375df604b4f	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+3ad66c9b2468ebdb	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+3b6cd02a431424f0	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+3b92ded027434a05	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+3d0325a02ae85bad	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+3f8dbb98795b37ab	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+41d2d7311b3a020c	recovered name table (stock debug names; interop names)
+428e729efae7edc1	recovered name table (resource names; interop names)
+495b73626a6077f0	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+4a137984af8ea0d1	name of a networked object of the players' level in server_map_writer.cpp (kQuestPlayers): the server file numbers it for Quest; carries no value
+4d258f46268bc955	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+4ddac101d336281a	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+4e0838255bd507ce	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+4eb3e1b152a1ba7a	recovered name table (stock debug names; interop names)
+4fab117e7538a553	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+508f242cc530ec2e	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+50e5ab153ad1ece5	name of a networked object of the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+514741b6ec43c4f3	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+528c2fa5172dce6f	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+55e66d39171b2ba3	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+586c36fc440460c7	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+58f0829adcf35abf	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+59229cee75864479	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+5b748a2b4792dd2d	recovered name table (stock debug names; interop names)
+5b8cc538e22ad937	component type key the codecs read and write (file format)
+6c0f862952a4b42a	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+6daa00a4d7365ab3	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+6f6afc66bee5d2a6	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+7101b52102a5d2bf	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+7291f973e27002e9	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+73379bb5aa1e2b5f	name of a networked object of Fission in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+7435764d2c648580	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+766573beef66c064	name of a networked object of Fission in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+78a2b7d015ce6086	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+7d36dd07183af4a6	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+8325751e75df5860	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+8459bc252c90f074	component type key the codecs read and write (file format)
+8825e75eedb08b7e	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+8b6548028cc0c8b4	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+8caddcde3f3ce5c4	recovered name table (stock debug names; interop names)
+8cc67b6a1e4e7225	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+8d95105653720a50	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+90edeff8b9b351bc	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+91a4a5864d973e76	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+9398a165c004a9c0	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+961fcc53a59129dd	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+96d91a362a75ad76	component type key the codecs read and write (file format)
+97d0806e6ead8c27	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+991376b6e436e1cf	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+99c10a8609a6c034	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+9b8ec8263989b53b	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+a0815e6bca5b8bfc	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+a358191e6173f856	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+a4e4e61bbf2a4132	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+a5374cd1c018fa25	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+a6c3b7680e367a2c	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+a8f567c3901b71b9	name of a networked object of Combustion in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+aa161bc68f010323	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+abfe651c8d260515	component type key the codecs read and write (file format)
+adf5c8a958dbf153	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+af1fb0aef03ca34a	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+b1f32fd50156703f	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+b2321cfbc5470418	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+b286e82b306a5afe	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+b30a3d5c7e4e35dc	component type key the codecs read and write (file format)
+b6690eaeaeaa7f70	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+b74019d5b35deddd	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+b9aee8d7a6daf176	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+b9e136910995a482	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c003fc4fd29ec9ac	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c050c88bb5d7491a	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c0bd8bb51674b24e	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c0d01363fe725b34	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c1a935d47663f8bb	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+c3178dbdb1250dce	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+c516aee653563ee0	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+cba92967ebe596b8	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+cf9cf228a0fd4c57	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+d511e637cc7b68dd	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+d567baac5baafa64	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+d6821bc3026fc865	name of a networked object of Fission in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+db94b293c8049f31	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+dc998833f8c0c27c	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e26bbe3bf5c5f208	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e2821ac0e8dc978c	component type key the codecs read and write (file format)
+e4ec6a7cef545533	name of a networked object of Gauss in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+e57332952e1cd478	kSpawnOrbScript: the stock script asset a placed spawn orb refers to
+e6ae32d43ee01a68	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e72935e1ab50384a	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e887de931a91a78c	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e887de97068f9dcc	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+e935dc50e8557337	name of a networked object of Combustion, Dyson, Fission, Gauss, the lobby in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+e9a57ec0c6890cb1	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+ec432c5e3c9b76e3	name of a networked object of Gauss in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+ee637c242b991510	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+ef5df7431a807d11	name of a networked object of Dyson in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+f46506c5be371e46	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+f4a679d87ba89dd9	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+f5574a730bbb0428	component type key the codecs read and write (file format)
+f56b6046a2e0c35e	stock actor nodeid in kStockHosts/edit ops: identifies a stock actor, carries no value
+f762837db44bc4ea	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+f7dfd2d55b871001	recovered name table (stock debug names; interop names)
+f9ddd8b9cac19845	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+fa27233e168a5422	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value
+fca16e3966d3fe93	name of a networked object of Combustion in server_map_stock.cpp (kIds): the server file lists a map's objects by it; published in Echo-RS (third_party/echo-rs); carries no value
+fd1bc8ca88e435a8	stock script asset id in script_model_show.inc/script_colorspace.inc (model rest, script colours): names a stock script, as the shipped data/scripts/node_classes.tsv and schemas.tsv have since 0.2.0; carries no value

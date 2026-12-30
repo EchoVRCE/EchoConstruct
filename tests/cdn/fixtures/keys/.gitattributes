@@ -1,0 +1,2 @@
+# Key fixtures are compared byte for byte (seed.key is raw bytes): never convert line endings.
+* -text

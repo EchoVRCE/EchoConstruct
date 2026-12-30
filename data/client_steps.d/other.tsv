@@ -1,0 +1,71 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x04f3174edede5bef	SetShapeScaleNode	step	checked	yes	yes	actorname:2 componentname:2 shapename:2 space:0 nonuniform:4 scale:1 nuscale.x:1 nuscale.y:1 nuscale.z:1		scale=finite nuscale.x=finite nuscale.y=finite nuscale.z=finite	the host checks these before the step runs
+0x0b3ebd1621752afa	IntToStringWithOrdinalSuffix	expression	free	yes	yes	value_in:0 uppercase:4	value_out:6		no value of its inputs can do harm
+0x121aa1c266533ebb	R15PlatformSetDirectionNode	step	free	yes	no	actor:2 component:2 arg1:2			no value of its inputs can do harm
+0x170eef40bc14b6c6	SetExternalScriptSymbol	step	checked	yes	yes	actor:7 component:2 name:6 value:2		name=text:63	the host checks these before the step runs
+0x18ee799df1740ded	TransitionStateNode	step	free	yes	yes	actor:7 componentname:2 expectedstatename:2 printdebuginfo:4 statename:2			no value of its inputs can do harm
+0x19162d842ff33981	R15DetachStickyNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x23e39d0f3df68963	unixtime	expression	free	yes	no		output:0		no value of its inputs can do harm
+0x286e5212013d2a0d	SetMaterialPropertyNode	step	free	yes	yes	actor:7 colorspace:0 duration:1 materialname:2 model:2 propertyname:2 realval:1 type:0 val.w:1 val.x:1 val.y:1 val.z:1			no value of its inputs can do harm
+0x2c1c1ecfa63cf10d	LensEffectNode	step	free	yes	yes	actor:7 effectgroupname:2 effectsequencename:2 lenseffectcomp:2 stopeffectonexit:4 waitforend:4			no value of its inputs can do harm
+0x3492ff9face74144	SetExternalScriptReal	step	checked	yes	yes	actor:7 component:2 name:6 value:1		name=text:63	the host checks these before the step runs
+0x3492ff9fb8ee414f	SetExternalScriptFlag	step	free	yes	yes	actor:7 component:2 name:2 value:4			no value of its inputs can do harm
+0x3501fe2f6785661f	R15EnableSocketLinksNode	step	free	yes	yes	actor:2 component:2 link:4 unlink:4			no value of its inputs can do harm
+0x37db5f1a25935e59	R15PlatformSetTNode	step	free	yes	yes	actorname:2 componentname:2 t:1			no value of its inputs can do harm
+0x37f2df13d3cb4549	R15KillPlayerNode	step	checked	yes	yes	damagetype:0 gamespace:2 limb:0		damagetype=0..6 limb=0..4	the host checks these before the step runs
+0x41e1b7cfa0889c85	PlatformSetDirectionNode	step	checked	yes	no	actor:2 component:2 arg1:0		arg1=0..1	the host checks these before the step runs
+0x49ae24faef178923	R15NetTetherClearTargetNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0x4f3e5056f7f52081	R15NetTetherActivateNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0x5197da45c571be57	R15FollowPlayerSetOrbitNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x53199bf57d4bb85b	ClosedCaptionEventNode	step	checked	yes	yes	actor:7 text:6 ccattach:4 ccactor:7 cctransform:2		text=text:63	the host checks these before the step runs
+0x555bd1ed886def21	ActorAttachNode	step	checked	yes	yes	actorname:2 componentname:2 targetactorname:2 targetcomponentname:2 attachtype:0 enable:4 offset.x:1 offset.y:1 offset.z:1		offset.x=finite offset.y=finite offset.z=finite	the host checks these before the step runs
+0x55a4fd15a7a3caa1	R15SocketSetPlugVisibleNode	step	free	yes	no	actor:2 component:2 arg1:4			no value of its inputs can do harm
+0x58c08ad195711913	R15NetDocumentMarkAsReadNode	step	free	yes	yes	type:2			no value of its inputs can do harm
+0x5ce9014694d1c15f	ControllerShakeNode	step	free	yes	yes	actorname:2 componentname:2 shakedata.identifier:2 shakedata.seconds:1 shakedata.priority:0 shakedata.insertiontype:0			no value of its inputs can do harm
+0x61b28a5806ed0a07	SetOutputNode	step	free	yes	yes	actor:7 component:2 value:1			no value of its inputs can do harm
+0x6e625828eebb88f7	RxSetDeathEventNode	step	free	yes	yes	actor:2 health:2 deathevent:2			no value of its inputs can do harm
+0x706ba8d66c528553	SetTransformDetachOnParentDisableNode	step	free	yes	yes	actor:7 component:2 detach:4 ignorephysics:4			no value of its inputs can do harm
+0x7225d6d7b111086d	R15SetInteractOutputNode	step	free	yes	no	actor:2 component:2 arg1:1			no value of its inputs can do harm
+0x747047420482b285	R15SetObjectiveCompleteNode	step	free	yes	yes	completeallsecondaries:0 objectiveid:0 objectivename:2			no value of its inputs can do harm
+0x75acd6677f4bb41c	symboltoactor	expression	free	yes	yes	value_in:2	value_out:7		no value of its inputs can do harm
+0x77a77afc6a822543	R15EnableNetSocketLinksNode	step	free	yes	yes	actor:2 component:2 link:4 unlink:4			no value of its inputs can do harm
+0x7d2442fa1c80a97d	R15UpdateObjectiveNode	step	free	yes	yes	completeexpression:4 objectivename:2			no value of its inputs can do harm
+0x7f1ccb28547a623b	RxHealNode	step	free	yes	yes	actor:2 health:2 amount:1			no value of its inputs can do harm
+0x80273ed2d08d5e97	R15NetFindMatchNode	step	checked	yes	yes	settings.aidifficulty:0 settings.gametype:2 settings.levelname:2 settings.lobbytype:0 settings.teams.0:0 settings.teams.1:0 settings.teams.10:0 settings.teams.11:0 settings.teams.12:0 settings.teams.13:0 settings.teams.14:0 settings.teams.2:0 settings.teams.3:0 settings.teams.4:0 settings.teams.5:0 settings.teams.6:0 settings.teams.7:0 settings.teams.8:0 settings.teams.9:0 settings.teams.padding:0 settings.teams.used:0		settings.lobbytype=0..2 settings.teams.0=-1..4 settings.teams.1=-1..4 settings.teams.10=-1..4 settings.teams.11=-1..4 settings.teams.12=-1..4 settings.teams.13=-1..4 settings.teams.14=-1..4 settings.teams.2=-1..4 settings.teams.3=-1..4 settings.teams.4=-1..4 settings.teams.5=-1..4 settings.teams.6=-1..4 settings.teams.7=-1..4 settings.teams.8=-1..4 settings.teams.9=-1..4 settings.teams.used=0..15	the host checks these before the step runs
+0x838598f6e31c1dd3	R15NetSetEarlyQuitWarningShownNode	step	free	?	yes				no value of its inputs can do harm
+0x83debb4f8d4666fb	R15LinkSocketNode	step	free	yes	yes	link:4 socketactor:2 socketcomponent:2 socketplugactor:2 socketplugcomponent:2			no value of its inputs can do harm
+0x844248702ffd4ed9	R15PlatformEnableUpdateNode	step	free	yes	yes	actorname:2 componentname:2 enable:4			no value of its inputs can do harm
+0x869b63747d931c67	EventSetPositionNode	step	checked	yes	yes	actor:7 component:2 position.x:1 position.y:1 position.z:1		position.x=finite position.y=finite position.z=finite	the host checks these before the step runs
+0x898c294b4f9c3941	R15ShowPlayerHuskNode	step	free	yes	no	actor:2 component:2 arg1:4			no value of its inputs can do harm
+0x8b0852a82a67e37f	RxSetNeverDieNode	step	free	yes	yes	actor:2 health:2 neverdie:4			no value of its inputs can do harm
+0x8c11ddf66f730c6b	SetShapePositionNode	step	checked	yes	yes	actorname:2 componentname:2 shapename:2 space:0 position.x:1 position.y:1 position.z:1		position.x=finite position.y=finite position.z=finite	the host checks these before the step runs
+0x91a6c16a6a1ee587	R15PlatformSetSpeedNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0x97b85075e792ee27	StopScriptNode	step	free	yes	yes	actor:2 script:2			no value of its inputs can do harm
+0x9cb3a59cba04f6ff	PlatformSetTNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa66d48333e9f1cc1	PlatformSetSpeedNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa72ef47098703595	ResetTransformDetachOnParentDisableNode	step	free	yes	yes	actor:7 component:2			no value of its inputs can do harm
+0xa751abfb2b9bd4a7	R15NetTrackMoverSetSpeedNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xa853d9eff49af2f9	RunScriptNode	step	free	yes	yes	actor:2 script:2			no value of its inputs can do harm
+0xb455b72c276fa5c7	R15StopFacingNode	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0xc0fd1d406414eecf	real3tostring	expression	free	yes	yes	value_in:1:12	value_out:6		no value of its inputs can do harm
+0xc4e32cdba8bb9f76	SetExternalScriptInt	step	free	yes	yes	actor:7 component:2 name:2 value:0			no value of its inputs can do harm
+0xccd30d4f5756f551	R15PlatformSetBoostModifierNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xd085c03fa9a095e1	R15EnableScoringNode	step	free	yes	yes	actor:2 enable:4			no value of its inputs can do harm
+0xd0db8ab338908be9	R15NetTetherDeactivateNode	step	free	yes	yes	actorname:2 componentname:2			no value of its inputs can do harm
+0xd44455ca6806bc89	R15NetTetherChangeParametersNode	step	checked	yes	yes	actorname:2 componentname:2 newlen:1 newinitangl:1 newconangle:1 newcontime:1 changelen:4 changeinitangl:4 changeconangl:4 changecontime:4 changejntoffset:4 newjntoffset.x:1 newjntoffset.y:1 newjntoffset.z:1		newjntoffset.x=finite newjntoffset.y=finite newjntoffset.z=finite	the host checks these before the step runs
+0xd479377c376102f9	R15PlatformSetAddedBoostNode	step	free	yes	no	actor:2 arg1:1 component:2			no value of its inputs can do harm
+0xd4baad089b302d7d	R15NetBitFieldSetOwnerNode	step	checked	yes	yes	actor:7 componentname:2 ownerid:0		ownerid=user	the host checks these before the step runs
+0xdc0421cc390609bb	ApplyRigidImpulseVectorNode	step	checked	yes	yes	actor:7 componentname:2 position.x:1 position.y:1 position.z:1 impulse.x:1 impulse.y:1 impulse.z:1		position.x=finite position.y=finite position.z=finite	the host checks these before the step runs
+0xde0792227949b3d9	R15NetRemoteUserActorChangeNode	step	checked	yes	yes	userid:0		userid=user	the host checks these before the step runs
+0xde2944ce77f4af7f	R15RegisterObjectiveNode	step	checked	yes	yes	armcomputerrequiresnode:4 completedependencies.0.objectivename:2 completedependencies.1.objectivename:2 completedependencies.2.objectivename:2 completedependencies.3.objectivename:2 completedependencies.4.objectivename:2 completedependencies.5.objectivename:2 completedependencies.6.objectivename:2 completedependencies.7.objectivename:2 completedependencies.8.objectivename:2 completedependencies.9.objectivename:2 completedependencies.padding:0 completedependencies.used:0 completeexpression:4 defaultmarkeractor:2 defaultmarkercompname:2 defaultmarkertarget:0 description:5:must haslegacyid:4 legacyid:0 markerlod:0 markerlodrange:1 objectivename:2 objectivetype:0 onlyshowifincomputer:4 parent:2 requireactive:4 requirecompleteexpression:4 requirecompletenode:4 requiredependencies:4 reversible:4 showdependencies.0.objectivename:2 showdependencies.1.objectivename:2 showdependencies.2.objectivename:2 showdependencies.3.objectivename:2 showdependencies.4.objectivename:2 showdependencies.5.objectivename:2 showdependencies.6.objectivename:2 showdependencies.7.objectivename:2 showdependencies.8.objectivename:2 showdependencies.9.objectivename:2 showdependencies.padding:0 showdependencies.used:0 showincomputer:4 showmarkerbydefault:4 showwhendependencies:4 showwhennode:4 showwhenparentshown:4 title:5:must uipriority:0		completedependencies.used=0..10 description=text:1023 markerlod=0..4 showdependencies.used=0..10 title=text:1023 step=count:entries	the host checks these before the step runs
+0xe12da9ac1881513a	SetExternalScriptActor	step	checked	yes	yes	actor:7 component:2 name:6 value:7		name=text:63	the host checks these before the step runs
+0xe12da9bf1e94527b	SetExternalScriptReal3	step	checked	yes	yes	actor:7 component:2 name:6 value.x:1 value.y:1 value.z:1		name=text:63	the host checks these before the step runs
+0xe2b879af9577bc21	SetShapeTransformNode	step	checked	yes	yes	actorname:2 componentname:2 shapename:2 space:0 rotationmode:0 yaw:1 pitch:1 roll:1 angle:1 nonuniform:4 scale:1 position.x:1 position.y:1 position.z:1 axis.x:1 axis.y:1 axis.z:1 rotation.x:1 rotation.y:1 rotation.z:1 rotation.w:1 nuscale.x:1 nuscale.y:1 nuscale.z:1		scale=finite position.x=finite position.y=finite position.z=finite axis.x=finite axis.y=finite axis.z=finite rotation.x=finite rotation.y=finite rotation.z=finite rotation.w=finite nuscale.x=finite nuscale.y=finite nuscale.z=finite	the host checks these before the step runs
+0xe491797c80afe6ab	R15LinkNetSocketNode	step	checked	yes	yes	socketactor:2 socketcomponent:2 socketplugactor:2 socketplugcomponent:2 unsocketplugangularvelocityangle:1 link:4 unsocketplugworldvelocity.x:1 unsocketplugworldvelocity.y:1 unsocketplugworldvelocity.z:1 unsocketplugangularvelocityaxis.x:1 unsocketplugangularvelocityaxis.y:1 unsocketplugangularvelocityaxis.z:1		unsocketplugworldvelocity.x=finite unsocketplugworldvelocity.y=finite unsocketplugworldvelocity.z=finite unsocketplugangularvelocityaxis.x=finite unsocketplugangularvelocityaxis.y=finite unsocketplugangularvelocityaxis.z=finite	the host checks these before the step runs
+0xea32bd06141f08b9	R15SetObjectiveUncompleteNode	step	free	yes	yes	objectivename:2			no value of its inputs can do harm
+0xeba43b133c837da5	real2tostring	expression	free	yes	yes	value_in:1:8	value_out:6		no value of its inputs can do harm
+0xf0e6dd6437df4605	ApplyRigidImpulseNode	step	free	yes	no	actor:2 component:2 arg1.x:1 arg1.y:1 arg1.z:1 arg2.x:1 arg2.y:1 arg2.z:1			no value of its inputs can do harm
+0xf3e231f556e98923	R15NetTetherReattachNode	step	free	yes	yes	actorname:2 componentname:2 jntname:2			no value of its inputs can do harm
+0xf51396f8dbfdcabd	InsertIntoListNode	step	checked	yes	yes	actor:2 component:2 valtype:2 index:0 intval:0 symbolval:2 realval:1 flagval:4 actorval:7 real2val.x:1 real2val.y:1 real3val.x:1 real3val.y:1 real3val.z:1		index=place	the host checks these before the step runs
+0xf6c55fd6675c4f51	RxRespawnNode	step	free	yes	yes	actor:2 component:2			no value of its inputs can do harm
+0xf8837751b684a885	R15NetCancelMatchNode	step	free	?	yes				no value of its inputs can do harm

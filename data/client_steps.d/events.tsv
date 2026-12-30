@@ -1,0 +1,7 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x08b0cca7db5a76c9	SendTaggedEventNode	step	checked	yes	yes	event:2 tag:2		step=count:events	the host checks these before the step runs
+0x2da19c0b8fa02476	EventActivatingActorNodeIDExpression	expression	free	yes	yes		output:2		no value of its inputs can do harm
+0x91cd9fcb4757b19b	SendEventGlobalNode	step	checked	yes	yes	actor:2 component:2 name:2		step=count:events	the host checks these before the step runs
+0xc1f6e51f965814b5	R15NetSendEventNode	step	checked	yes	yes	excludepeer:2 name:2 peer:2 relay:4 teamid:0		teamid=-1..4 step=count:events	the host checks these before the step runs
+0xca764e188d9d1089	EventSetScaleNode	step	checked	yes	yes	actor:7 component:2 nonuniform:4 nuscale.x:1 nuscale.y:1 nuscale.z:1 scale:1		nuscale.x=finite nuscale.y=finite nuscale.z=finite scale=finite	the host checks these before the step runs
+0xfcd86c18f92022b5	SendEventNode	step	checked	yes	yes	actor:2 component:2 levelname:2 name:2 userdata:2		step=count:events	the host checks these before the step runs

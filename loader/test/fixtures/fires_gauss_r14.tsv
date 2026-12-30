@@ -1,0 +1,18 @@
+# D2c section 12.1 group 6: <ECHO_ROOT>/editor/_verify/COMBAT_PAYLOAD3_0726/logs/gauss_r14.log lines 565-727.
+# A custom combat map cloned from mpl_combat_gauss, war_room loaded nested as its parent, the gauss
+# sections by the state mask, the celebration rooms untraced (role sublevel). Enabling lines are not fires.
+# columns: line (in the log), op (load|unload), level, origin (hand-annotated: logs carry no return
+# addresses; R-SL1x logs real origins and P4 diffs them against this column), gs (hand-annotated gamespace
+# identity), expected class (load) and expected live set after the op.
+# "map" rows install a map: name, level_hash, parent_hash, clone_source_hash (0 = none). Each gets one
+# override row; replaces_stock follows from the level being in the stock roster.
+map	payload3	64be730dd7b586e4	08a1af9e108def0b	43e2da7a0c623a19
+565	load	4d82118c7c91b6bb	api	g1	session	none
+578	load	64be730dd7b586e4	api	g2	playmap	payload3
+579	load	08a1af9e108def0b	parent	g3	inherit	payload3
+627	load	be0ff249e3c43783	statemask	g4	inherit	payload3
+688	load	be0ff249e3c43780	statemask	g5	inherit	payload3
+689	load	555be9bcb4759006	statemask	g6	inherit	payload3
+722	load	555be9bcb4759007	statemask	g7	inherit	payload3
+723	load	e1a3ae700140d9d5	untraced	g8	inherit	payload3
+727	load	61b0162adbd446ff	untraced	g9	inherit	payload3

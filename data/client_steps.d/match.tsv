@@ -1,0 +1,74 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x022fb1798cf27705	R15NetSetLobbyOwnerFlagNode	step	checked	yes	yes	key:6 val:4		key=text:63	the host checks these before the step runs
+0x02fbb7f8c1dd851c	R15FlagBaseExpression	expression	free	yes	yes	actorname:2 flagposition:1:12	lastscorepoints:0 lastscoreteam:0 scorezoneindex:0		no value of its inputs can do harm
+0x07d6eb3b60b0fa5b	R15NetBotSetLookDirectionNode	step	checked	yes	yes	actor:7 componentname:2 mode:0 point.x:1 point.y:1 point.z:1 rotation.w:1 rotation.x:1 rotation.y:1 rotation.z:1		rotation.w=finite rotation.x=finite rotation.y=finite rotation.z=finite	the host checks these before the step runs
+0x080fb7f4cf257478	R15NetBotFireHeldExpression	expression	free	yes	yes	actor:7 component:2	output:4		no value of its inputs can do harm
+0x091e94a926f6b60c	R15NetGameReadyToTransitionExpression	expression	free	yes	yes		output:4		no value of its inputs can do harm
+0x0c0343e1519af5e4	R15NetServerTimeExpression	expression	free	yes	yes		output:0		no value of its inputs can do harm
+0x0c6490a7eda2c02c	R15NetConfigTypeExpression	expression	free	yes	yes		configtype:2		no value of its inputs can do harm
+0x0f3d3303643412cc	R15NetTeamMatchStatExpression	expression	free	yes	yes	statname:2 teamid:0	intval:0 realval:1		no value of its inputs can do harm
+0x0f9e0599c0a07e5c	R15NetGameTypeExpression	expression	free	yes	yes	gametype:2	ai:4 arena:4 combat:4 demo:4 firstmatch:4 npe:4 practiceai:4 privateai:4 prv:4 pub:4 publicai:4 social:4 tournament:4		no value of its inputs can do harm
+0x10e5fead4bd3db72	R15NetGameModeExpression	expression	free	yes	yes		mainmenu:4 isauthority:4 isheadless:4 offlinemode:4 spectatormode:4		no value of its inputs can do harm
+0x1626b1728cf27705	R15NetSetLobbyOwnerRealNode	step	checked	yes	yes	key:6 val:1		key=text:63	the host checks these before the step runs
+0x1bec61310bfc4464	R15NetSelfGoalExpression	expression	free	yes	yes	component:2 actor:2	frisbeeinowngoal:4 selfgoalenabled:4 selfgoalscored:4		no value of its inputs can do harm
+0x1c6f07f75045bc86	R15NetPlayerMatchStatExpression	expression	checked	yes	yes	statname:2 userid:0	intval:0 realval:1	userid=user	the host checks these before the step runs
+0x21952841539c5022	R15NetConfigIntExpression	expression	free	yes	yes	type:2 key:2 defval:0	output:0 exists:4		no value of its inputs can do harm
+0x2492de6ec2b65757	R15NetFlagEnableScoring	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x253426e7a8f5b43f	R15NetEnableDiscCurveNode	step	free	yes	yes	enable:4			no value of its inputs can do harm
+0x34e3098f93afdf2d	R15NetConfigRequestNode	step	checked	yes	yes	id:6 type:6 wait:4		id=text:63 type=text:63	the host checks these before the step runs
+0x40f37d9e9562e1a6	R15NetConfigFlagExpression	expression	free	yes	yes	type:2 key:2 defval:4	output:4 exists:4		no value of its inputs can do harm
+0x41e85638076afdab	R15NetResetPlayerStatsNode	step	free	?	yes				no value of its inputs can do harm
+0x46bf66461cba3908	R15NetLocalPlayerMatchStatExpression	expression	free	yes	yes	statname:2	intval:0 realval:1		no value of its inputs can do harm
+0x46c3dabd805daa29	R15NetResetGameNode	step	free	?	yes				no value of its inputs can do harm
+0x4977303201065d03	R15NetSetLobbyOwnerSymbolNode	step	checked	yes	yes	key:6 val:2		key=text:63	the host checks these before the step runs
+0x4e09c6ce931fbdb2	R15NetServerTimeSubExpression	expression	free	yes	yes	in_time:0	output:1		no value of its inputs can do harm
+0x53feca868b6296b1	R15NetHackRewardXPNode	step	checked	yes	yes	bpxp:0 userid:0 xp:0		userid=user	the host checks these before the step runs
+0x553fadc70058ee2a	R15GameSettingsExpression	expression	free	yes	yes		announcer:0 bubble:4 dynamicmusicmode:0 enablestreamermode:4 ghostall:4 hud:4 matchtagdisplay:4 music:0 muteall:4 muteenemyteam:4 nethud:4 netpause:4 personalbubblemode:0 personalbubbleradius:1 personalspacemode:0 pitch:4 roll:4 sfx:0 smoothrot:4 smoothrotationspeed:1 space:4 voip:0 voipmode:0 voipmodeffect:0 yaw:4		no value of its inputs can do harm
+0x586ac175fd52314b	R15NetFlagBaseEnableScoring	step	free	yes	no	actor:2 component:2			no value of its inputs can do harm
+0x5aa09e2ff2e090c7	R15NetSendGameStatsToClientsNode	step	checked	?	yes			step=count:network	the host checks these before the step runs
+0x5b7d0989990735d0	R15NetBalanceQueryExpression	expression	checked	yes	yes	fdef:4 sdef:2 key:2 filename:2 rdef:1 type:0 idef:0	foutput:4 ioutput:0 routput:1 soutput:2	filename=ref:name	the host checks these before the step runs
+0x6901c7fa0ecbd136	R15NetMatchExpression	expression	free	yes	yes		gametype:2 levelname:2		no value of its inputs can do harm
+0x6b9723f9490c600a	R15NetVersionsExpression	expression	free	yes	yes		lobbyversion:6 publisherlock:6 radversion:0		no value of its inputs can do harm
+0x6c4b051ef695bf04	R15AIDifficultiesExpression	expression	free	yes	yes		dflt:0 easy:0 easymedium:0 hard:0 medium:0 mediumhard:0 veryeasy:0 veryhard:0		no value of its inputs can do harm
+0x75e59f0bc0f40932	R15NetLobbyExpression	expression	free	yes	yes		channelid:6 failedgametype:2 id:6 mmgametype:2 status:0		no value of its inputs can do harm
+0x76e10cd5b436f412	R15FlagExpression	expression	free	yes	yes	actorname:2	pointzonebarrierintersectionpoint.x:1 pointzonebarrierintersectionpoint.y:1 pointzonebarrierintersectionpoint.z:1 pointzonebarrierintersectionrotation.x:1 pointzonebarrierintersectionrotation.y:1 pointzonebarrierintersectionrotation.z:1 pointzonebarrierintersectionteamid:0		no value of its inputs can do harm
+0x78ffec679e658321	R15NetGameTypeNode	step	free	?	yes				no value of its inputs can do harm
+0x7aaed2c748ce025b	R15ResetGameNode	step	free	yes	yes	uselastcheckpoint:4			no value of its inputs can do harm
+0x7c4dccd1d6332961	R15NetSetLobbyMemberSymbolNode	step	checked	yes	yes	key:6 val:2		key=text:63	the host checks these before the step runs
+0x7f4d1b0bbef0ce38	R15NetConfigRealExpression	expression	free	yes	yes	type:2 key:2 defval:1	output:1 exists:4		no value of its inputs can do harm
+0x80bfdb21236d7864	R15NetLevelIconExpression	expression	checked	yes	yes	level:0	icon:2	level=-1..65535	the host checks these before the step runs
+0x86fd7dc808d9da88	R15AIDifficultyIdExpression	expression	free	yes	yes	difficulty:0	output:2		no value of its inputs can do harm
+0x88dc4ef4465fd9d9	R15NetReturnToLobbyNode	step	checked	?	yes			step=count:loads	the host checks these before the step runs
+0x8a88bcbdff731891	R15NetSetLobbyOwnerStringNode	step	checked	yes	yes	key:6 val:6		key=text:63 val=text:63	the host checks these before the step runs
+0x96cee4d84dbe5336	R15NetLobbyOwnerFlagExpression	expression	checked	yes	yes	key:6 defval:4	output:4 exists:4	key=text:63	the host checks these before the step runs
+0x9863b11bcb9ee3fc	R15NetConfigStringExpression	expression	checked	yes	yes	defval:6 type:2 key:2	output:6 exists:4	defval=text:63	the host checks these before the step runs
+0x993e022a8336e85a	R15NetGameExpression	expression	free	?	yes		assistplayername:6 assistplayernameuserid:0 bluebotcount:0 blueteamcount:0 blueteamname:6 discspeed:1 distancethrown:1 error:4 fatalerror:4 gameover:4 gametypeispayload:4 gametypeispointcapture:4 goaltime:1 hideui:4 ingame:4 isdedicatedserver:4 isserver:4 isspectatorstream:4 lastgoaldiscspeed:1 lastgoaltype:0 lastpersontoscore:6 lastpersontoscoreuserid:0 lastscorepoints:0 lastscoreteam:0 locallypaused:4 loggedin:4 loggingin:4 mainmenu:4 matchisarena:4 matchiscombat:4 matchisprivate:4 matchissimulation:4 matchissocial:4 matchmakerunavailable:4 maxplayerteams:0 maxrealusers:0 maxspectators:0 maxteamsize:0 maxusers:0 multiplayer:4 numberofrealusers:0 numberofusers:0 offlinemode:4 orangebotcount:0 orangeteamcount:0 orangeteamname:6		no value of its inputs can do harm
+0x9af211da2fa3c846	R15NetServerTimeDivExpression	expression	free	yes	yes	seconds:1	output:0		no value of its inputs can do harm
+0x9c5b8e5ac548f9ef	R15NetProcessPostMatchRewardsNode	step	free	?	yes				no value of its inputs can do harm
+0x9de6267a9cab8783	R15NetSpawnBotNode	step	checked	yes	yes	bodytype:2 hasxf:4 loadout.banner:2 loadout.booster:2 loadout.bracer:2 loadout.chassis:2 loadout.decal:2 loadout.decal_body:2 loadout.emissive:2 loadout.emote:2 loadout.goal_fx:2 loadout.medal:2 loadout.pattern:2 loadout.pattern_body:2 loadout.pip:2 loadout.secondemote:2 loadout.tag:2 loadout.tint:2 loadout.tint_alignment_a:2 loadout.tint_alignment_b:2 loadout.tint_body:2 loadout.title:2 teamid.value:0 xf.orientation.w:1 xf.orientation.x:1 xf.orientation.y:1 xf.orientation.z:1 xf.position.x:1 xf.position.y:1 xf.position.z:1 outputvarname:5:must		xf.orientation.w=finite xf.orientation.x=finite xf.orientation.y=finite xf.orientation.z=finite xf.position.x=finite xf.position.y=finite xf.position.z=finite outputvarname=text:1023 step=count:network	the host checks these before the step runs
+0xa0ba44b4b3392005	R15NetSetLobbyMemberRealNode	step	checked	yes	yes	key:6 val:1		key=text:63	the host checks these before the step runs
+0xa0bdd10a160e72ec	R15NetTopAwardExpression	expression	checked	yes	yes	index:0	name:6 playername:6 stat:6 statval:0 teamid:0 userid:0	index=below:R15NetTopAwardsCountExpression	the host checks these before the step runs
+0xa970824d662c7ca8	R15NetLobbyOwnerRealExpression	expression	checked	yes	yes	key:6 defval:1	output:1 exists:4	key=text:63	the host checks these before the step runs
+0xaa31cce643e92a44	R15NetLobbyOwnerSymbolExpression	expression	checked	yes	yes	key:6 defval:2	output:2 exists:4	key=text:63	the host checks these before the step runs
+0xb3e6b1de97d0ba00	R15NetLobbyMemberStringExpression	expression	checked	yes	yes	key:6 userid:0 defval:6	output:6 exists:4	key=text:63 userid=user defval=text:63	the host checks these before the step runs
+0xb4b344bfb3392005	R15NetSetLobbyMemberFlagNode	step	checked	yes	yes	key:6 val:4		key=text:63	the host checks these before the step runs
+0xba0f2780c5b82740	R15NetLobbyMemberIntExpression	expression	checked	yes	yes	key:6 userid:0 defval:0	output:0 exists:4	key=text:63 userid=user	the host checks these before the step runs
+0xbfb2405e28466cf3	R15NetSetLobbyMemberStringNode	step	checked	yes	yes	key:6 val:6		key=text:63 val=text:63	the host checks these before the step runs
+0xc09f2f9744a831bf	R15NetApplyTeamAlignmentSettingsNode	step	free	?	yes				no value of its inputs can do harm
+0xc5956803b45245de	R15NetLobbyStatusExpression	expression	free	?	yes		completed:4 connectionfailed:4 creating:4 creationfailed:4 disconnected:4 finding:4 idle:4 idledout:4 ingame:4 joined:4 joinerrorbadrequest:4 joinerrorinternal:4 joinerrorlobbyfull:4 joinerrorlobbyincompatible:4 joinerrorlobbyinvalid:4 joinerrorlobbylocked:4 joinerrormissingentitlement:4 joinerrorpartychange:4 joinerrortimeout:4 joining:4 joininglobby:4 kicked:4 lobbyjoinqueued:4 menu:4 needsupdate:4 registering:4 starting:4 terminated:4 timedout:4 uninitialized:4		no value of its inputs can do harm
+0xcb50566dc7d7968e	R15NetGameIdsExpression	expression	free	yes	yes		arena:2 combat:2		no value of its inputs can do harm
+0xcc2edafd9491f83a	R15NetServerTimeModExpression	expression	checked	yes	yes	seconds:1	output:1	seconds=finite	the host checks these before the step runs
+0xcdc6ba81c5fd7ed4	R15NetLobbyStatusesExpression	expression	free	?	yes		completed:0 connectionfailed:0 creating:0 creationfailed:0 disconnected:0 finding:0 idle:0 idledout:0 ingame:0 joined:0 joinerrorbadrequest:0 joinerrorinternal:0 joinerrorlobbyfull:0 joinerrorlobbyincompatible:0 joinerrorlobbyinvalid:0 joinerrorlobbylocked:0 joinerrormissingentitlement:0 joinerrorpartychange:0 joinerrortimeout:0 joining:0 joininglobby:0 kicked:0 lobbyjoinqueued:0 menu:0 needsupdate:0 registering:0 starting:0 terminated:0 timedout:0 uninitialized:0		no value of its inputs can do harm
+0xd23de657e7e69a93	R15NetSetReadyForTransitionToGameNode	step	free	yes	yes	ready:4			no value of its inputs can do harm
+0xd7204950a62996a9	R15NetSetGameStatsNode	step	free	yes	yes	currentobjectivedistance:1 currentobjectivepercent:1 objectivenumber:0 objectivetime:1 setcurrentobjectivedistance:4 setcurrentobjectivepercent:4 setobjectivenumber:4 setobjectivetime:4 settotalmapobjectivedistance:4 settotalmapobjectivepercent:4 totalmapobjectivedistance:1 totalmapobjectivepercent:1			no value of its inputs can do harm
+0xdb03d602f486f97f	R15NetSendLoadStatsNode	step	free	yes	yes	clientloadduration:1 matchmakingduration:1 multiplayerloadduration:1 serverloadduration:1 transitionduration:1			no value of its inputs can do harm
+0xdb3f204741feae2b	R15NetLockLobbyNode	step	free	yes	yes	lock:4			no value of its inputs can do harm
+0xdb61ce6b75330176	R15NetLobbyMemberRealExpression	expression	checked	yes	yes	userid:0 key:6 defval:1	output:1 exists:4	userid=user key=text:63	the host checks these before the step runs
+0xdceaa4c748607e7e	R15NetConfigSymbolExpression	expression	free	yes	yes	type:2 key:2 defval:2	output:2 exists:4		no value of its inputs can do harm
+0xe4dfa8fe5ea12ee8	R15NetLobbyMemberFlagExpression	expression	checked	yes	yes	userid:0 key:6 defval:4	output:4 exists:4	userid=user key=text:63	the host checks these before the step runs
+0xeeb8d93ac017b7c6	R15NetLobbyOwnerStringExpression	expression	checked	yes	yes	key:6 defval:6	output:6 exists:4	key=text:63 defval=text:63	the host checks these before the step runs
+0xf01fdd4392479415	R15NetSetLobbyMemberIntNode	step	checked	yes	yes	key:6 val:0		key=text:63	the host checks these before the step runs
+0xf028ebd1e0093b44	R15NetTopAwardsCountExpression	expression	free	yes	yes		count:0		no value of its inputs can do harm
+0xf76fa402142e2782	R15NetLobbyMemberSymbolExpression	expression	checked	yes	yes	key:6 userid:0 defval:2	output:2 exists:4	key=text:63 userid=user	the host checks these before the step runs
+0xfa4c2606d23b1f46	R15NetConfigExpression	expression	free	yes	yes	type:2	id:6 received:4 refreshing:4		no value of its inputs can do harm
+0xfadcd14c1c745b2a	R15NetIsLobbyMemberExpression	expression	checked	yes	yes	xplatformid:6	output:4 userid:0	xplatformid=text:63	the host checks these before the step runs

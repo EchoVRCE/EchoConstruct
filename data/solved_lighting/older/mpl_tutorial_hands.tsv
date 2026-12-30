@@ -1,0 +1,11 @@
+# The light solver's fitted values for mpl_tutorial_hands. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_tutorial_hands
+lights	3
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,bounce;punocc_punctual=RuntimePunOcc,bounce;overrides=0:InGi,bounce|1:InGi,bounce;emissive=InGi,bounce;emissive_scale=2.18207502;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0253173932,0.0251240507,0.0246785879;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=00488f38d79039fe:0,0,1|03e39a199196853e:7.36016512,0,0|07980a2173183d52:0,0,0|122a49c22811062b:0,86.771904,1189.90552|2b5fb275ceba5e50:7.89571476,22.6186676,5.0380125|2fcbea0135264245:0,0,1|3ab8ac84a40f7baa:193.11174,343.049011,416.495422|3d992576a401bcb6:0,0,1|3d9c45b7a97e79a5:108.484642,261.597565,515.800354|402fbb3f31ba37c7:5.70193338,16.8832932,2.55882335|5a45828d5dd57414:0,0,1|6679c202bfca1f3e:0,0,0|8406730a676e1140:138.383179,25.4294338,16.3181133|871599be48ce5fc1:0,0,1|b4ef7195fbe20a63:1,0,0|c52a3c1bafd734cf:0,0,0|c8ed977be2feabbe:0,0,1|cb03f5e32271b473:0,0,1|ebc7adf8d7ba3436:0,0,0;source=fitted|mpl_tutorial_hands
+sky	0.6091686	0.8921148	1	0.0024089208
+light	e160ca3b86f9ddac	0	both	1	0.92945105	0.871793	2.4777334	1.4490812	10	10	74.99999	24.999998	0	2	1	0	1	0	65535
+light	b320c65dfe386440	0	both	0	0.32941723	0.47849995	0.5526688	279.99664	8	8	90	360	0	2	0	1	0	0	65535
+light	9cb444caac8cbf65	0	both	0	0.34117648	0.80234987	1	0	0.2	0.2	90	360	0	2	0	0	0	0	1

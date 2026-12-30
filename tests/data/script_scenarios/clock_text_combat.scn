@@ -1,0 +1,25 @@
+# A9: the same M:SS clock inside the timed_score_combat preset graph (combat_score_limit.graph) on a combat server,
+# scores held at 0.
+# The clock is written when the shown second changes (clock_text.scn), so -3, still 0:00, writes nothing.
+value 0 R15NetGameExpression isserver true
+value 0 R15NetInt value_out 0 in:name=blue_score
+value 0 R15NetInt value_out 0 in:name=red_score
+seconds 9
+value 0 R15NetReal value_out 125 in:name=0xb2996ad484f1d1e8
+value 1 R15NetReal value_out 9 in:name=0xb2996ad484f1d1e8
+value 2 R15NetReal value_out 0 in:name=0xb2996ad484f1d1e8
+value 3 R15NetReal value_out -3 in:name=0xb2996ad484f1d1e8
+value 4 R15NetReal value_out 0.4 in:name=0xb2996ad484f1d1e8
+value 5 R15NetReal value_out 59.2 in:name=0xb2996ad484f1d1e8
+value 6 R15NetReal value_out 300 in:name=0xb2996ad484f1d1e8
+value 7 R15NetReal value_out 65 in:name=0xb2996ad484f1d1e8
+value 8 R15NetReal value_out 70 in:name=0xb2996ad484f1d1e8
+expect 0.1 0.95 SETTEXT2NODE text=2:05
+expect 1.0 1.95 SETTEXT2NODE text=0:09
+expect 2.0 2.95 SETTEXT2NODE text=0:00
+forbid 3.0 3.95 SETTEXT2NODE
+expect 4.0 4.95 SETTEXT2NODE text=0:01
+expect 5.0 5.95 SETTEXT2NODE text=1:00
+expect 6.0 6.95 SETTEXT2NODE text=5:00
+expect 7.0 7.95 SETTEXT2NODE text=1:05
+expect 8.0 8.95 SETTEXT2NODE text=1:10

@@ -1,0 +1,12 @@
+# SC4M: arena 08317e89 under the engine's net variable store (mod_load --chain, --net-vars). The round
+# launches after the 4.5 s countdown (playing from 4.62 s); with a 5 s round time from the balance table
+# (public key 0x07e855d3b43c3485) it is over 5 s later: the round-over event (0xccea96e48128f05e), then
+# the post-match celebration event three seconds after that.
+seconds 14
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 5 in:key=0x07e855d3b43c3485
+expect 9.6 9.7 SENDEVENTGLOBALNODE name=0xccea96e48128f05e
+forbid 0 9.6 SENDEVENTGLOBALNODE name=0xccea96e48128f05e
+expect 12.6 12.8 SENDEVENTGLOBALNODE name=0x3b6879a09e41a6eb

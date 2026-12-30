@@ -1,0 +1,5 @@
+# SC8 teleport starter (teleport.graph, 30 s, mode 3 Position): the teleport and its print at 30 s, not before.
+seconds 32
+expect 29.9 30.1 TELEPORTNODE mode=3
+expect 29.9 30.1 DEBUGPRINTNODE message=EMK2-STARTER-TELEPORT
+forbid 0 29.8 TELEPORTNODE

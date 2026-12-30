@@ -1,0 +1,30 @@
+# The starters.tsv and patterns.tsv keys of the M0 base (FW design 2.0 item 15), written once by the seam. A row here is
+# pre-FW and never gated; echo_data_check fails on a template key in neither this list nor ungated_templates.d that the
+# gate rule does not gate.
+# kind	key
+starter	round_timer
+starter	first_to_n
+starter	teleport
+starter	stat_modifier
+starter	gravity_zone
+starter	door
+starter	mover
+starter	door_stock
+pattern	score_on_event
+pattern	round_timer_end
+pattern	respawn_after_death
+pattern	team_wins_at_n
+pattern	team_counter
+pattern	request_on_event
+pattern	countdown_start
+pattern	broadcast_event
+pattern	score_text
+pattern	clock_text
+pattern	value_text
+pattern	value_clock
+pattern	message_on_event
+pattern	capture_point_taken
+pattern	button_show_screen
+pattern	button_message
+pattern	item_on_display
+pattern	loadout_on_mannequin

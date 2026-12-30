@@ -1,0 +1,367 @@
+pattern	label	section	widget	min	max	soft	log	unit	help
+layer{N}.basecolor.tint	{N}Colour	Base	Colour	0	1	0	0		
+layer{N}.basecolor.intensity	{N}Colour strength	Base	Slider	0	4	0	0		
+layer{N}.basecolor.applyvtxcolor	{N}Colour from vertex paint	Base	Switch	0	1	0	0		
+layer{N}_basecolor_map	{N}Colour map	Base	Map	0	1	0	0		
+shading_basecolormap	Colour map	Base	Map	0	1	0	0		
+shading.basecolorintensity	Colour strength	Base	Slider	0	4	0	0		
+layer{N}_albedo_tint_color	{N}Colour	Base	Colour	0	1	0	0		
+layer{N}.enabled	{N}Layer on	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.enableshadingresponse	{N}Lit by the scene	Advanced	Switch	0	1	0	0		
+layer{N}.uvset	{N}UV set	Advanced	UvSet	0	1	0	0		
+layer{N}.specular.sqrtroughness	{N}Roughness	Surface	Slider	0	1	1	0		
+layer{N}.specular.metallicoffset	{N}Metal	Surface	Slider	0	1	0	0		
+layer{N}.specular.basecolortintoffset	{N}Colour in reflections	Surface	Slider	0	1	0	0		
+layer{N}.specular.diffuseintensity	{N}Diffuse strength	Surface	Slider	0	1	1	0		
+layer{N}_specular_map	{N}Surface map	Surface	Map	0	1	0	0		Metal in red, roughness in green, colour tint in blue, diffuse in alpha.
+shading_specmap	Surface map	Surface	Map	0	1	0	0		Metal in red, roughness in green, colour tint in blue, diffuse in alpha.
+shading.metallicoffset	Metal	Surface	Slider	0	1	0	0		
+layer{N}_specular_tint_color	{N}Shine colour	Surface	Colour	0	1	0	0		
+layer{N}.anisotropic.enabled	{N}Brushed metal	Surface	Switch	0	1	0	0		
+layer{N}.anisotropic.rotation	{N}Brushed direction	Surface	Angle	0	1	1	0		
+layer{N}.anisotropic.anisotropyscale	{N}Brushed amount	Surface	Slider	0	1	1	0		
+layer{N}_anisotropic_map	{N}Brushed direction map	Surface	Map	0	1	0	0		
+shading_clothmap	Cloth sheen map	Surface	Map	0	1	0	0		
+layer{N}_cloth_map	{N}Cloth sheen map	Surface	Map	0	1	0	0		
+layer{N}_subsurface_map	{N}Subsurface map	Surface	Map	0	1	0	0		
+layer{N}_normalmap_map	{N}Bump map	Bumps	Map	0	1	0	0		
+shading_normalmap	Bump map	Bumps	Map	0	1	0	0		
+layer{N}.normalmap.intensity	{N}Bumpiness	Bumps	Slider	0	2	0	0		
+layer{N}.normalmap.detailintensity	{N}Fine bump strength	Bumps	Slider	0	2	1	0		
+layer{N}.normalmap.enabled	{N}Bumps	Bumps	Switch	0	1	0	0		
+layer{N}_normalmap_detailmap	{N}Fine bump map	Bumps	Map	0	1	0	0		
+layer{N}_height_occlusion_map	{N}Height and shadow map	Bumps	Map	0	1	0	0		
+shading_heightaomap	Height and shadow map	Bumps	Map	0	1	0	0		
+layer0.emissive.tint	Glow colour	Glow	Colour	0	1	0	0		
+layer0.emissive.intensity	Glow strength	Glow	Slider	0	100	1	1		
+layer0.emissive.enabled	Glow	Glow	Switch	0	1	0	0		
+layer0.emissive.applyvtxcolor	Glow from vertex paint	Glow	Switch	0	1	0	0		
+layer0.emissive.enablemap2	Second glow map	Glow	Switch	0	1	0	0		
+layer0.emissive.blendmode	Glow blend	Glow	Switch	0	1	0	0		
+layer0.emissive.opacityinalpha	Opacity in glow map alpha	Glow	Switch	0	1	0	0		
+layer0.emissive.usesecondaryuvset	Glow uses a second UV set	Glow	Switch	0	1	0	0		
+layer0.emissive.secondaryuvset	Glow UV set	Glow	UvSet	0	1	0	0		
+layer0.emissive.fade.enablenear	Glow fades in up close	Glow	Switch	0	1	0	0		
+layer0.emissive.fade.enablefar	Glow fades out far away	Glow	Switch	0	1	0	0		
+layer0.emissive.fade.nearstart	Glow fades in from	Glow	Slider	0	50	1	0	m	
+layer0.emissive.fade.nearend	Glow fades in to	Glow	Slider	0	50	1	0	m	
+layer0.emissive.fade.farstart	Glow fades out from	Glow	Slider	0	100	1	0	m	
+layer0.emissive.fade.farend	Glow fades out to	Glow	Slider	0	100	1	0	m	
+layer0.emissive.map_sampidx	Glow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer0.emissive.map2_sampidx	Glow map 2 sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer0_emissive_map	Glow map	Glow	Map	0	1	0	0		
+layer0_emissive_map2	Glow map 2	Glow	Map	0	1	0	0		
+layer0_emissive_tint_color	Glow colour	Glow	Colour	0	1	0	0		
+layer0_emissive_tint	Glow colour	Glow	Colour	0	1	0	0		
+layer0_emissive_intensity	Glow strength	Glow	Slider	0	100	1	1		
+layer{N}.emissive.tint	{N}Glow colour	Layers	Colour	0	1	0	0		
+layer{N}.emissive.intensity	{N}Glow strength	Layers	Slider	0	100	1	1		
+layer{N}.emissive.enabled	{N}Glow	Layers	Switch	0	1	0	0		
+layer{N}.emissive.applyvtxcolor	{N}Glow from vertex paint	Layers	Switch	0	1	0	0		
+layer{N}.emissive.enablemap2	{N}Second glow map	Layers	Switch	0	1	0	0		
+layer{N}.emissive.blendmode	{N}Glow blend	Layers	Switch	0	1	0	0		
+layer{N}.emissive.opacityinalpha	{N}Opacity in glow map alpha	Layers	Switch	0	1	0	0		
+layer{N}.emissive.usesecondaryuvset	{N}Glow uses a second UV set	Layers	Switch	0	1	0	0		
+layer{N}.emissive.secondaryuvset	{N}Glow UV set	Layers	UvSet	0	1	0	0		
+layer{N}.emissive.fade.enablenear	{N}Glow fades in up close	Layers	Switch	0	1	0	0		
+layer{N}.emissive.fade.enablefar	{N}Glow fades out far away	Layers	Switch	0	1	0	0		
+layer{N}.emissive.fade.nearstart	{N}Glow fades in from	Layers	Slider	0	50	1	0	m	
+layer{N}.emissive.fade.nearend	{N}Glow fades in to	Layers	Slider	0	50	1	0	m	
+layer{N}.emissive.fade.farstart	{N}Glow fades out from	Layers	Slider	0	100	1	0	m	
+layer{N}.emissive.fade.farend	{N}Glow fades out to	Layers	Slider	0	100	1	0	m	
+layer{N}.emissive.map_sampidx	{N}Glow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.emissive.map2_sampidx	{N}Glow map 2 sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}_emissive_map	{N}Glow map	Layers	Map	0	1	0	0		
+layer{N}_emissive_map2	{N}Glow map 2	Layers	Map	0	1	0	0		
+layer{N}_emissive_tint_color	{N}Glow colour	Layers	Colour	0	1	0	0		
+layer{N}_emissive_tint	{N}Glow colour	Layers	Colour	0	1	0	0		
+layer{N}_emissive_intensity	{N}Glow strength	Layers	Slider	0	100	1	1		
+emissive_map	Glow map	Glow	Map	0	1	0	0		
+emissive_map2	Glow map 2	Glow	Map	0	1	0	0		
+emissivescale	Glow multiplier	Glow	Slider	0	4	1	0		
+k_emissive_scale	Glow multiplier	Glow	Slider	0	4	1	0		
+emissive_tint	Glow colour	Glow	Colour	0	1	0	0		
+emissive_intensity	Glow strength	Glow	Slider	0	100	1	1		
+emis_start_color	Glow start colour	Glow	Colour	0	1	0	0		
+emis_end_color	Glow end colour	Glow	Colour	0	1	0	0		
+layer{N}.layerblend.blendweightscale	{N}Layer amount	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.blendweightoffset	{N}Layer offset	Layers	Slider	-1	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.blendfade	{N}Layer softness	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.emissiveblendfactor	{N}Layer glow mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.customheightscale	{N}Layer mask strength	Layers	Slider	0	10	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.customheightoffset	{N}Layer mask offset	Layers	Slider	-1	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.opacityblendfactor	{N}Layer opacity mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.colorblendfactor	{N}Layer colour mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.specularblendfactor	{N}Layer shine mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.normalocclusionblendfactor	{N}Layer bump mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.anisoblendfactor	{N}Layer brushed mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.clearcoatblendfactor	{N}Layer clear coat mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.clothblendfactor	{N}Layer cloth mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.heightblendfactor	{N}Layer height mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.subsurfaceblendfactor	{N}Layer subsurface mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.transmittanceblendfactor	{N}Layer glass tint mix	Layers	Slider	0	1	1	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.invertcustomheight	{N}Layer invert mask	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.combinecustomheight	{N}Layer combine masks	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.additivenormals	{N}Layer add bumps	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.blendmode	{N}Layer blend	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.blendoperation	{N}Layer blend operation	Layers	Switch	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}.layerblend.blendmask_sampidx	{N}Layer mask sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}_layerblend_blendmask	{N}Layer mask	Layers	Map	0	1	0	0		Where a layer shows comes from the model's second vertex colour (paint it in Blender).
+layer{N}_blend	{N}Layer amount	Layers	Slider	0	1	1	0		
+layer{N}_blend_mask_offset	{N}Layer mask offset	Layers	Slider	-1	1	1	0		
+layer{N}_blend_mask_scale	{N}Layer mask scale	Layers	Slider	0	20	1	0		
+layer{N}_blend_mask_voffset	{N}Layer mask shift down	Layers	Slider	-1	1	1	0		
+layer{N}_lighting_blend_alpha	{N}Lighting mix	Layers	Slider	0	1	0	0		
+layer{N}.flowmap.offset	{N}Flow amount	Flow	Slider	0	1	1	0		
+layer{N}.flowmap.progressionspeed	{N}Flow speed	Flow	Slider	0	4	1	0		
+layer{N}.flowmap.progressionscale	{N}Flow strength	Flow	Slider	0	1	1	0		
+layer{N}.flowmap.enabled	{N}Flow	Flow	Switch	0	1	0	0		
+layer{N}.flowmap.enableprogression	{N}Flow moves	Flow	Switch	0	1	0	0		
+layer{N}.flowmap.enablemask	{N}Flow mask	Flow	Switch	0	1	0	0		
+layer{N}.flowmap.map_sampidx	{N}Flow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.flowmap.mask_sampidx	{N}Flow mask sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}_flowmap_map	{N}Flow map	Flow	Map	0	1	0	0		
+layer{N}_flowmap_mask	{N}Flow mask	Flow	Map	0	1	0	0		
+layer{N}.rimlighting.tint	{N}Rim colour	Rim	Colour	0	1	0	0		
+layer{N}.rimlighting.intensity	{N}Rim strength	Rim	Slider	0	10	1	0		
+layer{N}.rimlighting.falloff	{N}Rim sharpness	Rim	Slider	0	10	1	0		
+layer{N}.rimlighting.opacityintensity	{N}Rim opacity	Rim	Slider	0	1	0	0		
+layer{N}.rimlighting.fade.nearstart	{N}Rim fades in from	Rim	Slider	0	50	1	0	m	
+layer{N}.rimlighting.fade.nearend	{N}Rim fades in to	Rim	Slider	0	50	1	0	m	
+layer{N}.rimlighting.fade.farstart	{N}Rim fades out from	Rim	Slider	0	100	1	0	m	
+layer{N}.rimlighting.fade.farend	{N}Rim fades out to	Rim	Slider	0	100	1	0	m	
+layer{N}.rimlighting.enabled	{N}Rim light	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.enablemap2	{N}Rim map 2 on	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.invert	{N}Inverted rim	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.applyvtxcolor	{N}Rim from vertex paint	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.blendmode	{N}Rim blend	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.fade.enablenear	{N}Rim fades in up close	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.fade.enablefar	{N}Rim fades out far away	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.usesecondaryuvset	{N}Rim uses a second UV set	Rim	Switch	0	1	0	0		
+layer{N}.rimlighting.secondaryuvset	{N}Rim UV set	Rim	UvSet	0	1	0	0		
+layer{N}.rimlighting.map_sampidx	{N}Rim map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.rimlighting.map2_sampidx	{N}Rim map 2 sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}_rimlighting_map	{N}Rim map	Rim	Map	0	1	0	0		
+layer{N}_rimlighting_map2	{N}Rim map 2	Rim	Map	0	1	0	0		
+rim_tint	Rim colour	Rim	Colour	0	1	0	0		
+rim_clr	Rim colour	Rim	Colour	0	1	0	0		
+rim_intensity	Rim strength	Rim	Slider	0	10	1	0		
+layer{N}_rim_tint_color	{N}Rim colour	Rim	Colour	0	1	0	0		
+layer{N}_rim_tint	{N}Rim colour	Rim	Colour	0	1	0	0		
+layer{N}_rim_pow	{N}Rim sharpness	Rim	Slider	0	10	1	0		
+layer{N}_rim_intensity	{N}Rim strength	Rim	Slider	0	10	1	0		
+layer{N}_rim_light_intensity	{N}Rim strength	Rim	Slider	0	10	1	0		
+opacityscale	Opacity	SeeThrough	Slider	0	1	1	0		
+k_alpha	Opacity	SeeThrough	Slider	0	1	1	0		
+opacity	Opacity	SeeThrough	Slider	0	1	1	0		
+opacitythreshold	Cut-out threshold	SeeThrough	Slider	0	1	0	0		
+layer{N}.opacity.scale	{N}Opacity	SeeThrough	Slider	0	1	1	0		
+layer{N}.opacity.enabled	{N}Opacity on	SeeThrough	Switch	0	1	0	0		
+layer{N}.opacity.applyvtxcolor	{N}Opacity from vertex paint	SeeThrough	Switch	0	1	0	0		
+layer{N}.opacity.enablemap	{N}Opacity map on	SeeThrough	Switch	0	1	0	0		
+layer{N}.opacity.fade.enablenear	{N}Opacity fades in up close	SeeThrough	Switch	0	1	0	0		
+layer{N}.opacity.fade.enablefar	{N}Opacity fades out far away	SeeThrough	Switch	0	1	0	0		
+layer{N}.opacity.fade.nearstart	{N}Opacity fades in from	SeeThrough	Slider	0	50	1	0	m	
+layer{N}.opacity.fade.nearend	{N}Opacity fades in to	SeeThrough	Slider	0	50	1	0	m	
+layer{N}.opacity.fade.farstart	{N}Opacity fades out from	SeeThrough	Slider	0	100	1	0	m	
+layer{N}.opacity.fade.farend	{N}Opacity fades out to	SeeThrough	Slider	0	100	1	0	m	
+layer{N}.opacity.map_sampidx	{N}Opacity map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.basecolor.opacityinalpha	{N}Opacity in colour map alpha	SeeThrough	Switch	0	1	0	0		
+layer{N}_opacity_map	{N}Opacity map	SeeThrough	Map	0	1	0	0		
+layer{N}.transmittance.tint	{N}Glass tint	SeeThrough	Colour	0	1	0	0		
+layer{N}.transmittance.scale	{N}Glass tint strength	SeeThrough	Slider	0	1	1	0		
+layer{N}.transmittance.fresnelfactor	{N}Edge reflection	SeeThrough	Slider	0	1	1	0		
+layer{N}.transmittance.enablefresnel	{N}Edge reflection on	SeeThrough	Switch	0	1	0	0		
+layer{N}_transmittance_map	{N}Glass tint map	SeeThrough	Map	0	1	0	0		
+shading_transmittancemap	Glass tint map	SeeThrough	Map	0	1	0	0		
+shading.transmittancescale	Glass tint strength	SeeThrough	Slider	0	1	1	0		
+customization.primarytint	Team colour 1	Team	Colour	0	1	0	0		The game replaces these per player and team.
+customization.secondarytint	Team colour 2	Team	Colour	0	1	0	0		The game replaces these per player and team.
+customization.decalcolor	Decal colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+decal_color	Decal colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+baseuvset	UV set	Team	UvSet	0	1	0	0		
+customization.patternuvset	Pattern UV set	Team	UvSet	0	1	0	0		The game replaces these per player and team.
+customization.patternuvscale	Pattern scale	Team	Slider	0	4	1	0		The game replaces these per player and team.
+customization.patternmap_sampidx	Pattern map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+customization_patternmap	Pattern map	Team	Map	0	1	0	0		The game replaces these per player and team.
+customization.decaluvset	Decal UV set	Team	UvSet	0	1	0	0		The game replaces these per player and team.
+customization.decaluvscale	Decal scale	Team	Slider	0	4	1	0		The game replaces these per player and team.
+customization.decalmap_sampidx	Decal map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+customization_decalmap	Decal map	Team	Map	0	1	0	0		The game replaces these per player and team.
+customization.numbersuvset	Numbers UV set	Team	UvSet	0	1	0	0		The game replaces these per player and team.
+customization.numbersuvscale	Numbers scale	Team	Slider	0	4	1	0		The game replaces these per player and team.
+customization.numbersmap_sampidx	Numbers map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+customization_numbersmap	Numbers map	Team	Map	0	1	0	0		The game replaces these per player and team.
+customization.applydecal	Decal on	Team	Switch	0	1	0	0		The game replaces these per player and team.
+customization.enablenumbers	Numbers on	Team	Switch	0	1	0	0		The game replaces these per player and team.
+customization.enablepattern	Pattern on	Team	Switch	0	1	0	0		The game replaces these per player and team.
+customization.tiledcomposite	Tiled composite	Team	Switch	0	1	0	0		The game replaces these per player and team.
+customization.combinemesheswhencompositing	Combine meshes when compositing	Team	Switch	0	1	0	0		The game replaces these per player and team.
+customization.firstdigit	First digit	Team	Info	0	1	0	0		The game replaces these per player and team.
+customization.seconddigit	Second digit	Team	Info	0	1	0	0		The game replaces these per player and team.
+customization.primaryblendmask_sampidx	Team colour 1 mask sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+customization.secondaryblendmask_sampidx	Team colour 2 mask sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+customization_primaryblendmask	Team colour 1 mask	Team	Map	0	1	0	0		The game replaces these per player and team.
+customization_secondaryblendmask	Team colour 2 mask	Team	Map	0	1	0	0		The game replaces these per player and team.
+pattern_map	Pattern map	Team	Map	0	1	0	0		The game replaces these per player and team.
+shading.basecolormap_sampidx	Colour map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+shading.specmap_sampidx	Surface map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+shading.normalmap_sampidx	Bump map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+shading.clothmap_sampidx	Cloth sheen map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+shading.heightaomap_sampidx	Height and shadow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+shading.transmittancemap_sampidx	Glass tint map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.basecolor.map_sampidx	{N}Colour map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+layer{N}.specular.map_sampidx	{N}Surface map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+isbody	Player body	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.tintcolor	Body glow colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.eyetintcolor	Eye glow colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.basetint	Base glow colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.voiptint	Voice glow colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.intensity	Body glow strength	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.baseintensity	Base glow strength	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.talkingintensity	Talking glow	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.thrusterintensity	Thruster glow	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.handleftintensity	Left hand glow	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.handrightintensity	Right hand glow	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.voipintensity	Voice glow	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.map_sampidx	Body glow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive.emote.enabled	Emote glow	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.emote.tint	Emote glow colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.emote.intensity	Emote glow strength	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.emote.uvset	Emote UV set	Team	UvSet	0	1	0	0		The game replaces these per player and team.
+emissive.emote.map_sampidx	Emote map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive_emote_map	Emote glow map	Team	Map	0	1	0	0		The game replaces these per player and team.
+emissive.bodyrim.enabled	Body rim	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.bodyrim.tint	Body rim colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.bodyrim.intensity	Body rim strength	Team	Slider	0	10	1	0		The game replaces these per player and team.
+emissive.bodyrim.falloff	Body rim sharpness	Team	Slider	0	10	1	0		The game replaces these per player and team.
+emissive.hitfx.enabled	Hit effects	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.projectuvsfromxzplane	Hit effects project from above	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.flowmap_sampidx	Hit flow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive.hitfx.flowoffset	Hit flow amount	Team	Slider	0	1	1	0		The game replaces these per player and team.
+emissive_hitfx_flowmap	Hit flow map	Team	Map	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.shield.tint	Shield hit colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.shield.intensity	Shield hit strength	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.hitfx.shield.map_sampidx	Shield hit map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive_hitfx_shield_map	Shield hit map	Team	Map	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.stun.tint	Stun hit colour	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.stun.intensity	Stun hit strength	Team	Slider	0	100	1	1		The game replaces these per player and team.
+emissive.hitfx.stun.map_sampidx	Stun hit map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive_hitfx_stun_map	Stun hit map	Team	Map	0	1	0	0		The game replaces these per player and team.
+emissive.scrolling.enabled	Scrolling glow	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.scrolling.color0	Scrolling glow colour 1	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.scrolling.color1	Scrolling glow colour 2	Team	Colour	0	1	0	0		The game replaces these per player and team.
+emissive.scrolling.uscale	Scrolling glow repeat across	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.scrolling.vscale	Scrolling glow repeat down	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.scrolling.uscrollspeed	Scrolling glow speed across	Team	Slider	-4	4	1	0		The game replaces these per player and team.
+emissive.scrolling.vscrollspeed	Scrolling glow speed down	Team	Slider	-4	4	1	0		The game replaces these per player and team.
+emissive.scrolling.scrollinguvset	Scrolling glow UV set	Team	UvSet	0	1	0	0		The game replaces these per player and team.
+emissive.scrolling.map_sampidx	Scrolling glow map sampler	Advanced	Switch	0	1	0	0		Which sampler the base's shader reads this map with.
+emissive_scrolling_map	Scrolling glow map	Team	Map	0	1	0	0		The game replaces these per player and team.
+layer{N}.uvtransform.enabled	{N}Colour, bump and surface maps tiling	Tiling	Switch	0	1	0	0		
+layer{N}.uvtransform.uscale	{N}Colour, bump and surface maps repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.uvtransform.vscale	{N}Colour, bump and surface maps repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.uvtransform.uoffset	{N}Colour, bump and surface maps shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.uvtransform.voffset	{N}Colour, bump and surface maps shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.uvtransform.scrollspeed	{N}Colour, bump and surface maps scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.uvtransform.scrolldir	{N}Colour, bump and surface maps scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.basecolor.uvtransform.enabled	{N}Colour map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.basecolor.uvtransform.uscale	{N}Colour map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.basecolor.uvtransform.vscale	{N}Colour map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.basecolor.uvtransform.uoffset	{N}Colour map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.basecolor.uvtransform.voffset	{N}Colour map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.basecolor.uvtransform.scrollspeed	{N}Colour map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.basecolor.uvtransform.scrolldir	{N}Colour map scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.emissive.uvtransform.enabled	{N}Glow map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.emissive.uvtransform.uscale	{N}Glow map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.emissive.uvtransform.vscale	{N}Glow map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.emissive.uvtransform.uoffset	{N}Glow map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform.voffset	{N}Glow map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform.scrollspeed	{N}Glow map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform.scrolldir	{N}Glow map scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.emissive.uvtransform2.enabled	{N}Glow map 2 tiling	Tiling	Switch	0	1	0	0		
+layer{N}.emissive.uvtransform2.uscale	{N}Glow map 2 repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.emissive.uvtransform2.vscale	{N}Glow map 2 repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.emissive.uvtransform2.uoffset	{N}Glow map 2 shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform2.voffset	{N}Glow map 2 shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform2.scrollspeed	{N}Glow map 2 scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.emissive.uvtransform2.scrolldir	{N}Glow map 2 scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.flowmap.uvtransform.enabled	{N}Flow map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.flowmap.uvtransform.uscale	{N}Flow map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.flowmap.uvtransform.vscale	{N}Flow map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.flowmap.uvtransform.uoffset	{N}Flow map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.uvtransform.voffset	{N}Flow map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.uvtransform.scrollspeed	{N}Flow map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.uvtransform.scrolldir	{N}Flow map scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.flowmap.maskuvtransform.enabled	{N}Flow mask tiling	Tiling	Switch	0	1	0	0		
+layer{N}.flowmap.maskuvtransform.uscale	{N}Flow mask repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.flowmap.maskuvtransform.vscale	{N}Flow mask repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.flowmap.maskuvtransform.uoffset	{N}Flow mask shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.maskuvtransform.voffset	{N}Flow mask shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.maskuvtransform.scrollspeed	{N}Flow mask scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.flowmap.maskuvtransform.scrolldir	{N}Flow mask scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.layerblend.maskuvtransform.enabled	{N}Layer mask tiling	Tiling	Switch	0	1	0	0		
+layer{N}.layerblend.maskuvtransform.uscale	{N}Layer mask repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.layerblend.maskuvtransform.vscale	{N}Layer mask repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.layerblend.maskuvtransform.uoffset	{N}Layer mask shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.layerblend.maskuvtransform.voffset	{N}Layer mask shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.layerblend.maskuvtransform.scrollspeed	{N}Layer mask scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.layerblend.maskuvtransform.scrolldir	{N}Layer mask scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.normalmap.uvtransform.enabled	{N}Bump map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.normalmap.uvtransform.uscale	{N}Bump map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.normalmap.uvtransform.vscale	{N}Bump map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.normalmap.uvtransform.uoffset	{N}Bump map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.normalmap.uvtransform.voffset	{N}Bump map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.normalmap.uvtransform.scrollspeed	{N}Bump map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.normalmap.detailuvtransform.enabled	{N}Fine bump map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.normalmap.detailuvtransform.uscale	{N}Fine bump map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.normalmap.detailuvtransform.vscale	{N}Fine bump map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.normalmap.detailuvtransform.uoffset	{N}Fine bump map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.normalmap.detailuvtransform.voffset	{N}Fine bump map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.normalmap.detailuvtransform.scrollspeed	{N}Fine bump map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.opacity.uvtransform.enabled	{N}Opacity map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.opacity.uvtransform.uscale	{N}Opacity map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.opacity.uvtransform.vscale	{N}Opacity map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.opacity.uvtransform.uoffset	{N}Opacity map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.opacity.uvtransform.voffset	{N}Opacity map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.opacity.uvtransform.scrollspeed	{N}Opacity map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.opacity.uvtransform.scrolldir	{N}Opacity map scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.rimlighting.uvtransform.enabled	{N}Rim map tiling	Tiling	Switch	0	1	0	0		
+layer{N}.rimlighting.uvtransform.uscale	{N}Rim map repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.rimlighting.uvtransform.vscale	{N}Rim map repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.rimlighting.uvtransform.uoffset	{N}Rim map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform.voffset	{N}Rim map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform.scrollspeed	{N}Rim map scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform.scrolldir	{N}Rim map scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}.rimlighting.uvtransform2.enabled	{N}Rim map 2 tiling	Tiling	Switch	0	1	0	0		
+layer{N}.rimlighting.uvtransform2.uscale	{N}Rim map 2 repeat across	Tiling	Slider	0	16	1	0		
+layer{N}.rimlighting.uvtransform2.vscale	{N}Rim map 2 repeat down	Tiling	Slider	0	16	1	0		
+layer{N}.rimlighting.uvtransform2.uoffset	{N}Rim map 2 shift across	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform2.voffset	{N}Rim map 2 shift down	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform2.scrollspeed	{N}Rim map 2 scroll speed	Tiling	Slider	-1	1	1	0		
+layer{N}.rimlighting.uvtransform2.scrolldir	{N}Rim map 2 scroll direction	Tiling	Info	0	1	0	0		The scroll direction is built into this base's shader.
+emissive.hitfx.flowuvxform.uscale	Hit flow map repeat across	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.uscale	Shield hit map repeat across	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.uscale	Stun hit map repeat across	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.vscale	Hit flow map repeat down	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.vscale	Shield hit map repeat down	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.vscale	Stun hit map repeat down	Team	Slider	0	16	1	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.uoffset	Hit flow map shift across	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.uoffset	Shield hit map shift across	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.uoffset	Stun hit map shift across	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.voffset	Hit flow map shift down	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.voffset	Shield hit map shift down	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.voffset	Stun hit map shift down	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.scrollspeed	Hit flow map scroll speed	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.scrollspeed	Shield hit map scroll speed	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.scrollspeed	Stun hit map scroll speed	Team	Slider	-1	1	1	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.enabled	Hit flow map tiling	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.flowuvxform.scrolldir	Hit flow map scroll direction	Team	Info	0	1	0	0		The scroll direction is built into this base's shader.
+emissive.hitfx.shield.uvxform.enabled	Shield hit map tiling	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.shield.uvxform.scrolldir	Shield hit map scroll direction	Team	Info	0	1	0	0		The scroll direction is built into this base's shader.
+emissive.hitfx.stun.uvxform.enabled	Stun hit map tiling	Team	Switch	0	1	0	0		The game replaces these per player and team.
+emissive.hitfx.stun.uvxform.scrolldir	Stun hit map scroll direction	Team	Info	0	1	0	0		The scroll direction is built into this base's shader.
+layer{N}_albedo_map_uoffset	{N}Colour map shift across	Tiling	Slider	-1	1	1	0		
+layer{N}_flipbook_offset	{N}Flipbook frame	Tiling	Slider	0	16	1	0		
+layer{N}_emissive_map_voffset	{N}Glow map shift down	Tiling	Slider	-1	1	1	0		
+layer{N}_alpha_map_voffset	{N}Opacity map shift down	Tiling	Slider	-1	1	1	0		

@@ -1,0 +1,186 @@
+{
+ "label": "Course",
+ "steps": [
+  {
+   "say": "Checkpoint 1",
+   "op": {
+    "op": "create",
+    "from": {
+     "kind": "Checkpoint"
+    },
+    "at": [
+     0,
+     -3.4,
+     -40
+    ],
+    "as": "$checkpoint_1"
+   }
+  },
+  {
+   "say": "Checkpoint 1's trigger",
+   "op": {
+    "op": "create",
+    "from": {
+     "trigger": {
+      "enter": "course_checkpoint_1"
+     }
+    },
+    "at": [
+     0,
+     -3.4,
+     -40
+    ]
+   }
+  },
+  {
+   "say": "Checkpoint 2",
+   "op": {
+    "op": "create",
+    "from": {
+     "kind": "Checkpoint"
+    },
+    "at": [
+     0,
+     -3.4,
+     0
+    ],
+    "as": "$checkpoint_2"
+   }
+  },
+  {
+   "say": "Checkpoint 2's trigger",
+   "op": {
+    "op": "create",
+    "from": {
+     "trigger": {
+      "enter": "course_checkpoint_2"
+     }
+    },
+    "at": [
+     0,
+     -3.4,
+     0
+    ]
+   }
+  },
+  {
+   "say": "Checkpoint 3",
+   "op": {
+    "op": "create",
+    "from": {
+     "kind": "Checkpoint"
+    },
+    "at": [
+     0,
+     -3.4,
+     40
+    ],
+    "as": "$checkpoint_3"
+   }
+  },
+  {
+   "say": "Checkpoint 3's trigger",
+   "op": {
+    "op": "create",
+    "from": {
+     "trigger": {
+      "enter": "course_checkpoint_3"
+     }
+    },
+    "at": [
+     0,
+     -3.4,
+     40
+    ]
+   }
+  },
+  {
+   "say": "Message screen",
+   "op": {
+    "op": "screen.new",
+    "at": [
+     0,
+     2,
+     -60
+    ],
+    "blank": true,
+    "shape": "1024x512",
+    "as": "$screen"
+   }
+  },
+  {
+   "say": "The message on the screen",
+   "op": {
+    "op": "screen.add",
+    "id": "$screen",
+    "kind": "text",
+    "rect": [
+     40,
+     156,
+     984,
+     356
+    ],
+    "name": "message",
+    "text": "Fly through 3 checkpoints"
+   }
+  },
+  {
+   "say": "Five-minute round timer",
+   "op": {
+    "op": "mode.template",
+    "key": "round_timer",
+    "family": "arena"
+   }
+  },
+  {
+   "say": "Five minutes",
+   "op": {
+    "op": "mode.setting",
+    "key": "seconds",
+    "value": 300
+   }
+  },
+  {
+   "say": "Message at checkpoint 1",
+   "op": {
+    "op": "mode.part.add",
+    "pattern": "message_on_event",
+    "args": {
+     "event": "course_checkpoint_1",
+     "text": "Checkpoint 1 of 3",
+     "screen": "$screen"
+    }
+   }
+  },
+  {
+   "say": "Message at checkpoint 2",
+   "op": {
+    "op": "mode.part.add",
+    "pattern": "message_on_event",
+    "args": {
+     "event": "course_checkpoint_2",
+     "text": "Checkpoint 2 of 3",
+     "screen": "$screen"
+    }
+   }
+  },
+  {
+   "say": "Message at checkpoint 3",
+   "op": {
+    "op": "mode.part.add",
+    "pattern": "message_on_event",
+    "args": {
+     "event": "course_checkpoint_3",
+     "text": "Checkpoint 3 of 3",
+     "screen": "$screen"
+    }
+   }
+  },
+  {
+   "say": "The course rules script",
+   "op": {
+    "op": "mode.build"
+   }
+  }
+ ]
+}

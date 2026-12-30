@@ -1,0 +1,348 @@
+ecgraph 1
+object	1460	mpl_mode_race/actor_7F6DED8DA0F37FE5_(2)
+graph
+emk2-graph 2
+var	passed	int
+var	winner	int
+var	started	flag
+node	1	OnStart	32	72
+node	2	R15NetGameExpression	262	102
+node	3	Branch	514.5	102
+node	4	SetVariable	812	132
+lit	4	value	0	ffffffffffffffff	\0
+nvar	4	winner
+node	5	ForLoop	1079.5	162
+lit	5	count	0	3	\0
+node	6	ForLoopIndex	1347	322
+node	7	SubtractIntegers	1552	296
+lit	7	a	0	3	\0
+node	8	R15NetSetInt	1787	192
+lit	8	actorname	2	ffffffffffffffff	\0
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	instanced	4	0	\0
+lit	8	localvars	4	0	\0
+lit	8	name	2	7b3240534a44afc0	race_countdown
+node	9	DelayNode	2114.5	222
+lit	9	time	1	3f800000	\0
+node	10	SetVariable	2114.5	498
+lit	10	value	4	1	\0
+nvar	10	started
+node	11	R15NetSetInt	1787	468
+lit	11	actorname	2	ffffffffffffffff	\0
+lit	11	componentname	2	ffffffffffffffff	\0
+lit	11	instanced	4	0	\0
+lit	11	localvars	4	0	\0
+lit	11	name	2	7b3240534a44afc0	race_countdown
+lit	11	value	0	0	\0
+node	12	R15NetPeerExpression	2382	554
+node	13	R15NetSendEventNode	2574.5	528
+lit	13	excludepeer	2	ffffffffffffffff	\0
+lit	13	name	2	ee29d0e7751d9f25	\0
+lit	13	relay	4	0	\0
+node	14	OnEvent	32	2978
+lit	14	event	2	fcb721b32e33cf8	\0
+lit	14	limit	0	10	\0
+node	15	ForLoop	1397	3068
+lit	15	count	0	8	\0
+node	16	ForLoopIndex	1664.5	4040
+node	17	R15NetUserSlotToUserIdExpression	2362	3834
+node	18	R15NetUserInVolumeExpression	2672	3782
+lit	18	volume	2	86e3fba331c6ccc9	\0
+node	19	MultiplyIntegers	1869.5	4040
+lit	19	b	0	4	\0
+node	20	GetVariable	1914.5	3954
+nvar	20	passed
+node	21	ShiftRightInteger	2104.5	3954
+node	22	BitwiseAndIntegers	2414.5	4006
+lit	22	b	0	f	\0
+node	23	EqualInteger	2724.5	3920
+lit	23	b	0	0	\0
+node	24	EqualInteger	2724.5	4058
+lit	24	b	0	3	\0
+node	25	Or	2937	3236
+node	26	R15NetUserSlotToUserIdExpression	2362	3696
+node	27	R15NetUserExpression	2702	3098
+node	28	And	2937	3098
+node	29	And	3134.5	3098
+node	30	Branch	3332	3098
+node	31	R15NetGameExpression	359.5	3008
+node	32	Branch	612	3008
+node	33	GetVariable	909.5	3090
+nvar	33	started
+node	34	Branch	1099.5	3038
+node	35	GetVariable	3689.5	3128
+nvar	35	passed
+node	36	ShiftLeftInteger	3629.5	3214
+lit	36	a	0	1	\0
+node	37	AddIntegers	3879.5	3128
+node	38	SetVariable	4077	3128
+nvar	38	passed
+node	39	GetVariable	4344.5	3314
+nvar	39	passed
+node	40	R15NetSetInt	4534.5	3158
+lit	40	actorname	2	ffffffffffffffff	\0
+lit	40	componentname	2	ffffffffffffffff	\0
+lit	40	instanced	4	0	\0
+lit	40	localvars	4	0	\0
+lit	40	name	2	6ca14ebce4094f84	race_passed
+node	41	OnEvent	32	4416
+lit	41	event	2	fcb721b32e33cf9	\0
+lit	41	limit	0	10	\0
+node	42	ForLoop	1397	4506
+lit	42	count	0	8	\0
+node	43	ForLoopIndex	1664.5	5478
+node	44	R15NetUserSlotToUserIdExpression	2362	5272
+node	45	R15NetUserInVolumeExpression	2672	5220
+lit	45	volume	2	abc333528e31b679	\0
+node	46	MultiplyIntegers	1869.5	5478
+lit	46	b	0	4	\0
+node	47	GetVariable	1914.5	5392
+nvar	47	passed
+node	48	ShiftRightInteger	2104.5	5392
+node	49	BitwiseAndIntegers	2414.5	5444
+lit	49	b	0	f	\0
+node	50	EqualInteger	2724.5	5358
+lit	50	b	0	1	\0
+node	51	EqualInteger	2724.5	5496
+lit	51	b	0	4	\0
+node	52	Or	2937	4674
+node	53	R15NetUserSlotToUserIdExpression	2362	5134
+node	54	R15NetUserExpression	2702	4536
+node	55	And	2937	4536
+node	56	And	3134.5	4536
+node	57	Branch	3332	4536
+node	58	R15NetGameExpression	359.5	4446
+node	59	Branch	612	4446
+node	60	GetVariable	909.5	4528
+nvar	60	started
+node	61	Branch	1099.5	4476
+node	62	GetVariable	3689.5	4566
+nvar	62	passed
+node	63	ShiftLeftInteger	3629.5	4652
+lit	63	a	0	1	\0
+node	64	AddIntegers	3879.5	4566
+node	65	SetVariable	4077	4566
+nvar	65	passed
+node	66	GetVariable	4344.5	4752
+nvar	66	passed
+node	67	R15NetSetInt	4534.5	4596
+lit	67	actorname	2	ffffffffffffffff	\0
+lit	67	componentname	2	ffffffffffffffff	\0
+lit	67	instanced	4	0	\0
+lit	67	localvars	4	0	\0
+lit	67	name	2	6ca14ebce4094f84	race_passed
+node	68	OnEvent	32	5854
+lit	68	event	2	fcb721b32e33cfa	\0
+lit	68	limit	0	10	\0
+node	69	ForLoop	1397	5944
+lit	69	count	0	8	\0
+node	70	ForLoopIndex	1664.5	6916
+node	71	R15NetUserSlotToUserIdExpression	2362	6710
+node	72	R15NetUserInVolumeExpression	2672	6658
+lit	72	volume	2	abc333528e31b779	\0
+node	73	MultiplyIntegers	1869.5	6916
+lit	73	b	0	4	\0
+node	74	GetVariable	1914.5	6830
+nvar	74	passed
+node	75	ShiftRightInteger	2104.5	6830
+node	76	BitwiseAndIntegers	2414.5	6882
+lit	76	b	0	f	\0
+node	77	EqualInteger	2724.5	6796
+lit	77	b	0	2	\0
+node	78	EqualInteger	2724.5	6934
+lit	78	b	0	5	\0
+node	79	Or	2937	6112
+node	80	R15NetUserSlotToUserIdExpression	2362	6572
+node	81	R15NetUserExpression	2702	5974
+node	82	And	2937	5974
+node	83	And	3134.5	5974
+node	84	Branch	3332	5974
+node	85	R15NetGameExpression	359.5	5884
+node	86	Branch	612	5884
+node	87	GetVariable	909.5	5966
+nvar	87	started
+node	88	Branch	1099.5	5914
+node	89	GetVariable	3689.5	6004
+nvar	89	passed
+node	90	ShiftLeftInteger	3629.5	6090
+lit	90	a	0	1	\0
+node	91	AddIntegers	3879.5	6004
+node	92	SetVariable	4077	6004
+nvar	92	passed
+node	93	GetVariable	4344.5	6190
+nvar	93	passed
+node	94	R15NetSetInt	4534.5	6034
+lit	94	actorname	2	ffffffffffffffff	\0
+lit	94	componentname	2	ffffffffffffffff	\0
+lit	94	instanced	4	0	\0
+lit	94	localvars	4	0	\0
+lit	94	name	2	6ca14ebce4094f84	race_passed
+node	95	EqualInteger	5052	6064
+lit	95	b	0	6	\0
+node	96	GetVariable	4862	6202
+nvar	96	winner
+node	97	EqualInteger	5052	6202
+lit	97	b	0	ffffffffffffffff	\0
+node	98	And	5264.5	6064
+node	99	Branch	5462	6064
+node	100	SetVariable	5759.5	6094
+nvar	100	winner
+node	101	GetVariable	6027	6280
+nvar	101	winner
+node	102	R15NetSetInt	6217	6124
+lit	102	actorname	2	ffffffffffffffff	\0
+lit	102	componentname	2	ffffffffffffffff	\0
+lit	102	instanced	4	0	\0
+lit	102	localvars	4	0	\0
+lit	102	name	2	6ca149b4f9144f92	race_winner
+node	103	R15NetPeerExpression	6544.5	6180
+node	104	R15NetSendEventNode	6737	6154
+lit	104	excludepeer	2	ffffffffffffffff	\0
+lit	104	name	2	99317715769dd782	\0
+lit	104	relay	4	0	\0
+node	105	R15NetInt	1072	1756
+lit	105	actorname	2	ffffffffffffffff	\0
+lit	105	componentname	2	ffffffffffffffff	\0
+lit	105	instanced	4	0	\0
+lit	105	localvars	4	0	\0
+lit	105	name	2	7b3240534a44afc0	race_countdown
+node	106	OnStart	32	1510
+node	107	DelayNode	262	1540
+lit	107	time	1	3f000000	\0
+node	108	R15NetGameExpression	522	1570
+node	109	Branch	774.5	1570
+node	110	inttostring	1359.5	1730
+lit	110	numleadingzeros	0	0	\0
+node	111	ConcatenateText	1662	1704
+lit	111	a	6	0	START IN: 
+node	112	SetText2Node	1897	1626
+lit	112	actorname	7	5b4	\0
+lit	112	componentname	2	35ec9a0128ec916f	CanvasUI
+lit	112	uiitemname	2	41d2c9281721020c	number
+link	1	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	8
+link	8	0	9
+link	5	1	11
+link	11	0	10
+link	10	0	13
+link	14	0	32
+link	32	0	34
+link	34	0	15
+link	15	0	30
+link	30	0	38
+link	38	0	40
+link	41	0	59
+link	59	0	61
+link	61	0	42
+link	42	0	57
+link	57	0	65
+link	65	0	67
+link	68	0	86
+link	86	0	88
+link	88	0	69
+link	69	0	84
+link	84	0	92
+link	92	0	94
+link	94	0	99
+link	99	0	100
+link	100	0	102
+link	102	0	104
+link	106	0	107
+link	107	0	109
+link	109	1	112
+link	112	0	107
+data	2	isserver	3	condition
+data	6	result	7	b
+data	7	result	8	value
+data	12	allpeers	13	peer
+data	16	result	17	userslot
+data	17	userid	18	userid
+data	16	result	19	a
+data	20	value	21	a
+data	19	result	21	b
+data	21	result	22	a
+data	22	result	23	a
+data	22	result	24	a
+data	23	result	25	a
+data	24	result	25	b
+data	16	result	26	userslot
+data	26	userid	27	userid
+data	27	isplayer	28	a
+data	18	output	28	b
+data	28	result	29	a
+data	25	result	29	b
+data	29	result	30	condition
+data	31	isserver	32	condition
+data	33	value	34	condition
+data	19	result	36	b
+data	35	value	37	a
+data	36	result	37	b
+data	37	result	38	value
+data	39	value	40	value
+data	43	result	44	userslot
+data	44	userid	45	userid
+data	43	result	46	a
+data	47	value	48	a
+data	46	result	48	b
+data	48	result	49	a
+data	49	result	50	a
+data	49	result	51	a
+data	50	result	52	a
+data	51	result	52	b
+data	43	result	53	userslot
+data	53	userid	54	userid
+data	54	isplayer	55	a
+data	45	output	55	b
+data	55	result	56	a
+data	52	result	56	b
+data	56	result	57	condition
+data	58	isserver	59	condition
+data	60	value	61	condition
+data	46	result	63	b
+data	62	value	64	a
+data	63	result	64	b
+data	64	result	65	value
+data	66	value	67	value
+data	70	result	71	userslot
+data	71	userid	72	userid
+data	70	result	73	a
+data	74	value	75	a
+data	73	result	75	b
+data	75	result	76	a
+data	76	result	77	a
+data	76	result	78	a
+data	77	result	79	a
+data	78	result	79	b
+data	70	result	80	userslot
+data	80	userid	81	userid
+data	81	isplayer	82	a
+data	72	output	82	b
+data	82	result	83	a
+data	79	result	83	b
+data	83	result	84	condition
+data	85	isserver	86	condition
+data	87	value	88	condition
+data	73	result	90	b
+data	89	value	91	a
+data	90	result	91	b
+data	91	result	92	value
+data	93	value	94	value
+data	76	result	95	a
+data	96	value	97	a
+data	95	result	98	a
+data	97	result	98	b
+data	98	result	99	condition
+data	70	result	100	value
+data	101	value	102	value
+data	103	allpeers	104	peer
+data	108	isserver	109	condition
+data	105	value_out	110	value_in
+data	110	value_out	111	b
+data	111	result	112	text
+comment	113	0	0	2839	1334	On Start	l
+comment	114	0	1438	2176.5	1364	On Start	l
+comment	115	0	2906	4814	1334	On 0xfcb721b32e33cf8	l
+comment	116	0	4344	4814	1334	On 0xfcb721b32e33cf9	l
+comment	117	0	5782	7001.5	1334	On 0xfcb721b32e33cfa	l

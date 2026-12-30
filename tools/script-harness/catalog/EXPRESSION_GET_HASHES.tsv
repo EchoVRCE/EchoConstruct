@@ -1,0 +1,293 @@
+##  The 64-bit constants an expression Get callback dispatches on, PINNED where possible.
+##  The engine asks the DLL for an input by rad_hash(<port name>) -- the same hashing it
+##  uses for its own port table, where 3593/3593 rows self-verify. EVERY pinned row here
+##  re-hashes to its immediate; a name that does not is never written.
+##  source=exhaustive enumeration means it is the ONLY string of that length in the
+##  port-name alphabet with that hash, so it is recovered rather than guessed.
+##  UNPINNED rows are longer names no source spells and enumeration cannot reach.
+hash	get_bodies_using_it	pinned_name	source
+0xe32dc7dbda9b4ba2	1253	actor	engine binary string
+0xba12176650c3ed56	954	component	engine binary string
+0xc8c33e48347213b5	234	name	engine binary string
+0x20ec98022cc08d68	192		UNPINNED
+0xe0b944dde1e8c893	183	actorname	engine binary string
+0x96a9f88628a60b9b	178	componentname	engine binary string
+0x305ac747079d9217	177	localvars	port wire name
+0xb7776d5425565bc2	177	instanced	engine binary string
+0x41d2d22e1f310e1a	165	userid	engine binary string
+0x41d2c3381c350612	118		UNPINNED
+0xf2a5b2fd7094d259	115	variablename	port wire name
+0xc8e8d0b1a89be7f3	114	key	engine binary string
+0x1912a126df0372a5	107		UNPINNED
+0xc8c33e482e6a0eb5	107	type	engine binary string
+0x2fd2839a5371599e	103	element	engine binary string
+0xe32dc7d3d79f51a4	87	input	engine binary string
+0xe32dc7c9c98e47b5	83	space	engine binary string
+0xe32dc7d3d78b41a8	79	index	engine binary string
+0x193874e723ec02b6	74	xplatformid	engine binary string
+0x2fda8a8c4d75508f	59	message	engine binary string
+0x87bcc847e3770625	57	valuename	port wire name
+0x2fc18e934b716886	49		UNPINNED
+0x2fc18e934b716898	49		UNPINNED
+0xe32dc7cdd18647b8	44	which	engine binary string
+0xe32dc7dbd58645a3	43	alias	engine binary string
+0xc8c33e4828771bb6	42	rdef	exhaustive enumeration
+0xc8c33e4833771bb6	42	idef	exhaustive enumeration
+0xc8c33e483c771bb6	42	fdef	exhaustive enumeration
+0x30e4981227fe8963	41	filename	engine binary string
+0xc8c33e4829771bb6	41	sdef	exhaustive enumeration
+0xe0e06107c9aa238b	29	behaviorname	port wire name
+0x8bb2a87c890ea5c8	28		UNPINNED
+0x1318a8c6baa6b68d	27		UNPINNED
+0x135096d4bfa3ad8f	27		UNPINNED
+0x135196d4bfa3ad8f	27		UNPINNED
+0x135896d4bfa3ad8f	27		UNPINNED
+0x135996d4bfa3ad8f	27		UNPINNED
+0x135a96d4bfa3ad8f	27		UNPINNED
+0x135b96d4bfa3ad8f	27		UNPINNED
+0x135c96d4bfa3ad8f	27		UNPINNED
+0x135d96d4bfa3ad8f	27		UNPINNED
+0x135e96d4bfa3ad8f	27		UNPINNED
+0x135f96d4bfa3ad8f	27		UNPINNED
+0x190f2a38ce76785c	27		UNPINNED
+0x1938d78aa2946b72	27		UNPINNED
+0x1df04d457b59b8f4	27		UNPINNED
+0x230cb70b1bd358be	27		UNPINNED
+0x2ed548068138539c	27		UNPINNED
+0x3fe3801e27ef9172	27		UNPINNED
+0x50357085a627b8ba	27		UNPINNED
+0x6da79c2c90a9281b	27		UNPINNED
+0x6de0a23e95ac3319	27		UNPINNED
+0x6de1a23e95ac3319	27		UNPINNED
+0x6de2a23e95ac3319	27		UNPINNED
+0x6de3a23e95ac3319	27		UNPINNED
+0x6de4a23e95ac3319	27		UNPINNED
+0x6de5a23e95ac3319	27		UNPINNED
+0x6de6a23e95ac3319	27		UNPINNED
+0x6de7a23e95ac3319	27		UNPINNED
+0x6deea23e95ac3319	27		UNPINNED
+0x6defa23e95ac3319	27		UNPINNED
+0x8750c4bb6849fb37	27		UNPINNED
+0x8751c4bb6849fb37	27		UNPINNED
+0x8754c4bb6849fb37	27		UNPINNED
+0x8755c4bb6849fb37	27		UNPINNED
+0x8756c4bb6849fb37	27		UNPINNED
+0x8757c4bb6849fb37	27		UNPINNED
+0x9180f268ce751c7b	27		UNPINNED
+0x9181f268ce751c7b	27		UNPINNED
+0x9182f268ce751c7b	27		UNPINNED
+0x9183f268ce751c7b	27		UNPINNED
+0x9184f268ce751c7b	27		UNPINNED
+0x9185f268ce751c7b	27		UNPINNED
+0x973592c8d08c9b59	27		UNPINNED
+0x9770acdad589805b	27		UNPINNED
+0x9771acdad589805b	27		UNPINNED
+0x9772acdad589805b	27		UNPINNED
+0x9773acdad589805b	27		UNPINNED
+0x9774acdad589805b	27		UNPINNED
+0x9775acdad589805b	27		UNPINNED
+0x9776acdad589805b	27		UNPINNED
+0x9777acdad589805b	27		UNPINNED
+0x977cacdad589805b	27		UNPINNED
+0x977dacdad589805b	27		UNPINNED
+0xb7746c413f4c4ec3	27		UNPINNED
+0xbb326da96719cfc1	27		UNPINNED
+0xbb336da96719cfc1	27		UNPINNED
+0xbb346da96719cfc1	27		UNPINNED
+0xbb356da96719cfc1	27		UNPINNED
+0xbb366da96719cfc1	27		UNPINNED
+0xbb376da96719cfc1	27		UNPINNED
+0xbd484ce3cdcf30d3	27		UNPINNED
+0xbd494ce3cdcf30d3	27		UNPINNED
+0xbd4c4ce3cdcf30d3	27		UNPINNED
+0xbd4d4ce3cdcf30d3	27		UNPINNED
+0xbd4e4ce3cdcf30d3	27		UNPINNED
+0xbd4f4ce3cdcf30d3	27		UNPINNED
+0xc8c33e483e7512a4	27	dflt	exhaustive enumeration
+0xd1d52cf94503a855	27	s	exhaustive enumeration
+0xd1d52cf94503a856	27	p	exhaustive enumeration
+0xda3954f0c8fddc39	27		UNPINNED
+0xda706ae2cdf8c73b	27		UNPINNED
+0xda716ae2cdf8c73b	27		UNPINNED
+0xda786ae2cdf8c73b	27		UNPINNED
+0xda796ae2cdf8c73b	27		UNPINNED
+0xda7a6ae2cdf8c73b	27		UNPINNED
+0xda7b6ae2cdf8c73b	27		UNPINNED
+0xda7c6ae2cdf8c73b	27		UNPINNED
+0xda7d6ae2cdf8c73b	27		UNPINNED
+0xda7e6ae2cdf8c73b	27		UNPINNED
+0xda7f6ae2cdf8c73b	27		UNPINNED
+0xf0ae4ec1ebe0cb91	27		UNPINNED
+0x41d2d4291b37120d	25	status	engine binary string
+0x6086fdd2d0291f4c	24		UNPINNED
+0xb7746c41255453c3	24		UNPINNED
+0xf2aa68afd8fca739	24		UNPINNED
+0x10fbbd8665bc767e	22	customization	engine binary string
+0xc8e8d0b1a884e3ed	20	tag	engine binary string
+0xe2b36d3d024005a8	20	magazinecomponent	port wire name
+0x41d2c83b1c30020a	19	offset	engine binary string
+0x4ae9900888b57096	19		UNPINNED
+0xc8c33e482e761fbd	19	team	engine binary string
+0x41d2d3381b2e0e1a	18	teamid	engine binary string
+0x13703690386a101e	17		UNPINNED
+0x2fd681864b675298	17		UNPINNED
+0x3ae2971625fd8b72	17		UNPINNED
+0x701fefea23d17dda	17	localplayer	engine binary string
+0xc8e8d0b1a892edfe	17	bot	engine binary string
+0xcb861db4ccece67d	17	jointname	engine binary string
+0x313d0759bc6b852e	16	id	engine binary string
+0x3a4fc3471f9d8d01	16	levelname	port wire name
+0x22e8951a3af38b72	13	teamslot	engine binary string
+0x370b5e5cdf815567	13		UNPINNED
+0x3ff9911a3af38b72	13	itemslot	port wire name
+0x586ff822a781b756	13		UNPINNED
+0x6f630ba02d0e6f52	13		UNPINNED
+0x8fba0df828f42127	13		UNPINNED
+0xedaa5dcae3fbc086	13		UNPINNED
+0x2fc38a9e537d5392	12	teamidx	port wire name
+0x31ec99123de69463	12	gametype	engine binary string
+0x41d2d13216360a1b	12	volume	engine binary string
+0x41d2d33c0824020a	11	target	engine binary string
+0x8e17df8e7ad25cba	11	targetactor	engine binary string
+0xbc64c51886cdafe8	11	targetcomponent	engine binary string
+0x0581645dd4abdaf0	10	selfactor	port wire name
+0x12369ef0e4969123	10		UNPINNED
+0x24e280163df68b68	10	rotation	engine binary string
+0x2fc483904a7d5392	10	slotidx	port wire name
+0x30e895033ced8162	10	featured	engine binary string
+0x41d2c62f172a0306	10		UNPINNED
+0x478ce2994d471114	10		UNPINNED
+0x791bffce8112f4a4	10		UNPINNED
+0x7cd0407579c94cf5	10		UNPINNED
+0x8e17df8276c256a4	10		UNPINNED
+0xcc9cfa7bdce0f25a	10	playeractor	port wire name
+0xd5bed96eb8d33318	10		UNPINNED
+0xf4871f54f2f72e2f	10	targettype	port wire name
+0x20e898182af6907f	9	velocity	engine binary string
+0x2fd49a8d4c71599e	9	current	engine binary string
+0x5e99c55b55a9aaf7	9		UNPINNED
+0x609ce0d0c1291651	9		UNPINNED
+0xc8c33e48297a1aa8	9	sidx	exhaustive enumeration
+0xc8c33e482a7a1aa8	9	pidx	exhaustive enumeration
+0xe32dc7ddcb8051a0	9	group	engine binary string
+0x41d2c63e0e2c151c	8		UNPINNED
+0x565f633256f933c4	8		UNPINNED
+0x6c499e9e663c0506	8		UNPINNED
+0x94ab720c84d1da4f	8		UNPINNED
+0x94e24c1e81d4c14d	8		UNPINNED
+0x94e34c1e81d4c14d	8		UNPINNED
+0x94e84c1e81d4c14d	8		UNPINNED
+0x94e94c1e81d4c14d	8		UNPINNED
+0x94ea4c1e81d4c14d	8		UNPINNED
+0x94eb4c1e81d4c14d	8		UNPINNED
+0x94ec4c1e81d4c14d	8		UNPINNED
+0x94ed4c1e81d4c14d	8		UNPINNED
+0x94ee4c1e81d4c14d	8		UNPINNED
+0x94ef4c1e81d4c14d	8		UNPINNED
+0xc8e8d0b1a891f0e7	8	arm	engine binary string
+0xe32dc7d6dc9941bc	8	level	engine binary string
+0x29e2aea05f85f703	7		UNPINNED
+0x29fca2ad459ff603	7		UNPINNED
+0x2ec3451d8b214290	7		UNPINNED
+0x2fd3869857605686	7	digital	engine binary string
+0x4f9371dc0bddeb3f	7		UNPINNED
+0xd8bc7a48757d7123	7		UNPINNED
+0xefa44cc1e2eccb82	7	alignment	engine binary string
+0x25f9950327fe8963	6		UNPINNED
+0x41d2ce291f2e0e1a	6	itemid	port wire name
+0x9bf8370ccdc747ad	6		UNPINNED
+0x18b4267729d36e35	5	objectivename	port wire name
+0x23fe91053af38b72	5	userslot	port wire name
+0x2fc3869a4c7d5392	5		UNPINNED
+0x2fc78e985b7d5392	5	pageidx	port wire name
+0x41d2c92b14220a1b	5		UNPINNED
+0xe32dc7dbd78848b5	5	angle	engine binary string
+0x23fe91053de69463	4		UNPINNED
+0x2fc29c9a4c7d5392	4	useridx	engine binary string
+0x2fc3968f5b4b5e84	4		UNPINNED
+0x2fde9b9a534b5e84	4		UNPINNED
+0x313d0759bc6b9825	4	to	engine binary string
+0x35b711c9b72274b0	4		UNPINNED
+0x6f42d44e5e1fef90	4		UNPINNED
+0x75089a8be4482ad4	4		UNPINNED
+0xc8c33e483c6111bd	4	from	engine binary string
+0xe32dc7dbd59f4cb1	4	alpha	engine binary string
+0xf8b8b2325de1a894	4		UNPINNED
+0x05bbcc36cec5351d	3	elementname	engine binary string
+0x19769b372c99adef	3	gamespace	engine binary string
+0x1f4beac7821538ba	3	settingidx	port wire name
+0x2fd1808d4975458e	3	forward	engine binary string
+0x34e2900e3de69463	3	bodytype	engine binary string
+0x34e89c163ff68b74	3	behavior	engine binary string
+0x41d2d5290a200e1a	3	rtpcid	port wire name
+0xc8e8d0b1a899e6f2	3	idx	engine binary string
+0x016141b005b024f5	2		UNPINNED
+0x26e195032ff0966b	2	platform	engine binary string
+0x313d0759bc6b8524	2	in	engine binary string
+0x313d0759bc6b993a	2	up	engine binary string
+0x31ec991224f08063	2	gamemode	engine binary string
+0x3be2901e2ff68174	2	modifier	engine binary string
+0x41d2c9321e260e1a	2	nodeid	engine binary string
+0x41d2d42417270218	2		UNPINNED
+0x41d2d7311b3a020c	2	player	engine binary string
+0x980fefb95b2845a4	2		UNPINNED
+0xb7607c5239505bd5	2		UNPINNED
+0xc76a0de0a3b3f566	2	scriptactor	port wire name
+0xc8c33e4829671ba0	2	step	engine binary string
+0xc8c33e48297f11a4	2	slot	engine binary string
+0xe32dc7cad6864aa4	2	point	engine binary string
+0xeb4bb2a507cfad9b	2		UNPINNED
+0x0dc028a2da5050d8	1		UNPINNED
+0x1514e3105d12036b	1	matchtype	engine binary string
+0x1518ef1e4f18167a	1		UNPINNED
+0x1592f39675dc14e4	1		UNPINNED
+0x1593e68e62d404e3	1		UNPINNED
+0x1d0eef1e4f18167a	1		UNPINNED
+0x2044ca67b1a48e16	1		UNPINNED
+0x24e8971220e98174	1		UNPINNED
+0x2b989a64031be2ac	1		UNPINNED
+0x2fc18a9c0a70528c	1		UNPINNED
+0x2fc18a9c0d70528c	1		UNPINNED
+0x2fc48a8b4a7d598d	1	setting	engine binary string
+0x2fc48a8b50755a8f	1	setname	port wire name
+0x2fc48a9c517a5399	1	seconds	engine binary string
+0x2fc58a9e5270528c	1		UNPINNED
+0x2fd1839e5970528c	1		UNPINNED
+0x2fd38a8e4b71428f	1		UNPINNED
+0x2fda809b4a6d478f	1	modtype	port wire name
+0x2fdd9c90507d5392	1	jsonidx	port wire name
+0x313d0759bc6b9c78	1	p2	engine binary string
+0x313d0759bc6b9c79	1	p3	engine binary string
+0x313d0759bc6b9c7a	1	p0	engine binary string
+0x313d0759bc6b9c7b	1	p1	engine binary string
+0x38ec99123de69463	1		UNPINNED
+0x41d2c932082e0612	1	normal	engine binary string
+0x41d2ce330a36131c	1		UNPINNED
+0x41d2ce330a36131f	1		UNPINNED
+0x41d2ce330e270218	1		UNPINNED
+0x41d2d1381937080c	1	vector	engine binary string
+0x41d2d42908270218	1		UNPINNED
+0x41d2d429082a0919	1	string	engine binary string
+0x41d2d4381427020c	1	sender	port wire name
+0x6af2bac7198db7f1	1	worldspace	engine binary string
+0x6bc19b3fd872de5c	1		UNPINNED
+0x6fc7853bd17cc453	1		UNPINNED
+0x851f198775cb3a09	1		UNPINNED
+0x8fd17db1deb8760e	1		UNPINNED
+0xae2d0bf848e7c69a	1		UNPINNED
+0xb05147f16ce062d8	1		UNPINNED
+0xb7445b5c63be1b11	1		UNPINNED
+0xc7a18ad160460a96	1		UNPINNED
+0xc8c33e4833671bbd	1	item	engine binary string
+0xc8c33e483b6b17a3	1	axis	engine binary string
+0xcb861db4d6f4fb7d	1		UNPINNED
+0xcdf0cfca1ae2a4c3	1		UNPINNED
+0xd1d52cf94503a852	1	t	exhaustive enumeration
+0xd81094f7545621f0	1	threshold	engine binary string
+0xdc322dbca4e32141	1	difficulty	engine binary string
+0xe0e06107d3b23e8b	1	behaviortype	engine binary string
+0xe32dc7cc8a8b41b6	1	v3def	exhaustive enumeration
+0xe32dc7cc8b8b41b6	1	v2def	exhaustive enumeration
+0xe32dc7cc8d8b41b6	1	v4def	exhaustive enumeration
+0xf557b8b40fc7ba86	1		UNPINNED
+0xf5ce55f5dcbd4602	1		UNPINNED

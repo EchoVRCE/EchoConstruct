@@ -1,0 +1,41 @@
+emk2-graph 1
+var	inside	flag
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	SetVariable	220	0
+lit	2	value	4	1	\0
+nvar	2	inside
+node	3	DelayNode	440	0
+lit	3	time	1	3d4ccccd	\0
+node	4	Branch	660	0
+node	5	GetVariable	520	200
+nvar	5	inside
+node	6	PhysicsExpression	700	300
+lit	6	angvelrep	0	0	\0
+lit	6	component	2	5b8cc538e22ad937	\0
+lit	6	space	0	2	\0
+lit	6	tfcomponent	2	abfe651c8d260515	\0
+node	7	MultiplyNumbers	700	450
+lit	7	a	1	c11ccccd	\0
+lit	7	b	1	3d4ccccd	\0
+node	8	AddNumbers	900	350
+node	9	OnEvent	0	400
+lit	9	event	2	0000000000000000	\0
+node	10	PhysicsSetWorldVelocityNode	1100	0
+lit	10	component	2	5b8cc538e22ad937	\0
+node	11	SetVariable	220	400
+lit	11	value	4	0	\0
+nvar	11	inside
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	10
+link	10	0	3
+link	9	0	11
+data	5	value	4	condition
+data	6	linearvelocity.y	8	a
+data	7	result	8	b
+data	6	linearvelocity.x	10	velocity.x
+data	8	result	10	velocity.y
+data	6	linearvelocity.z	10	velocity.z
+comment	12	-20	-120	1300	90	Object gravity: the trigger's enter event sets inside; while inside, every interval the picked object's up speed (y is up) gains g times the interval. The exit event clears inside and the loop stops.

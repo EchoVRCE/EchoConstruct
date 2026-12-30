@@ -1,0 +1,10 @@
+name: nevr-runtime plugin SDK (the PC plugin ABI header only)
+url: https://github.com/EchoTools/nevr-runtime
+commit: 5d7e0978d2ce074ae3e574a49d105ef97d7da409
+commit_date: 2026-11-06
+files: include/nevr/plugin_interface.h = sdk/include/nevr/plugin_interface.h at that commit, unmodified
+license: Apache-2.0 (LICENSE and NOTICE in this folder are upstream's, unmodified)
+used_by: loader/plugin/nevr_entry.cpp, the only file that includes it (EchoMapLoader.dll, a nevr API-v8 plugin)
+not_vendored: everything else upstream, including libovr-stub, which EchoConstruct never bundles, builds or calls
+update: copy the header from a newer commit, bump commit/commit_date, rebuild; nevr_layout::kPluginApiBuilt must
+        equal NEVR_PLUGIN_API_VERSION (a static_assert in nevr_entry.cpp)

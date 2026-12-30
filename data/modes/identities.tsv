@@ -1,0 +1,26 @@
+# Gametype identities (SCRIPTING_V3 7.1, M1). The Rules panel's Variant dropdown lists these; any other name
+# can still be typed as a custom gametype. A row exists only with a source. 12_GAMEPLAY s1 is the decompiled
+# is_arena / is_combat lists (10 arena, 7 combat) as cited by SCRIPTING_V3 s2 "Gametype identities"; "a string
+# in the game" is one in echovr.exe; BUILD_AND_PLAY s5 lists the gametypes that reached "in game" offline.
+# rules_files: no per-variant rules file has been measured, so every variant reads its family's file (assumed).
+gametype	family	variant	label	rules_files	source
+echo_arena	arena	public	Arena - Public	mp_arena_rules	12_GAMEPLAY s1; gameplay.hpp Arena preset; BUILD_AND_PLAY s5 in game x288
+echo_arena_private	arena	private	Arena - Private	mp_arena_rules (assumed)	12_GAMEPLAY s1; a string in the game (SCRIPTING_V3 s2)
+echo_arena_tournament	arena	tournament	Arena - Tournament	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_arena_first_match	arena	first_match	Arena - First match	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_arena_npe	arena	npe	Arena - New player tutorial	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_arena_public_ai	arena	public_ai	Arena - Public with AI	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_arena_private_ai	arena	private_ai	Arena - Private with AI	mp_arena_rules (assumed)	12_GAMEPLAY s1; a *_private_ai string in the game (SCRIPTING_V3 s2)
+echo_arena_practice_ai	arena	practice_ai	Arena - Practice with AI	mp_arena_rules (assumed)	12_GAMEPLAY s1; a string in the game (M1 scan); BUILD_AND_PLAY s5 in game x3
+echo_arena_ai	arena	ai	Arena - AI (offline)	mp_arena_rules (assumed)	BUILD_AND_PLAY s5 in game x1 (0xBB8D9371777F0F65)
+echo_demo	arena	demo	Arena - Demo	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_demo_public	arena	demo_public	Arena - Demo (public)	mp_arena_rules (assumed)	12_GAMEPLAY s1
+echo_combat	combat	public	Combat - Public	<level>_map_settings	12_GAMEPLAY s1; gameplay.hpp Combat preset
+echo_combat_private	combat	private	Combat - Private	<level>_map_settings (assumed)	12_GAMEPLAY s1; a string in the game (SCRIPTING_V3 s2)
+echo_combat_tournament	combat	tournament	Combat - Tournament	<level>_map_settings (assumed)	12_GAMEPLAY s1
+echo_combat_first_match	combat	first_match	Combat - First match	<level>_map_settings (assumed)	12_GAMEPLAY s1
+echo_combat_public_ai	combat	public_ai	Combat - Public with AI	<level>_map_settings (assumed)	12_GAMEPLAY s1
+echo_combat_private_ai	combat	private_ai	Combat - Private with AI	<level>_map_settings (assumed)	12_GAMEPLAY s1; a *_private_ai string in the game (SCRIPTING_V3 s2)
+echo_combat_practice_ai	combat	practice_ai	Combat - Practice with AI	<level>_map_settings (assumed)	12_GAMEPLAY s1; a string in the game (M1 scan)
+Social_2.0	social	public	Social - Public	none	gameplay.hpp Social preset; BUILD_AND_PLAY s5 in game x2
+social_2.0_private	social	private	Social - Private	none	a string in the game (SCRIPTING_V3 s2)

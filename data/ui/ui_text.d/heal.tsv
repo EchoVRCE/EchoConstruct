@@ -1,0 +1,5 @@
+# W7-HEAL: the script fixes' own button text (fix.<id>).
+fix.script_create_variable	Create the variable
+fix.script_insert_wait	Put a wait in the loop
+fix.script_pick_actor	Pick the object
+fix.script_attach_graph	Attach it to an object

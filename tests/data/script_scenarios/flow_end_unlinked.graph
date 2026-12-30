@@ -1,0 +1,10 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	PassThrough	200	0
+node	3	SendEventNode	400	0
+lit	3	name	2	5c3e0a11d00df00d	\0
+node	4	End	600	0
+node	5	SendEventNode	800	0
+lit	5	name	2	158092b2e6533095	\0
+link	1	0	2
+link	3	0	4

@@ -1,0 +1,17 @@
+ux3.finish_lighting	Works out light and shadow so the map looks right in the game. Other editors call this bake.
+ux3.stop_lighting	Stops the work. The map keeps the lighting it had.
+ux3.lighting_options	Lighting options: what to do, quality and reflections.
+ux3.rough_is_whole	A rough version always does the whole map.
+ux3.points_running	Reflection points are being placed.
+ux3.place_points	Puts reflection points where your layout needs them. One undo step.
+ux3.select_changed	Selects the objects that changed since the lighting was last finished, and shows them.
+ux3.samples	More samples: smoother light, but it takes longer. Normal uses 1024.
+ux3.bounces	How often light bounces off surfaces. The level's own is usually 3. Changing it changes how bright the map is.
+ux3.smoothing	Smooths away grain. Higher is smoother, but softens small shadows. Normal is 1.
+ux3.new_mesh_detail	How fine the shadows are on models you added.
+ux3.volume_lights	Light beams also light the walls around them. Off, as in the game's own levels: the beams still show.
+ux3.solve	Works out the original level's own light, once, so new objects match it. This can take a long time.
+ux3.fog_density	How thick the fog is. 0 is no fog. Lights with fog turned on use it too.
+ux3.look_not_applied	In the game, this kind of map uses the game's standard fog and picture. Your values show in arena and combat maps.
+ux3.sky_brightness	How bright the sky light is. Finish the lighting again to see it.
+ux3.music	The sound that plays for everyone when the level starts.

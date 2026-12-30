@@ -1,0 +1,26 @@
+emk2-graph 1
+var	inside	flag
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	SetVariable	220	0
+lit	2	value	4	1	\0
+nvar	2	inside
+node	3	DelayNode	440	0
+lit	3	time	1	3dcccccd	\0
+node	4	Branch	660	0
+node	5	GetVariable	520	200
+nvar	5	inside
+node	6	R15SetPlayerVelocityNode	880	0
+node	7	OnEvent	0	400
+lit	7	event	2	0000000000000000	\0
+node	8	SetVariable	220	400
+lit	8	value	4	0	\0
+nvar	8	inside
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	6
+link	6	0	3
+link	7	0	8
+data	5	value	4	condition
+comment	9	-20	-120	1100	90	Gravity zone: the trigger's enter event sets inside; while inside, every interval the player's velocity is set to the zone's vector (y is up), a steady lift, drift or hover. The exit event clears inside, the loop stops and the game's own gravity takes over again.

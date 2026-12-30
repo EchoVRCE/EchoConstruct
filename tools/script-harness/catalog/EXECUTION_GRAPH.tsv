@@ -1,0 +1,28 @@
+##  EXECUTION_GRAPH, read from the TPI stream of the shipped WINDOWS PDBs.
+##  seq is the member's index in its own field list -- a (name -> offset) map alone
+##  discards the slot ORDER, which is the property an emitted binder must reproduce.
+##  written_by / read_by: shipped setup_bindings bodies that store to / load from it.
+seq	offset	name	written_by	read_by
+0	0	name	0	555
+1	8	alloc	0	460
+2	16	free	0	555
+3	24	context	0	460
+4	32	prefabid	567	0
+5	40	lookup	567	0
+6	48	lookupcontext	567	0
+7	56	seed	567	0
+8	60	nodesize	0	0
+9	64	maxinit	567	0
+10	68	maxupdate	0	0
+11	72	starttime	567	0
+12	80	deltatime	567	0
+13	88	gametime	567	0
+14	96	aborting	0	567
+15	97	loadedsave	0	0
+16	98	shuttingdown	0	0
+17	99	initstarted	0	0
+18	100	pad_	0	0
+19	104	data	567	0
+20	112	threads	567	0
+21	120	threaddata	567	0
+22	128	debugctxt	567	0

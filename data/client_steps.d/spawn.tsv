@@ -1,0 +1,10 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x46efe2d3b20f6f80	R15NetPooledActorQueryExpression	expression	free	yes	yes	actor:7 flagdef:4 component:2 key:2 symdef:2 vec4def:1:16 vec3def:1:12 realdef:1 type:0 intdef:0	flagoutput:4 intoutput:0 realoutput:1 symboloutput:2 vec3output.x:1 vec3output.y:1 vec3output.z:1 vec4output.w:1 vec4output.x:1 vec4output.y:1 vec4output.z:1		no value of its inputs can do harm
+0x472ed2c0ffc73d77	R15NetPooledActorDestroyNode	step	checked	yes	yes	actorname:7 componentname:2		step=count:objects	the host checks these before the step runs
+0x55e81b98ec5abd8b	R15NetPooledActorCustomParamNode	step	checked	yes	yes	flagparam:4 gamespace:2 id:0 intparam:0 key:2 realparam:1 symbolparam:2 type:0 vec3param.x:1 vec3param.y:1 vec3param.z:1 vec4param.w:1 vec4param.x:1 vec4param.y:1 vec4param.z:1		realparam=finite vec3param.x=finite vec3param.y=finite vec3param.z=finite vec4param.w=finite vec4param.x=finite vec4param.y=finite vec4param.z=finite step=count:objects	the host checks these before the step runs
+0x6ad0acc060752d6e	R15NetPooledActorGenerateIdExpression	expression	checked	yes	yes	gamespace:2	output:0	step=count:objects	the host checks these before the step runs
+0x7efe63888616dc35	R15NetPooledActorCreateNode	step	checked	yes	yes	createnodeid:2 gamespace:2 id:0 orient.x:1 orient.y:1 orient.z:1 owner:7 pos.x:1 pos.y:1 pos.z:1		orient.x=finite orient.y=finite orient.z=finite pos.x=finite pos.y=finite pos.z=finite step=count:objects	the host checks these before the step runs
+0xaa10e012c2c42f43	FreePooledActorNode	step	free	yes	yes	scriptactor:7			no value of its inputs can do harm
+0xb0e9fe28824c4c6c	R15NetPooledActorOwnerExpression	expression	free	yes	yes	actor:7 component:2	owner:7		no value of its inputs can do harm
+0xb525f9fe305e7c2e	R15NetSpawnpointExpression	expression	checked	yes	yes	teamslot:0 teamid:0	pos.x:1 pos.y:1 pos.z:1 rot.w:1 rot.x:1 rot.y:1 rot.z:1	teamslot=-1..15 teamid=-1..4	the host checks these before the step runs
+0xc41b75757476f242	R15NetPooledActorGamespaceExpression	expression	free	yes	yes	nodeid:2	output:2		no value of its inputs can do harm

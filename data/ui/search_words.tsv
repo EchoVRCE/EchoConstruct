@@ -1,0 +1,66 @@
+# Other words the search box finds a command by. name<TAB>words, separated by commas. The name is the row's own text.
+Finish lighting	bake, build, light, shadow, render, lightmap, done, dark
+Lighting options	bake, quality, bounce, reflections, rough, preview
+Add a screen	new, create, blank, own, text, sign, words, write, message, scoreboard, label, kiosk, tv, display, billboard
+Duplicate	copy, clone, another, second, again
+Export	quest, headset, android, build, send, zip, friends, publish, share, game version, cdn, upload
+Make the game's level files for my server...	host, hosting, echo-rs, dedicated, all six, arena, lobby, combat, server.json, stock-maps
+Put it on my headset	headset, quest, install, sideload, usb, cable
+Quest headset	take it off, restore the original game, get game data, put it on my headset, install, sideload, usb, cable, adb, nevr, runtime, original game
+Play	test, try, run, start, launch
+Score	points, win, winning, rules, goal limit, first
+Time limit	round length, time, minutes, clock, match
+Teams	players, blue, orange, side
+Sky light	weather, background, ambient, bright, dark
+Fog	mist, weather, haze
+Glow	bloom, bright
+Backdrop, sky and fog	skybox, scenery, horizon, weather, mist, background, glow, bloom
+Music	background, sound, music, ambience, audio
+Colour and shine	color, paint, red, blue, tint, look
+What players can do with it	climb, pick up, grab, hold, grip, wall, handhold, throw, carry, take, solid, collider, collision, physics, rigidbody, walk through
+Show all hidden objects	unhide, hidden, missing, invisible, gone, lost, back
+Row or grid...	array, repeat, pattern, clone, copies, line
+Mirror...	symmetry, flip, reflect
+Scatter...	random, spread
+Put in a new folder	layer, groups, sets, collection, outliner, organise, hierarchy
+Go to what is selected	frame, focus, zoom, centre, find
+Select all like this	similar, same, match, multi
+Position and size	transform, translate, coordinates, align, dimensions, inspector
+Snap to steps	grid, increment
+Arrows follow the object	local, world, gizmo, pivot, origin
+Change the material	texture, layer, mask, paint, surface, skin, shader, albedo, normal map
+Detail and Quest	lod, levels, decimate, polycount, headset, triangles
+Check map	problems, issues, checks, quest report, errors, wrong, fix, size, budget, performance, lag, fps, stats, triangles, draw calls, memory, optimise
+Add a script	code, logic, event, graph, node, blueprint, visual scripting, component, behaviour, macro
+Add a spawn, goal or trigger	respawn, start, net, ring, zone, area, volume, kill, teleport, door, spawn point, spawner, player start, trigger volume
+Visibility zone	culling, occlusion, performance, lag
+Import your own files	importing, model, picture, sound, blender, upload, mesh, fbx, glb, texture
+Settings...	options, preferences, setup, folder, keys, shortcuts
+Help...	tutorial, guide, learn, log, bug
+Library	content, assets, kits, prefabs, favourites, recent, imported models, add menu
+Sounds	project sounds, audio, music, noise
+Map settings	level, rules, gamemode, game mode, cosmetics, spawns, goals, disc
+Object data	inspector, components, raw data
+Materials	material editor
+Script	graph editor, nodes
+Screens	scoreboard, jumbotron, kiosks, tv, monitor, display
+Lights	lamp, lamps
+Effects	particle, particles, vfx, smoke, sparks
+Log	console
+New map...	new map wizard, home, copy another map
+Open...	home
+Save as my own piece...	kits, prefabs, making a kit
+Hide everything else	isolate, solo
+Save model where it stands...	export mesh
+Save this place...	camera bookmarks
+Speed and triangles	frame time, triangle count, fps
+Add an object	prefab, actor, game object, entity, mesh, static mesh, asset, prop, spawn
+Add a shape	brush, bsp, probuilder, primitive, cube, box, sphere, cylinder, plane, geometry, blockout, greybox
+Move	gizmo, translate, transform, drag, axis
+Rotate	gizmo, turn, spin, transform, axis
+Scale	gizmo, resize, size, bigger, smaller, transform
+Your own words for what an object stops	collider, collision layer, collision mask, physics
+Add a trigger zone	trigger volume, collider, box trigger, area, overlap, volume
+Add an effect	particle system, vfx, niagara, emitter, smoke, fire
+The raw data of an object	inspector, component, properties
+Find and replace...	swap, replace all, substitute

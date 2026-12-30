@@ -1,0 +1,2 @@
+# Checks in the running game that passed, one per line: <IG-id> <date> <what was seen>. Add a row by hand
+# after the run; a waiver's MODE.WAIVED.UNCHECKED note goes once its IG id is here. The product reads only column 1.

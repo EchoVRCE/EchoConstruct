@@ -1,0 +1,126 @@
+# SC8 starter graphs (SCRIPTING_V2_PLAN): each AUGMENTS the stock rules (audit F1); none switches a stock script off.
+# starter <key> <graph file> <round_end|object> <title> <sentence>
+#   round_end: every Send Event Global node gets the gametype's round-end request (the round_end rows below).
+# param <starter> <name> <int|real|actor|choice|bool|trigger|event> <default|-> <minimum|-> <node>:<port>[,<node>:<port>...] [choices=<label>:<value>|...]
+#   choice: a Symbol from the listed values, the default a label. bool: a choice whose values are 0 or 1 for a Bool port. trigger: the target is an On Start node's event; 0x0 keeps
+#   On Start, an event turns the node into On Event for that event. event: an event name or 0x<hash> for an On Event node.
+#   no default: the author must give it.
+# state <starter> <node>[,<node>...]: the steps that keep its state in a shared value for players who join later. Scripts made
+#   before 0.3.1 are the same without them.
+# round_end <gametype> <request|-> <reason none|->: the event only that gametype's rules script hears (I7,
+#   data/scripts/template_hosts.tsv; starter_graphs_tests checks the two agree).
+starter	round_timer	round_timer.graph	round_end	Round timer	Ends each round a set number of seconds after its first launch; goals don't stop the time. The game's rules still run the countdown and the score.
+param	round_timer	seconds	real	120	1	7:b
+starter	first_to_n	first_to_n.graph	round_end	First to N	Ends the round when either team's score reaches N. It watches the score from the moment the map loads, in every round.
+param	first_to_n	target_score	int	3	1	4:b,7:b
+starter	teleport	teleport.graph	object	Teleport an object	Moves an object to a position after a number of seconds. They count from the moment the map loads, loading screen included, or from each launch: a round's start and after every goal.
+param	teleport	begins	trigger	map loads	-	1:event	choices=map loads:0x0|each launch:nevt_new_round_started
+param	teleport	delay	real	30	0	2:time
+param	teleport	object	actor	-	-	3:actor
+param	teleport	x	real	-	-	3:targetpos.x
+param	teleport	y	real	-	-	3:targetpos.y
+param	teleport	z	real	-	-	3:targetpos.z
+starter	stat_modifier	stat_modifier.graph	object	Stat modifier	Adds a stat modifier (speed, damage, resistance, healing...) to the object running the graph for a set number of seconds, when the player spawns, when it enters a combat land zone or at 'match start'. That one is the moment the map loads, so the time runs during the loading screen too. Attach it to the player.
+param	stat_modifier	stat	choice	speed	-	2:modtype	choices=speed:speed mod|damage dealt:damage mod|damage resistance:damage resistance|healing:heal mod|wraith:wraith|stun immunity:stun immunity|scan immunity:scan immunity|explosion immunity:explosion immunity|disable objectives:disable objectives
+param	stat_modifier	trigger	trigger	match start	-	1:event	choices=match start:0x0|on spawn:evt_cbt_player_respawn|on entering a combat land zone:evt_entered_combat_land
+param	stat_modifier	value	real	1.2	-	2:val
+param	stat_modifier	duration	real	30	0.1	2:duration
+param	stat_modifier	combination	int	0	0	2:combotype
+starter	gravity_zone	gravity_zone.graph	object	Gravity zone	While a player is inside a trigger volume, sets their velocity to a vector every interval (a lift, a drift or a hover); leaving the volume stops it and the game's gravity returns. Give it the trigger's enter and exit events.
+param	gravity_zone	enter	event	-	-	1:event
+param	gravity_zone	exit	event	-	-	7:event
+param	gravity_zone	x	real	0	-	6:velocity.x
+param	gravity_zone	y	real	4	-	6:velocity.y
+param	gravity_zone	z	real	0	-	6:velocity.z
+param	gravity_zone	interval	real	0.1	0.02	3:time
+starter	door	door.graph	object	Door (move an object on events)	Slides a movable object (Make into, Movable object) by an offset over a set time when an event fires, and back when another fires. The server relays each event to every headset, so all players see the same motion. Attach it to the level host.
+param	door	object	actor	-	-	43:actor,46:actor,47:actor,102:name,104:name,113:name,117:actor,128:actor
+state	door	102,104,110,111,112,113,116,117,120,121,125,128
+param	door	collision_off_while_open	bool	on	-	46:enable,117:enable	choices=on:0|off:1
+param	door	open_on	event	nevt_round_start	-	1:event
+param	door	close_on	event	nevt_round_restart	-	5:event
+param	door	open_relay	event	-	-	4:name,9:event
+param	door	close_relay	event	-	-	8:name,11:event
+param	door	x	real	-	-	38:b
+param	door	y	real	-	-	40:b
+param	door	z	real	-	-	42:b
+param	door	open_x	real	0	-	37:b
+param	door	open_y	real	3	-	39:b
+param	door	open_z	real	0	-	41:b
+param	door	duration	real	2	0.1	23:b
+param	door	ease	real	1	0	35:b
+starter	mover	mover.graph	object	Animated mover (slide an object on events)	Slides an object by an offset over a set time when an event fires, and back when another fires, with the stock platform rows the arena's tube doors use (Make into builds them on the object first). Every headset hears the events itself, as stock movers do, so all players see the same motion; a repeated open or close is ignored. Collision follows a movable object. With Collision off while open (a door) the object's collision is turned off for the open and on after the close, as stock doors do; off by default, so a lift or platform stays solid. Attach it to the level host.
+param	mover	object	actor	-	-	5:actor,6:actor,14:actor,15:actor,20:actor,21:actor,102:name,104:name,113:name,117:actor,118:actor,119:actor,126:actor,127:actor,128:actor
+state	mover	100,101,102,103,104,110,111,112,113,114,115,116,117,118,119,120,121,123,125,126,127,128
+param	mover	open_on	event	nevt_round_start	-	1:event
+param	mover	close_on	event	nevt_round_restart	-	10:event
+param	mover	auto_close	real	0	0	8:a,9:time
+param	mover	collision_off_while_open	bool	off	-	20:enable,117:enable	choices=on:0|off:1
+round_end	arena	nevt_force_end_round	-
+round_end	combat	nevt_force_start_end	-
+round_end	social	-	SC0 found no round-end request for social
+starter	door_stock	door_stock.graph	object	Door or platform (stock form)	Slides an object by an offset over a set time when an event fires, and back when either of two other events fires, with the stock platform rows the arena's tube doors use (Make into builds them on the object first). Every headset hears the events itself, as stock movers do; a repeated open or close is ignored, so a door closes on either close event (round restart and round reset both arrive). With Collision off while open (a door) the object's collision is off from the open until after the close; off by default, so a platform stays solid. Attach it to the level host.
+param	door_stock	object	actor	-	-	5:actor,6:actor,14:actor,15:actor,20:actor,21:actor,102:name,104:name,113:name,117:actor,118:actor,119:actor,126:actor,127:actor,128:actor
+state	door_stock	100,101,102,103,104,110,111,112,113,114,115,116,117,118,119,120,121,123,125,126,127,128
+param	door_stock	open_on	event	nevt_round_start	-	1:event
+param	door_stock	close_on	event	nevt_round_restart	-	10:event
+param	door_stock	also_close_on	event	nevt_round_reset	-	22:event
+param	door_stock	auto_close	real	0	0	8:a,9:time
+param	door_stock	collision_off_while_open	bool	off	-	20:enable,117:enable	choices=on:0|off:1
+starter	door_timed	door_timed.graph	object	Door that opens after a wait	Slides an object by an offset some seconds after an event fires, and back when either of two other events fires, with the stock platform rows the arena's tube doors use (Make into builds them on the object first). Every headset hears the events itself, as stock movers do. A door closed again during the wait stays shut. With Collision off while open the object's collision is off from the open until the close. Attach it to the level host.
+param	door_timed	object	actor	-	-	11:actor,12:actor,13:actor,22:actor,23:actor,24:actor,102:name,104:name,113:name,117:actor,118:actor,119:actor,126:actor,127:actor,128:actor
+state	door_timed	100,101,102,103,104,110,111,112,113,114,115,116,117,118,119,120,121,123,125,126,127,128,129,130
+param	door_timed	open_on	event	nevt_round_start	-	1:event
+param	door_timed	close_on	event	nevt_round_restart	-	14:event
+param	door_timed	also_close_on	event	nevt_round_reset	-	15:event
+param	door_timed	open_after	real	10	0.1	5:time
+param	door_timed	collision_off_while_open	bool	on	-	11:enable,117:enable	choices=on:0|off:1
+starter	door_near	door_near.graph	object	Door that opens when somebody comes near	Slides an object open while a player is in a trigger zone and back some seconds after the last one left, with the stock platform rows the arena's tube doors use (Make into builds them on the object first). A server that runs the map's scripts counts the players and shares one flag, so all players see the same; without one, each game opens the door by its own count. Give it the trigger's enter and exit events, a name for the flag and one for 'a server answers'; slide_time is the slide's own time. The object's collision is off while it is open. Attach it to the level host.
+param	door_near	object	actor	-	-	36:actor,37:actor,38:actor,43:actor,44:actor,46:actor
+param	door_near	enter	event	-	-	1:event
+param	door_near	exit	event	-	-	5:event
+param	door_near	shared_flag	event	-	-	21:name,47:name
+param	door_near	server_flag	event	-	-	20:name,50:name
+param	door_near	stays_open	real	3	0	27:b
+param	door_near	slide_time	real	2	0.1	39:time,45:time
+starter	fw_return_zone	fw_return_zone.graph	object	Out of bounds return	When a player enters the trigger volume, moves them to a picked point. Give it the trigger's enter event and the point.
+param	fw_return_zone	enter	event	-	-	1:event
+param	fw_return_zone	x	real	-	-	2:position.x
+param	fw_return_zone	y	real	-	-	2:position.y
+param	fw_return_zone	z	real	-	-	2:position.z
+starter	fw_disc_reset	fw_disc_reset.graph	object	Disc reset	When the disc enters the trigger volume, puts it back at a point (the centre by default) and stops it. Give it the trigger's enter event and the disc.
+param	fw_disc_reset	enter	event	-	-	1:event
+param	fw_disc_reset	disc	actor	-	-	2:actor,3:actor
+param	fw_disc_reset	x	real	0	-	2:targetpos.x
+param	fw_disc_reset	y	real	0	-	2:targetpos.y
+param	fw_disc_reset	z	real	0	-	2:targetpos.z
+starter	fw_object_gravity	fw_object_gravity.graph	object	Object gravity	While the trigger volume holds the picked object (the disc or a prop), adds the zone's gravity to its up speed every interval. Give it the trigger's enter and exit events and the object.
+param	fw_object_gravity	enter	event	-	-	1:event
+param	fw_object_gravity	exit	event	-	-	9:event
+param	fw_object_gravity	target	actor	-	-	6:actor,10:actor
+param	fw_object_gravity	g	real	-9.8	-	7:a
+param	fw_object_gravity	interval	real	0.05	0.02	3:time,7:b
+starter	fw_player_gravity	fw_player_gravity.graph	object	Player gravity	While a player is inside the trigger volume, adds the zone's gravity to their up speed every interval; leaving stops it. Give it the trigger's enter and exit events.
+param	fw_player_gravity	enter	event	-	-	1:event
+param	fw_player_gravity	exit	event	-	-	9:event
+param	fw_player_gravity	g	real	-9.8	-	7:a
+param	fw_player_gravity	interval	real	0.05	0.02	3:time,7:b
+starter	goal_flash	goal_flash.graph	object	Goal flash	After a goal, the room lights flash the scoring team's colour (seen in game), the goal lasers take it as the stock goal effect does, and the objects you tick blink through their own glow colour (not yet seen in game). The neon outlines and other static geometry don't change colour yet. Every light returns to about how it looked at load.
+# Goal flash is several graphs (GOALFLASH-V3 §4.7): the core above, room-light shards and objects shards, all made by one
+# instantiate_flash; each part takes a parameter at the core's <node>:<port> targets it also has. Parameters with target -
+# are read by the builder: blinks repeats the [ON, Delay, OFF, Delay] block; the strengths scale the team colour;
+#   light_saturation fades the room lights' colour toward its strongest channel alone (0 = the team colour, 1 = full).
+part	goal_flash	lights	goal_flash_lights.graph
+part	goal_flash	objects	goal_flash_objects.graph
+param	goal_flash	objects	flash_rows	-	-	-
+param	goal_flash	blue_goal	event	nevt_increment_score_blue	-	1:event
+param	goal_flash	orange_goal	event	nevt_increment_score_red	-	5:event
+param	goal_flash	blue_relay	event	-	-	4:name,9:event
+param	goal_flash	orange_relay	event	-	-	8:name,11:event
+param	goal_flash	interval	real	0.25	0.05	14:time,16:time
+param	goal_flash	blinks	int	3	1	-
+param	goal_flash	light_strength	real	12	1	-
+param	goal_flash	light_saturation	real	1	0	-
+param	goal_flash	tint_strength	real	0.3	0	-
+param	goal_flash	lights	bool	on	-	-	choices=off:0|on:1
+param	goal_flash	screen_tint	bool	off	-	-	choices=off:0|on:1

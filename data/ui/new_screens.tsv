@@ -1,0 +1,32 @@
+# The game's screens New screen copies, one row per object; the rows of one shape are tried in order. Made by
+# stock_kiosk_tests <corpus> <roster> --make-new-screens <this file>. any: the screen for no shape at all.
+shape	set	canvas	elements	buttons	level	object	script	title
+any	checked	0	0	0	mnu_master	0x98be8277516da28c	1	screen of mnu_master
+1920x78	checked	0xd198c01aa9ec5d5e	0	0	mpl_combat_war_room	0x279fc76cbcb81bc3	0	a screen of mpl_combat_war_room
+1920x78	checked	0xd198c01aa9ec5d5e	0	0	mpl_combat_war_room	0x5a483046bc62ba48	0	a screen of mpl_combat_war_room
+1920x78	checked	0xd198c01aa9ec5d5e	0	0	mpl_lobby_b2	0xb2bb998e57e64bef	0	a screen of mpl_lobby_b2
+1920x78	checked	0xd198c01aa9ec5d5e	0	0	mpl_lobby_b2	0x547c0bff2f9e29e8	0	a screen of mpl_lobby_b2
+1024x768	checked	0x51d88ca2bae7aff8	0	0	r14_glb_global_mp	0x8a5dcee389df5b7c	1	a screen of r14_glb_global_mp
+1024x768	checked	0x51d88ca2bae7aff8	0	0	r14_glb_global_mp	0x8a5dcee389df5b7c	1	a screen of r14_glb_global_mp
+1024x512	checked	0x79651460c0976718	0	0	mpl_arena_a	0x7f6ded8da0f37fe5	1	a screen of mpl_arena_a
+1024x512	checked	0x79651460c0976718	0	0	mpl_arena_a	0xb3173dc198078d71	1	a screen of mpl_arena_a
+942x528	checked	0x51a76b94d9710516	0	0	r14_glb_global_mp	0xb0cbf9217b7ed3fa	1	a screen of r14_glb_global_mp
+942x528	checked	0x51a76b94d9710516	0	0	r14_glb_global_mp	0xb0cbf9217b7ed3fa	1	a screen of r14_glb_global_mp
+# The button bar isn't offered yet: its buttons have not been pressed in the game.
+#512x128	checked	0x66257b519be74b46	0	1	mnu_master	0x98be8277516da28c	1	a screen of mnu_master
+#512x128	checked	0x66257b519be74b46	0	1	mnu_master	0xd3891555f4d14d34	1	a screen of mnu_master
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0x4099be1e2e084345	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0x4ff78af82da79fb5	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0x4ff78af82da79fb6	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0x4ff78af82da79fb7	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0x4ff78af82da79fb8	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0xbe0331b0e4f871ab	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0xd00bd1673ffeb5fd	1	a screen of mpl_arena_a
+256x256	checked	0x82bdd3cd0e164172	0	0	mpl_arena_a	0xd00bd1673ffeb5fe	1	a screen of mpl_arena_a
+1500x400	new	0x3be89a0216eb8d76	0	0	mnu_master_mp_ingame	0x34a50f89eec8d8d1	0	a screen of mnu_master_mp_ingame
+1024x1440	new	0x149b34ef921806d3	0	0	mpl_tutorial_arena	0xa12f94e79c04ae0f	1	a screen of mpl_tutorial_arena
+1000x1000	new	0xfda9fc0cbd908812	0	0	mpl_tutorial_master	0xf01bf3f414962f42	1	a screen of mpl_tutorial_master
+512x512	new	0x2805e7f8e92adc58	0	0	mpl_tutorial_arena	0x0305154ddac04ccb	1	a screen of mpl_tutorial_arena
+512x512	new	0x2805e7f8e92adc58	0	0	mpl_tutorial_arena	0xd8ad542862700003	1	a screen of mpl_tutorial_arena
+512x512	new	0x2805e7f8e92adc58	0	0	mpl_tutorial_lobby	0xa5188e6f9f0a4e3d	1	a screen of mpl_tutorial_lobby
+512x512	new	0x2805e7f8e92adc58	0	0	mpl_tutorial_lobby	0xf7fea30706d10255	1	a screen of mpl_tutorial_lobby

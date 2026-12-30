@@ -1,0 +1,5 @@
+# SV1's proof graph: OnStart -> Delay 3 -> Teleport -> DebugPrint EMK2-SCRIPT-OK (sv1.graph).
+seconds 5
+expect 2.9 3.1 TELEPORTNODE mode=3
+expect 2.9 3.1 DEBUGPRINTNODE message=EMK2-SCRIPT-OK
+forbid 0 2.8 TELEPORTNODE

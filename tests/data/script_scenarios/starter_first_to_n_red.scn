@@ -1,0 +1,13 @@
+# SC8 first-to-N starter (first_to_n.graph, N=3): both teams score; red reaches 3 at 20 s while blue holds 2.
+# The round-end request goes out within one poll of red's third goal, never while both are below 3.
+seconds 25
+value 0 R15NetInt value_out 0 in:name=red_score
+value 0 R15NetInt value_out 0 in:name=blue_score
+value 4 R15NetInt value_out 1 in:name=red_score
+value 8 R15NetInt value_out 1 in:name=blue_score
+value 12 R15NetInt value_out 2 in:name=red_score
+value 16 R15NetInt value_out 2 in:name=blue_score
+value 20 R15NetInt value_out 3 in:name=red_score
+forbid 0 19.9 SENDEVENTGLOBALNODE
+expect 20 20.3 SENDEVENTGLOBALNODE name=nevt_force_end_round
+expect 20 20.3 DEBUGPRINTNODE message=EMK2-STARTER-FIRST-TO-N

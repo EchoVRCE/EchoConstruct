@@ -1,0 +1,15 @@
+# The game's steps and expressions a map's own script may use (docs/formats/client_script.md, rules 16 to 19).
+# What has no row here is refused. The rows come from data/client_steps.d/<group>.tsv with the same columns.
+# hash     the type hash as 0x and 16 digits, ascending, once per use
+# name     the type's name, for refusals and the log
+# use      step | expression
+# class    free: any input values | checked: only within `limits` | game: only the game's own scripts | refused
+# pc       yes | no | ?: whether that game has the type (? counts as no)
+# quest    the same for the Quest
+# inputs   name:type[:size][:must] parted by blanks, an expression's in the order of its table. Types: 0 int, 1 real, 2 symbol,
+#          3 sound symbol, 4 flag, 5 text pointer, 6 text of 64 bytes, 7 object, as the game's own table numbers them; size in
+#          bytes where it isn't the type's own; must: has to be set. A trailing @pc or @quest: only that game has the input
+# outputs  the same
+# limits   name=lowest..highest or name=a|b|c, parted by blanks; only for `checked`
+# reason   why it has its class, one sentence
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason

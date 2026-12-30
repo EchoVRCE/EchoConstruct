@@ -1,0 +1,6 @@
+# MUSTFAIL on the arena file: combat ends its round with nevt_force_start_end (template_hosts.tsv), so a graph
+# carrying arena's request fails here on its SENDEVENTGLOBALNODE row.
+seconds 121
+expect 0 0.1 DEBUGPRINTNODE message=EMK2-STARTER-TIMER-ARMED
+expect 119.9 120.1 SENDEVENTGLOBALNODE name=nevt_force_start_end
+forbid 0 119.8 SENDEVENTGLOBALNODE

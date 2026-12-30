@@ -1,0 +1,6 @@
+# The OnStart -> Delay loop keeps the graph updating: this host does not wake a dormant graph on an event.
+# An injected event reaches the graph's On Event listener (events.graph listens for nevt_round_restart).
+seconds 3
+event 1.5 nevt_round_restart
+expect 1.5 1.52 DEBUGPRINTNODE message=EMK2-HEARD
+forbid 0 1.49 DEBUGPRINTNODE

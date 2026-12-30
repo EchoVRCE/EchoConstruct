@@ -1,0 +1,37 @@
+##  EXECUTION_THREAD, read from the TPI stream of the shipped WINDOWS PDBs.
+##  seq is the member's index in its own field list -- a (name -> offset) map alone
+##  discards the slot ORDER, which is the property an emitted binder must reproduce.
+##  written_by / read_by: shipped setup_bindings bodies that store to / load from it.
+seq	offset	name	written_by	read_by
+0	0	graph	0	555
+1	8	data	0	460
+2	16	currentnode	0	555
+3	24	nodestate	0	460
+4	32	spawntime	567	0
+5	40	timelinestarttime	567	0
+6	48	starttime	567	0
+7	56	endtime	567	0
+8	64	overridetime	567	0
+9	72	spawnedthread	567	0
+10	80	sourceactor	567	0
+11	88	sourcecomponent	567	0
+12	96	timeline_result	0	567
+13	104	timeline_sentinel	567	0
+14	112	event_sentinel	567	0
+15	120	function_complete_sentinel	567	0
+16	128	function_semaphor_sentinel	567	0
+17	136	while_sentinel	567	0
+18	144	forloop_sentinel	567	0
+19	152	repeat_sentinel	567	0
+20	160	r15playcinobjective_sentinel	567	0
+21	168	iteratorcount	567	0
+22	176	nodebuffer	567	0
+23	184	rootexternalfunctioncallmemslot	567	0
+24	192	externalfunctioncallmemslot	567	0
+25	200	functioncalldata	567	0
+26	208	updategroup	567	0
+27	216	manualupdate	567	0
+28	217	fastforward	0	0
+29	218	initializeinprogress	0	0
+30	219	needsdelayinit	0	0
+31	220	threadindex	0	0

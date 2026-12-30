@@ -1,0 +1,13 @@
+# C4 (COMBAT-2): the same graph and scores on a client (isserver false): the score-limit part never sends the end
+# request there, while its clock and scores still show.
+seconds 20
+value 0 R15NetGameExpression isserver false
+value 0 R15NetInt value_out 0 in:name=blue_score
+value 0 R15NetInt value_out 0 in:name=red_score
+value 2 R15NetInt value_out 2 in:name=red_score
+value 4 R15NetInt value_out 1 in:name=blue_score
+value 8 R15NetInt value_out 2 in:name=blue_score
+value 12 R15NetInt value_out 3 in:name=blue_score
+expect 0 0.6 SETTEXT2NODE
+forbid 0 20 SENDEVENTGLOBALNODE
+forbid 0 20 DEBUGPRINTNODE message=EMK2-STARTER-FIRST-TO-N

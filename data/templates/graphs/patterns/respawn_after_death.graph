@@ -1,0 +1,9 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	DelayNode	250	0
+lit	2	time	1	40a00000	\0
+node	3	R15DamageableRespawnNode	500	0
+link	1	0	2
+link	2	0	3
+comment	100	-20	-120	900	90	Respawn after death: when the death event arrives, waits the delay, then respawns the damageable object this graph runs on.

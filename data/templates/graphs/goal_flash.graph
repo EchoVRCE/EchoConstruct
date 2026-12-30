@@ -1,0 +1,128 @@
+emk2-graph 1
+var	flash_color	real4
+var	flash_tint	real4
+node	1	OnEvent	0	0
+lit	1	event	2	233e476989bb1bdb	\0
+node	2	Branch	220	0
+node	3	R15NetGameExpression	100	150
+node	4	R15NetSendEventNode	440	0
+lit	4	excludepeer	2	ffffffffffffffff	\0
+lit	4	name	2	0000000000000000	\0
+lit	4	relay	4	0	\0
+lit	4	teamid	0	ffffffff	\0
+node	27	R15NetPeerExpression	320	150
+node	5	OnEvent	0	300
+lit	5	event	2	83f24604303bc30a	\0
+node	6	Branch	220	300
+node	7	R15NetGameExpression	100	450
+node	8	R15NetSendEventNode	440	300
+lit	8	excludepeer	2	ffffffffffffffff	\0
+lit	8	name	2	0000000000000000	\0
+lit	8	relay	4	0	\0
+lit	8	teamid	0	ffffffff	\0
+node	28	R15NetPeerExpression	320	450
+node	9	OnEvent	0	600
+lit	9	event	2	0000000000000000	\0
+node	25	DelayNode	110	660
+lit	25	time	1	00000000	\0
+node	10	SetVariable	220	600
+lit	10	value.x	1	3c03126f	\0
+lit	10	value.y	1	3ef126e9	\0
+lit	10	value.z	1	3f800000	\0
+lit	10	value.w	1	3f800000	\0
+node	30	SetVariable	330	600
+lit	30	value.x	1	3c03126f	\0
+lit	30	value.y	1	3ef126e9	\0
+lit	30	value.z	1	3f800000	\0
+lit	30	value.w	1	3f800000	\0
+node	11	OnEvent	0	750
+lit	11	event	2	0000000000000000	\0
+node	26	DelayNode	110	810
+lit	26	time	1	00000000	\0
+node	12	SetVariable	220	750
+lit	12	value.x	1	3f800000	\0
+lit	12	value.y	1	3f049ba6	\0
+lit	12	value.z	1	3b83126f	\0
+lit	12	value.w	1	3f800000	\0
+node	31	SetVariable	330	750
+lit	31	value.x	1	3f800000	\0
+lit	31	value.y	1	3f049ba6	\0
+lit	31	value.z	1	3b83126f	\0
+lit	31	value.w	1	3f800000	\0
+node	13	SetMaterialPropertyColorNode	440	680
+lit	13	model	2	ffffffffffffffff	\0
+lit	13	materialname	2	ffffffffffffffff	\0
+lit	13	propertyname	2	ffffffffffffffff	\0
+lit	13	duration	1	00000000	\0
+lit	13	type	0	1	\0
+lit	13	realval	1	00000000	\0
+lit	13	colorspace	0	1	\0
+node	40	SetFullScreenTintNode	660	680
+lit	40	saturation	1	3f800000	\0
+lit	40	restore	4	0	\0
+node	15	SetMaterialPropertyColorNode	1100	680
+lit	15	model	2	ffffffffffffffff	\0
+lit	15	materialname	2	ffffffffffffffff	\0
+lit	15	propertyname	2	ffffffffffffffff	\0
+lit	15	duration	1	00000000	\0
+lit	15	type	0	1	\0
+lit	15	realval	1	00000000	\0
+lit	15	colorspace	0	1	\0
+node	41	SetFullScreenTintNode	1320	680
+lit	41	saturation	1	3f800000	\0
+lit	41	restore	4	0	\0
+node	42	GetMostRecentlySetLevelFSFXExpression	1100	820
+node	14	DelayNode	880	680
+lit	14	time	1	3e800000	\0
+node	16	DelayNode	1540	680
+lit	16	time	1	3e800000	\0
+link	1	0	2
+link	2	0	4
+link	5	0	6
+link	6	0	8
+link	9	0	25
+link	25	0	10
+link	10	0	30
+link	11	0	26
+link	26	0	12
+link	12	0	31
+link	30	0	13
+link	31	0	13
+link	13	0	40
+link	40	0	14
+link	14	0	15
+link	15	0	41
+link	41	0	16
+data	3	isserver	2	condition
+data	27	selfandallpeers	4	peer
+data	7	isserver	6	condition
+data	28	selfandallpeers	8	peer
+nvar	10	flash_color
+nvar	30	flash_tint
+nvar	12	flash_color
+nvar	31	flash_tint
+data	42	tint.x	41	tintr
+data	42	tint.y	41	tintg
+data	42	tint.z	41	tintb
+order	41	tintr	tintg	tintb
+read	flash_color	13	val.x	x
+read	flash_color	13	val.y	y
+read	flash_color	13	val.z	z
+read	flash_color	13	val.w	w
+read	flash_tint	40	tintr	x
+read	flash_tint	40	tintg	y
+read	flash_tint	40	tintb	z
+tset	models	1	1	-	-
+tunit	models	13
+tunit	models	15
+tbind	models	13	actor	4
+tbind	models	13	materialname	5
+tbind	models	13	propertyname	6
+tbind	models	15	actor	4
+tbind	models	15	materialname	5
+tbind	models	15	propertyname	6
+tbind	models	15	val.x	7
+tbind	models	15	val.y	8
+tbind	models	15	val.z	9
+tbind	models	15	val.w	10
+comment	24	-20	-120	1500	90	Goal flash core: on the server, a goal relays a network event to every headset; each headset sets the team colour and blinks the goal lasers (and the screen tint when on). The room lights and the ticked objects blink in their own graphs, which hear the same relay events.

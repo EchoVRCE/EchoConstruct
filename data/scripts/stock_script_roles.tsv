@@ -1,0 +1,12 @@
+asset	role
+08317e89cc3ae611	arena round rules
+6fa8cc9cd721a563	combat match rules
+b7d10bcffcb2a780	capture point possession, contention, lock
+cdfb3188071a31c0	capture point possession, contention, lock
+adf5c8a958dbf153	payload (autodrive, pause)
+e57332952e1cd478	spawn orb and spawn access
+253eb047258db8e2	team roster
+a6c3b7680e367a2c	alignment and team-change teleports
+d7c76b8bfc8f839c	map-position overlay
+e9a57ec3de8f10ac	combat mode-logic host script
+f808c072bb49da47	lobby sub-level loader

@@ -1,0 +1,104 @@
+emk2-graph 1
+var	flash_color	real4
+node	9	OnEvent	0	600
+lit	9	event	2	0000000000000000	\0
+node	25	DelayNode	110	660
+lit	25	time	1	00000000	\0
+node	10	SetVariable	220	600
+lit	10	value.x	1	3c03126f	\0
+lit	10	value.y	1	3ef126e9	\0
+lit	10	value.z	1	3f800000	\0
+lit	10	value.w	1	3f800000	\0
+node	11	OnEvent	0	750
+lit	11	event	2	0000000000000000	\0
+node	26	DelayNode	110	810
+lit	26	time	1	00000000	\0
+node	12	SetVariable	220	750
+lit	12	value.x	1	3f800000	\0
+lit	12	value.y	1	3f049ba6	\0
+lit	12	value.z	1	3b83126f	\0
+lit	12	value.w	1	3f800000	\0
+node	13	SetMaterialPropertyColorNode	440	680
+lit	13	model	2	ffffffffffffffff	\0
+lit	13	materialname	2	ffffffffffffffff	\0
+lit	13	propertyname	2	ffffffffffffffff	\0
+lit	13	duration	1	00000000	\0
+lit	13	type	0	1	\0
+lit	13	realval	1	00000000	\0
+lit	13	colorspace	0	1	\0
+node	17	SetInstanceModelMaterialPropertyNode	660	680
+lit	17	instancemodel	2	ffffffffffffffff	\0
+lit	17	materialname	2	ffffffffffffffff	\0
+lit	17	propertyname	2	ffffffffffffffff	\0
+lit	17	duration	1	00000000	\0
+lit	17	type	0	0	\0
+lit	17	realval	1	00000000	\0
+lit	17	colorspace	0	1	\0
+node	15	SetMaterialPropertyColorNode	1100	680
+lit	15	model	2	ffffffffffffffff	\0
+lit	15	materialname	2	ffffffffffffffff	\0
+lit	15	propertyname	2	ffffffffffffffff	\0
+lit	15	duration	1	00000000	\0
+lit	15	type	0	1	\0
+lit	15	realval	1	00000000	\0
+lit	15	colorspace	0	1	\0
+node	19	SetInstanceModelMaterialPropertyNode	1320	680
+lit	19	instancemodel	2	ffffffffffffffff	\0
+lit	19	materialname	2	ffffffffffffffff	\0
+lit	19	propertyname	2	ffffffffffffffff	\0
+lit	19	duration	1	00000000	\0
+lit	19	type	0	0	\0
+lit	19	realval	1	00000000	\0
+lit	19	colorspace	0	1	\0
+node	14	DelayNode	880	680
+lit	14	time	1	3e800000	\0
+node	16	DelayNode	1540	680
+lit	16	time	1	3e800000	\0
+link	9	0	25
+link	25	0	10
+link	11	0	26
+link	26	0	12
+link	10	0	13
+link	12	0	13
+link	13	0	17
+link	17	0	14
+link	14	0	15
+link	15	0	19
+link	19	0	16
+nvar	10	flash_color
+nvar	12	flash_color
+read	flash_color	13	val.x	x
+read	flash_color	13	val.y	y
+read	flash_color	13	val.z	z
+read	flash_color	13	val.w	w
+read	flash_color	17	val.x	x
+read	flash_color	17	val.y	y
+read	flash_color	17	val.z	z
+read	flash_color	17	val.w	w
+tset	models	1	1	-	-
+tunit	models	13
+tunit	models	15
+tbind	models	13	actor	4
+tbind	models	13	materialname	5
+tbind	models	13	propertyname	6
+tbind	models	15	actor	4
+tbind	models	15	materialname	5
+tbind	models	15	propertyname	6
+tbind	models	15	val.x	7
+tbind	models	15	val.y	8
+tbind	models	15	val.z	9
+tbind	models	15	val.w	10
+tset	props	1	2	-	-
+tunit	props	17
+tunit	props	19
+tbind	props	17	actor	4
+tbind	props	17	materialname	5
+tbind	props	17	propertyname	6
+tbind	props	19	actor	4
+tbind	props	19	materialname	5
+tbind	props	19	propertyname	6
+tbind	props	19	val.x	7
+tbind	props	19	val.y	8
+tbind	props	19	val.z	9
+tbind	props	19	val.w	10
+comment	24	-20	-120	1500	90	Goal flash objects: on each relayed goal, the ticked objects' glow takes the team colour and blinks, then returns to its authored value.

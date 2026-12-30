@@ -1,0 +1,8 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	WwiseEvent2DNode	300	0
+lit	2	soundname	3	00000000	\0
+lit	2	temp	4	1	\0
+link	1	0	2
+comment	100	-20	-120	800	90	Sound on an event: when the event happens, plays the picked sound event for everyone, not placed in the world.

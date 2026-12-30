@@ -1,0 +1,13 @@
+# Same-level pick (D2c §4.2, kfclvl::format2::pick_precedes): the first column is the file that wins,
+# the rest are every file installed for that level, in any order. Read by the loader host test and
+# the editor's maps-folder scan test.
+winner	files...
+gauss_a.kfclvl	gauss_b.kfclvl	gauss_a.kfclvl
+Gauss_A.kfclvl	gauss_b.kfclvl	Gauss_A.kfclvl
+gauss_a.kfclvl	Gauss_B.kfclvl	gauss_a.kfclvl
+_x.kfclvl	B.kfclvl	_x.kfclvl
+gauss.kfclvl	gauss_2.kfclvl	gauss.kfclvl
+map10.kfclvl	map9.kfclvl	map10.kfclvl
+a.kfclvl	c.kfclvl	a.kfclvl	b.kfclvl
+Zeta.kfclvl	zeta_old.kfclvl	Zeta.kfclvl
+only.kfclvl	only.kfclvl

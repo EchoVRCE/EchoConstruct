@@ -1,0 +1,58 @@
+{
+ "program": 1,
+ "name": "gun_game",
+ "threads": 8,
+ "vars": [
+  {"name": "blue", "type": "int", "hash": "00000000000000b1"},
+  {"name": "orange", "type": "int", "hash": "00000000000000b2"},
+  {"name": "news", "type": "string", "hash": "00000000000000b3", "start": "fight"}
+ ],
+ "starts": [
+  {"on": "event", "step": 0, "event": "ccbb371a08b2ce6e"}
+ ],
+ "functions": [
+  {"name": "level_up", "hash": "00000000000000f1", "alias": "0", "step": 6, "params": ["int", "string"]}
+ ],
+ "steps": [
+  {"id": "1", "do": "Branch", "in": {"condition": {"x": 3}}, "next": [-1, 1]},
+  {"id": "2", "do": "Branch", "in": {"condition": {"x": 5}}, "next": [2, 4]},
+  {"id": "3", "do": "SetVariable", "var": 0, "in": {"value": {"x": 8}}, "next": [3]},
+  {"id": "4", "do": "CallFunction", "fn": 0, "in": {"p0": {"x": 6}, "p1": {"t": "blue"}}, "next": []},
+  {"id": "5", "do": "SetVariable", "var": 1, "in": {"value": {"x": 9}}, "next": [5]},
+  {"id": "6", "do": "CallFunction", "fn": 0, "in": {"p0": {"x": 7}, "p1": {"t": "orange"}}, "next": []},
+  {"id": "7", "do": "Branch", "in": {"condition": {"x": 13}}, "next": [7]},
+  {"id": "8", "do": "SetVariable", "var": 2, "in": {"value": {"x": 17}}, "next": [8]},
+  {"id": "9", "do": "ServerNews", "in": {"text": {"x": 18}}, "next": [9]},
+  {"id": "a", "do": "Branch", "in": {"condition": {"x": 19}}, "next": [11, 10]},
+  {"id": "b", "do": "R15NetApplyLoadoutToActorNode", "in": {"actor": {"x": 1}, "loadout": {"x": 23}}, "next": []},
+  {"id": "c", "do": "SendEventGlobalNode", "in": {"name": {"s": "e55b78ff1552a210"}}, "next": [12]},
+  {"id": "d", "do": "DelayNode", "in": {"time": {"r": 5.0}}, "next": [13]},
+  {"id": "e", "do": "R15NetReturnToLobbyNode", "next": []}
+ ],
+ "values": [
+  ["ask", "EventActivatingActorNodeIDExpression", "nodeid", {}],
+  ["ask", "R15NetDamageableLastHitShooterExpression", "userid", {"actor": {"x": 0}}],
+  ["ask", "R15NetActorToUserIdExpression", "userid", {"actor": {"x": 0}}],
+  ["op", "SameActor", {"a": {"x": 1}, "b": {"x": 2}}],
+  ["ask", "R15NetUserExpression", "teamid", {"userid": {"x": 1}}],
+  ["op", "EqualInteger", {"a": {"x": 4}, "b": {"i": 0}}],
+  ["var", 0],
+  ["var", 1],
+  ["op", "AddIntegers", {"a": {"x": 6}, "b": {"i": 1}}],
+  ["op", "AddIntegers", {"a": {"x": 7}, "b": {"i": 1}}],
+  ["param", 0],
+  ["param", 1],
+  ["op", "RemainderIntegers", {"a": {"x": 10}, "b": {"i": 2}}],
+  ["op", "EqualInteger", {"a": {"x": 12}, "b": {"i": 0}}],
+  ["op", "DivideIntegers", {"a": {"x": 10}, "b": {"i": 2}}],
+  ["op", "inttostring", {"value_in": {"x": 14}}],
+  ["op", "ConcatenateText", {"a": {"x": 11}, "b": {"t": " reaches weapon "}}],
+  ["op", "ConcatenateText", {"a": {"x": 16}, "b": {"x": 15}}],
+  ["var", 2],
+  ["op", "GreaterOrEqualInteger", {"a": {"x": 14}, "b": {"i": 3}}],
+  ["op", "EqualInteger", {"a": {"x": 14}, "b": {"i": 1}}],
+  ["op", "stringtosymbol", {"value_in": {"t": "my_shotgun"}}],
+  ["op", "stringtosymbol", {"value_in": {"t": "my_railgun"}}],
+  ["op", "SelectSymbol", {"condition": {"x": 20}, "if true": {"x": 21}, "if false": {"x": 22}}]
+ ]
+}

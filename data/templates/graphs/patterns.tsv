@@ -1,0 +1,121 @@
+# S3 P8 graph patterns: small graphs the palette and the MCP (graph.add_pattern) insert INTO an open graph, one undo step.
+# pattern <key> <graph file> <round_end|object> <gametypes|*> <title> <sentence>
+#   round_end: every Send Event Global node gets the gametype's round-end request (starters.tsv round_end rows).
+#   gametypes: where the requests the pattern sends are heard (event_roles.tsv request rows); * for every gametype.
+# param <pattern> <name> <int|real|actor|event|team|choice|own_value|request|...> <default|-> <minimum|-> <node>:<port>[,...]
+#   choice: choices=<label>:<value>[/<orange value>]|...; a <blue>/<orange> pair follows the pattern's team. On a
+#   round_end pattern 0x0 keeps the family's round-end request, and every other value must be a family end or win
+#   request (GM.PATTERN.END_CHOICE). own_value: a mode's own value name, hashed as <name>_blue/_orange with the
+#   pattern's team (N1). request: an event that must be a request of the mode's family. A team target of - only
+#   picks members.
+#   event: an event name or 0x<hash>, no default: the author picks it. team: blue|orange, each target
+#   <node>:<port>=<blue value>/<orange value>.
+#   text: a message (FixedText). screen: no default; each target is a screen node's actor port, and the
+#   part's screen binding sets its actor, component and element ports (G5).
+#   value: a published value key or own:<name>, resolved to its net-name hash; each target is the name port of the
+#   R15Net read node named by the eighth column class=<R15NetInt|R15NetReal>.
+#   sound: a sound event's name from the sound catalogue, no default, stored as its Wwise id; each target is a sound port.
+#   gear: a gear name from mp_equipment's list named by the eighth column slot=<weaponslot|abilityslot|grenadeslot>, the
+#   default a name from it; stored as the name's hash, the value the player's equipment slot holds.
+pattern	score_on_event	patterns/score_on_event.graph	object	arena	Score on an event	When an event happens during play, the arena rules add as many points as the last goal gave, which is nothing before the first goal, and play stops as after a goal. For an exact number of points use Team counter.
+param	score_on_event	event	event	-	-	1:event
+param	score_on_event	team	team	blue	-	2:name=nevt_increment_score_blue/nevt_increment_score_red
+pattern	round_timer_end	patterns/round_timer_end.graph	round_end	*	Round timer	Ends each round a set number of seconds after its first launch; goals don't stop the time.
+param	round_timer_end	seconds	real	120	1	7:b
+pattern	respawn_after_death	patterns/respawn_after_death.graph	object	*	Respawn after death	When a death event arrives, the damageable object running this graph respawns after a delay.
+param	respawn_after_death	death_event	event	-	-	1:event
+param	respawn_after_death	seconds	real	5	0	2:time
+pattern	team_wins_at_n	patterns/team_wins_at_n.graph	round_end	*	Team wins at N points	Ends the round when one team's score reaches N, read from the score the stock rules publish. With a Team counter's own value, switch that counter's each_round on, or it ends one round in a match.
+param	team_wins_at_n	points	int	3	1	4:b
+param	team_wins_at_n	team	team	blue	-	5:name=blue_score/red_score
+param	team_wins_at_n	value	value	-	-	5:name	class=R15NetInt
+param	team_wins_at_n	request	choice	round_end	-	6:name	choices=round_end:0x0|round_win:nevt_cbt_round_win_blue/nevt_cbt_round_win_orange|game_win:nevt_cbt_game_win_blue/nevt_cbt_game_win_orange
+pattern	team_counter	patterns/team_counter.graph	object	*	Team counter	When an event happens, the server adds an amount to the team's own networked value (own:<name>_blue or _orange), for a kill count or any score of the mode's own. The value starts at 0 in every match, a rematch included; with each_round on, in every round.
+param	team_counter	event	event	-	-	1:event
+param	team_counter	team	team	blue	-	-
+param	team_counter	amount	int	1	1	3:b
+param	team_counter	value_name	own_value	-	-	2:name,4:name,11:name
+param	team_counter	each_round	choice	off	-	8:event	choices=off:nevt_game_restart_confirmed|on:nevt_round_over
+pattern	request_on_event	patterns/request_on_event.graph	object	arena,combat	Request on an event	When an event happens, the server sends one of the family's requests to the stock rules (a score, a clock change, an end). It never claims to end the round.
+param	request_on_event	when	event	-	-	1:event
+param	request_on_event	request	request	-	-	2:name
+pattern	countdown_start	patterns/countdown_start.graph	object	arena,combat	Countdown before round start	Asks the rules to start the round a set number of seconds after the first player's game is in the map. It runs once.
+param	countdown_start	seconds	real	10	0	2:time
+pattern	broadcast_event	patterns/broadcast_event.graph	object	*	Broadcast an event	When one event happens, sends another to every script in the level, for UI pages or objects that listen for it.
+param	broadcast_event	when	event	-	-	1:event
+param	broadcast_event	send	event	-	-	2:name
+pattern	score_text	patterns/score_text.graph	object	arena,combat	Team score on a screen	Shows a team's score on a screen, read four times a second from the score the stock rules publish.
+param	score_text	team	team	blue	-	3:name=blue_score/red_score
+param	score_text	screen	screen	-	-	5:actorname
+pattern	clock_text	patterns/clock_text.graph	object	arena,combat	Round clock on a screen	Shows the round clock the stock rules publish (game_timer) on a screen as minutes:seconds, read four times a second.
+param	clock_text	screen	screen	-	-	5:actorname
+pattern	value_text	patterns/value_text.graph	object	arena,combat	Value on a screen	Shows a published or own whole-number value on a screen, written when it changes.
+param	value_text	value	value	-	-	3:name	class=R15NetInt
+param	value_text	screen	screen	-	-	5:actorname
+pattern	value_clock	patterns/value_clock.graph	object	arena,combat	Clock value on a screen	Shows a published or own clock value on a screen as minutes:seconds, written when the shown second changes.
+param	value_clock	value	value	-	-	3:name	class=R15NetReal
+param	value_clock	screen	screen	-	-	5:actorname
+pattern	value_seconds	patterns/value_seconds.graph	object	arena,combat	Seconds value on a screen	Shows a published or own value counted in seconds on a screen as whole seconds, written when the shown second changes.
+param	value_seconds	value	value	-	-	3:name	class=R15NetReal
+param	value_seconds	screen	screen	-	-	5:actorname
+pattern	message_on_event	patterns/message_on_event.graph	object	*	Message on an event	When an event happens, writes a message on a screen and shows the screen.
+param	message_on_event	event	event	-	-	1:event
+param	message_on_event	text	text	-	-	2:text
+param	message_on_event	screen	screen	-	-	2:actorname,3:actor
+pattern	win_message	patterns/win_message.graph	object	arena,combat	Winner on a screen	Writes a message on a screen once a team's score reaches N, and takes it off when the score starts anew. Give it the same number, team and value as the part that ends the round.
+param	win_message	points	int	3	1	4:b
+param	win_message	team	team	blue	-	5:name=blue_score/red_score
+param	win_message	value	value	-	-	5:name	class=R15NetInt
+param	win_message	text	text	-	-	6:text
+param	win_message	screen	screen	-	-	6:actorname,7:actor,10:actorname
+pattern	capture_point_taken	patterns/capture_point_taken.graph	object	combat	Capture point taken	When a team takes the capture point, sends an event to every script in the level (a door, a UI page, a sound). The game keeps the capture score itself.
+param	capture_point_taken	team	team	blue	-	1:event=nevt_blue_gains_possession/nevt_orange_gains_possession
+param	capture_point_taken	send	event	-	-	2:name
+pattern	button_show_screen	patterns/button_show_screen.graph	object	*	Button shows a screen	When the player presses the button, shows another screen and hides the button's own screen; two of them make a two-page menu. Runs on the pressing player's headset only.
+param	button_show_screen	button	screen	-	-	3:actor,6:actor
+param	button_show_screen	target	screen	-	-	5:actor
+pattern	button_message	patterns/button_message.graph	object	*	Button writes a message	When the player presses the button, writes a message on a screen, for rules or how-to-play text. Runs on the pressing player's headset only.
+param	button_message	button	screen	-	-	3:actor
+param	button_message	text	text	-	-	5:text
+param	button_message	screen	screen	-	-	5:actorname
+pattern	item_on_display	patterns/item_on_display.graph	object	*	Show an item on a display	When the level starts, puts an item from the game catalogue (a decal, a pattern, a tint) on a display object the map places.
+param	item_on_display	display	actor	-	-	2:actor
+param	item_on_display	item	item	-	-	2:item
+pattern	loadout_on_mannequin	patterns/loadout_on_mannequin.graph	object	*	Show a player's loadout on a mannequin	When the level starts, dresses a mannequin object in a player's own loadout: each headset shows its own player (local), or every headset shows the match's first player (host).
+param	loadout_on_mannequin	display	actor	-	-	2:actor
+param	loadout_on_mannequin	player	player	local	-	2:userid=3/4
+pattern	level_music	patterns/level_music.graph	object	*	Level music	When the level starts, plays one sound event for everyone, such as the level's music. A mode has one.
+param	level_music	sound	sound	-	-	2:soundname
+pattern	sound_on_event	patterns/sound_on_event.graph	object	*	Sound on an event	When an event happens, plays a sound event for everyone, not placed in the world.
+param	sound_on_event	event	event	-	-	1:event
+param	sound_on_event	sound	sound	-	-	2:soundname
+pattern	teleport_player_on_event	patterns/teleport_player_on_event.graph	object	*	Teleport player on an event	When an event happens, such as a trigger volume's enter event, moves the player who went in to a picked point (y is up).
+param	teleport_player_on_event	event	event	-	-	1:event
+param	teleport_player_on_event	x	real	-	-	2:position.x
+param	teleport_player_on_event	y	real	-	-	2:position.y
+param	teleport_player_on_event	z	real	-	-	2:position.z
+pattern	enable_on_event	patterns/enable_on_event.graph	object	*	Enable on an event	When an event happens, switches on a component of the picked object, such as its model, so it shows.
+param	enable_on_event	event	event	-	-	1:event
+param	enable_on_event	object	actor	-	-	2:actor,5:name,10:name
+state	enable_on_event	3,4,5,6,7,8,9,10
+param	enable_on_event	component	choice	model	-	2:type	choices=model:InstanceModel
+pattern	disable_on_event	patterns/disable_on_event.graph	object	*	Disable on an event	When an event happens, switches off a component of the picked object, such as its model, so it hides. A hidden object stays solid: add Turn collision on or off to let players through.
+param	disable_on_event	event	event	-	-	1:event
+param	disable_on_event	object	actor	-	-	2:actor,5:name,10:name
+state	disable_on_event	3,4,5,6,7,8,9,10
+param	disable_on_event	component	choice	model	-	2:type	choices=model:InstanceModel
+pattern	reset_disc_on_event	patterns/reset_disc_on_event.graph	object	arena	Reset the disc on an event	When an event happens, such as a goal or a trigger volume's enter event, puts the disc back at a point (the centre by default) and stops it.
+param	reset_disc_on_event	event	event	-	-	1:event
+param	reset_disc_on_event	disc	actor	-	-	2:actor,3:actor
+param	reset_disc_on_event	x	real	0	-	2:targetpos.x
+param	reset_disc_on_event	y	real	0	-	2:targetpos.y
+param	reset_disc_on_event	z	real	0	-	2:targetpos.z
+pattern	chassis_loadout	patterns/chassis_loadout.graph	object	combat	Chassis loadout	When the player spawns or enters a combat land zone, sets the player's weapon, tactical mod and ordnance from the game's gear table, then applies the loadout to the logged-in player (the game's logged-in user). It runs in the mode's rules, on the level's mode host.
+param	chassis_loadout	trigger	trigger	on spawn	-	1:event	choices=on spawn:evt_cbt_player_respawn|on entering a combat land zone:evt_entered_combat_land
+param	chassis_loadout	weapon	gear	assault	-	2:arg1	slot=weaponslot
+param	chassis_loadout	tactical	gear	heal	-	3:arg1	slot=abilityslot
+param	chassis_loadout	ordnance	gear	det	-	4:arg1	slot=grenadeslot
+pattern	goal_scoring_on_event	patterns/goal_scoring_on_event.graph	object	arena	Goal scoring on an event	When an event happens, turns goal scoring off for the picked disc, or back on, the way the stock arena does: while it is off, the disc scores no goal.
+param	goal_scoring_on_event	event	event	-	-	1:event
+param	goal_scoring_on_event	disc	actor	-	-	2:actor
+param	goal_scoring_on_event	scoring	bool	off	-	2:arg1	choices=off:0|on:1

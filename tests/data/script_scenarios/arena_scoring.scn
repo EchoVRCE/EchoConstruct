@@ -1,0 +1,18 @@
+# SC4L, retimed in SC4M: arena 08317e89. Score requests before play (the round is still in its launch
+# countdown at 2 and 3 s) change nothing: the net scores stay 0 and no point_score state is entered. The
+# round is then forced over in play.
+seconds 20
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 60 in:key=0x07e855d3b43c3485
+value 0 R15NetGameExpression lastscorepoints 2
+event 2 nevt_increment_score_blue
+event 3 nevt_increment_score_red
+event 15 nevt_force_end_round
+expect 2 2.02 R15NETSETINT name=blue_score value=0
+expect 3 3.02 R15NETSETINT name=red_score value=0
+forbid 0 20 R15NETSETINT name=blue_score value=2
+forbid 0 20 R15NETSETINT name=red_score value=2
+forbid 0 20 R15NETSETSYMBOL name=0xb2996ad399fdc0ff value=0x56edca9065f29296
+expect 15 15.02 SENDEVENTGLOBALNODE name=0xccea96e48128f05e

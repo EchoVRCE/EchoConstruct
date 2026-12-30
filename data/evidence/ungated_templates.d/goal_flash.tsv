@@ -1,0 +1,2 @@
+# Goal flash needs no gate of its own (FW design 2.0 item 15): key <TAB> why
+goal_flash	Its parts differ: room lights were seen in game, lasers follow the stock goal effect, a ticked object's blink is unproven. materials/flash_proof.tsv holds each verdict; the starter's sentence and picker show them, and unproven kinds start unticked. One note for all would be wrong for the lights.

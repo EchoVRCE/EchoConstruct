@@ -1,0 +1,17 @@
+# SC4M: arena 08317e89. The round ending on score: blue goals at 8 s and, after the relaunch, 14 s reach
+# the mercy limit (4 to 0). The round-over sequence follows from that goal: round over at 4 to 0,
+# post-match rewards, then the post-match celebration event three seconds later.
+seconds 19
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 60 in:key=0x07e855d3b43c3485
+value 0 R15NetGameExpression lastscorepoints 2
+value 0.02 R15NetInt value_out 4 in:name=0x6a53c5cc3c3fd9c8
+event 8 nevt_increment_score_blue
+event 14 nevt_increment_score_blue
+forbid 0 14 SENDEVENTGLOBALNODE name=0xccea96e48128f05e
+expect 14 14.05 SENDEVENTGLOBALNODE name=0xccea96e48128f05e
+expect 14 14.05 R15NETPROCESSPOSTMATCHREWARDSNODE
+expect 14 14.05 R15NETSETINT name=blue_score value=4
+expect 17 17.1 SENDEVENTGLOBALNODE name=0x3b6879a09e41a6eb

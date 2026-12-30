@@ -1,0 +1,4 @@
+astc-encoder 5.7.0
+https://github.com/ARM-software/astc-encoder
+commit baff485b0ff36d2f95d28961605106502c653966
+Apache-2.0 (LICENSE.txt). Unmodified copies of Source/astcenc*.{h,cpp}, the library only (no CLI, tests or ThirdParty).

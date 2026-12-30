@@ -1,0 +1,9 @@
+# SC4L: arena 08317e89 (stock and regenerated, mod_load --chain). A server in an arena match in game runs
+# pre_match, then round_start, and announces evt_round_start in team_room_wait.
+seconds 2
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchisarena true
+value 0 R15NetLobbyStatusExpression ingame true
+expect 0.03 0.06 SENDEVENTGLOBALNODE name=evt_round_start
+forbid 0 0.03 SENDEVENTGLOBALNODE name=evt_round_start
+expect 0 0.01 R15NETSETINT name=blue_score value=0

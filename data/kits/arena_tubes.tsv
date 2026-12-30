@@ -1,0 +1,251 @@
+kit	arena_tubes
+title	Arena launch tubes
+description	The ten launch tubes with their doors, launcher scripts and tube sounds; placed with the arena match.
+source	mpl_arena_a
+objective	
+mode	arena
+requires	arena_match
+gametype	echo_arena
+anchor	0	0	0	1	0.19206491	-3.4000392	0.342767	1	1	1
+member	8c9739920ccca1ab	keep	placed	root:launcher	-
+member	a37b155c9e9860c1	keep	placed	root:launcher	-
+member	cc8c6f90aa3196df	keep	placed	root:launcher	-
+member	d47d38a8223f432b	keep	placed	root:launcher	-
+member	d91f831803407f3b	keep	placed	root:launcher	-
+member	dd83404dfb3353cd	keep	placed	root:launcher	-
+member	23f99932e4cb85eb	keep	placed	root:launcher	-
+member	63e2cf304236b29f	keep	placed	root:launcher	-
+member	72ede0ed1334778d	keep	placed	root:launcher	-
+member	7b139808ca38676b	keep	placed	root:launcher	-
+member	5772ee8db9e59003	keep	placed	root:launcher	-
+member	dfb68efec8f11a5f	keep	placed	root:launcher	-
+member	3d1817761a0a7191	keep	placed	root:launcher	-
+member	045955dc6595821b	keep	placed	root:launcher	-
+member	11bb7ca1a9cbbd79	keep	placed	root:launcher	-
+member	3bbbe3d31049d1a3	keep	placed	root:launcher	-
+member	0139d0fed402b355	keep	placed	root:launcher	-
+member	0c85d99b503ecb03	keep	placed	root:launcher	-
+member	2d9abb2967c37fbd	keep	placed	root:launcher	-
+member	33676f9425e298bb	keep	placed	root:launcher	-
+member	1b318ed7d604dd8f	keep	placed	root:launcher	-
+member	bd32eb90aaba9a27	keep	placed	root:launcher	-
+member	c252661aefee4003	keep	placed	root:launcher	-
+member	6002ea2f3b58473d	keep	placed	root:launcher	-
+member	eef10dcd5c2f8ceb	keep	placed	root:launcher	-
+member	5fe05c204e841485	keep	placed	root:launcher	-
+member	aba1c9acc7186435	keep	placed	root:launcher	-
+member	5f5016736641cec7	keep	placed	root:launcher	-
+member	8702a27b74d9a8dd	keep	placed	root:launcher	-
+member	60b2a07c139d9d7f	keep	placed	root:launcher	-
+member	bfb955ed73fafeb3	keep	placed	root:launcher	-
+member	5f3aabbf6ffc33cf	keep	placed	root:launcher	-
+member	f507d0dae2c64f2f	keep	placed	root:launcher	-
+member	3b8d76c4033ac8cb	keep	placed	root:launcher	-
+member	b3a37b2e6a26cc0d	keep	placed	root:launcher	-
+member	b2b9c371152c5b37	keep	placed	root:launcher	-
+member	9f0010f9d9e700e5	keep	placed	root:launcher	-
+member	8d5b757e60f0088f	keep	placed	root:launcher	-
+member	2f905782c8fbb95f	keep	placed	root:launcher	-
+member	6f39889dac0b5c6f	keep	placed	root:launcher	-
+member	4c23b04b3cf21a2d	keep	placed	root:launcher	-
+member	1c5875217b062c11	keep	placed	root:launcher	-
+member	d126bcaa892dc009	keep	placed	root:launcher	-
+member	dca155899819ce23	keep	placed	root:launcher	-
+member	24e63fb00306916d	keep	placed	root:launcher	-
+member	3e73e2397c274081	keep	placed	root:launcher	-
+member	61b6fbd1983179b3	keep	placed	root:launcher	-
+member	3ec3a86a54e29ac3	keep	placed	root:launcher	-
+member	4d1590062bf0b55b	keep	placed	root:launcher	-
+member	01211e65213ec97b	keep	placed	root:launcher	-
+member	980b52cc384c96e9	mint	placed	root:sound-host	-
+member	980b52cc384c96eb	mint	placed	root:sound-host	-
+member	980b52cc384c96ed	mint	placed	root:sound-host	-
+member	b33fe31ed34a5fc3	mint	placed	root:sound-host	-
+member	d378fd194f0dc8e1	mint	placed	root:sound-host	-
+member	d378fd194f0dc8e5	mint	placed	root:sound-host	-
+member	d378fd194f0dc8e7	mint	placed	root:sound-host	-
+member	f18f11f63eb5dd3e	mint	placed	root:sound-host	-
+member	f18f11f63eb5dd3f	mint	placed	root:sound-host	-
+member	f4377d9d41b54c69	mint	placed	root:sound-host	-
+member	f4377d9d41b54c6b	mint	placed	root:sound-host	-
+member	f4377d9d41b54c6d	mint	placed	root:sound-host	-
+member	0e15599737bb65b8	mint	placed	root:sound-host	-
+member	0e15599737bb65b9	mint	placed	root:sound-host	-
+member	1298a49c7444b7a4	mint	placed	root:sound-host	-
+member	1298a49c7444b7a5	mint	placed	root:sound-host	-
+member	13ec7d5927840e8f	mint	placed	root:sound-host	-
+member	240456e7e4cf0c2c	mint	placed	root:sound-host	-
+member	240456e7e4cf0c2d	mint	placed	root:sound-host	-
+member	302df2d473a5986c	mint	placed	root:sound-host	-
+member	302df2d473a5986d	mint	placed	root:sound-host	-
+member	31fbfad09af4a7ad	mint	placed	root:sound-host	-
+member	3602327959fc1181	mint	placed	root:sound-host	-
+member	3602327959fc1183	mint	placed	root:sound-host	-
+member	3602327959fc1187	mint	placed	root:sound-host	-
+member	47145ec3f2da4695	mint	placed	root:sound-host	-
+member	523951d07384d009	mint	placed	root:sound-host	-
+member	523951d07384d00b	mint	placed	root:sound-host	-
+member	523951d07384d00d	mint	placed	root:sound-host	-
+member	5e334b076485e5c1	mint	placed	root:sound-host	-
+member	cc090110089c3b76	keep	placed	root:launcher	-
+member	cc090210089c3b76	keep	placed	root:launcher	-
+member	cc090310089c3b76	keep	placed	root:launcher	-
+member	cc090410089c3b76	keep	placed	root:launcher	-
+member	cc090510089c3b76	keep	placed	root:launcher	-
+member	6f03bca8c79944d4	keep	placed	root:launcher	-
+member	6f03bfa8c79944d4	keep	placed	root:launcher	-
+member	6f03bea8c79944d4	keep	placed	root:launcher	-
+member	6f03b9a8c79944d4	keep	placed	root:launcher	-
+member	6f03b8a8c79944d4	keep	placed	root:launcher	-
+member	92d7c9da295fe34d	keep	placed	child-of	-
+member	1a75f213a2569cdd	keep	placed	child-of	-
+member	4e4931b863ca742d	keep	placed	child-of	-
+member	55b854159ba467e3	keep	placed	child-of	-
+member	5cda6d98da23e917	keep	placed	child-of	-
+member	2024aa80fdcd049f	keep	placed	child-of	-
+member	ab88939924ddf0dd	keep	placed	child-of	-
+member	77166bfb6e4867bd	keep	placed	child-of	-
+member	197bf0c3f04f170f	keep	placed	child-of	-
+member	6ce70e5696267473	keep	placed	child-of	-
+member	64a5c6bf94379ead	mint	placed	parent-of	-
+member	f5721d52686578db	mint	placed	parent-of	-
+member	c0d81e7c75ca6d1b	mint	placed	parent-of	-
+member	c70c83cfb5a0533d	mint	placed	parent-of	-
+member	f2a680e1a80f46fd	mint	placed	parent-of	-
+member	46d84e1e26fc9c75	keep	placed	parent-of	-
+member	c1d69a6230fec083	mint	placed	parent-of	-
+member	f47c994c2d51d543	mint	placed	parent-of	-
+member	993dfa9dd432c79f	mint	placed	parent-of	-
+member	ac97f9b3c99dd25f	mint	placed	parent-of	-
+member	0ce870eb0093badd	mint	placed	parent-of	-
+member	4f13fc66c16b6dbd	mint	placed	parent-of	-
+member	b7a994fc964f6cff	mint	placed	parent-of	-
+member	820397d28be0793f	mint	placed	parent-of	-
+member	5de62351792e22d5	mint	placed	parent-of	-
+member	03ad7912090bd729	mint	placed	parent-of	-
+member	4589bce48c90e65b	mint	placed	parent-of	-
+member	f72d6bb6873daf6d	mint	placed	parent-of	-
+member	9a6c08677e5ebdb1	keep	placed	parent-of	-
+member	afc60b4963f1a871	mint	placed	parent-of	-
+alias	a10f4884cfafc570	cc090110089c3b76
+alias	a10f4a84cfafc570	cc090310089c3b76
+alias	a10f4b84cfafc570	cc090210089c3b76
+alias	a10f4c84cfafc570	cc090510089c3b76
+alias	a10f4d84cfafc570	cc090410089c3b76
+alias	b700627c89359ee0	23f99932e4cb85eb
+alias	b700627c89359ee1	8c9739920ccca1ab
+alias	b700627c89359ee3	a37b155c9e9860c1
+alias	b700627c89359ee6	d47d38a8223f432b
+alias	b700627c89359ee7	7b139808ca38676b
+alias	c50094db594124e0	9a6c08677e5ebdb1
+alias	d52eb47c644c17bb	46d84e1e26fc9c75
+alias	e85c4042191f7ba2	6f03b8a8c79944d4
+alias	e85c4142191f7ba2	6f03b9a8c79944d4
+alias	e85c4442191f7ba2	6f03bca8c79944d4
+alias	e85c4642191f7ba2	6f03bea8c79944d4
+alias	e85c4742191f7ba2	6f03bfa8c79944d4
+alias	54127804eab557a0	63e2cf304236b29f
+alias	54127804eab557a1	d91f831803407f3b
+alias	54127804eab557a5	72ede0ed1334778d
+alias	54127804eab557a6	dd83404dfb3353cd
+alias	54127804eab557a7	cc8c6f90aa3196df
+script	cea83dc626035076	8c9739920ccca1ab	keep
+script	39978d1add3719db	8c9739920ccca1ab	keep
+script	d7e665463dc19334	8c9739920ccca1ab	keep
+script	cea83dc626035076	a37b155c9e9860c1	keep
+script	39978d1add3719db	a37b155c9e9860c1	keep
+script	d7e665463dc19334	a37b155c9e9860c1	keep
+script	cea83dc626035076	cc8c6f90aa3196df	keep
+script	39978d1add3719db	cc8c6f90aa3196df	keep
+script	d7e665463dc19334	cc8c6f90aa3196df	keep
+script	cea83dc626035076	d47d38a8223f432b	keep
+script	39978d1add3719db	d47d38a8223f432b	keep
+script	d7e665463dc19334	d47d38a8223f432b	keep
+script	cea83dc626035076	d91f831803407f3b	keep
+script	39978d1add3719db	d91f831803407f3b	keep
+script	d7e665463dc19334	d91f831803407f3b	keep
+script	cea83dc626035076	dd83404dfb3353cd	keep
+script	39978d1add3719db	dd83404dfb3353cd	keep
+script	d7e665463dc19334	dd83404dfb3353cd	keep
+script	cea83dc626035076	23f99932e4cb85eb	keep
+script	39978d1add3719db	23f99932e4cb85eb	keep
+script	d7e665463dc19334	23f99932e4cb85eb	keep
+script	cea83dc626035076	63e2cf304236b29f	keep
+script	39978d1add3719db	63e2cf304236b29f	keep
+script	d7e665463dc19334	63e2cf304236b29f	keep
+script	cea83dc626035076	72ede0ed1334778d	keep
+script	39978d1add3719db	72ede0ed1334778d	keep
+script	d7e665463dc19334	72ede0ed1334778d	keep
+script	cea83dc626035076	7b139808ca38676b	keep
+script	39978d1add3719db	7b139808ca38676b	keep
+script	d7e665463dc19334	7b139808ca38676b	keep
+script	31166977834d8960	5772ee8db9e59003	keep
+script	31166977834d8960	3d1817761a0a7191	keep
+script	31166977834d8960	11bb7ca1a9cbbd79	keep
+script	31166977834d8960	0139d0fed402b355	keep
+script	31166977834d8960	2d9abb2967c37fbd	keep
+script	31166977834d8960	1b318ed7d604dd8f	keep
+script	31166977834d8960	c252661aefee4003	keep
+script	31166977834d8960	eef10dcd5c2f8ceb	keep
+script	31166977834d8960	aba1c9acc7186435	keep
+script	31166977834d8960	8702a27b74d9a8dd	keep
+script	31166977834d8960	bfb955ed73fafeb3	keep
+script	9a69cb25110dbd29	f507d0dae2c64f2f	keep
+script	9a69cb25110dbd29	b3a37b2e6a26cc0d	keep
+script	9a69cb25110dbd29	9f0010f9d9e700e5	keep
+script	9a69cb25110dbd29	2f905782c8fbb95f	keep
+script	9a69cb25110dbd29	4c23b04b3cf21a2d	keep
+script	9a69cb25110dbd29	d126bcaa892dc009	keep
+script	9a69cb25110dbd29	24e63fb00306916d	keep
+script	9a69cb25110dbd29	61b6fbd1983179b3	keep
+script	9a69cb25110dbd29	4d1590062bf0b55b	keep
+script	cd05418b0922cb6c	980b52cc384c96e9	keep
+script	cd05418b0922cb6c	980b52cc384c96eb	keep
+script	cd05418b0922cb6c	980b52cc384c96ed	keep
+script	cd05418b0922cb6c	b33fe31ed34a5fc3	keep
+script	cd05418b0922cb6c	d378fd194f0dc8e1	keep
+script	cd05418b0922cb6c	d378fd194f0dc8e5	keep
+script	cd05418b0922cb6c	d378fd194f0dc8e7	keep
+script	cd05418b0922cb6c	f18f11f63eb5dd3e	keep
+script	cd05418b0922cb6c	f18f11f63eb5dd3f	keep
+script	cd05418b0922cb6c	f4377d9d41b54c69	keep
+script	cd05418b0922cb6c	f4377d9d41b54c6b	keep
+script	cd05418b0922cb6c	f4377d9d41b54c6d	keep
+script	cd05418b0922cb6c	0e15599737bb65b8	keep
+script	cd05418b0922cb6c	0e15599737bb65b9	keep
+script	cd05418b0922cb6c	1298a49c7444b7a4	keep
+script	cd05418b0922cb6c	1298a49c7444b7a5	keep
+script	cd05418b0922cb6c	13ec7d5927840e8f	keep
+script	cd05418b0922cb6c	240456e7e4cf0c2c	keep
+script	cd05418b0922cb6c	240456e7e4cf0c2d	keep
+script	cd05418b0922cb6c	302df2d473a5986c	keep
+script	cd05418b0922cb6c	302df2d473a5986d	keep
+script	cd05418b0922cb6c	31fbfad09af4a7ad	keep
+script	cd05418b0922cb6c	3602327959fc1181	keep
+script	cd05418b0922cb6c	3602327959fc1183	keep
+script	cd05418b0922cb6c	3602327959fc1187	keep
+script	cd05418b0922cb6c	47145ec3f2da4695	keep
+script	cd05418b0922cb6c	523951d07384d009	keep
+script	cd05418b0922cb6c	523951d07384d00b	keep
+script	cd05418b0922cb6c	523951d07384d00d	keep
+script	cd05418b0922cb6c	5e334b076485e5c1	keep
+script	e67361bf7e375883	64a5c6bf94379ead	keep
+script	e67361bf7e375883	f5721d52686578db	keep
+script	e67361bf7e375883	c0d81e7c75ca6d1b	keep
+script	e67361bf7e375883	c70c83cfb5a0533d	keep
+script	e67361bf7e375883	f2a680e1a80f46fd	keep
+script	e67361bf7e375883	46d84e1e26fc9c75	keep
+script	e67361bf7e375883	c1d69a6230fec083	keep
+script	e67361bf7e375883	f47c994c2d51d543	keep
+script	e67361bf7e375883	993dfa9dd432c79f	keep
+script	e67361bf7e375883	ac97f9b3c99dd25f	keep
+script	e67361bf7e375883	0ce870eb0093badd	keep
+script	e67361bf7e375883	4f13fc66c16b6dbd	keep
+script	e67361bf7e375883	b7a994fc964f6cff	keep
+script	e67361bf7e375883	820397d28be0793f	keep
+script	e67361bf7e375883	5de62351792e22d5	keep
+script	e67361bf7e375883	03ad7912090bd729	keep
+script	e67361bf7e375883	4589bce48c90e65b	keep
+script	e67361bf7e375883	f72d6bb6873daf6d	keep
+script	e67361bf7e375883	9a6c08677e5ebdb1	keep
+script	e67361bf7e375883	afc60b4963f1a871	keep

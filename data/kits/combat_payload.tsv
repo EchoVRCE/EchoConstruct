@@ -1,0 +1,219 @@
+kit	combat_payload
+title	Payload
+description	The payload cart and the path of track points it rides from start to end goal in a payload match, with its progress displays, checkpoint signs, forward spawns and round logic.
+source	mpl_combat_fission
+objective	payload
+mode	combat
+requires	combat_match
+required_level_name	mpl_combat_fission
+anchor	0	0	0	1	17.5706	-11.5107355	-3.424402	1	1	1
+member	766573beef66c064	keep	placed	root:payload	-
+member	d5c347a5bf40b315	keep	placed	root:track-point	-
+member	90574efc5893d7bc	keep	placed	root:track-point	-
+member	891f6cb892845eaf	mint	placed	root:track-point	-
+member	83b9bf51ccfdd294	mint	placed	root:track-point	-
+member	8e11fbd031b72bbb	mint	placed	root:track-point	-
+member	8c6f790a3a4aef82	mint	placed	root:track-point	-
+member	81c73d8bc70016ad	mint	placed	root:track-point	-
+member	ea5f135a1f5706de	mint	placed	root:track-point	-
+member	9eef1f23abdb6d4d	mint	placed	root:track-point	-
+member	6a3e8ad2542e961e	mint	placed	root:track-point	-
+member	1e8e86abe0a2fd8d	mint	placed	root:track-point	-
+member	cdd43df7d1378464	mint	placed	root:track-point	-
+member	b964318e65bbeff7	mint	placed	root:track-point	-
+member	13cca6ec69a46a70	mint	placed	root:track-point	-
+member	677caa95dd2801e3	mint	placed	root:track-point	-
+member	4f4c3c3891c31138	mint	placed	root:track-point	-
+member	3bfc3041254f7aab	mint	placed	root:track-point	-
+member	9154a7232950fc26	mint	placed	root:track-point	-
+member	e5e4ab5a9ddc97b5	mint	placed	root:track-point	-
+member	11353eab62296ce6	mint	placed	root:track-point	-
+member	658532d2d6a50775	mint	placed	root:track-point	-
+member	ae8fc200e21a66a0	mint	placed	root:track-point	-
+member	da3fce7956960d33	mint	placed	root:track-point	-
+member	7097591b5a8988b4	mint	placed	root:track-point	-
+member	04275562ee05e327	mint	placed	root:track-point	-
+member	2c17c3cfa2eef3fc	mint	placed	root:track-point	-
+member	58a7cfb61662986f	mint	placed	root:track-point	-
+member	f20f58d41a7d1ce2	mint	placed	root:track-point	-
+member	86bf54adaef17771	mint	placed	root:track-point	-
+member	726ec15c51048c22	mint	placed	root:track-point	-
+member	06decd25e588e7b1	mint	placed	root:track-point	-
+member	6fa5666d62753970	keep	placed	root:track-point	-
+member	db948fd2faf276ad	mint	placed	root:track-point	-
+member	af2483ab4e7e1d3c	mint	placed	root:track-point	-
+member	058c14c9426198b9	mint	placed	root:track-point	-
+member	713c18b0f6edf324	mint	placed	root:track-point	-
+member	590c8e1dba06e3f1	mint	placed	root:track-point	-
+member	2dbc82640e8a8f6a	keep	placed	root:track-point	-
+member	8714150602950aef	mint	placed	root:track-point	-
+member	c000bb5042eb2fb2	mint	placed	root:track-point	-
+member	948c997c7e05feef	mint	placed	root:track-point	-
+member	605d0c8d81f005b8	mint	placed	root:track-point	-
+member	14ed00f4357c6e2b	mint	placed	root:track-point	-
+member	bdc75a6c0fb0cc2e	mint	placed	root:track-point	-
+member	c9775615bb3ca7bd	mint	placed	root:track-point	-
+member	63dfc177b7232236	mint	placed	root:track-point	-
+member	176fcd0e03af49a5	mint	placed	root:track-point	-
+member	3f5f5ba34f445878	mint	placed	root:track-point	-
+member	4bef57dafbc833eb	mint	placed	root:track-point	-
+member	e147c0b8f7d7b66c	mint	placed	root:track-point	-
+member	95f7ccc1435bddff	mint	placed	root:track-point	-
+member	61265930bcae26a8	mint	placed	root:track-point	-
+member	1596554908224d3b	mint	placed	root:track-point	-
+member	a850811d5fea93e6	mint	placed	root:track-point	-
+member	dce08d64eb66f875	mint	placed	root:track-point	-
+member	76481a06e7797dfe	mint	placed	root:track-point	-
+member	02f8167f53f5166d	mint	placed	root:track-point	-
+member	2ac880d21f1e05b0	mint	placed	root:track-point	-
+member	5e788cabab926e23	mint	placed	root:track-point	-
+member	f4d01bc9a78deba4	mint	placed	root:track-point	-
+member	806017b013018037	mint	placed	root:track-point	-
+member	74b18241ecf47b60	mint	placed	root:track-point	-
+member	00018e38587810f3	mint	placed	root:track-point	-
+member	cb0b7eea6cc77122	mint	placed	root:track-point	-
+member	bfbb7293d84b1ab1	mint	placed	root:track-point	-
+member	1513e5f1d4549f3a	mint	placed	root:track-point	-
+member	61a3e98860d8f4a9	mint	placed	root:track-point	-
+member	49937f252c33e574	mint	placed	root:track-point	-
+member	3d23735c98bf8ee7	keep	placed	root:track-point	-
+member	49b0341d8a5017ec	mint	fixed	root:script-host	-
+member	7cb6e2a45c9edc5c	mint	fixed	root:script-host	-
+member	0a367273048bb6b1	keep	placed	root:script-host	-
+member	ba7c215bc151f4b1	keep	placed	root:script-host	-
+member	bf9943d1717cf9b9	keep	fixed	root:script-host	-
+member	73379bb5aa1e2b5f	keep	placed	root:script-host	-
+member	d6821bc3026fc865	keep	placed	root:script-host	-
+member	3fdce13ab170b8a5	mint	placed	root:script-host	-
+member	cd251eab09ab7469	mint	placed	root:script-host	-
+member	8cb8ce40d417e75a	mint	placed	root:script-host	-
+member	fc9e64a6d87475a2	mint	placed	root:script-host	-
+member	588e37b016aacfc0	mint	placed	root:script-host	-
+member	28a89d561ac95d38	mint	placed	root:script-host	-
+member	0159aaedc49fd538	mint	placed	root:script-host	-
+member	37991e78774aeca6	mint	placed	root:script-host	-
+member	47bfb49e7b297e5e	mint	placed	root:script-host	-
+member	e3afe788b5f7c43c	mint	placed	root:script-host	-
+member	93894d6eb99456c4	mint	placed	root:script-host	-
+member	ba787ad567c2dec4	mint	placed	root:script-host	-
+member	e0b3ef2e13cf4e34	mint	placed	root:script-host	-
+member	3709015fef6b443c	mint	placed	root:script-host	-
+member	c0696cd968b008da	mint	placed	root:script-host	-
+member	3db109a7445433ad	mint	placed	root:script-host	-
+member	62c8d45010714671	mint	placed	root:script-host	-
+member	cc39e85c281fde9e	mint	placed	root:script-host	-
+member	bc1f42ba247c4c66	mint	placed	root:script-host	-
+member	180f11aceaa2f604	mint	placed	root:script-host	-
+member	6829bb4ae6c164fc	mint	placed	root:script-host	-
+member	41d88cf13897ecfc	mint	placed	root:script-host	-
+member	460692004b727bce	mint	placed	root:script-host	-
+member	362038e64711e936	mint	placed	root:script-host	-
+member	92306bf089cf5354	mint	placed	root:script-host	-
+member	e216c11685acc1ac	mint	placed	root:script-host	-
+member	cbe7f6ad5bfa49ac	mint	placed	root:script-host	-
+member	9a8a01f55107fea4	mint	placed	root:script-host	-
+member	922d20041e797260	mint	placed	root:script-host	-
+member	654d4d8299a23e86	mint	placed	root:script-host	-
+member	faff244a564d6ad2	mint	placed	root:script-host	-
+member	64f6825080a050fd	mint	placed	child-of	-
+member	b761135bc8f2233c	mint	placed	child-of	-
+member	af2a6996af9167c0	keep	placed	child-of	-
+member	c3cf931fe1ac2a46	keep	placed	child-of	-
+member	5f540a186c86a94a	keep	placed	child-of	-
+member	bad83d8eec0b89af	keep	placed	child-of	-
+member	9aa1ae3ffbcb261c	keep	placed	child-of	-
+member	b4d40d4070043e50	keep	placed	child-of	-
+member	82b6170e1959319d	keep	placed	ref:766573beef66c064.actordata.actor_name	-
+member	b5335782e38c8419	keep	placed	ref:766573beef66c064.actordata.actor_name	-
+member	18029fc409646367	keep	placed	ref:766573beef66c064.actordata.actor_name	-
+member	36873e17bb9da961	keep	placed	child-of	-
+member	b2da59fc88302593	keep	placed	child-of	-
+member	2f32ceb5cb464115	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	2f32ceb5cb464116	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	2f32ceb5cb464117	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	2f32ceb5cb464110	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	b34b859730dabd00	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	e903440ad39bb230	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	a647b6bb620a613a	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	11ccfba88ec0384e	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	b4faab88e91eec0d	keep	placed	ref:73379bb5aa1e2b5f.actordata.actor_name	-
+member	192ef6bd81a28aad	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	192ef6bd81a28aae	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	192ef6bd81a28aaf	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	192ef6bd81a28aa8	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	881154c4a57e93d4	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	2e2f66584e33414a	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	5ecbf557c2b0505c	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	68a60f8c252d3b2c	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	97913a30ef0acb79	keep	placed	ref:d6821bc3026fc865.actordata.actor_name	-
+member	447d597ce42f3ec9	keep	placed	ref:8cb8ce40d417e75a.actordata.actor_name	-
+member	8fa7a79d43242419	keep	placed	ref:8cb8ce40d417e75a.actordata.actor_name	-
+member	f03efbd569895469	keep	placed	child-of	-
+member	ae331aeb270182af	keep	placed	ref:cc39e85c281fde9e.actordata.actor_name	-
+member	5709d2acf6d83987	keep	placed	ref:cc39e85c281fde9e.actordata.actor_name	-
+member	cb4e4edbc8d90af9	keep	placed	child-of	-
+member	f125b598625000f5	keep	placed	ref:bad83d8eec0b89af.actordata.actor_name	-
+member	da20f171fb5bee9b	keep	placed	ref:bad83d8eec0b89af.actordata.actor_name	-
+member	262a52f47df4419f	keep	placed	child-of	-
+member	391c709a7fe40f40	mint	placed	child-of	-
+member	918a6fea9c0acca6	mint	placed	child-of	-
+member	740bc2f1279b5dee	mint	placed	child-of	-
+member	5521c59e656328bc	mint	placed	child-of	-
+member	cdc67a7605160c9a	mint	placed	child-of	-
+member	e6524f79a52d7894	keep	placed	child-of	-
+member	30b2416d27df185e	keep	placed	child-of	-
+member	553402732fbfdb5e	keep	placed	child-of	-
+member	bed7adc654532f30	keep	placed	child-of	-
+member	22a18de82ff17ee2	keep	placed	child-of	-
+alias	efead03a7d21b627	766573beef66c064
+alias	f06bb68d36c7b625	bad83d8eec0b89af
+alias	2370c16db6a58f05	bf9943d1717cf9b9
+alias	7f14dfd8816d72a6	2f32ceb5cb464115
+script	adf5c8a958dbf153	766573beef66c064	keep
+script	db94b293c8049f31	49b0341d8a5017ec	keep
+script	db94b293c8049f31	7cb6e2a45c9edc5c	keep
+script	69503a2398bf1523	0a367273048bb6b1	keep
+script	69503a2398bf1523	ba7c215bc151f4b1	keep
+script	45e8df51b7524e20	bf9943d1717cf9b9	keep
+script	e57332952e1cd478	73379bb5aa1e2b5f	keep
+script	e57332952e1cd478	d6821bc3026fc865	keep
+script	db94b293c8049f31	3fdce13ab170b8a5	keep
+script	e6ae32d43ee01a68	cd251eab09ab7469	keep
+script	10a27372e2e5c944	8cb8ce40d417e75a	keep
+script	10a27372e2e5c944	fc9e64a6d87475a2	keep
+script	10a27372e2e5c944	588e37b016aacfc0	keep
+script	10a27372e2e5c944	28a89d561ac95d38	keep
+script	10a27372e2e5c944	0159aaedc49fd538	keep
+script	10a27372e2e5c944	37991e78774aeca6	keep
+script	10a27372e2e5c944	47bfb49e7b297e5e	keep
+script	10a27372e2e5c944	e3afe788b5f7c43c	keep
+script	10a27372e2e5c944	93894d6eb99456c4	keep
+script	10a27372e2e5c944	ba787ad567c2dec4	keep
+script	4e0838255bd507ce	e0b3ef2e13cf4e34	keep
+script	96b14a7dec5fb659	3709015fef6b443c	keep
+script	96b14a7dec5fb659	c0696cd968b008da	keep
+script	db94b293c8049f31	3db109a7445433ad	keep
+script	e6ae32d43ee01a68	62c8d45010714671	keep
+script	10a27372e2e5c944	cc39e85c281fde9e	keep
+script	10a27372e2e5c944	bc1f42ba247c4c66	keep
+script	10a27372e2e5c944	180f11aceaa2f604	keep
+script	10a27372e2e5c944	6829bb4ae6c164fc	keep
+script	10a27372e2e5c944	41d88cf13897ecfc	keep
+script	10a27372e2e5c944	460692004b727bce	keep
+script	10a27372e2e5c944	362038e64711e936	keep
+script	10a27372e2e5c944	92306bf089cf5354	keep
+script	10a27372e2e5c944	e216c11685acc1ac	keep
+script	10a27372e2e5c944	cbe7f6ad5bfa49ac	keep
+script	4e0838255bd507ce	9a8a01f55107fea4	keep
+script	96b14a7dec5fb659	922d20041e797260	keep
+script	96b14a7dec5fb659	654d4d8299a23e86	keep
+script	96b14a7dec5fb659	faff244a564d6ad2	keep
+script	db94b293c8049f31	64f6825080a050fd	keep
+script	174355825c63dd94	b761135bc8f2233c	keep
+script	adf5c8a95aebe54e	bad83d8eec0b89af	keep
+script	69503a2398bf1523	82b6170e1959319d	keep
+script	885ec98702983bae	391c709a7fe40f40	keep
+script	885ec98702983bae	918a6fea9c0acca6	keep
+script	885ec98702983bae	740bc2f1279b5dee	keep
+script	885ec98702983bae	5521c59e656328bc	keep
+script	885ec98702983bae	cdc67a7605160c9a	keep

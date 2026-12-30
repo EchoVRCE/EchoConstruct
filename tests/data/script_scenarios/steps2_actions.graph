@@ -1,0 +1,309 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	SetPhysicsBodyModeNode	200	0
+lit	2	actor	7	0	\0
+lit	2	mode	0	1	\0
+lit	2	physics	2	ffffffffffffffff	\0
+node	3	SetShapePositionNode	400	0
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	position.x	1	3f800000	\0
+lit	3	position.y	1	3f800000	\0
+lit	3	position.z	1	3f800000	\0
+lit	3	shapename	2	ffffffffffffffff	\0
+lit	3	space	0	1	\0
+node	4	SetShapeRotationNode	600	0
+lit	4	actorname	2	ffffffffffffffff	\0
+lit	4	angle	1	3f800000	\0
+lit	4	axis.x	1	3f800000	\0
+lit	4	axis.y	1	3f800000	\0
+lit	4	axis.z	1	3f800000	\0
+lit	4	componentname	2	ffffffffffffffff	\0
+lit	4	pitch	1	3f800000	\0
+lit	4	roll	1	3f800000	\0
+lit	4	rotation.w	1	3f800000	\0
+lit	4	rotation.x	1	3f800000	\0
+lit	4	rotation.y	1	3f800000	\0
+lit	4	rotation.z	1	3f800000	\0
+lit	4	rotationmode	0	1	\0
+lit	4	shapename	2	ffffffffffffffff	\0
+lit	4	space	0	1	\0
+lit	4	yaw	1	3f800000	\0
+node	5	SetShapeScaleNode	800	0
+lit	5	actorname	2	ffffffffffffffff	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	nonuniform	4	1	\0
+lit	5	nuscale.x	1	3f800000	\0
+lit	5	nuscale.y	1	3f800000	\0
+lit	5	nuscale.z	1	3f800000	\0
+lit	5	scale	1	3f800000	\0
+lit	5	shapename	2	ffffffffffffffff	\0
+lit	5	space	0	1	\0
+node	6	EventSetPositionNode	1000	0
+lit	6	actor	7	0	\0
+lit	6	component	2	ffffffffffffffff	\0
+lit	6	position.x	1	3f800000	\0
+lit	6	position.y	1	3f800000	\0
+lit	6	position.z	1	3f800000	\0
+node	7	EventSetRotationNode	1200	0
+lit	7	actor	7	0	\0
+lit	7	angle	1	3f800000	\0
+lit	7	axis.x	1	3f800000	\0
+lit	7	axis.y	1	3f800000	\0
+lit	7	axis.z	1	3f800000	\0
+lit	7	component	2	ffffffffffffffff	\0
+lit	7	mode	0	1	\0
+lit	7	pitch	1	3f800000	\0
+lit	7	roll	1	3f800000	\0
+lit	7	rotation.w	1	3f800000	\0
+lit	7	rotation.x	1	3f800000	\0
+lit	7	rotation.y	1	3f800000	\0
+lit	7	rotation.z	1	3f800000	\0
+lit	7	yaw	1	3f800000	\0
+node	8	JointSetPositionNode	1400	0
+lit	8	actorname	2	ffffffffffffffff	\0
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	jointname	2	ffffffffffffffff	\0
+lit	8	mode	0	1	\0
+lit	8	position.x	1	3f800000	\0
+lit	8	position.y	1	3f800000	\0
+lit	8	position.z	1	3f800000	\0
+node	9	JointSetRotationNode	1600	0
+lit	9	actorname	2	ffffffffffffffff	\0
+lit	9	angle	1	3f800000	\0
+lit	9	applytochildren	4	1	\0
+lit	9	axis.x	1	3f800000	\0
+lit	9	axis.y	1	3f800000	\0
+lit	9	axis.z	1	3f800000	\0
+lit	9	componentname	2	ffffffffffffffff	\0
+lit	9	jointname	2	ffffffffffffffff	\0
+lit	9	mode	0	1	\0
+lit	9	orientation.x	1	3f800000	\0
+lit	9	orientation.y	1	3f800000	\0
+lit	9	orientation.z	1	3f800000	\0
+node	10	ActorAttachNode	1800	0
+lit	10	actorname	2	ffffffffffffffff	\0
+lit	10	attachtype	0	1	\0
+lit	10	componentname	2	ffffffffffffffff	\0
+lit	10	enable	4	1	\0
+lit	10	offset.x	1	3f800000	\0
+lit	10	offset.y	1	3f800000	\0
+lit	10	offset.z	1	3f800000	\0
+lit	10	targetactorname	2	ffffffffffffffff	\0
+lit	10	targetcomponentname	2	ffffffffffffffff	\0
+node	11	SetTransformDetachOnParentDisableNode	2000	0
+lit	11	actor	7	0	\0
+lit	11	component	2	ffffffffffffffff	\0
+lit	11	detach	4	1	\0
+lit	11	ignorephysics	4	1	\0
+node	12	ResetTransformDetachOnParentDisableNode	2200	0
+lit	12	actor	7	0	\0
+lit	12	component	2	ffffffffffffffff	\0
+node	13	SetOutputNode	2400	0
+lit	13	actor	7	0	\0
+lit	13	component	2	ffffffffffffffff	\0
+lit	13	value	1	3f800000	\0
+node	14	ParticleSetLifeScaleNode	2600	0
+lit	14	actor	2	ffffffffffffffff	\0
+lit	14	arg1	1	3f800000	\0
+lit	14	component	2	ffffffffffffffff	\0
+node	15	ParticleSetLocalForceScaleNode	2800	0
+lit	15	actor	2	ffffffffffffffff	\0
+lit	15	arg1	1	3f800000	\0
+lit	15	component	2	ffffffffffffffff	\0
+node	16	SetInstanceModelMaterialPropertyNode	3000	0
+lit	16	actor	7	0	\0
+lit	16	colorspace	0	1	\0
+lit	16	duration	1	3f800000	\0
+lit	16	instancemodel	2	ffffffffffffffff	\0
+lit	16	materialname	2	ffffffffffffffff	\0
+lit	16	propertyname	2	ffffffffffffffff	\0
+lit	16	realval	1	3f800000	\0
+lit	16	type	0	1	\0
+lit	16	val.w	1	3f800000	\0
+lit	16	val.x	1	3f800000	\0
+lit	16	val.y	1	3f800000	\0
+lit	16	val.z	1	3f800000	\0
+node	17	OverrideColorMaskNode	3200	0
+lit	17	actor	7	0	\0
+lit	17	blue.w	1	3f800000	\0
+lit	17	blue.x	1	3f800000	\0
+lit	17	blue.y	1	3f800000	\0
+lit	17	blue.z	1	3f800000	\0
+lit	17	componentname	2	ffffffffffffffff	\0
+lit	17	green.w	1	3f800000	\0
+lit	17	green.x	1	3f800000	\0
+lit	17	green.y	1	3f800000	\0
+lit	17	green.z	1	3f800000	\0
+lit	17	itemname	2	ffffffffffffffff	\0
+lit	17	red.w	1	3f800000	\0
+lit	17	red.x	1	3f800000	\0
+lit	17	red.y	1	3f800000	\0
+lit	17	red.z	1	3f800000	\0
+node	18	R15SocketSetPlugVisibleNode	3400	0
+lit	18	actor	2	ffffffffffffffff	\0
+lit	18	arg1	4	1	\0
+lit	18	component	2	ffffffffffffffff	\0
+node	19	R15NetTetherChangeParametersNode	3600	0
+lit	19	actorname	2	ffffffffffffffff	\0
+lit	19	changeconangl	4	1	\0
+lit	19	changecontime	4	1	\0
+lit	19	changeinitangl	4	1	\0
+lit	19	changejntoffset	4	1	\0
+lit	19	changelen	4	1	\0
+lit	19	componentname	2	ffffffffffffffff	\0
+lit	19	newconangle	1	3f800000	\0
+lit	19	newcontime	1	3f800000	\0
+lit	19	newinitangl	1	3f800000	\0
+lit	19	newjntoffset.x	1	3f800000	\0
+lit	19	newjntoffset.y	1	3f800000	\0
+lit	19	newjntoffset.z	1	3f800000	\0
+lit	19	newlen	1	3f800000	\0
+node	20	PlatformSetDirectionNode	3800	0
+lit	20	actor	2	ffffffffffffffff	\0
+lit	20	arg1	0	1	\0
+lit	20	component	2	ffffffffffffffff	\0
+node	21	R15PlatformSetIsBoosterNode	4000	0
+lit	21	actor	2	ffffffffffffffff	\0
+lit	21	arg1	4	1	\0
+lit	21	component	2	ffffffffffffffff	\0
+node	22	R15OrientationConstraintSetAnglesNode	4200	0
+lit	22	actor	2	ffffffffffffffff	\0
+lit	22	arg1.x	1	3f800000	\0
+lit	22	arg1.y	1	3f800000	\0
+lit	22	arg1.z	1	3f800000	\0
+lit	22	component	2	ffffffffffffffff	\0
+node	23	R15OrientationConstraintSetMaxLocalAngularVelocityNode	4400	0
+lit	23	actor	2	ffffffffffffffff	\0
+lit	23	arg1	1	3f800000	\0
+lit	23	component	2	ffffffffffffffff	\0
+node	24	R15RigidConstraintAttachToParentNode	4600	0
+lit	24	attachto	0	1	\0
+lit	24	childactorname	2	ffffffffffffffff	\0
+lit	24	childcomponentname	2	ffffffffffffffff	\0
+lit	24	parentactorname	2	ffffffffffffffff	\0
+lit	24	parentphysicsname	2	ffffffffffffffff	\0
+lit	24	parenttransformname	2	ffffffffffffffff	\0
+node	25	R15RigidConstraintSetLocalTransformNode	4800	0
+lit	25	actorname	2	ffffffffffffffff	\0
+lit	25	componentname	2	ffffffffffffffff	\0
+lit	25	x	1	3f800000	\0
+lit	25	y	1	3f800000	\0
+lit	25	z	1	3f800000	\0
+node	26	R15MoveLinearConstraintTouchInteractNode	5000	0
+lit	26	actorname	2	ffffffffffffffff	\0
+lit	26	alongaxis	1	3f800000	\0
+lit	26	componentname	2	ffffffffffffffff	\0
+lit	26	type	0	1	\0
+lit	26	warp	4	1	\0
+lit	26	x	1	3f800000	\0
+lit	26	y	1	3f800000	\0
+lit	26	z	1	3f800000	\0
+node	27	R15LinkNetSocketNode	5200	0
+lit	27	link	4	1	\0
+lit	27	socketactor	2	ffffffffffffffff	\0
+lit	27	socketcomponent	2	ffffffffffffffff	\0
+lit	27	socketplugactor	2	ffffffffffffffff	\0
+lit	27	socketplugcomponent	2	ffffffffffffffff	\0
+lit	27	unsocketplugangularvelocityangle	1	3f800000	\0
+lit	27	unsocketplugangularvelocityaxis.x	1	3f800000	\0
+lit	27	unsocketplugangularvelocityaxis.y	1	3f800000	\0
+lit	27	unsocketplugangularvelocityaxis.z	1	3f800000	\0
+lit	27	unsocketplugworldvelocity.x	1	3f800000	\0
+lit	27	unsocketplugworldvelocity.y	1	3f800000	\0
+lit	27	unsocketplugworldvelocity.z	1	3f800000	\0
+node	28	R15NetSetMagazinePouchSpawnType	5400	0
+lit	28	actor	2	ffffffffffffffff	\0
+lit	28	arg1	2	ffffffffffffffff	\0
+lit	28	component	2	ffffffffffffffff	\0
+node	29	R15NetGrenadeResetNode	5600	0
+lit	29	actor	2	ffffffffffffffff	\0
+lit	29	component	2	ffffffffffffffff	\0
+node	30	R15NetPropertyModifierMutateNode	5800	0
+lit	30	actorname	2	ffffffffffffffff	\0
+lit	30	componentname	2	ffffffffffffffff	\0
+lit	30	modhandle	0	1	\0
+lit	30	modtype	2	ffffffffffffffff	\0
+lit	30	newval	1	3f800000	\0
+node	31	SendAmbientSoundActionNode	6000	0
+lit	31	action	3	ffffffffffffffff	\0
+lit	31	actor	7	0	\0
+lit	31	componentname	2	ffffffffffffffff	\0
+node	32	ControllerShakeNode	6200	0
+lit	32	actorname	2	ffffffffffffffff	\0
+lit	32	componentname	2	ffffffffffffffff	\0
+lit	32	shakedata.identifier	2	ffffffffffffffff	\0
+lit	32	shakedata.insertiontype	0	1	\0
+lit	32	shakedata.priority	0	1	\0
+lit	32	shakedata.seconds	1	3f800000	\0
+node	33	ClosedCaptionEventNode	6400	0
+lit	33	actor	7	0	\0
+lit	33	ccactor	7	0	\0
+lit	33	ccattach	4	1	\0
+lit	33	cctransform	2	ffffffffffffffff	\0
+node	34	RxSetDeathEventNode	6600	0
+lit	34	actor	2	ffffffffffffffff	\0
+lit	34	deathevent	2	ffffffffffffffff	\0
+lit	34	health	2	ffffffffffffffff	\0
+node	35	DebugPrintListNode	6800	0
+lit	35	actor	2	ffffffffffffffff	\0
+lit	35	component	2	ffffffffffffffff	\0
+lit	35	loglevel	0	1	\0
+node	36	DebugPrintReal2Node	7000	0
+lit	36	duration	1	3f800000	\0
+lit	36	loglevel	0	1	\0
+lit	36	value.x	1	3f800000	\0
+lit	36	value.y	1	3f800000	\0
+node	37	DebugPrintReal4Node	7200	0
+lit	37	duration	1	3f800000	\0
+lit	37	loglevel	0	1	\0
+lit	37	value.w	1	3f800000	\0
+lit	37	value.x	1	3f800000	\0
+lit	37	value.y	1	3f800000	\0
+lit	37	value.z	1	3f800000	\0
+node	38	R15RotationConstraintLockToOriNode	7400	0
+lit	38	actor	2	ffffffffffffffff	\0
+lit	38	arg1	1	3f800000	\0
+lit	38	component	2	ffffffffffffffff	\0
+node	39	R15RotationConstraintSetLockedNode	7600	0
+lit	39	actor	2	ffffffffffffffff	\0
+lit	39	arg1	4	1	\0
+lit	39	component	2	ffffffffffffffff	\0
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15
+link	15	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	19
+link	19	0	20
+link	20	0	21
+link	21	0	22
+link	22	0	23
+link	23	0	24
+link	24	0	25
+link	25	0	26
+link	26	0	27
+link	27	0	28
+link	28	0	29
+link	29	0	30
+link	30	0	31
+link	31	0	32
+link	32	0	33
+link	33	0	34
+link	34	0	35
+link	35	0	36
+link	36	0	37
+link	37	0	38
+link	38	0	39

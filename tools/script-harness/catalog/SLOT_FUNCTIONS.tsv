@@ -1,0 +1,45 @@
+##  For each DLL-written EXECUTION_BINDINGS slot: the function the shipped modules
+##  give it, and whether the 567 implementations AGREE.
+##  distinct_bodies 1 => a fixed template, identical in every module.
+##  len_min != len_max => the body tracks the graph, so it is GENERATED from it.
+##  calls counts E8 / FF15 call sites by byte scan: a proxy for how much engine it uses.
+##  distinct_bodies compares EXACT bytes and is near-useless on its own: every body
+##  carries RIP-relative displacements and call rel32s that differ per module even
+##  when the source is identical. LENGTH is the signal that survives relocation.
+##  mode_len/mode_n: the commonest body length and how many modules share it.
+slot	name	impl_name	modules	distinct_bodies	distinct_lens	len_min	len_max	calls_min	calls_max	mode_len	mode_n	at_len_min
+32	alloc	init_allocate	11	2	1	5	5	0	0	5	11	11
+40	init	init_run_initialize_threads	493	480	21	48	929	0	24	143	212	7
+48	checkpoint	init_checkpoint	567	7	3	3	284	0	12	3	561	561
+56	autorun	init_autorun	567	263	20	3	425	0	22	3	282	282
+64	run	init_run	567	8	3	3	10	0	0	3	560	560
+72	stop	stop_graph	567	554	62	110	683	0	14	178	449	12
+80	shutdown	shutdown_graph	567	120	4	113	194	1	2	141	538	16
+88	update	execute_graph	567	109	3	56	106	1	1	106	536	29
+104	save	save_graph	567	538	305	15	23249	0	29	46	26	1
+112	load	load_graph	567	506	21	32	54	0	2	42	122	1
+120	get	script_get_variable	567	495	334	65	9860	0	15	66	44	6
+128	set		567	0	0	0	0	0	0	0	0	0
+136	functionexists	script_function_exists	567	281	32	3	2093	0	3	3	247	247
+144	functionnumparams	script_function_num_params	567	238	96	3	2091	0	3	3	307	307
+152	functionparamname	script_function_param_name	567	204	18	5	749	0	5	5	361	361
+160	functionparamtype	script_function_param_type	567	204	18	5	749	0	3	5	361	361
+168	functiongetparam	script_function_get_param	567	174	106	3	2764	0	5	3	361	361
+176	functionsetparam	script_function_set_param	567	174	110	3	2543	0	5	3	361	361
+184	functioncall	script_function_call	567	318	125	3	15308	0	125	3	247	247
+192	functionrebind	script_function_rebind	567	107	2	49	79	0	0	79	538	29
+200	functionshutdownthreads	script_function_shutdown_threads	567	61	8	20	125	0	1	24	477	14
+208	jumpthreadstotime	script_jump_threads_to_time	567	107	11	47	492	0	2	76	280	29
+216	shortcircuittimelines	script_short_circuit_timelines	567	107	11	36	328	0	0	64	280	29
+224	manualupdatefunctionthread	script_manual_update_function_thread	567	73	7	17	172	0	3	19	557	1
+232	manualupdateupdategroup	script_manual_update_update_group	567	14	3	23	89	0	1	23	536	536
+240	clearupdategroup	script_clear_update_group	567	107	16	31	251	0	0	58	85	29
+344	threadcount	script_get_thread_count	567	107	1	6	6	0	0	6	567	567
+352	threaddatacount	script_get_thread_data_count	567	67	1	6	6	0	0	6	567	567
+360	globaldatalen	script_get_global_data_len	567	108	1	6	6	0	1	6	567	567
+368	threaddatalen	script_get_thread_data_len	567	12	1	6	6	0	0	6	567	567
+376	statenames	script_state_names	567	3	2	9	55	0	1	9	565	565
+384	statecomponents	script_state_components	567	3	2	8	17	0	0	8	565	565
+392	sendevent	event_handler	567	428	213	3	9957	0	126	3	68	68
+400	debugnames	script_debug_names	567	548	10	58	400	0	1	96	154	21
+408	metadata	script_get_metadata	567	27	2	61	74	1	1	61	390	390

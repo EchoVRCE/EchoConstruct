@@ -1,0 +1,1132 @@
+# The script steps each version of Echo-RS has. The export tells the maker which steps of a map the newest one lacks.
+# Four columns with tabs between: version, step, output (empty if the step acts), inputs (commas between).
+# The rows of a version are what `echo-rs --script-steps` prints. The newest version stands last.
+# 0.8.7 here is the build with map files. The original 0.8.7 has the same number and no map files.
+0.8.7	R15NetIsServerNode		
+0.8.7	R15NetIsDedicatedNode		
+0.8.7	R15NetPeerExpression	allpeers	
+0.8.7	R15NetPeerExpression	selfandallpeers	
+0.8.7	R15NetPeerExpression	server	
+0.8.7	R15NetPeerExpression	senderpeer	
+0.8.7	R15NetPeerExpression	senderuserid	
+0.8.7	EventActivatingActorNodeIDExpression	output	
+0.8.7	ActorExpression	nodeid	actor
+0.8.7	NodeIDToActorExpression	actordata	actor
+0.8.7	R15NetSendEventNode		name,peer,excludepeer,relay,teamid
+0.8.7	R15NetFlag	value_out	name,instanced,localvars,actorname
+0.8.7	R15NetInt	value_out	name,instanced,localvars,actorname
+0.8.7	R15NetReal	value_out	name,instanced,localvars,actorname
+0.8.7	R15NetSymbol	value_out	name,instanced,localvars,actorname
+0.8.7	R15NetSetFlag		name,value,instanced,localvars,actorname
+0.8.7	R15NetSetInt		name,value,instanced,localvars,actorname
+0.8.7	R15NetSetReal		name,value,instanced,localvars,actorname
+0.8.7	R15NetSetSymbol		name,value,instanced,localvars,actorname,lifetime
+0.8.7	R15NetVarNameExpression	varname	
+0.8.7	DelegateLevelNameExpression	output	
+0.8.7	ScriptLevelNameExpression	output	
+0.8.7	R15NetInstancedNetVarNameExpression	output	nvname
+0.8.7	ScriptComponentNameExpression	output	
+0.8.7	ActorNodeIDExpression	nodeid	actor
+0.8.7	ActorExpression	valid	actor
+0.8.7	ComponentExistsExpression	output	actor,component,type
+0.8.7	ActorHasTagExpression	output	actor,component,tag
+0.8.7	AddTagNode		actorname,componentname,tag
+0.8.7	SymbolConcatExpression	value_out	value_l,value_r
+0.8.7	R15NetPartyIntExpression	output	defval,key
+0.8.7	R15NetPartyExpression	count	
+0.8.7	R15NetConfigTypeExpression	configtype	
+0.8.7	unixtime	output	
+0.8.7	R15NetServerTimeModExpression	output	seconds
+0.8.7	realexpblend	output	input,ascending,p,s
+0.8.7	R15ArmsExpression	left	
+0.8.7	R15ArmsExpression	right	
+0.8.7	R15UISettingsLookupByNameExpression	flagvalue	actor,component,settingsname
+0.8.7	R15UISettingsLookupByNameExpression	intvalue	actor,component,settingsname
+0.8.7	R15UISettingsLookupByNameExpression	stringarraycuridx	actor,component,settingsname
+0.8.7	R15UISettingsLookupByNameExpression	pageidx	actor,component,settingsname
+0.8.7	R15UISettingsLookupByNameExpression	settingidx	actor,component,settingsname
+0.8.7	R15AIDifficultiesExpression	dflt	
+0.8.7	R15AIDifficultiesExpression	veryeasy	
+0.8.7	R15AIDifficultiesExpression	easy	
+0.8.7	R15AIDifficultiesExpression	easymedium	
+0.8.7	R15AIDifficultiesExpression	medium	
+0.8.7	R15AIDifficultiesExpression	mediumhard	
+0.8.7	R15AIDifficultiesExpression	hard	
+0.8.7	R15AIDifficultiesExpression	veryhard	
+0.8.7	PrintFlagExpression	output	input,message
+0.8.7	PrintIntExpression	output	input,message
+0.8.7	PrintRealExpression	output	input,message
+0.8.7	PrintSymbolExpression	output	input,message
+0.8.7	R15NetClientProfileFlagExpression	output	defval,key,which,xplatformid
+0.8.7	R15NetClientProfileIntExpression	output	defval,key,which,xplatformid
+0.8.7	R15NetClientSettingsFlag	output	defval,name
+0.8.7	R15NetClientSettingsInt	output	defval,name
+0.8.7	R15NetPartyRealExpression	output	defval,key
+0.8.7	R15NetPartySymbolExpression	output	defval,key
+0.8.7	R15NetProfileStatIntExpression	output	defval,group,key,xplatformid
+0.8.7	R15NetProfileStatRealExpression	output	defval,group,key,xplatformid
+0.8.7	R15GameExpression	usinglowspec	
+0.8.7	R15HeadsetTypeExpression	quest	
+0.8.7	R15HeadsetTypeExpression	rift	
+0.8.7	R15NetPartyExpression	enabled	
+0.8.7	R15NetPartyExpression	insamelobby	
+0.8.7	R15NetPartyExpression	ishost	
+0.8.7	R15NetPartyExpression	joinable	
+0.8.7	R15NetPartyExpression	ready	
+0.8.7	R15NetEarlyQuitPenaltyExpression	lockoutcountdownactive	
+0.8.7	R15NetEarlyQuitPenaltyExpression	showearlyquitwarning	
+0.8.7	R15NetMatchmakingStatusExpression	creating	status
+0.8.7	R15NetMatchmakingStatusExpression	error	status
+0.8.7	R15NetMatchmakingStatusExpression	finding	status
+0.8.7	R15NetMatchmakingStatusExpression	joining	status
+0.8.7	R15NetMatchmakingStatusExpression	joininglobby	status
+0.8.7	R15NetMatchmakingStatusExpression	lobbyjoinqueued	status
+0.8.7	R15NetMatchmakingStatusExpression	matchmaking	status
+0.8.7	R15NetMatchmakingStatusExpression	queued	status
+0.8.7	R15PlayerExpression	lefthandholdingstatic	actor
+0.8.7	R15PlayerExpression	righthandholdingstatic	actor
+0.8.7	R15PlayerExpression	velocity.x	actor
+0.8.7	R15PlayerExpression	velocity.y	actor
+0.8.7	R15PlayerExpression	velocity.z	actor
+0.8.7	R15LinearConstraintInteractLockToPosNode		*
+0.8.7	R15LinearConstraintInteractUnlockNode		*
+0.8.7	R15NetApplyLoadoutToActorNode		*
+0.8.7	R15NetBulletDestroyNode		*
+0.8.7	R15NetDestroyMagazineNode		*
+0.8.7	R15NetDocumentMarkAsReadNode		*
+0.8.7	R15NetFindMatchNode		*
+0.8.7	R15NetGunFinalizeDisconnectNode		*
+0.8.7	R15NetGunSetAttachNode		*
+0.8.7	R15NetGunSetSpreadNode		*
+0.8.7	R15NetIntegratedGunFireNode		*
+0.8.7	R15NetMagazineSetStateNode		*
+0.8.7	R15NetOpenSocialGroupLinkNode		*
+0.8.7	R15NetSaveLoadoutNode		*
+0.8.7	R15NetSetEarlyQuitWarningShownNode		*
+0.8.7	R15NetSetEnemyTeamMutedNode		*
+0.8.7	R15NetSetGameStatsNode		*
+0.8.7	R15NetSetLoadoutNumberNode		*
+0.8.7	AmbientSoundExpression	loddistance	actor,component,*
+0.8.7	CanvasElementAttributesExpression	canvasposition.y	actor,component,element,*
+0.8.7	CanvasElementAttributesExpression	position.x	actor,component,element,*
+0.8.7	CanvasElementAttributesExpression	position.y	actor,component,element,*
+0.8.7	CanvasElementAttributesExpression	prefsize.y	actor,component,element,*
+0.8.7	CanvasElementAttributesExpression	size.x	actor,component,element,*
+0.8.7	CanvasElementAttributesExpression	size.y	actor,component,element,*
+0.8.7	CanvasUIExpression	resolutionheight	actor,component,elementname,*
+0.8.7	CanvasUIExpression	resolutionwidth	actor,component,elementname,*
+0.8.7	CanvasUIExpression	scale	actor,component,elementname,*
+0.8.7	CheckPermissionExpression	microphone	*
+0.8.7	CurrentFSFXSettingsExpression	bloom	*
+0.8.7	CurrentFSFXSettingsExpression	tint	*
+0.8.7	InstanceModelColorExpression	output.x	actor,component,*
+0.8.7	InstanceModelColorExpression	output.y	actor,component,*
+0.8.7	InstanceModelColorExpression	output.z	actor,component,*
+0.8.7	InstanceModelColorExpression	output.w	actor,component,*
+0.8.7	KEYBOARDINPUTEXPRESSION	output	actor,component,deviceidx,inputdevice,inputname,*
+0.8.7	MCINPUTEXPRESSION	output	actor,component,deviceidx,inputdevice,inputname,*
+0.8.7	R15CustomizationSFXProgressBehaviorExpression	isplaying	actor,behaviorname,component,element,*
+0.8.7	R15EquipmentUIExpression	item	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	item_index	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	num_types	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	total_num	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	type	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	type_index	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15GameExpression	usemppause	*
+0.8.7	R15GameExpression	vrenabled	*
+0.8.7	R15HasInputFocusExpression	output	*
+0.8.7	R15HeadsetConnectedExpression	output	*
+0.8.7	R15HeadsetMountedExpression	output	*
+0.8.7	R15HeraldryEmissiveExpression	secondarycolor.x	actor,component,*
+0.8.7	R15HeraldryEmissiveExpression	secondarycolor.y	actor,component,*
+0.8.7	R15HeraldryEmissiveExpression	secondarycolor.z	actor,component,*
+0.8.7	R15HeraldryEmissiveExpression	secondarycolor.w	actor,component,*
+0.8.7	R15InteractOutputExpression	output	actor,component,*
+0.8.7	R15ItemPreviewBehaviorExpression	valid	actor,behaviorname,component,element,*
+0.8.7	R15MenuRayLengthExpression	output	*
+0.8.7	R15NetArenaProfileStatIntExpression	exists	defval,group,key,xplatformid,*
+0.8.7	R15NetArenaaiProfileStatIntExpression	exists	defval,group,key,xplatformid,*
+0.8.7	R15NetBattlePassExpression	offseason	*
+0.8.7	R15NetBattlePassExpression	pricepremium	*
+0.8.7	R15NetBattlePassExpression	seasonnumber	*
+0.8.7	R15NetBattlePassExpression	title	*
+0.8.7	R15NetBattlePassExpression	valid	*
+0.8.7	R15NetBattlePassStatsExpression	premiumunlocked	userid,*
+0.8.7	R15NetBattlePassStatsExpression	tier	userid,*
+0.8.7	R15NetBattlePassTierExpression	isfree	tieridx,*
+0.8.7	R15NetBattlePassTierFromItemIdExpression	tier	itemid,*
+0.8.7	R15NetBattlePassTierFromItemIdExpression	valid	itemid,*
+0.8.7	R15NetBulletDamageExpression	output	actor,component,*
+0.8.7	R15NetClientProfileFlagExpression	exists	defval,key,which,xplatformid,*
+0.8.7	R15NetCombatProfileStatIntExpression	exists	defval,group,key,xplatformid,*
+0.8.7	R15NetCombatPurchaseExpression	purchased	id,*
+0.8.7	R15NetEarlyQuitFeatureFlagExpression	output	index,*
+0.8.7	R15NetErrorMessageExpression	line1	*
+0.8.7	R15NetFriendExpression	invitable	index,*
+0.8.7	R15NetFriendExpression	name	index,*
+0.8.7	R15NetFriendExpression	xplatformid	index,*
+0.8.7	R15NetFriendsExpression	n	*
+0.8.7	R15NetGhostLODExpression	ghosted	actor,component,*
+0.8.7	R15NetGhostLODExpression	inbubble	actor,component,*
+0.8.7	R15NetGhostLODExpression	inpersonalspace	actor,component,*
+0.8.7	R15NetGhostLODExpression	insharedspace	actor,component,*
+0.8.7	R15NetGunLocalOwnerExpression	output	actor,component,*
+0.8.7	R15NetHasNewUnlocksExpression	hasnewunlocks	*
+0.8.7	R15NetIsFriendExpression	index	xplatformid,*
+0.8.7	R15NetIsFriendExpression	output	xplatformid,*
+0.8.7	R15NetIsGhostExpression	output	actor,component,*
+0.8.7	R15NetIsItemActuallyUnlockedExpression	unlocked	name,*
+0.8.7	R15NetIsItemUnlockedExpression	unlocked	name,*
+0.8.7	R15NetIsPartyMemberExpression	output	xplatformid,*
+0.8.7	R15NetIsProductExpression	output	id,*
+0.8.7	R15NetLocalPlayerTierRewardExpression	xp	*
+0.8.7	R15NetItemUnlockLevelExpression	arenalevel	item,*
+0.8.7	R15NetItemUnlockLevelExpression	combatlevel	item,*
+0.8.7	R15NetItemUnlockLevelExpression	level	item,*
+0.8.7	R15NetMatchmakerQueueExpression	estimatedwaittime	*
+0.8.7	R15NetMatchmakerQueueExpression	position	*
+0.8.7	R15NetMatchmakingStatsExpression	matchtimeaverageseconds	*
+0.8.7	R15NetMaxLevelExpression	maxlevel	*
+0.8.7	R15NetPartyInviteCountExpression	output	*
+0.8.7	R15NetPartyMemberExpression	islocal	index,*
+0.8.7	R15NetPartyMemberExpression	name	index,*
+0.8.7	R15NetPartyMemberExpression	xplatformid	index,*
+0.8.7	R15NetPartyPermissionsExpression	combat	*
+0.8.7	R15NetPartyPermissionsExpression	pub	*
+0.8.7	R15NetProfileStatIntExpression	exists	defval,group,key,xplatformid,*
+0.8.7	R15NetProfileStatRealExpression	exists	defval,group,key,xplatformid,*
+0.8.7	R15NetRewardItemExpression	assignmentstr	itemid,*
+0.8.7	R15NetRewardItemExpression	displayname	itemid,*
+0.8.7	R15NetRewardItemExpression	equippable	itemid,*
+0.8.7	R15NetRewardItemExpression	raritystr	itemid,*
+0.8.7	R15NetRewardItemExpression	typestr	itemid,*
+0.8.7	R15NetRewardItemExpression	valid	itemid,*
+0.8.7	R15NetRewardsExpression	matchcomplete	*
+0.8.7	R15NetRewardsExpression	mvp	*
+0.8.7	R15NetRewardsExpression	win	*
+0.8.7	R15NetRichPresenceExpression	hasgrouppresence	*
+0.8.7	R15NetRichPresenceExpression	hasgrouppresencev2	*
+0.8.7	R15NetServerProfileExpression	received	which,xplatformid,*
+0.8.7	R15NetSpectatorCameraSystemExpression	enabled	*
+0.8.7	R15NetStoreExpression	entrynumber	actor,*
+0.8.7	R15NetStoreExpression	featuredentrynumber	actor,*
+0.8.7	R15NetStoreExpression	hasfeatured	actor,*
+0.8.7	R15NetStoreExpression	valid	actor,*
+0.8.7	R15NetStoreSlotExpression	bundleallowindividualpurchases	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	bundlename	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	discount	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	hasbundle	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	numrewards	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	price	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	uniqueslot	featured,slotidx,*
+0.8.7	R15NetStoreSlotExpression	valid	featured,slotidx,*
+0.8.7	R15NetStoreSlotItemExpression	normalprice	featured,rewardidx,slotidx,*
+0.8.7	R15NetStoreSlotItemExpression	valid	featured,rewardidx,slotidx,*
+0.8.7	R15NetVoipBroadcasterExpression	playing	actor,*
+0.8.7	R15NetVoipBroadcasterExpression	recording	actor,*
+0.8.7	R15NetVoipIsUserMutedByPlayerExpression	output	xplatformid,*
+0.8.7	R15NetXPToNextExpression	xptonext	level,*
+0.8.7	R15Page2ElementEnabledExpression	output	actor,component,*
+0.8.7	R15TextEntryExpression	txt	actor,behavior,component,element,*
+0.8.7	R15TouchConnectedExpression	output	index,*
+0.8.7	R15TriggerExpression	active	actor,component,*
+0.8.7	R15TriggerExpression	triggerhand	actor,component,*
+0.8.7	R15TrackerCountExpression	connected	*
+0.8.7	R15TrackerCountExpression	total	*
+0.8.7	R15UIPage2EnabledExpression	output	actor,component,*
+0.8.7	R15UIPageEnabledExpression	output	actor,component,*
+0.8.7	R15UISettingsPageCountExpression	output	actor,component,*
+0.8.7	R15UISettingsPageExpression	name	actor,component,pageidx,*
+0.8.7	R15UISettingsPageExpression	settingcount	actor,component,pageidx,*
+0.8.7	ScrollableElementIndexExpression	output	actor,behaviorname,component,element,*
+0.8.7	ScrollablePageExpression	currentpage	actor,behaviorname,component,element,*
+0.8.7	SettingsUIFlagSettingExpression	val	actor,component,pidx,sidx,*
+0.8.7	SettingsUITextEntryExpression	output	actor,component,pidx,sidx,*
+0.8.7	R15CustomizationElementItemExpression	item	actor,behaviorname,component,element,*
+0.8.7	R15EquipmentUIExpression	item_sym	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15EquipmentUIExpression	type_sym	index_lookup,item_in,item_index_in,type_in,type_index_in,*
+0.8.7	R15ItemPreviewBehaviorExpression	item	actor,behaviorname,component,element,*
+0.8.7	R15NetBattlePassExpression	seasonnumbersym	*
+0.8.7	R15NetBodyTypeToStatGroupExpression	statgroup	bodytype,*
+0.8.7	R15NetEquippedItemExpression	item	itemslot,loadoutinstance,*
+0.8.7	R15NetGunOwnerUserIdExpression	output	actor,component,*
+0.8.7	R15NetGunTypeExpression	output	actor,component,*
+0.8.7	R15NetIAPIdExpression	output	*
+0.8.7	R15NetLoggedInUserExpression	bodytype	*
+0.8.7	R15NetMagazineGetStateExpression	output	magazinecomponent,selfactor,*
+0.8.7	R15NetMagazineOwnerExpression	output	actor,component,*
+0.8.7	R15NetMagazineTypeExpression	output	actor,component,*
+0.8.7	R15NetRewardItemExpression	assignmentcategory	itemid,*
+0.8.7	R15NetRewardItemExpression	assignmentsubcategory	itemid,*
+0.8.7	R15NetRewardItemExpression	id	itemid,*
+0.8.7	R15NetRewardItemExpression	rarity	itemid,*
+0.8.7	R15NetRewardItemExpression	type	itemid,*
+0.8.7	R15NetStoreSlotItemExpression	rewardid	featured,rewardidx,slotidx,*
+0.8.7	R15Page2ElementIdentifierExpression	output	actor,component,*
+0.8.7	R15StoreItemBehaviorExpression	overriddenitem	actor,behaviorname,component,element,*
+0.8.7	R15UIPage2ElementDelegateStateExpression	output	*
+0.8.7	R15UISettingsPageExpression	namesym	actor,component,pageidx,*
+0.8.7	UIBehaviorElementNameExpression	output	*
+0.8.7	R15NetGunOwnerExpression	output	actor,component,*
+0.8.7	R15Layout2buttonFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15Layout2fingerbuttonspreadFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15Layout2palmbuttonspreadFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15Layout3buttonFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15LayoutFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15LayoutSinglepalmbuttonFindUIActorExpression	output	actor,alias,component,*
+0.8.7	R15LayoutStacked2widebuttonFindUIActorExpression	output	actor,alias,component,*
+0.8.7	AmbientSoundExpression	soundactive	*
+0.8.7	AmbientSoundExpression	splinevalue	*
+0.8.7	CanvasElementAttributesExpression	anchor	*
+0.8.7	CanvasElementAttributesExpression	anchor.w	*
+0.8.7	CanvasElementAttributesExpression	anchor.x	*
+0.8.7	CanvasElementAttributesExpression	anchor.y	*
+0.8.7	CanvasElementAttributesExpression	anchor.z	*
+0.8.7	CanvasElementAttributesExpression	canvasposition	*
+0.8.7	CanvasElementAttributesExpression	canvasposition.x	*
+0.8.7	CanvasElementAttributesExpression	centerposition	*
+0.8.7	CanvasElementAttributesExpression	centerposition.x	*
+0.8.7	CanvasElementAttributesExpression	centerposition.y	*
+0.8.7	CanvasElementAttributesExpression	childcount	*
+0.8.7	CanvasElementAttributesExpression	childindex	*
+0.8.7	CanvasElementAttributesExpression	color	*
+0.8.7	CanvasElementAttributesExpression	color.x	*
+0.8.7	CanvasElementAttributesExpression	color.y	*
+0.8.7	CanvasElementAttributesExpression	color.z	*
+0.8.7	CanvasElementAttributesExpression	pivot	*
+0.8.7	CanvasElementAttributesExpression	pivot.x	*
+0.8.7	CanvasElementAttributesExpression	pivot.y	*
+0.8.7	CanvasElementAttributesExpression	position	*
+0.8.7	CanvasElementAttributesExpression	prefsize	*
+0.8.7	CanvasElementAttributesExpression	prefsize.x	*
+0.8.7	CanvasElementAttributesExpression	size	*
+0.8.7	CanvasTextDimensionsExpression	height	*
+0.8.7	CanvasTextDimensionsExpression	width	*
+0.8.7	CanvasUIElementExistsExpression	output	*
+0.8.7	CanvasUIExpression	closestelementnamestring	*
+0.8.7	CanvasUIExpression	hovering	*
+0.8.7	CanvasUIExpression	onexithovering	*
+0.8.7	CanvasUIExpression	onpressed	*
+0.8.7	CanvasUIExpression	onreleased	*
+0.8.7	CanvasUIExpression	onstarthovering	*
+0.8.7	CanvasUIExpression	pointerdelta	*
+0.8.7	CanvasUIExpression	pointerdelta.x	*
+0.8.7	CanvasUIExpression	pointerdelta.y	*
+0.8.7	CanvasUIExpression	pointerdistance	*
+0.8.7	CanvasUIExpression	pointerinrangeofcanvas	*
+0.8.7	CanvasUIExpression	pointerinrangeofelement	*
+0.8.7	CanvasUIExpression	pointerposition	*
+0.8.7	CanvasUIExpression	pointerposition.x	*
+0.8.7	CanvasUIExpression	pointerposition.y	*
+0.8.7	CanvasUIExpression	pointerposition.z	*
+0.8.7	CanvasUIExpression	pointerprojectedpositioncanvas	*
+0.8.7	CanvasUIExpression	pointerprojectedpositioncanvas.x	*
+0.8.7	CanvasUIExpression	pointerprojectedpositioncanvas.y	*
+0.8.7	CanvasUIExpression	pointerprojectedpositionworld	*
+0.8.7	CanvasUIExpression	pointerprojectedpositionworld.x	*
+0.8.7	CanvasUIExpression	pointerprojectedpositionworld.y	*
+0.8.7	CanvasUIExpression	pointerprojectedpositionworld.z	*
+0.8.7	CanvasUIExpression	pointerspeed	*
+0.8.7	CanvasUIExpression	pointerspeed.x	*
+0.8.7	CanvasUIExpression	pointerspeed.y	*
+0.8.7	CanvasUIExpression	position	*
+0.8.7	CanvasUIExpression	position.x	*
+0.8.7	CanvasUIExpression	position.y	*
+0.8.7	CanvasUIExpression	position.z	*
+0.8.7	CheckPermissionExpression	readstorage	*
+0.8.7	CheckPermissionExpression	writestorage	*
+0.8.7	CurrentFSFXSettingsExpression	exposure	*
+0.8.7	CurrentFSFXSettingsExpression	saturation	*
+0.8.7	CurrentFSFXSettingsExpression	tint.x	*
+0.8.7	CurrentFSFXSettingsExpression	tint.y	*
+0.8.7	CurrentFSFXSettingsExpression	tint.z	*
+0.8.7	GetCanvasElementChildAtIndexExpression	exists	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	bloom	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	exposure	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	saturation	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	tint	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	tint.x	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	tint.y	*
+0.8.7	GetMostRecentlySetLevelFSFXExpression	tint.z	*
+0.8.7	InputExpression	output	*
+0.8.7	InstanceModelColorExpression	output	*
+0.8.7	R15CameraLookingAtActorExpression	output	*
+0.8.7	R15CustomizationSFXProgressBehaviorExpression	progress	*
+0.8.7	R15DialoguePOIExpression	active	*
+0.8.7	R15DialoguePOIExpression	hasreports	*
+0.8.7	R15DialoguePOIExpression	near	*
+0.8.7	R15DialoguePOIExpression	report1	*
+0.8.7	R15DialoguePOIExpression	report2	*
+0.8.7	R15DialoguePOIExpression	report3	*
+0.8.7	R15DialoguePOIExpression	report4	*
+0.8.7	R15DialoguePOIExpression	text	*
+0.8.7	R15DialoguePOIExpression	viewdot	*
+0.8.7	R15DialoguePOIExpression	visible	*
+0.8.7	R15DistanceToCameraExpression	output	*
+0.8.7	R15EquipmentUIExpression	item_name	*
+0.8.7	R15EquipmentUIExpression	type_name	*
+0.8.7	R15HeadsetTypeExpression	link	*
+0.8.7	R15HeadsetTypeExpression	rifts	*
+0.8.7	R15HeraldryEmissiveExpression	customemissive	*
+0.8.7	R15HeraldryEmissiveExpression	primarycolor	*
+0.8.7	R15HeraldryEmissiveExpression	primarycolor.w	*
+0.8.7	R15HeraldryEmissiveExpression	primarycolor.x	*
+0.8.7	R15HeraldryEmissiveExpression	primarycolor.y	*
+0.8.7	R15HeraldryEmissiveExpression	primarycolor.z	*
+0.8.7	R15HeraldryEmissiveExpression	rate	*
+0.8.7	R15HeraldryEmissiveExpression	secondarycolor	*
+0.8.7	R15HeraldryEmissiveExpression	tertiarycolor	*
+0.8.7	R15HeraldryEmissiveExpression	tertiarycolor.w	*
+0.8.7	R15HeraldryEmissiveExpression	tertiarycolor.x	*
+0.8.7	R15HeraldryEmissiveExpression	tertiarycolor.y	*
+0.8.7	R15HeraldryEmissiveExpression	tertiarycolor.z	*
+0.8.7	R15HeraldryEmissiveExpression	totalcolors	*
+0.8.7	R15HeraldryTitleExpression	title	*
+0.8.7	R15IsActorTargetOfGestureExpression	output	*
+0.8.7	R15IsAtmoSoundSwitchOnExpression	output	*
+0.8.7	R15MenuPlayerExpression	lhandori	*
+0.8.7	R15MenuPlayerExpression	lhandori.w	*
+0.8.7	R15MenuPlayerExpression	lhandori.x	*
+0.8.7	R15MenuPlayerExpression	lhandori.y	*
+0.8.7	R15MenuPlayerExpression	lhandori.z	*
+0.8.7	R15MenuPlayerExpression	lhandpos	*
+0.8.7	R15MenuPlayerExpression	lhandpos.x	*
+0.8.7	R15MenuPlayerExpression	lhandpos.y	*
+0.8.7	R15MenuPlayerExpression	lhandpos.z	*
+0.8.7	R15MenuPlayerExpression	rhandori	*
+0.8.7	R15MenuPlayerExpression	rhandori.w	*
+0.8.7	R15MenuPlayerExpression	rhandori.x	*
+0.8.7	R15MenuPlayerExpression	rhandori.y	*
+0.8.7	R15MenuPlayerExpression	rhandori.z	*
+0.8.7	R15MenuPlayerExpression	rhandpos	*
+0.8.7	R15MenuPlayerExpression	rhandpos.x	*
+0.8.7	R15MenuPlayerExpression	rhandpos.y	*
+0.8.7	R15MenuPlayerExpression	rhandpos.z	*
+0.8.7	R15MenuRayUseRightHandExpression	output	*
+0.8.7	R15NetAllGhostedExpression	output	*
+0.8.7	R15NetArenaProfileStatIntExpression	output	*
+0.8.7	R15NetArenaaiProfileStatIntExpression	output	*
+0.8.7	R15NetBattlePassBonusesExpression	dailygame	*
+0.8.7	R15NetBattlePassBonusesExpression	weeklywin	*
+0.8.7	R15NetBattlePassExpression	description	*
+0.8.7	R15NetBattlePassExpression	endtime	*
+0.8.7	R15NetBattlePassExpression	numtiers	*
+0.8.7	R15NetBattlePassExpression	pricetier	*
+0.8.7	R15NetBattlePassExpression	starttime	*
+0.8.7	R15NetBattlePassExpression	timeremaining	*
+0.8.7	R15NetBattlePassExpression	timeremainingstr	*
+0.8.7	R15NetBattlePassExpression	uioffseasonstartdatetext	*
+0.8.7	R15NetBattlePassExpression	uioffseasontierunlockedtext	*
+0.8.7	R15NetBattlePassExpression	uioffseasontimetonextseasontext	*
+0.8.7	R15NetBattlePassExpression	uiseasonprogressionupselltext	*
+0.8.7	R15NetBattlePassExpression	uiseasontrackheaderstarttext	*
+0.8.7	R15NetBattlePassExpression	uiseasontrackheaderupselltext	*
+0.8.7	R15NetBattlePassExpression	upsellactive	*
+0.8.7	R15NetBattlePassExpression	xploss	*
+0.8.7	R15NetBattlePassExpression	xpwin	*
+0.8.7	R15NetBattlePassStatsExpression	valid	*
+0.8.7	R15NetBattlePassStatsExpression	xpindividualmultiplier	*
+0.8.7	R15NetBattlePassStatsExpression	xppartymultiplier	*
+0.8.7	R15NetBattlePassStatsExpression	xptotal	*
+0.8.7	R15NetBattlePassTierExpression	numrewards	*
+0.8.7	R15NetBattlePassTierExpression	premiumsku	*
+0.8.7	R15NetBattlePassTierExpression	tiersku	*
+0.8.7	R15NetBattlePassTierExpression	valid	*
+0.8.7	R15NetBattlePassTierExpression	xpamount	*
+0.8.7	R15NetBattlePassTierExpression	xpamounttotal	*
+0.8.7	R15NetBattlePassTierRewardExpression	valid	*
+0.8.7	R15NetClientProfileIntExpression	exists	*
+0.8.7	R15NetClientSettingsFlag	valid	*
+0.8.7	R15NetClientSettingsInt	valid	*
+0.8.7	R15NetClientSettingsReal	output	*
+0.8.7	R15NetClientSettingsReal	valid	*
+0.8.7	R15NetCombatProfileStatIntExpression	output	*
+0.8.7	R15NetCurrencyExpression	balance	*
+0.8.7	R15NetCurrencyExpression	valid	*
+0.8.7	R15NetCurrentDestinationExpression	index	*
+0.8.7	R15NetCurrentDestinationExpression	valid	*
+0.8.7	R15NetDestinationExpression	name	*
+0.8.7	R15NetDynamicPosterCountExpression	animated	*
+0.8.7	R15NetDynamicPosterCountExpression	count	*
+0.8.7	R15NetDynamicPosterCountExpression	notexture	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	lockoutcountdownsec	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	lockoutexpiretimestamp	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	numsteadyearlyquits	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	numsteadymatches	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	prevnumsteadyearlyquits	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	prevnumsteadymatches	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	prevsteadyplayerlevel	*
+0.8.7	R15NetEarlyQuitPenaltyExpression	steadyplayerlevel	*
+0.8.7	R15NetErrorMessageExpression	line2	*
+0.8.7	R15NetErrorMessageExpression	line3	*
+0.8.7	R15NetErrorMessageExpression	line4	*
+0.8.7	R15NetErrorMessageExpression	multiline	*
+0.8.7	R15NetEulaExpression	isunread	*
+0.8.7	R15NetEulaExpression	received	*
+0.8.7	R15NetEulaExpression	refreshing	*
+0.8.7	R15NetEulaIntExpression	exists	*
+0.8.7	R15NetEulaIntExpression	output	*
+0.8.7	R15NetEulaStringExpression	exists	*
+0.8.7	R15NetEulaStringExpression	output	*
+0.8.7	R15NetFriendExpression	joinable	*
+0.8.7	R15NetFriendStatusExpression	status	*
+0.8.7	R15NetFriendsExpression	noffline	*
+0.8.7	R15NetFriendsExpression	nonline	*
+0.8.7	R15NetHasNewUnlocksExpression	numnewunlocks	*
+0.8.7	R15NetIsEmotePlayingExpression	playing	*
+0.8.7	R15NetIsGhostInProfileExpression	output	*
+0.8.7	R15NetIsPartyMemberExpression	index	*
+0.8.7	R15NetIsProductExpression	index	*
+0.8.7	R15NetIsTargetedGhostExpression	output	*
+0.8.7	R15NetKillTickerIsEmptyExpression	output	*
+0.8.7	R15NetKillTickerPeekExpression	killedid	*
+0.8.7	R15NetKillTickerPeekExpression	killerid	*
+0.8.7	R15NetKillTickerPeekExpression	weapon	*
+0.8.7	R15NetPartyExpression	creating	*
+0.8.7	R15NetPartyExpression	hostindex	*
+0.8.7	R15NetPartyExpression	joining	*
+0.8.7	R15NetPartyExpression	lobbyunjoinable	*
+0.8.7	R15NetPartyIntExpression	exists	*
+0.8.7	R15NetPartyInviteExpression	sender	*
+0.8.7	R15NetPartyInviteExpression	senttime	*
+0.8.7	R15NetPartyLobbyExpression	id	*
+0.8.7	R15NetPartyLobbyExpression	team	*
+0.8.7	R15NetPartyMemberExpression	ishost	*
+0.8.7	R15NetPartyMemberIdExpression	output	*
+0.8.7	R15NetPartyRealExpression	exists	*
+0.8.7	R15NetPartySymbolExpression	exists	*
+0.8.7	R15NetPartymemberStatusExpression	status	*
+0.8.7	R15NetProductExpression	description	*
+0.8.7	R15NetProductExpression	name	*
+0.8.7	R15NetProductExpression	price	*
+0.8.7	R15NetProductExpression	sku	*
+0.8.7	R15NetRewardItemExpression	description	*
+0.8.7	R15NetRewardItemExpression	fanfare2d	*
+0.8.7	R15NetRewardItemExpression	fanfare3d	*
+0.8.7	R15NetRewardItemExpression	titlecontent	*
+0.8.7	R15NetServerProfileExpression	refreshing	*
+0.8.7	R15NetSocialModMsgShownExpression	output	*
+0.8.7	R15NetSpectatorCameraSystemExpression	followcammode	*
+0.8.7	R15NetSpectatorCameraSystemExpression	levelcam	*
+0.8.7	R15NetSpectatorCameraSystemExpression	povcam	*
+0.8.7	R15NetSpectatorCameraSystemExpression	selectedteamid	*
+0.8.7	R15NetSpectatorCameraSystemExpression	selectedteamslot	*
+0.8.7	R15NetSpectatorCameraSystemExpression	uistate	*
+0.8.7	R15NetStatusExpression	newsmsg	*
+0.8.7	R15NetStatusExpression	servicesavailable	*
+0.8.7	R15NetStatusExpression	servicesmsg	*
+0.8.7	R15NetStoreExpression	endtimestamp	*
+0.8.7	R15NetStoreExpression	featuredendtimestamp	*
+0.8.7	R15NetStoreExpression	featurednumslots	*
+0.8.7	R15NetStoreExpression	featuredstarttimestamp	*
+0.8.7	R15NetStoreExpression	featuredtimeremaining	*
+0.8.7	R15NetStoreExpression	featuredtimeremainingstr	*
+0.8.7	R15NetStoreExpression	featureduistorepanelheaderstarttext	*
+0.8.7	R15NetStoreExpression	featureduistorepanelheaderupselltext	*
+0.8.7	R15NetStoreExpression	featuredupsellactive	*
+0.8.7	R15NetStoreExpression	numslots	*
+0.8.7	R15NetStoreExpression	starttimestamp	*
+0.8.7	R15NetStoreExpression	timeremaining	*
+0.8.7	R15NetStoreExpression	timeremainingstr	*
+0.8.7	R15NetStoreExpression	uistorepanelheaderstarttext	*
+0.8.7	R15NetStoreExpression	uistorepanelheaderupselltext	*
+0.8.7	R15NetStoreExpression	upsellactive	*
+0.8.7	R15NetStoreIAPLastPurchasedStatusExpression	status	*
+0.8.7	R15NetStoreIAPLastPurchasedStatusExpression	success	*
+0.8.7	R15NetStoreIAPLastPurchasedStatusExpression	valid	*
+0.8.7	R15NetStoreSlotExpression	bundledescription	*
+0.8.7	R15NetStoreSlotItemExpression	bundleprice	*
+0.8.7	R15NetStoreSlotItemExpression	bundlesku	*
+0.8.7	R15NetStoreSlotItemExpression	normalsku	*
+0.8.7	R15NetStoreSlotItemExpression	rewardname	*
+0.8.7	R15NetTotalUnlocksExpression	count	*
+0.8.7	R15NetTotalXpToLevelExpression	xp	*
+0.8.7	R15NetUserVoipExpression	deafened	*
+0.8.7	R15NetUserVoipExpression	mutedasenemy	*
+0.8.7	R15NetUserVoipExpression	mutedbyplayer	*
+0.8.7	R15NetUserVoipExpression	mutedbyself	*
+0.8.7	R15NetUserVoipExpression	mutedforanyreason	*
+0.8.7	R15NetUserVoipExpression	valid	*
+0.8.7	R15NetVoipBroadcasterExpression	inputdown	*
+0.8.7	R15NetVoipBroadcasterExpression	recorded	*
+0.8.7	R15NetworkPingExpression	packetlossratio	*
+0.8.7	R15NetworkPingExpression	ping	*
+0.8.7	R15NetworkPingExpression	timesince	*
+0.8.7	R15PlayerInputEnabledExpression	analogleft	*
+0.8.7	R15PlayerInputEnabledExpression	analogright	*
+0.8.7	R15PlayerInputEnabledExpression	boost	*
+0.8.7	R15PlayerInputEnabledExpression	brake	*
+0.8.7	R15PlayerInputEnabledExpression	bumpers	*
+0.8.7	R15PlayerInputEnabledExpression	detach	*
+0.8.7	R15PlayerInputEnabledExpression	grableft	*
+0.8.7	R15PlayerInputEnabledExpression	grabright	*
+0.8.7	R15PlayerInputEnabledExpression	ironmanleft	*
+0.8.7	R15PlayerInputEnabledExpression	ironmanright	*
+0.8.7	R15PlayerInputEnabledExpression	recenter	*
+0.8.7	R15PlayerInputEnabledExpression	sync	*
+0.8.7	R15PointerHandExpression	hand	*
+0.8.7	R15PointerMeshWorldPositionFromCanvasPositionExpression	output	*
+0.8.7	R15PointerMeshWorldPositionFromCanvasPositionExpression	output.x	*
+0.8.7	R15PointerMeshWorldPositionFromCanvasPositionExpression	output.y	*
+0.8.7	R15PointerMeshWorldPositionFromCanvasPositionExpression	output.z	*
+0.8.7	R15SliderExpression	closestfingerdistance	*
+0.8.7	R15SliderExpression	closestfingerdistance.x	*
+0.8.7	R15SliderExpression	closestfingerdistance.y	*
+0.8.7	R15SliderExpression	closestfingerdistance.z	*
+0.8.7	R15SliderExpression	closestfingerworldposition	*
+0.8.7	R15SliderExpression	closestfingerworldposition.x	*
+0.8.7	R15SliderExpression	closestfingerworldposition.y	*
+0.8.7	R15SliderExpression	closestfingerworldposition.z	*
+0.8.7	R15SliderExpression	fingerintersecting	*
+0.8.7	R15SliderExpression	leftfingerintersecting	*
+0.8.7	R15SliderExpression	percentagealongpath	*
+0.8.7	R15SliderExpression	rightfingerintersecting	*
+0.8.7	R15SliderExpression	sliderworldposition	*
+0.8.7	R15SliderExpression	sliderworldposition.x	*
+0.8.7	R15SliderExpression	sliderworldposition.y	*
+0.8.7	R15SliderExpression	sliderworldposition.z	*
+0.8.7	R15SliderExpression	tickamountalongpath	*
+0.8.7	R15SliderExpression	tickcount	*
+0.8.7	R15StoreItemBehaviorExpression	overridesitem	*
+0.8.7	R15StoreItemBehaviorExpression	valid	*
+0.8.7	R15TextEntryExpression	hidden	*
+0.8.7	R15UISettingsLookupExpression	displaystr	*
+0.8.7	R15UISettingsLookupExpression	flagvalue	*
+0.8.7	R15UISettingsLookupExpression	intfformat	*
+0.8.7	R15UISettingsLookupExpression	intfmax	*
+0.8.7	R15UISettingsLookupExpression	intfmin	*
+0.8.7	R15UISettingsLookupExpression	intfvaluestr	*
+0.8.7	R15UISettingsLookupExpression	intmax	*
+0.8.7	R15UISettingsLookupExpression	intmin	*
+0.8.7	R15UISettingsLookupExpression	intvalue	*
+0.8.7	R15UISettingsLookupExpression	name	*
+0.8.7	R15UISettingsLookupExpression	realmax	*
+0.8.7	R15UISettingsLookupExpression	realmin	*
+0.8.7	R15UISettingsLookupExpression	realstep	*
+0.8.7	R15UISettingsLookupExpression	realstr	*
+0.8.7	R15UISettingsLookupExpression	realval	*
+0.8.7	R15UISettingsLookupExpression	stringarraycuridx	*
+0.8.7	R15UISettingsLookupExpression	stringarrayvalue	*
+0.8.7	ScrollablePageExpression	maxpages	*
+0.8.7	SettingsUIFlagSettingExpression	enabled	*
+0.8.7	SettingsUISettingLookupExpression	pidx	*
+0.8.7	SettingsUISettingLookupExpression	sidx	*
+0.8.7	SettingsUISettingLookupExpression	valid	*
+0.8.7	SettingsUIStringArrayExpression	enabled	*
+0.8.7	SettingsUIStringArrayExpression	value	*
+0.8.7	SettingsUITextEntryExpression	enabled	*
+0.8.7	SoundRtpcExpression	output	*
+0.8.7	SoundRtpcExpression	valid	*
+0.8.7	UIBehaviorExistsExpression	output	*
+0.8.7	UIInfiniteScrollExpression	output	*
+0.8.7	CanvasUIExpression	canvasname	*
+0.8.7	CanvasUIExpression	closestelementnamesymbol	*
+0.8.7	GetCanvasElementChildAtIndexExpression	output	*
+0.8.7	R15ArmComputerTopDialogExpression	type	*
+0.8.7	R15DialoguePOIExpression	reportid1	*
+0.8.7	R15DialoguePOIExpression	reportid2	*
+0.8.7	R15DialoguePOIExpression	reportid3	*
+0.8.7	R15DialoguePOIExpression	reportid4	*
+0.8.7	R15NetBattlePassExpression	id	*
+0.8.7	R15NetBattlePassExpression	marketinglobbyposterstarttexture	*
+0.8.7	R15NetBattlePassExpression	marketinglobbyposterupselltexture	*
+0.8.7	R15NetBattlePassExpression	marketingmenuseasonpanelstarttexture	*
+0.8.7	R15NetBattlePassExpression	marketingmenuseasonpanelupselltexture	*
+0.8.7	R15NetBattlePassExpression	type	*
+0.8.7	R15NetBattlePassExpression	uiicontexture	*
+0.8.7	R15NetBattlePassTierRewardExpression	itemid	*
+0.8.7	R15NetDestinationExpression	id	*
+0.8.7	R15NetFriendExpression	partyid	*
+0.8.7	R15NetPartyExpression	id	*
+0.8.7	R15NetPartyLobbyExpression	matchtype	*
+0.8.7	R15NetProductExpression	id	*
+0.8.7	R15NetRewardItemExpression	archivepreview	*
+0.8.7	R15NetRewardItemExpression	icontexture	*
+0.8.7	R15NetRewardItemExpression	previewtypeoverride	*
+0.8.7	R15NetStoreExpression	featuredid	*
+0.8.7	R15NetStoreExpression	featuredmarketinglobbyposterstarttexture	*
+0.8.7	R15NetStoreExpression	featuredmarketinglobbyposterupselltexture	*
+0.8.7	R15NetStoreExpression	featuredmarketingmenustorepanelstarttexture	*
+0.8.7	R15NetStoreExpression	featuredmarketingmenustorepanelupselltexture	*
+0.8.7	R15NetStoreExpression	featuredtype	*
+0.8.7	R15NetStoreExpression	id	*
+0.8.7	R15NetStoreExpression	marketinglobbyposterstarttexture	*
+0.8.7	R15NetStoreExpression	marketinglobbyposterupselltexture	*
+0.8.7	R15NetStoreExpression	marketingmenustorepanelstarttexture	*
+0.8.7	R15NetStoreExpression	marketingmenustorepanelupselltexture	*
+0.8.7	R15NetStoreExpression	type	*
+0.8.7	R15NetStoreSlotExpression	bundleicon	*
+0.8.7	R15NetUnlockRewardIdExpression	itemid	*
+0.8.7	R15PointerInteractStateExpression	currentstate	*
+0.8.7	R15PointerInteractStateExpression	prevstate	*
+0.8.7	R15UISettingsLookupExpression	namesym	*
+0.8.7	R15UISettingsLookupExpression	type	*
+0.8.7	SettingsUIFlagSettingExpression	desc.asset.name	*
+0.8.7	SettingsUIFlagSettingExpression	desc.asset.type	*
+0.8.7	SettingsUIFlagSettingExpression	desc.elementname	*
+0.8.7	SettingsUIFlagSettingExpression	desc.elementtype	*
+0.8.7	SettingsUIFlagSettingExpression	id	*
+0.8.7	SettingsUIFlagSettingExpression	name.asset.name	*
+0.8.7	SettingsUIFlagSettingExpression	name.asset.type	*
+0.8.7	SettingsUIFlagSettingExpression	name.elementname	*
+0.8.7	SettingsUIFlagSettingExpression	name.elementtype	*
+0.8.7	SettingsUIFlagSettingExpression	valuestr.asset.name	*
+0.8.7	SettingsUIFlagSettingExpression	valuestr.asset.type	*
+0.8.7	SettingsUIFlagSettingExpression	valuestr.elementname	*
+0.8.7	SettingsUIFlagSettingExpression	valuestr.elementtype	*
+0.8.7	SettingsUIStringArrayExpression	desc.asset.name	*
+0.8.7	SettingsUIStringArrayExpression	desc.asset.type	*
+0.8.7	SettingsUIStringArrayExpression	desc.elementname	*
+0.8.7	SettingsUIStringArrayExpression	desc.elementtype	*
+0.8.7	SettingsUIStringArrayExpression	id	*
+0.8.7	SettingsUIStringArrayExpression	name.asset.name	*
+0.8.7	SettingsUIStringArrayExpression	name.asset.type	*
+0.8.7	SettingsUIStringArrayExpression	name.elementname	*
+0.8.7	SettingsUIStringArrayExpression	name.elementtype	*
+0.8.7	SettingsUIStringArrayExpression	output.asset.name	*
+0.8.7	SettingsUIStringArrayExpression	output.asset.type	*
+0.8.7	SettingsUIStringArrayExpression	output.elementname	*
+0.8.7	SettingsUIStringArrayExpression	output.elementtype	*
+0.8.7	SettingsUITextEntryExpression	desc.asset.name	*
+0.8.7	SettingsUITextEntryExpression	desc.asset.type	*
+0.8.7	SettingsUITextEntryExpression	desc.elementname	*
+0.8.7	SettingsUITextEntryExpression	desc.elementtype	*
+0.8.7	SettingsUITextEntryExpression	id	*
+0.8.7	SettingsUITextEntryExpression	name.asset.name	*
+0.8.7	SettingsUITextEntryExpression	name.asset.type	*
+0.8.7	SettingsUITextEntryExpression	name.elementname	*
+0.8.7	SettingsUITextEntryExpression	name.elementtype	*
+0.8.7	EditBlackboardValueNode		actor,component,valuename,valtype,flagval,intval,realval,symbolval,actorval,stringval,axis.y,rotation.w
+0.8.7	BlackboardFlagExpression	flagval	actor,component,valuename
+0.8.7	BlackboardIntExpression	intval	actor,component,valuename
+0.8.7	BlackboardRealExpression	realval	actor,component,valuename
+0.8.7	BlackboardSymbolExpression	symbolval	actor,component,valuename
+0.8.7	BlackboardStringExpression	stringval	actor,component,valuename
+0.8.7	BitFieldSetBitNode		actor,componentname,bitname,bitindex,enable
+0.8.7	AddToListNode		actor,component,index,valtype,flagval,intval,realval,symbolval,actorval,real2val,real2val.x,real2val.y,real3val,real3val.x,real3val.y,real3val.z
+0.8.7	EditListItemNode		actor,component,index,valtype,flagval,intval,realval,symbolval,actorval,real2val,real2val.x,real2val.y,real3val,real3val.x,real3val.y,real3val.z
+0.8.7	RemoveIndexFromListNode		actor,component,index
+0.8.7	RemoveValueFromListNode		actor,component,index,valtype,flagval,intval,realval,symbolval,actorval,real2val,real2val.x,real2val.y,real3val,real3val.x,real3val.y,real3val.z
+0.8.7	ClearListNode		actor,component
+0.8.7	ListExpression	size	actor,component
+0.8.7	ListExpression	sizem1	actor,component
+0.8.7	ListExpression	maxsize	actor,component
+0.8.7	ListExpression	listtype	actor,component
+0.8.7	ListItemAtIndexExpression	flagval	actor,component,index
+0.8.7	ListItemAtIndexExpression	intval	actor,component,index
+0.8.7	ListItemAtIndexExpression	realval	actor,component,index
+0.8.7	ListItemAtIndexExpression	symbolval	actor,component,index
+0.8.7	ListItemAtIndexExpression	actorval	actor,component,index
+0.8.7	ListItemAtIndexExpression	real2val	actor,component,index
+0.8.7	ListItemAtIndexExpression	real2val.x	actor,component,index
+0.8.7	ListItemAtIndexExpression	real2val.y	actor,component,index
+0.8.7	ListItemAtIndexExpression	real3val	actor,component,index
+0.8.7	ListItemAtIndexExpression	real3val.x	actor,component,index
+0.8.7	ListItemAtIndexExpression	real3val.y	actor,component,index
+0.8.7	ListItemAtIndexExpression	real3val.z	actor,component,index
+0.8.7	EqualExpression	output	inputa,inputb
+0.8.7	secondstotime	value_out	value_in,showminutes,showseconds,showtenths,showhundredths,digital
+0.8.7	IntToStringWithOrdinalSuffix	value_out	value_in,uppercase
+0.8.7	CDSpringRealExpression	out_current	smoothtime,deltatime,current,velocity,target
+0.8.7	CDSpringRealExpression	out_velocity	smoothtime,deltatime,current,velocity,target
+0.8.7	CDSpringReal2Expression	out_current	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal2Expression	out_current.x	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal2Expression	out_current.y	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal2Expression	out_velocity	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal2Expression	out_velocity.x	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal2Expression	out_velocity.y	smoothtime,deltatime,current,current.x,current.y,velocity,velocity.x,velocity.y,target,target.x,target.y
+0.8.7	CDSpringReal3Expression	out_current	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_current.x	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_current.y	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_current.z	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_velocity	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_velocity.x	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_velocity.y	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	CDSpringReal3Expression	out_velocity.z	smoothtime,deltatime,current,current.x,current.y,current.z,velocity,velocity.x,velocity.y,velocity.z,target,target.x,target.y,target.z
+0.8.7	Real2BezierExpression	output	t,p0,p0.x,p0.y,p1,p1.x,p1.y,p2,p2.x,p2.y,p3,p3.x,p3.y,usearclength
+0.8.7	Real2BezierExpression	output.x	t,p0,p0.x,p0.y,p1,p1.x,p1.y,p2,p2.x,p2.y,p3,p3.x,p3.y,usearclength
+0.8.7	Real2BezierExpression	output.y	t,p0,p0.x,p0.y,p1,p1.x,p1.y,p2,p2.x,p2.y,p3,p3.x,p3.y,usearclength
+0.8.7	Real3ProjectOnPlaneExpression	output	vector,vector.x,vector.y,vector.z,normal,normal.x,normal.y,normal.z
+0.8.7	Real3ProjectOnPlaneExpression	output.x	vector,vector.x,vector.y,vector.z,normal,normal.x,normal.y,normal.z
+0.8.7	Real3ProjectOnPlaneExpression	output.y	vector,vector.x,vector.y,vector.z,normal,normal.x,normal.y,normal.z
+0.8.7	Real3ProjectOnPlaneExpression	output.z	vector,vector.x,vector.y,vector.z,normal,normal.x,normal.y,normal.z
+0.8.7	R15NetGameExpression	isserver	
+0.8.7	R15NetGameExpression	isdedicatedserver	
+0.8.7	R15NetGameExpression	multiplayer	
+0.8.7	R15NetGameExpression	offlinemode	
+0.8.7	R15NetGameExpression	hideui	
+0.8.7	R15NetGameExpression	locallypaused	
+0.8.7	R15NetGameExpression	matchissimulation	
+0.8.7	R15NetGameExpression	matchissocial	
+0.8.7	R15NetGameExpression	matchisarena	
+0.8.7	R15NetGameExpression	matchiscombat	
+0.8.7	R15NetGameExpression	matchisprivate	
+0.8.7	R15NetGameExpression	gametypeispayload	
+0.8.7	R15NetGameExpression	gametypeispointcapture	
+0.8.7	R15NetGameExpression	gameover	
+0.8.7	R15NetGameExpression	blueteamcount	
+0.8.7	R15NetGameExpression	orangeteamcount	
+0.8.7	R15NetGameExpression	bluebotcount	
+0.8.7	R15NetGameExpression	orangebotcount	
+0.8.7	R15NetGameExpression	numberofrealusers	
+0.8.7	R15NetGameExpression	maxteamsize	
+0.8.7	R15NetGameExpression	maxspectators	
+0.8.7	R15NetGameExpression	lastscoreteam	
+0.8.7	R15NetGameExpression	lastscorepoints	
+0.8.7	R15NetGameExpression	assistplayernameuserid	
+0.8.7	R15NetMatchExpression	gametype	
+0.8.7	R15NetMatchExpression	levelname	
+0.8.7	R15NetGameTypeNode		
+0.8.7	R15NetLobbyExpression	status	
+0.8.7	R15NetLobbyExpression	mmgametype	
+0.8.7	R15NetLobbyExpression	channelid	
+0.8.7	R15NetLobbyStatusesExpression	ingame	
+0.8.7	R15NetLobbyStatusExpression	ingame	
+0.8.7	R15NetLobbyStatusExpression	joined	
+0.8.7	R15GameSettingsExpression	enablestreamermode	
+0.8.7	R15GameSettingsExpression	voipmodeffect	
+0.8.7	R15NetBalanceQueryExpression	ioutput	filename,key,type,idef,sdef,rdef,fdef
+0.8.7	R15NetBalanceQueryExpression	soutput	filename,key,type,idef,sdef,rdef,fdef
+0.8.7	R15NetBalanceQueryExpression	routput	filename,key,type,idef,sdef,rdef,fdef
+0.8.7	R15NetBalanceQueryExpression	foutput	filename,key,type,idef,sdef,rdef,fdef
+0.8.7	R15NetLockLobbyNode		lock
+0.8.7	R15NetUnLockLobbyNode		lock
+0.8.7	R15NetResetGameNode		
+0.8.7	R15NetResetPlayerStatsNode		
+0.8.7	R15NetSendGameStatsToClientsNode		
+0.8.7	R15NetProcessPostMatchRewardsNode		
+0.8.7	R15NetReturnToLobbyNode		
+0.8.7	R15NetCancelMatchNode		
+0.8.7	R15NetSetLobbyMemberRealNode		key,val
+0.8.7	R15NetCustomizationOverrideAlignmentNode		actor,alignment,component
+0.8.7	R15NetUserExpression	valid	userid
+0.8.7	R15NetUserExpression	isplayer	userid
+0.8.7	R15NetUserExpression	isspectator	userid
+0.8.7	R15NetUserExpression	isremote	userid
+0.8.7	R15NetUserExpression	islocal	userid
+0.8.7	R15NetUserExpression	isbot	userid
+0.8.7	R15NetUserExpression	teamid	userid
+0.8.7	R15NetUserExpression	teamidx	userid
+0.8.7	R15NetUserExpression	teamslot	userid
+0.8.7	R15NetUserExpression	userslot	userid
+0.8.7	R15NetUserExpression	alignment	userid
+0.8.7	R15NetUserExpression	xplatformid	userid
+0.8.7	R15NetUserExpression	username	userid
+0.8.7	R15NetUserPlatformExpression	platform	xplatformid
+0.8.7	R15NetUserPlatformsExpression	demo	platform
+0.8.7	R15NetIsLobbyMemberExpression	output	xplatformid
+0.8.7	R15NetIsLobbyMemberExpression	userid	xplatformid
+0.8.7	R15NetLoggedInUserExpression	userid	
+0.8.7	R15NetLoggedInUserExpression	xplatformid	
+0.8.7	R15NetLocalPlayerNode		specifyactor,actor
+0.8.7	R15NetUserIdExpression	userid	
+0.8.7	R15NetPlayerHoldingUserExpression	output	arm
+0.8.7	R15NetActorToUserIdExpression	userid	actor
+0.8.7	R15NetUserIdToActorExpression	actor	userid
+0.8.7	R15NetPlayerByUserIdExpression	arena	userid
+0.8.7	R15NetPlayerByUserIdExpression	combat	userid
+0.8.7	R15NetUserPeerExpression	peer	userid
+0.8.7	R15NetUserSlotToUserIdExpression	userid	userslot
+0.8.7	R15NetUserIndexToUserIdExpression	userid	useridx
+0.8.7	R15NetUserIdToUserIndexExpression	useridx	userid
+0.8.7	R15NetTeamSlotToUserIdExpression	userid	teamid,teamslot
+0.8.7	R15NetActorLookupExpression	output	actor,anyuser,remoteuser,bot,localplayer,localbot
+0.8.7	R15NetPlayerMatchStatExpression	intval	statname,userid
+0.8.7	R15NetPlayerExpression	valid	actor
+0.8.7	R15NetPlayerExpression	stunned	actor
+0.8.7	R15NetPlayerExpression	blocking	actor
+0.8.7	R15NetPlayerExpression	combat	actor
+0.8.7	R15NetPunchExpression	blocking	actor,component
+0.8.7	R15NetTeamsExpression	team0	
+0.8.7	R15NetTeamsExpression	team1	
+0.8.7	R15NetTeamsExpression	team2	
+0.8.7	R15NetTeamsExpression	team3	
+0.8.7	R15NetTeamsExpression	team4	
+0.8.7	R15NetAlignmentsExpression	alignment0	
+0.8.7	R15NetAlignmentsExpression	alignment1	
+0.8.7	R15NetTeamAlignmentExpression	output	teamidx
+0.8.7	R15NetTeamByAlignmentExpression	output	alignment
+0.8.7	R15NetAlignmentExpression	output	actor,component,customization
+0.8.7	R15NetOnSameAlignmentExpression	output	actor,actorb,component,componentb
+0.8.7	R15NetIsOnAlignmentExpression	output	actor,team,teamselect,component
+0.8.7	R15AlignmentSwitchNode		actor,component
+0.8.7	R15NetChangeTeamNode		newteamid,userid,wait
+0.8.7	R15NetRealignTeamsNode		alignments.0,alignments.1,alignments.used,alignments.padding
+0.8.7	R15NetGameTypeExpression	social	gametype
+0.8.7	R15NetGameTypeExpression	arena	gametype
+0.8.7	R15NetGameTypeExpression	combat	gametype
+0.8.7	R15NetGameTypeExpression	pub	gametype
+0.8.7	R15NetGameTypeExpression	prv	gametype
+0.8.7	R15NetGameTypeExpression	tournament	gametype
+0.8.7	R15NetGameTypeExpression	ai	gametype
+0.8.7	R15NetGameTypeExpression	publicai	gametype
+0.8.7	R15NetGameTypeExpression	practiceai	gametype
+0.8.7	R15NetGameTypeExpression	privateai	gametype
+0.8.7	R15NetGameTypeExpression	firstmatch	gametype
+0.8.7	R15NetGameTypeExpression	npe	gametype
+0.8.7	R15NetGameTypeExpression	demo	gametype
+0.8.7	R15NetLobbyStatusExpression	idle	
+0.8.7	R15NetLobbyStatusExpression	creating	
+0.8.7	R15NetLobbyStatusExpression	creationfailed	
+0.8.7	R15NetLobbyStatusExpression	connectionfailed	
+0.8.7	R15NetLobbyStatusExpression	joininglobby	
+0.8.7	R15NetLobbyStatusExpression	lobbyjoinqueued	
+0.8.7	R15NetLobbyStatusExpression	needsupdate	
+0.8.7	R15NetLobbyStatusExpression	joinerrorbadrequest	
+0.8.7	R15NetLobbyStatusExpression	joinerrorinternal	
+0.8.7	R15NetLobbyStatusExpression	joinerrorlobbyfull	
+0.8.7	R15NetLobbyStatusExpression	joinerrorlobbyincompatible	
+0.8.7	R15NetLobbyStatusExpression	joinerrorlobbyinvalid	
+0.8.7	R15NetLobbyStatusExpression	joinerrorlobbylocked	
+0.8.7	R15NetLobbyStatusExpression	joinerrormissingentitlement	
+0.8.7	R15NetLobbyStatusExpression	joinerrorpartychange	
+0.8.7	R15NetLobbyStatusExpression	joinerrortimeout	
+0.8.7	TransformSetPositionNode		actor,space,transform,position,position.x,position.y,position.z
+0.8.7	TransformSetRotationNode		actor,actor.nodeid,mode,space,transform,pitch,yaw,roll,angle,axis,axis.x,axis.y,axis.z,rotation,rotation.x,rotation.y,rotation.z,rotation.w
+0.8.7	TransformSetScaleNode		actor,space,transform,nonuniform,scale,nuscale,nuscale.x,nuscale.y,nuscale.z
+0.8.7	TeleportNode		actor,mode,targetactor,targetpos,targetpos.x,targetpos.y,targetpos.z,targetori,targetori.x,targetori.y,targetori.z,targetrot,targetrot.x,targetrot.y,targetrot.z,targetrot.w,targettransform,targetlocator
+0.8.7	TransformSetParentNode		actorname,targetactorname,transformoffsettype,attachoffset,attachoffset.x,attachoffset.y,attachoffset.z,attachrotation,attachrotation.x,attachrotation.y,attachrotation.z,attachrotation.w,componentname,transformcomponentname,ignorephysics,parenttype,jointcomponentname,jointname,jointoffsettype,refpointcomponentname,refpointname,refpointoffsettype
+0.8.7	TransformDetachFromParentNode		actor,actor.nodeid,component,ignorephysics
+0.8.7	DistanceExpression	output	actor,targetactor,usesquaredistance,component,targetcomponent,sourcetype,targettype,sourcemodel,targetmodel,sourcejointorrefpoint,targetjointorrefpoint
+0.8.7	ActorInVolumeExpression	output	actor,volume,addvolumes_used,addvolumes_0_value,addvolumes_1_value,addvolumes_2_value,addvolumes_3_value,addvolumes_4_value,addvolumes_5_value,addvolumes_6_value,addvolumes_7_value,addvolumes_8_value,addvolumes_9_value,addvolumes_padding
+0.8.7	PointInVolumeExpression	output	volume,point,point.x,point.y,point.z
+0.8.7	R15NetUserInVolumeExpression	output	userid,volume
+0.8.7	R15NetVolumeUserInVolumeExpression	output	input,actor,component
+0.8.7	R15NetVolumeNumberOfPlayersInVolumeExpression	output	actor,component
+0.8.7	R15NetVolumeUserIdAtIndexExpression	output	actor,component,index
+0.8.7	EnableActorNode		actor,actor.nodeid,enable
+0.8.7	EnableComponentNode		actor,component,type,enable
+0.8.7	EnableScriptActorComponentNode		actor,component,type,enable
+0.8.7	EnablePlatformNode		actor,component,type,enable
+0.8.7	R15ENABLEPLATFORMNODE		actor,component,type,enable
+0.8.7	R15ENABLEBUTTONINTERACTNODE		actor,component,type,enable
+0.8.7	R15ENABLETOUCHINTERACTNODE		actor,component,type,enable
+0.8.7	EnablePhysicsNode		actor,component,type,enable
+0.8.7	EnableCollisionNode		actor,enable,dynamics,affectqueries,statics,model
+0.8.7	ActorEnabledExpression	output	actor
+0.8.7	ComponentEnabledExpression	output	actor,component,type
+0.8.7	ComponentEnabledExpression	output2	actor,component,type
+0.8.7	LevelEnabledExpression	output	levelname
+0.8.7	LevelVisibleExpression	output	levelname
+0.8.7	LevelLoadingExpression	output	levelname
+0.8.7	LevelLoadingExpression	output2	levelname
+0.8.7	LevelLoadedExpression	output	levelname
+0.8.7	LevelLoadedExpression	output2	levelname
+0.8.7	LevelEnabledExpression	output2	levelname
+0.8.7	EnableLevelNode		levelname,enable
+0.8.7	LoadLevelNode		levels.used,levels.0.levelname,levels.0.startdisabled,levels.1.levelname,levels.1.startdisabled,levels.2.levelname,levels.2.startdisabled,levels.3.levelname,levels.3.startdisabled,levels.4.levelname,levels.4.startdisabled,levels.5.levelname,levels.5.startdisabled,levels.6.levelname,levels.6.startdisabled,levels.7.levelname,levels.7.startdisabled,levels.8.levelname,levels.8.startdisabled,levels.9.levelname,levels.9.startdisabled,levels.10.levelname,levels.10.startdisabled,levels.11.levelname,levels.11.startdisabled,levels.12.levelname,levels.12.startdisabled,levels.13.levelname,levels.13.startdisabled,levels.padding,channel,waitonload,waitonactiveonly
+0.8.7	R15NetTouchInteractExpression	held	actor,component
+0.8.7	R15TouchInteractHeldExpression	output	actor,component
+0.8.7	R15NetTouchInteractExpression	ownerid	actor,component
+0.8.7	R15NetTouchInteractExpression	owneralignment	actor,component
+0.8.7	TransformExpression	hasparent	actor,component,space
+0.8.7	R15NetTouchInteractExpression	timesincelastheld	actor,component
+0.8.7	ShowLevelNode		levelname,show,recursive
+0.8.7	EnableLevelSceneSetNode		behavior,enable,exclusive,level,name,viewportmask
+0.8.7	R15EnableComponentGhostNode		actor,component,type,enable
+0.8.7	SetTwoStatePositionBehaviorNode		actor,behaviorname,componentname,elementname,immediate,on
+0.8.7	R15TouchInteractSetCantMovePlayerNode		actor,arg1,component
+0.8.7	R15EnableGrabNode		bodytype,enable,hand,reason
+0.8.7	TransformExpression	position	actor,component,space
+0.8.7	TransformExpression	position.x	actor,component,space
+0.8.7	TransformExpression	position.y	actor,component,space
+0.8.7	TransformExpression	position.z	actor,component,space
+0.8.7	TransformExpression	forward	actor,component,space
+0.8.7	TransformExpression	forward.x	actor,component,space
+0.8.7	TransformExpression	forward.y	actor,component,space
+0.8.7	TransformExpression	forward.z	actor,component,space
+0.8.7	TransformExpression	up	actor,component,space
+0.8.7	TransformExpression	up.x	actor,component,space
+0.8.7	TransformExpression	up.y	actor,component,space
+0.8.7	TransformExpression	up.z	actor,component,space
+0.8.7	TransformExpression	right	actor,component,space
+0.8.7	TransformExpression	right.x	actor,component,space
+0.8.7	TransformExpression	right.y	actor,component,space
+0.8.7	TransformExpression	right.z	actor,component,space
+0.8.7	TransformExpression	scale	actor,component,space
+0.8.7	TransformExpression	scale.x	actor,component,space
+0.8.7	TransformExpression	scale.y	actor,component,space
+0.8.7	TransformExpression	scale.z	actor,component,space
+0.8.7	TransformExpression	rotation	actor,component,space
+0.8.7	TransformExpression	rotation.x	actor,component,space
+0.8.7	TransformExpression	rotation.y	actor,component,space
+0.8.7	TransformExpression	rotation.z	actor,component,space
+0.8.7	TransformExpression	rotation.w	actor,component,space
+0.8.7	RotationToEulerExpression	euler	rotation,rotation.x,rotation.y,rotation.z,rotation.w
+0.8.7	RotationToEulerExpression	euler.x	rotation,rotation.x,rotation.y,rotation.z,rotation.w
+0.8.7	RotationToEulerExpression	euler.y	rotation,rotation.x,rotation.y,rotation.z,rotation.w
+0.8.7	RotationToEulerExpression	euler.z	rotation,rotation.x,rotation.y,rotation.z,rotation.w
+0.8.7	BuildRotationExpression	rotation	forward,forward.x,forward.y,forward.z,up,up.x,up.y,up.z
+0.8.7	BuildRotationExpression	rotation.x	forward,forward.x,forward.y,forward.z,up,up.x,up.y,up.z
+0.8.7	BuildRotationExpression	rotation.y	forward,forward.x,forward.y,forward.z,up,up.x,up.y,up.z
+0.8.7	BuildRotationExpression	rotation.z	forward,forward.x,forward.y,forward.z,up,up.x,up.y,up.z
+0.8.7	BuildRotationExpression	rotation.w	forward,forward.x,forward.y,forward.z,up,up.x,up.y,up.z
+0.8.7	RotationFromAngleAxisExpression	rotation	angle,axis,axis.x,axis.y,axis.z
+0.8.7	RotationFromAngleAxisExpression	rotation.x	angle,axis,axis.x,axis.y,axis.z
+0.8.7	RotationFromAngleAxisExpression	rotation.y	angle,axis,axis.x,axis.y,axis.z
+0.8.7	RotationFromAngleAxisExpression	rotation.z	angle,axis,axis.x,axis.y,axis.z
+0.8.7	RotationFromAngleAxisExpression	rotation.w	angle,axis,axis.x,axis.y,axis.z
+0.8.7	RotationStepToTargetExpression	result	in,in.x,in.y,in.z,in.w,target,target.x,target.y,target.z,target.w,step
+0.8.7	RotationStepToTargetExpression	result.x	in,in.x,in.y,in.z,in.w,target,target.x,target.y,target.z,target.w,step
+0.8.7	RotationStepToTargetExpression	result.y	in,in.x,in.y,in.z,in.w,target,target.x,target.y,target.z,target.w,step
+0.8.7	RotationStepToTargetExpression	result.z	in,in.x,in.y,in.z,in.w,target,target.x,target.y,target.z,target.w,step
+0.8.7	RotationStepToTargetExpression	result.w	in,in.x,in.y,in.z,in.w,target,target.x,target.y,target.z,target.w,step
+0.8.7	Real3LocalToWorldExpression	output	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3LocalToWorldExpression	output.x	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3LocalToWorldExpression	output.y	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3LocalToWorldExpression	output.z	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3WorldToLocalExpression	output	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3WorldToLocalExpression	output.x	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3WorldToLocalExpression	output.y	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	Real3WorldToLocalExpression	output.z	actor,actor.nodeid,component,offset,offset.x,offset.y,offset.z
+0.8.7	R15SetFrisbeeVelocityNode		actor,component,arg1,arg1.x,arg1.y,arg1.z,arg2,arg2.x,arg2.y,arg2.z
+0.8.7	PhysicsSetWorldVelocityNode		actor,component,allownonintegrating,velocity,velocity.x,velocity.y,velocity.z
+0.8.7	PhysicsSetLocalVelocityNode		actor,component,allownonintegrating,velocity,velocity.x,velocity.y,velocity.z
+0.8.7	PhysicsSetWorldAngularVelocityNode		actorname,component,allownonintegrating,useradians,angle,axis,axis.x,axis.y,axis.z
+0.8.7	PhysicsSetLocalAngularVelocityNode		actorname,component,allownonintegrating,useradians,angle,axis,axis.x,axis.y,axis.z
+0.8.7	R15NetTransferOwnershipNode		actorname,componentname,toownerid
+0.8.7	R15NetResetTimeSinceHeldNode		actorname,componentname
+0.8.7	R15HeldObjectActorNodeIdExpression	actornodeid	playeractor,armidx
+0.8.7	R15IsPlayerGrabbingActorExpression	output	actor,arm
+0.8.7	R15ButtonInteractExpression	maxpressdistancepercent	actor,component
+0.8.7	R15ButtonInteractExpression	requiredpressdistancepercent	actor,component
+0.8.7	R15ButtonInteractExpression	pressingarm	actor,component
+0.8.7	R15ButtonInteractSetLockedDownNode		actor,arg1,component
+0.8.7	R15NetChangeGrabbableNode		actor,component,enable,targetbodies,bodytargets.used,bodytargets.padding,bodytargets.0,bodytargets.1,bodytargets.2,bodytargets.3,bodytargets.4,bodytargets.5,bodytargets.6,bodytargets.7,bodytargets.8,bodytargets.9,bodytargets.10,bodytargets.11,bodytargets.12,bodytargets.13,bodytargets.14,bodytargets.15
+0.8.7	R15ForceHoldReleaseNode		hand,allowregrab
+0.8.7	SetPhysicsPriorityNode		actor,component,priority
+0.8.7	R15SetFrisbeeSlowOnGrabNode		actor,arg1,component
+0.8.7	R15FrisbeeSetLightIntensityNode		actor,arg1,component
+0.8.7	R15FrisbeeSetLightColorNode		actor,component,arg1,arg1.x,arg1.y,arg1.z
+0.8.7	EnableIntegrationNode		actor,enable
+0.8.7	R15NetPooledActorGenerateIdExpression	output	gamespace
+0.8.7	R15NetPooledActorGamespaceExpression	output	nodeid
+0.8.7	R15NetPooledActorCustomParamNode		id,key,type,flagparam,intparam,symbolparam,realparam,vec3param,vec3param.x,vec3param.y,vec3param.z,vec4param.x,vec4param.y,vec4param.z,vec4param.w,gamespace
+0.8.7	R15NetPooledActorCreateNode		createnodeid,gamespace,id,owner,orient,orient.x,orient.y,orient.z,pos,pos.x,pos.y,pos.z,unasked
+0.8.7	R15NetPooledActorDestroyNode		actorname,componentname
+0.8.7	PhysicsExpression	linearvelocity	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	linearvelocity.x	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	linearvelocity.y	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	linearvelocity.z	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	angularvelocity	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	angularvelocity.x	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	angularvelocity.y	actor,component,space,tfcomponent,angvelrep
+0.8.7	PhysicsExpression	angularvelocity.z	actor,component,space,tfcomponent,angvelrep
+0.8.7	R15ButtonInteractExpression	notpressedpos	actor,component
+0.8.7	R15ButtonInteractExpression	notpressedpos.x	actor,component
+0.8.7	R15ButtonInteractExpression	notpressedpos.y	actor,component
+0.8.7	R15ButtonInteractExpression	notpressedpos.z	actor,component
+0.8.7	R15FrisbeeExpression	positionscored	actorname
+0.8.7	R15FrisbeeExpression	positionscored.x	actorname
+0.8.7	R15FrisbeeExpression	positionscored.y	actorname
+0.8.7	R15FrisbeeExpression	positionscored.z	actorname
+0.8.7	R15FrisbeeExpression	spawnposition	actorname
+0.8.7	R15FrisbeeExpression	spawnposition.x	actorname
+0.8.7	R15FrisbeeExpression	spawnposition.y	actorname
+0.8.7	R15FrisbeeExpression	spawnposition.z	actorname
+0.8.7	R15CurrentHealthExpression	output	actor,component
+0.8.7	R15MaxHealthExpression	output	actor,component
+0.8.7	R15CurrentShieldExpression	output	actor,component
+0.8.7	R15MaxShieldExpression	output	actor,component
+0.8.7	R15NetDamageableIsDeadExpression	output	actor,component
+0.8.7	R15NetDamageableLastHitShooterExpression	output	actor,component
+0.8.7	R15NetDamageableDequeueLocalHitInfoExpression	index	actor,component
+0.8.7	R15NetDamageableLocalHitInfoExpression	damage	actor,component,index
+0.8.7	R15NetDamageableLocalHitInfoExpression	killed	actor,component,index
+0.8.7	R15NetDamageableLocalHitInfoExpression	position	actor,component,index
+0.8.7	R15NetDamageableSetCurrentHealthNode		actor,arg1,component
+0.8.7	R15DamageableRespawnNode		actorname,componentname,hold
+0.8.7	R15NetPunchEnablePunchingNode		actor,arg1,component
+0.8.7	R15NetPunchEnableBlockingNode		actor,arg1,component
+0.8.7	R15NetPunchableStunNode		actor,stunlength,stunner,componentname
+0.8.7	R15NetPlayerEquipmentWeaponSlotExpression	output	actor,component
+0.8.7	R15NetPlayerEquipmentAbilitySlotExpression	output	actor,component
+0.8.7	R15NetPlayerEquipmentGrenadeSlotExpression	output	actor,component
+0.8.7	R15NetPlayerEquipmentWeaponArmExpression	output	actor,component
+0.8.7	R15NetPlayerEquipmentLookupExpression	item	actor,component,type
+0.8.7	R15NetPlayerEquipmentLookupFromUserIDExpression	item	type,userid
+0.8.7	R15NetPlayerEquipmentLookupFromUserIDExpression	arm	type,userid
+0.8.7	R15NetPlayerSetEquipmentNode		actor,componentname,item,type
+0.8.7	R15NetPlayerEquipmentSetWeaponSlotNode		actor,arg1,component
+0.8.7	R15NetPlayerEquipmentSetAbilitySlotNode		actor,arg1,component
+0.8.7	R15NetPlayerEquipmentSetGrenadeSlotNode		actor,arg1,component
+0.8.7	R15NetPlayerEquipmentSetWeaponArmNode		actor,arg1,component
+0.8.7	R15NetExplosionSetNearDamageRadiusNode		actor,arg1,component
+0.8.7	R15NetExplosionSetFarDamageRadiusNode		actor,arg1,component
+0.8.7	R15NetExplosionSetNearDamageNode		actor,arg1,component
+0.8.7	R15NetExplosionSetFarDamageNode		actor,arg1,component
+0.8.7	R15NetExplosionSetUseOcclusionNode		actor,arg1,component
+0.8.7	R15NetExplosionSetOwnerDamageModifierNode		actor,arg1,component
+0.8.7	R15NetActivateExplosionNode		actor,arg1,component,arg2,arg3,arg3.x,arg3.y,arg3.z
+0.8.7	R15NetQueryExplosionNode		actor,component
+0.8.7	R15NetExplosionExpression	neardamageradius	actor,component
+0.8.7	R15NetExplosionExpression	targetcount	actor,component
+0.8.7	R15NetFlagEnableScoring		actor,arg1,component
+0.8.7	R15NetFlagBaseEnableScoring		actor,component
+0.8.7	R15NetSelfGoalExpression	frisbeeinowngoal	actor,component
+0.8.7	R15NetSelfGoalExpression	selfgoalenabled	actor,component
+0.8.7	R15NetSelfGoalExpression	selfgoalscored	actor,component
+0.8.7	R15NetTopAwardsCountExpression	count	
+0.8.7	R15NetTopAwardExpression	name	index
+0.8.7	R15NetTopAwardExpression	stat	index
+0.8.7	R15NetTopAwardExpression	playername	index
+0.8.7	R15NetTopAwardExpression	statval	index
+0.8.7	R15NetTopAwardExpression	teamid	index
+0.8.7	R15NetTopAwardExpression	userid	index
+0.8.7	R15NetCaptureVolumePossessionExpression	output	actor,component
+0.8.7	R15NetCaptureVolumeNumClaimsExpression	output	actor,component,alignment
+0.8.7	R15NetCaptureVolumeAlignmentConversionTimeExpression	output	actor,component,alignment
+0.8.7	R15NetCaptureVolumeLockNode		actor,component
+0.8.7	R15NetCaptureVolumeUnlockNode		actor,component
+0.8.7	R15NetCaptureVolumeResetNode		actor,component
+0.8.7	R15NetCaptureVolumeSetConversionTimeNode		actor,component,arg1
+0.8.7	R15NetCaptureVolumeSetPossesionNode		actor,component,possession
+0.8.7	R15NetPayloadDistAlongTrackExpression	output	actor,component
+0.8.7	R15NetPayloadClaimStateExpression	output	actor,component
+0.8.7	R15NetPayloadNumAttackersClaimingExpression	output	actor,component
+0.8.7	R15NetPayloadNumDefendersClaimingExpression	output	actor,component
+0.8.7	R15NetPayloadCurrentDirectionExpression	output	actor,component
+0.8.7	R15NetPayloadDirectionMovementStateExpression	output	actor,component
+0.8.7	R15NetPayloadIsAutodriveExpression	output	actor,component
+0.8.7	R15NetPayloadIsPausedExpression	output	actor,component
+0.8.7	R15NetPayloadLockedExpression	output	actor,component
+0.8.7	R15NetPayloadSetPausedNode		actor,component,arg1
+0.8.7	R15NetPayloadSetLockedNode		actor,component,arg1
+0.8.7	R15NetPayloadSetIrreversibleNode		actor,component,arg1
+0.8.7	R15NetPayloadSetMaxMPSNode		actor,component,arg1
+0.8.7	R15NetPayloadResetMaxMPSNode		actor,component
+0.8.7	R15NetPayloadSetSpoofedAttackersNode		actor,component,arg1
+0.8.7	R15NetPayloadSetSpoofedDefendersNode		actor,component,arg1
+0.8.7	R15NetPayloadSetAutoDriveNode		actor,component,arg1,arg2
+0.8.7	R15NetPayloadResetToStartNode		actor,component
+0.8.7	R15TrackPointDistanceAlongTrackExpression	output	actor,component
+0.8.7	R15TrackPointTrackLengthExpression	output	actor,component
+0.8.7	R15NetLobbyOwnerIntExpression	output	key,defval
+0.8.7	R15NetLobbyOwnerIntExpression	exists	key,defval
+0.8.7	R15NetLobbyOwnerRealExpression	output	key,defval
+0.8.7	R15NetLobbyOwnerRealExpression	exists	key,defval
+0.8.7	R15NetSetLobbyOwnerIntNode		key,val
+0.8.7	R15NetSetLobbyOwnerRealNode		key,val
+0.8.7	R15NetDamageableHealNode		actor,component,healamt,healer
+0.8.7	R15NetDamageableSetCurrentShieldNode		actor,arg1,component
+0.8.7	R15NetDamageableDealDamageNode		actor,bodypart,componentname,damageamount,damagesource
+0.8.7	R15NetPunchableRemoveStunNode		actor,component
+0.8.7	R15NetEnableFriendlyFireNode		enable
+0.8.7	RemoveTagNode		actorname,componentname,tag
+0.8.7	R15NetDamageableExpression	currenthealth	actor,component
+0.8.7	R15NetDamageableExpression	currentshield	actor,component
+0.8.7	R15NetDamageableExpression	maxhealth	actor,component
+0.8.7	R15NetDamageableExpression	maxshield	actor,component
+0.8.7	R15NetDamageableExpression	dead	actor,component
+0.8.7	R15NetTeamCountExpression	teamcount	teamid
+0.8.7	R15NetTeamExpression	teamcount	teamid
+0.8.7	R15NetTeamExpression	teamalignment	teamid
+0.8.7	R15NetTeamIndexToUserIdExpression	userid	teamid,teamidx
+0.8.7	R15NetPlayerExpression	headpos	actor
+0.8.7	R15NetPlayerExpression	headpos.x	actor
+0.8.7	R15NetPlayerExpression	headpos.y	actor
+0.8.7	R15NetPlayerExpression	headpos.z	actor
+0.8.7	R15NetPlayerExpression	velocity	actor
+0.8.7	R15NetPlayerExpression	velocity.x	actor
+0.8.7	R15NetPlayerExpression	velocity.y	actor
+0.8.7	R15NetPlayerExpression	velocity.z	actor

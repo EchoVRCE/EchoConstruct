@@ -1,0 +1,30 @@
+# S3 P3: the palette category of a node type the docs do not place by hand. Each rule lists words; a type's
+# registered name is split into words at case changes ("R15NetIsServerNode" -> r15 net is server node) and the
+# first rule, top to bottom, with a matching word wins. A word ending in * matches any name word it starts.
+# r15 and net are no rule's words: nearly every game class carries them, so the type's other words decide.
+# A category "Parent/Child" is a sub-category of Parent in the Node Library.
+# No match is Other. Intrinsics keep their Add menu group. node_palette_tests holds Multiplayer to 25% of the
+# palette and Other to 5%.
+rule	category	words
+debug	Debug	debug,print,log,assert,draw*,unit,test,breakpoint
+variables	Variables	variable,variables,var,localvar*,blackboard,json
+events	Events	event,events,signal,message,listener,broadcast,trigger*
+team_player	Players and Teams	team,teams,player,players,user,avatar,hand,hands,headset,controller,body,arm,arms,loadout,emote*,voip,mute*,squelch*,bot,ai,heraldry,face,facing
+vr	Players and Teams/VR and input	vr,tracker,tracking,touch,calibrate,recalibrate,rumble,ik,focus,dampen*,dampening
+match_score	Match and Score	score,scores,match,round,game,gametype,stat,stats,goal,disc,arena,combat,lobby,social,checkpoint,tutorial,tutorials,objective,objectives,capture,payload,respawn,spawn*,frisbee,award,ironman,iron
+combat	Match and Score/Combat	damage*,damageable,heal*,health,kill*,explosion*,bullet*,aim,punch*,punchable,stun,invulnerable,die,radiation*,shields,regen*,magazine*,pouch,scanner,sensor,tether,cooldown,ability
+multiplayer	Multiplayer	server,client,host,dedicated,session,online,replicate*,matchmaking,party,friend*,platform,purchase*,store,product,products,iap,battle,pass,tier,currency,balance,reward*,unlocks,xp,matchmaker,peer,presence,users,profile,metrics,login,multiplayer,tournament,invite*,ping,network*,tcp,ban,versions,download,package,document,ghost,alignment*,destination*,quit,penalty,customization,bundle,groups,permission,config,personal,shared,space,rich,human,met,acknowledgement,reconcile,hack,ownership
+time	Time	delay,timer,time,clock,wait,tick,duration,timeline,frame,secondstotime,unixtime
+audio	Audio	audio,sound,sounds,music,wwise,sfx,voice,dialogue,speaker,vo,dialoguechoices,rtpc,cue,sound2d
+ui	UI	ui,menu,button,hud,widget,screen,panel,slider,label,text*,font,alpha,tooltip,cursor,keyboard,pointer,laser,highlight*,page,page2,scrollable,scroll*,canvas,element,billboard,subtitle,banner,tip,tips,icon,viewport,hyperlink,poi,report,reports,progress
+visuals	Visuals	model,mesh,material,light,lights,particle*,vfx,effect*,fx,color,colour,visible,visibility,show,hide,anim*,decal,shader,render*,camera,fade,glow,emissive,texture,sprite,haptic*,flash*,cubemap,fog,sky*,post*,bloom,tint,outline,fsfx,blend*,blender,lod,gfx,lerpcolor,shape
+physics	Physics	physics,rigid*,force,impulse,velocity,collision,collider,gravity,mass,raycast,ray,overlap,volume,constraint,joint,grab*,throw*,boost*,thrust*,brake*,drag,intersection,atmosphere,stuck,cut*,cuttable,sticky,box,sphere
+transform	Transform	transform,position,rotation,rotate,scale,teleport,move*,translate,orient*,matrix,quat*,attach*,parent,offset,pose,look*,align,follow,path*,spline,waypoint*,location,direction,forward,up,right,left,above,below,behind,world,center,spherical,cartesian,coordinates,rocket
+compare	Compare	equal,equals,greater,less,compare*,condition,between,approximately,nearly,same
+logic	Logic	and,or,not,xor,bool,boolean,branch,switch,gate,toggle,flip,select,if,any,all,none
+text	Text	string,strings,tostring,concat*,substring,format,append,char*,name,names,localize*,locale,language,realtostring,stringtosymbol,inttosymbol,actortosymbol,symboltoactor,symbol,symbols,rename
+math	Math	add,subtract,multiply,divide,mod,modulo,abs,min,max,clamp,lerp,sin,cos,tan,sqrt,random,real,real2,real3,real4,int,integer,integers,float,floor,ceil,vector,normalize,dot,cross,length,distance,remap*,power,pow,negate,sign,average,sum,count,increment,decrement,inverse,interpolate,smooth*,curve,range,angle,radius,realexpblend,factor,scaling
+objects	Objects	actor,actors,component,components,entity,object,objects,destroy,enable,disable,enabled,instance,prefab,alias,owner,child*,ref,reference,item*,prop*,door,pickup,weapon*,gun,grenade,shield,ball,region,zone,area,point,points,marker,tool,socket,plug,linked,junction,holo*,interact*,battery,flag,tag,target*
+levels	Levels	level,levels,load*,loading,loaded,resource,scene,layer,channel,save*,slot,mask,settings,autosave,pause,resume
+scripts	Scripts	script,scripts,subscript,external,output,input,binding,sync,screenplay,mission,sequence,state,transition*,run,running,stop,bind
+data	Variables/Data	list,bit,field,value,index,clear,insert,remove,edit,exists,current,active,status,query,type,id

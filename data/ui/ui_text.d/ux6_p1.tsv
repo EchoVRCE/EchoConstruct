@@ -1,0 +1,85 @@
+# The new layout: the map's button bar and the shared bar parts. key<TAB>text[<TAB>shortcut]
+bar.more	The buttons that don't fit here.
+bar.map.select	Select: click or draw a box to pick things, with no arrows in the way.
+bar.map.move	Move: drag an arrow to move what you picked.
+bar.map.rotate	Rotate: drag a ring to turn what you picked.
+bar.map.scale	Scale: drag a handle to make what you picked bigger or smaller.
+bar.map.snap	How far things move and turn in one step.
+bar.map.snap.turn	Off, objects turn one degree at a time.
+bar.map.snap.surface	New objects tilt to match the surface you put them on.
+bar.map.snap.random_turn	Each new prop faces another way. For rocks, crates and plants that shouldn't look alike.
+bar.map.snap.random_size	Each new prop is a little bigger or smaller than the last.
+bar.map.duplicate	Makes a copy of what you picked.
+bar.map.delete	Removes what you picked. Undo brings it back.
+bar.map.arrange	Folders, lining up, spacing and dropping to the floor.
+bar.map.arrange.spread	The same distance between each, from the first to the last.
+bar.map.arrange.replace	The others get the model of the one you picked last. They stay where they are.
+view.options.zone_handles	Drag the sides of any box zone, without selecting it first.
+view.options.script_buttons	Shows or hides the buttons a script puts in place when the match starts.
+bar.map.arrange.grid	Moves each object to the nearest step set under Snap.
+bar.map.arrange.row	Copies side by side. You see them in the map before you make them.
+bar.map.arrange.mirror	A copy for the other side of the map.
+bar.map.arrange.scatter	Copies spread at random over the floor around it.
+row.count	Along X, Y and Z. The original counts as one.
+row.gap	Less than zero puts the copies on the other side of it.
+mirror.how	A turned copy fits maps where the two sides face each other.
+mirror.swap_teams	A blue spawn or goal becomes an orange one, and the other way round.
+scatter.within	How far from what you picked they may land.
+bar.map.more	Hide, lock, copy, select and other tools.
+bar.map.more.hide_others	Choose it again to bring everything back.
+bar.map.more.lock	A locked object can't be moved or picked by a click in the map.
+bar.map.more.opposite	Picks everything that isn't picked now.
+bar.map.more.piece	Saves what you picked, so you can use it again. Find it under Mine in the Library.
+bar.map.more.save_model	Writes a .glb file for Blender, with the object at the middle.
+bar.map.more.save_model_place	The same file, with each object at its place, turn and size in the map. For several that belong together.
+bar.map.more.save_model_whole	One .glb file with what you picked and everything that moves with it, each part where it belongs.
+bar.map.more.measure	Click two points in the map to see how far apart they are.
+title.file	New, open, save, versions, settings and help.
+title.window	Bigger work areas: materials, scripts, screens, the log and more. They float, or stand beside the map.
+tool.own_window	Opens this in a window of its own, with more room.
+tool.screens_page	Opens this screen as a page beside the map, where you can move, add and restyle what is on it.
+tool.to_main	Back to the main screen, with all its room.
+tool.show_all	Every section and small fold starts open. You can still close each one.
+tool.reset	Closes the windows and puts Scene, Details and the Library back.
+title.log	What the editor, the loader and the game said, with search. It stays open while you work.
+title.assistant	Shows what the connected AI assistant may do and what it did.
+title.save	Saves the map.
+title.undo	Takes back the last thing you did.
+title.undo_steps	The last things you did. Click one to go back to before it.
+title.redo	Does again what you took back.
+title.play	Makes the map and starts it in the game.
+title.stop	Stops making the map, or closes the game.
+title.play_menu	Other ways to play.
+title.export	Makes the map file for the game, for PC, Quest or both.
+title.problems	Shows what is wrong and how to fix it.
+title.cost	How heavy the map is. More than 100% is too much. Click to see what makes it heavy.
+view.camera	Look from another side, go to what you picked, or save a place.
+view.camera.eyes	Puts you where a player starts, as tall as a player.
+view.camera.save	Keeps this view of the map, so you can come back to it.
+view.options	Choose what you see in the map. The map itself doesn't change.
+view.options.in_game	Hides everything players don't see.
+view.options.other_icons	Icons for zones, cameras, effects, scripts, screens and the rest.
+view.options.icons_further	Icons stay visible at twice the distance.
+view.options.speed	How long the editor takes to draw the map, and how many triangles it draws. Shown at the bottom left.
+why.export.fixed_name	A map in place of a game level needs that level's file name.
+why.model.no_lights	This model's file has no lights.
+why.script.no_values	This script has no values.
+why.script.nothing_copied	Right-click a script and copy its values first.
+why.script.other_values	The script you copied from has none of these values.
+level_rules.select_spawns	Picks all of this team's spawn points in the map.
+view.options.icons	Shows an icon for everything, however far away. Off: only spawn points, goals, zones, sounds and your own things that are near and not behind a wall.
+view.options.zones	Shows every zone in the map and its lighting areas. Off: only the zone you select.
+view.options.cubes	A cube where an object has no model of its own, such as a script or a marker.
+view.options.outer_box	A box around everything in the map.
+view.options.dim_levels	Makes other levels that load with this one darker and grey, so your own map stands out.
+view.options.everything	Shows objects that are in the map but never drawn in the game.
+view.options.solid	Colors what players and the disc bump into.
+view.options.grab	Colors what players can hold on to.
+view.options.unfinished	Marks what changed since the lighting was finished.
+view.options.culled	Dims what the game leaves out when a player stands here.
+view.options.symmetry	Marks what is different between the two halves of the map.
+view.options.quest_dots	A dot on what Quest handles its own way in the Library. Point at one to read how.
+view.options.ghost	Shows a player-sized shape under the mouse.
+view.options.overlap	Bright spots are drawn many times and can slow the game down.
+view.options.finished_only	Hides lights whose lighting isn't finished yet.
+view.options.reset	Puts Scene, Details and the Library back and closes the other windows.

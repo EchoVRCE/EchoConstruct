@@ -1,0 +1,94 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	InsertIntoListNode	200	0
+lit	2	actor	2	ffffffffffffffff	\0
+lit	2	actorval	7	0	\0
+lit	2	component	2	ffffffffffffffff	\0
+lit	2	flagval	4	1	\0
+lit	2	index	0	1	\0
+lit	2	intval	0	1	\0
+lit	2	real2val.x	1	3f800000	\0
+lit	2	real2val.y	1	3f800000	\0
+lit	2	real3val.x	1	3f800000	\0
+lit	2	real3val.y	1	3f800000	\0
+lit	2	real3val.z	1	3f800000	\0
+lit	2	realval	1	3f800000	\0
+lit	2	symbolval	2	ffffffffffffffff	\0
+lit	2	valtype	2	ffffffffffffffff	\0
+node	3	OutputTaggedActorsToListNode	400	0
+lit	3	actor	7	0	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	tag	2	ffffffffffffffff	\0
+node	4	RxSetInvulnerableNode	600	0
+lit	4	actor	2	ffffffffffffffff	\0
+lit	4	health	2	ffffffffffffffff	\0
+lit	4	invulnerable	4	1	\0
+node	5	RxSetMinimumHealthNode	800	0
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	enable	4	1	\0
+lit	5	health	2	ffffffffffffffff	\0
+lit	5	minhealth	1	3f800000	\0
+node	6	RxHealNode	1000	0
+lit	6	actor	2	ffffffffffffffff	\0
+lit	6	amount	1	3f800000	\0
+lit	6	health	2	ffffffffffffffff	\0
+node	7	RxRespawnNode	1200	0
+lit	7	actor	2	ffffffffffffffff	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	RxSetNeverDieNode	1400	0
+lit	8	actor	2	ffffffffffffffff	\0
+lit	8	health	2	ffffffffffffffff	\0
+lit	8	neverdie	4	1	\0
+node	9	ApplyRigidImpulseNode	1600	0
+lit	9	actor	2	ffffffffffffffff	\0
+lit	9	arg1.x	1	3f800000	\0
+lit	9	arg1.y	1	3f800000	\0
+lit	9	arg1.z	1	3f800000	\0
+lit	9	arg2.x	1	3f800000	\0
+lit	9	arg2.y	1	3f800000	\0
+lit	9	arg2.z	1	3f800000	\0
+lit	9	component	2	ffffffffffffffff	\0
+node	10	ApplyRigidImpulseVectorNode	1800	0
+lit	10	actor	7	0	\0
+lit	10	componentname	2	ffffffffffffffff	\0
+lit	10	impulse.x	1	3f800000	\0
+lit	10	impulse.y	1	3f800000	\0
+lit	10	impulse.z	1	3f800000	\0
+lit	10	position.x	1	3f800000	\0
+lit	10	position.y	1	3f800000	\0
+lit	10	position.z	1	3f800000	\0
+node	11	R15ApplyVelocityTowardPlayerNode	2000	0
+lit	11	actorname	2	ffffffffffffffff	\0
+lit	11	duration	1	3f800000	\0
+node	12	R15NetSetLobbyMemberFlagNode	2200	0
+lit	12	val	4	1	\0
+node	13	R15NetSetLobbyMemberIntNode	2400	0
+lit	13	val	0	1	\0
+node	14	R15NetSetLobbyMemberStringNode	2600	0
+node	15	R15NetSetLobbyMemberSymbolNode	2800	0
+lit	15	val	2	ffffffffffffffff	\0
+node	16	R15NetSetLobbyOwnerFlagNode	3000	0
+lit	16	val	4	1	\0
+node	17	R15NetSetLobbyOwnerRealNode	3200	0
+lit	17	val	1	3f800000	\0
+node	18	R15NetSetLobbyOwnerStringNode	3400	0
+node	19	R15NetSetLobbyOwnerSymbolNode	3600	0
+lit	19	val	2	ffffffffffffffff	\0
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15
+link	15	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	19

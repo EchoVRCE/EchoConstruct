@@ -1,0 +1,26 @@
+# FW-VOLUMES (FEATURES_MASTER_DESIGN 2.2): every kind of volume. Parsed by volumes::parse_volume_kinds; refusals are
+# VOLKIND.DATA.* with volume_kinds.tsv:<line>. The evidence cells are flip-only after T5 (5.5): the design only.
+# key: [a-z0-9_]+, unique. base: component | scripted | route | path. component: the CR type with its suffix
+# (component and scripted rows). starter: a starters.tsv key (scripted and path rows); on a route row it names the
+# route (reverb_zone | culling_zone | land_zone_arena | land_zone_combat | capture_point). shapes: box | sphere |
+# box_or_sphere | none. half_size: x,y,z metres. defaults: field=value;... set on a scratch component, or - .
+# evidence: V | R | A. ingame: the IG-FW id that checks it, or - . why: one sentence on what it does; for a row not
+# offered it is the reason shown on the greyed row.
+key	label	icon	base	component	starter	shapes	half_size	defaults	evidence	ingame	why
+trigger	Trigger zone	box	component	CEventCRWin10	-	box_or_sphere	2,1.5,2	-	V	-	A box or sphere that sends an event when a player goes in or comes out; scripts listen to it.
+kill	Kill zone	skull	component	CR15KillVolCRWin10	-	box	4,2,4	dps=100	V	-	Players inside it take damage until they leave or die.
+out_of_bounds_respawn	Respawn zone	skull	component	CR15KillVolCRWin10	-	box	8,4,8	dps=1000	R	IG-FW-06	A player who goes in dies at once and starts again. Put it around the map.
+out_of_bounds_return	Send-back zone	undo	scripted	CEventCRWin10	fw_return_zone	box	8,4,8	-	R	IG-FW-04	Players who go in are moved to the point you pick.
+disc_reset	Disc reset zone	disc	scripted	CEventCRWin10	fw_disc_reset	box	8,4,8	-	R	IG-FW-05	When the disc goes in, it is put back at the centre and stopped.
+object_gravity	Gravity for the disc and props	arrow-down	scripted	CEventCRWin10	fw_object_gravity	box	4,4,4	-	R	IG-FW-13	Pulls the disc or a prop you pick while it is inside.
+push	Push zone	wind	scripted	CEventCRWin10	gravity_zone	box	2,1.5,2	-	R	IG-FW-14	Pushes players who are inside in the direction you set.
+push_path	Push path	route	path	CEventCRWin10	gravity_zone	box	2,1.5,1.5	-	R	IG-FW-15	Pushes players along the points you pick.
+checkpoint	Checkpoint	flag-triangle-right	component	CCheckpointCRWin10	-	box	2,2,2	-	V	-	A checkpoint copied from a stock level's checkpoint.
+checkpoint_scratch	Checkpoint (new, not copied)	flag-triangle-right	component	CCheckpointCRWin10	-	box	2,2,2	-	R	IG-FW-25	A checkpoint made from scratch, for maps whose stock levels have none to copy.
+capture	Capture point	flag	route	-	capture_point	none	2,2,2	-	V	-	The combat capture point, placed from its kit.
+reverb_zone	Reverb zone	waves	route	-	reverb_zone	none	2,2,2	-	V	-	Sounds inside it echo as the zone's room does.
+culling_zone	Visibility zone	scan-eye	route	-	culling_zone	none	2,2,2	-	V	-	Objects outside it are not drawn while the player is inside.
+land_zone_arena	Land zone (arena)	plane-landing	route	-	land_zone_arena	none	2,1.5,2	-	V	-	A player who goes in gets the body for arena maps.
+land_zone_combat	Land zone (combat)	plane-landing	route	-	land_zone_combat	none	2,1.5,2	-	V	-	A player who goes in gets the body for combat maps.
+# player_gravity's R evidence (FWR-24.1): research PROBE.md Q1, stock mp_combat_player_misc reads R15PlayerExpression.velocity and writes R15SetPlayerVelocityNode.
+player_gravity	Gravity for players	arrow-down	scripted	CEventCRWin10	fw_player_gravity	box	4,4,4	-	R	IG-FW-27	Pulls players who are inside down, or up.

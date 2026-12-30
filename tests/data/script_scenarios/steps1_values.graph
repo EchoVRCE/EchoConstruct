@@ -1,0 +1,127 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	RxHealNode	200	0
+lit	2	actor	2	ffffffffffffffff	\0
+lit	2	health	2	ffffffffffffffff	\0
+node	3	ApplyRigidImpulseVectorNode	400	0
+lit	3	actor	7	0	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	impulse.x	1	3f800000	\0
+lit	3	impulse.y	1	3f800000	\0
+lit	3	impulse.z	1	3f800000	\0
+node	4	R15NetServerTimeExpression	600	200
+node	5	R15NetServerTimeSubExpression	800	200
+node	6	SelectRealExpression	1000	200
+lit	6	symbolarray_12_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_14_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_15_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_10_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_11_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_3_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_6_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_13_value	2	ffffffffffffffff	\0
+lit	6	symbolinput	2	ffffffffffffffff	\0
+lit	6	symbolarray_7_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_5_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_4_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_2_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_1_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_0_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_9_value	2	ffffffffffffffff	\0
+lit	6	symbolarray_8_value	2	ffffffffffffffff	\0
+lit	6	realarray_1_value	1	3f800000	\0
+lit	6	realarray_10_value	1	3f800000	\0
+lit	6	realarray_14_value	1	3f800000	\0
+lit	6	realarray_15_value	1	3f800000	\0
+lit	6	realarray_12_value	1	3f800000	\0
+lit	6	realarray_13_value	1	3f800000	\0
+lit	6	realarray_11_value	1	3f800000	\0
+lit	6	realarray_9_value	1	3f800000	\0
+lit	6	realarray_8_value	1	3f800000	\0
+lit	6	realarray_4_value	1	3f800000	\0
+lit	6	realarray_0_value	1	3f800000	\0
+lit	6	realarray_3_value	1	3f800000	\0
+lit	6	realarray_2_value	1	3f800000	\0
+lit	6	realarray_5_value	1	3f800000	\0
+lit	6	realarray_7_value	1	3f800000	\0
+lit	6	realarray_6_value	1	3f800000	\0
+lit	6	outputarray_10_value	1	3f800000	\0
+lit	6	outputarray_6_value	1	3f800000	\0
+lit	6	intarray_15_value	0	1	\0
+lit	6	intarray_10_value	0	1	\0
+lit	6	intarray_11_value	0	1	\0
+lit	6	intarray_12_value	0	1	\0
+lit	6	intarray_13_value	0	1	\0
+lit	6	intarray_14_value	0	1	\0
+lit	6	outputarray_padding	0	1	\0
+lit	6	outputarray_5_value	1	3f800000	\0
+lit	6	outputarray_4_value	1	3f800000	\0
+lit	6	outputarray_7_value	1	3f800000	\0
+lit	6	outputarray_8_value	1	3f800000	\0
+lit	6	outputarray_1_value	1	3f800000	\0
+lit	6	outputarray_0_value	1	3f800000	\0
+lit	6	outputarray_3_value	1	3f800000	\0
+lit	6	outputarray_2_value	1	3f800000	\0
+lit	6	outputarray_9_value	1	3f800000	\0
+lit	6	inputtype	0	1	\0
+lit	6	outputarray_15_value	1	3f800000	\0
+lit	6	outputarray_14_value	1	3f800000	\0
+lit	6	outputarray_11_value	1	3f800000	\0
+lit	6	intarray_3_value	0	1	\0
+lit	6	intarray_8_value	0	1	\0
+lit	6	outputarray_13_value	1	3f800000	\0
+lit	6	outputarray_12_value	1	3f800000	\0
+lit	6	dflt	1	3f800000	\0
+lit	6	realarray_padding	0	1	\0
+lit	6	intarray_padding	0	1	\0
+lit	6	intarray_9_value	0	1	\0
+lit	6	intarray_0_value	0	1	\0
+lit	6	intarray_1_value	0	1	\0
+lit	6	intarray_2_value	0	1	\0
+lit	6	outputarray_used	0	1	\0
+lit	6	intarray_4_value	0	1	\0
+lit	6	intarray_5_value	0	1	\0
+lit	6	intarray_6_value	0	1	\0
+lit	6	intarray_7_value	0	1	\0
+lit	6	symbolarray_used	0	1	\0
+lit	6	intarray_used	0	1	\0
+lit	6	intinput	0	1	\0
+lit	6	realarray_used	0	1	\0
+lit	6	symbolarray_padding	0	1	\0
+node	7	TransformLocalToWorldExpression	1200	200
+lit	7	actor	7	0	\0
+lit	7	component	2	ffffffffffffffff	\0
+node	8	RxSetInvulnerableNode	1400	0
+lit	8	actor	2	ffffffffffffffff	\0
+lit	8	health	2	ffffffffffffffff	\0
+node	9	ListContainsActorExpression	1600	200
+lit	9	actor	7	0	\0
+lit	9	component	2	ffffffffffffffff	\0
+lit	9	actorval	7	0	\0
+node	10	R15NetSetLobbyMemberIntNode	1800	0
+node	11	R15NetLobbyMemberIntExpression	2000	200
+lit	11	key	6	0	slot
+lit	11	userid	0	1	\0
+lit	11	defval	0	1	\0
+node	12	R15NetSetLobbyOwnerRealNode	2200	0
+node	13	R15NetDamageableHitInfoExpression	2400	200
+lit	13	actor	2	ffffffffffffffff	\0
+lit	13	component	2	ffffffffffffffff	\0
+node	14	RotationFromForwardExpression	2600	200
+node	15	RotationToAngleAxisExpression	2800	200
+data	4	output	5	in_time
+data	5	output	6	realinput
+data	6	output	2	amount
+data	7	position.x	3	position.x
+data	7	position.y	3	position.y
+data	7	position.z	3	position.z
+data	9	contains	8	invulnerable
+data	11	output	10	val
+data	13	velocity	14	dirvec
+data	14	rotation	15	rotation
+data	15	angle	12	val
+link	1	0	2
+link	2	0	3
+link	3	0	8
+link	8	0	10
+link	10	0	12

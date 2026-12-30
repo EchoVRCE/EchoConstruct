@@ -1,0 +1,43 @@
+# Flow B: a copied stock combat map with the timed_score_combat preset, its clock on a screen, through export (E2E-2).
+open stock mpl_combat_dyson
+echo B1 timed_score_combat, clock and scores on screens
+call ec_edit {"label":"E2E combat preset","ops":[{"op":"mode.create","preset":"timed_score_combat","family":"combat"}]}
+expect ok = true
+call ec_read {"reads":[{"k":"gamemode"}]}
+let scr results.0.value.screens.0.actor
+# Make scoreboard first: it adds the text elements and points each part at its own; then each score takes its team.
+scoreboard ${scr}
+call ec_edit {"label":"E2E combat teams","ops":[{"op":"mode.part.set","id":2,"args":{"team":"blue"}},{"op":"mode.part.set","id":3,"args":{"team":"orange"}}]}
+expect ok = true
+echo B2 checks
+call ec_edit {"label":"E2E build","ops":[{"op":"validate.fix","intent":"export","code":"MODE.GRAPH.STALE"}]}
+blocking 0
+attached timed_score_combat_mode 1
+echo B3 the score limit's end request is host-only
+netsplit
+expect host_sends >= 1
+expect every_sends = 0
+echo B4 save and reopen
+mark built
+save b_proj/e2e_b.emk2
+attached timed_score_combat_mode 1
+reload b_proj/e2e_b.emk2
+same built
+blocking 0
+attached timed_score_combat_mode 1
+save b_proj/e2e_b.emk2
+attached timed_score_combat_mode 1
+echo B5 export and verify
+jobexport
+attached timed_score_combat_mode 1
+kfclvl echo_combat
+unchecked
+exportmap pkg/e2e_b.kfclvl
+noblocking
+shippedpvs
+issue MODE.EXPORT.REPORT
+expect issues !~ unavailable
+echo C2 the two-player sheet for combat
+checklist b_sheet.txt
+expect sheet ~ Package: 
+expect sheet !~ Nothing: no graph sends a request behind the server check

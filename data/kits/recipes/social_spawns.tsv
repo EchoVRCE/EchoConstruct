@@ -1,0 +1,12 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+key	social_spawns
+title	Social spawns
+description	The social lobby's spawn points (300-314, 400), its spectator camera and its balance owners.
+source	mpl_lobby_b2
+mode	social
+gametype	Social_2.0
+root	spawn	table:CR15SpawnPointCRWin10
+root	spectator-camera	table:CR15NetSpectatorCameraCRWin10
+root	balance-owner	table:CR15NetBalanceSettingsCRWin10
+require	social	SOCIAL.SPAWNS	role	spawn	1	blocking	This social map has no spawn points. Without one the game never gets past loading it.
+require	social	SOCIAL.CAMERA	role	spectator-camera	1	blocking	This social map has no spectator camera. Without one a match with other players crashes.

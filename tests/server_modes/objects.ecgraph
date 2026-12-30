@@ -1,0 +1,54 @@
+ecgraph 1
+graph
+emk2-graph 2
+var	x	real
+var	y	real
+var	z	real
+node	1	OnStart	32	72
+node	2	TransformExpression	812	184
+lit	2	actor	7	ffffffffffffffff	\0	none
+lit	2	component	2	ffffffffffffffff	\0
+lit	2	space	0	0	\0
+node	3	R15NetGameExpression	262	102
+node	4	Branch	514.5	102
+node	5	SetVariable	1069.5	132
+nvar	5	x
+node	6	SetVariable	1337	162
+nvar	6	y
+node	7	SetVariable	1604.5	192
+nvar	7	z
+node	8	DelayNode	1872	222
+lit	8	time	1	3dcccccd	\0
+node	9	GameTime	2132	502
+node	10	GetVariable	2184.5	588
+nvar	10	x
+node	11	AddNumbers	2374.5	502
+node	12	SineNumber	2572	554
+node	13	GetVariable	2807	382
+nvar	13	x
+node	14	GetVariable	2609.5	468
+nvar	14	y
+node	15	AddNumbers	2799.5	468
+node	16	GetVariable	2807	606
+nvar	16	z
+node	17	TransformSetPositionNode	2997	252
+link	1	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	17
+link	17	0	8
+data	3	isserver	4	condition
+data	2	position.x	5	value
+data	2	position.y	6	value
+data	2	position.z	7	value
+data	9	result	11	a
+data	10	value	11	b
+data	11	result	12	value
+data	14	value	15	a
+data	12	result	15	b
+data	13	value	17	position.x
+data	15	result	17	position.y
+data	16	value	17	position.z
+comment	18	0	0	3254	1334	On Start	l

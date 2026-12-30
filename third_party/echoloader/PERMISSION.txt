@@ -1,0 +1,13 @@
+EchoLoader - permission to redistribute
+=======================================
+
+EchoLoader: https://github.com/EchoTools/EchoLoader
+Commit:     a9229e458ed05d6e2e33307c8ef0664196b520f8 (see UPSTREAM.txt)
+
+The EchoLoader repository has no licence file at this commit. Its owner gave
+EchoConstruct permission to use it, including building dbgcore.dll from this
+source and shipping it with EchoConstruct releases (2026-10-19). A licence is
+pending in the upstream repository; once it is published, it replaces this note.
+
+EchoConstruct's MIT licence does not cover EchoLoader. All rights in EchoLoader
+not granted by its owner remain with its owner.

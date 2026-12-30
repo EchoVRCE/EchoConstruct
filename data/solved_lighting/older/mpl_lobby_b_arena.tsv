@@ -1,0 +1,10 @@
+# The light solver's fitted values for mpl_lobby_b_arena. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_lobby_b_arena
+lights	36
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,bounce;punocc_punctual=RuntimePunOcc,bounce;overrides=1:RuntimeOnly,bounce|3:InGi,bounce;emissive=InGi,bounce;emissive_scale=2.18207502;bounces=3;ambient=ConstantSky;ambient_radiance=0.0253173932,0.0251240507,0.0246785879;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=188d7888f9a536c0:0,0,0|2115458709806824:0,0,0|220e1c5606636b82:0,0,0|285bbda5534a6934:0.107563712,0.1047896,0.129515007|2b31e7bba80b6a2d:9.11212349,12.3415203,10.4688358|50f9c8094c8d48dc:6.3906908,19.8841419,14.5078163|550d485d51405be6:15.2159195,10.4393616,8.84712601|6796e7eb6b774f8f:42.4678879,12.3214779,4.02068996|78a5d9ae1f0a83de:0,0,0|81b96df0159e20c6:2.14206815,2.51776385,2.67001438|8265ed503785a017:0,0,0|bd4a014e86213669:0,0,0|c510cb71700478e6:0.0916120708,0.138620362,0.185989112|d7a1877eec2baa6e:0.230375662,0.39952293,0.741200209|dcde8ca4ed809a9a:0.327028096,1.53849423,1.09704888|e4f637a1f71bcc13:77.6857452,7.76118708,8.5044508|e506ef354a56495e:63.5243835,29.5467625,30.7901077|e63acd008d1734b8:1.18669307,4.90793896,12.4588213;source=fitted|mpl_lobby_b_arena
+sky	0.8448174	0.85284615	1	0.012975006
+light	c1feee07afded621	0	baked	1	0.2877664	0.59242964	1.108189	784.84576	15	15	74.99999	24.999998	0	1	3.6	0	0	0	4093
+light	c1dbd5fde63d6f0b	0	both	1	0.69364977	0.97324395	0.91781163	656.4285	11.5	11.6	96.13687	18.864136	0	1	3.419091	0	1	0	65535

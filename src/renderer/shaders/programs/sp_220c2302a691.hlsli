@@ -1,0 +1,121 @@
+// NOTICE: adapted from Echo VR's shaders, solely for interoperability (an accurate material preview). This is not
+// original EchoConstruct work and is excluded from EchoConstruct's MIT licence. All rights belong to their
+// respective owners (Echo VR's developer and publisher); no ownership is claimed, EchoConstruct is not affiliated
+// with or endorsed by them, and this file will be removed on a rights holder's request. See NOTICE and LICENSE.
+// @program ps=220c2302a691 fn=sp_220c2302a691
+// @slots 18,19,20,22
+// @param 12 0 layer0.basecolor.tint
+// @param 13 1 layer0.basecolor.tint
+// @param 14 2 layer0.basecolor.tint
+// @param 15 0 layer0.basecolor.intensity
+// @param 32 0 layer0.specular.metallicoffset
+// @param 33 0 layer0.specular.sqrtroughness
+// @param 34 0 layer0.specular.basecolortintoffset
+// @param 35 0 layer0.specular.diffuseintensity
+// @param 41 0 layer0.normalmap.intensity
+// @oracle set=2529E3266E9B864C element=34 model=static live=1
+// e17bf3322ab1's Texture2DArray disc surface lit as a lightmapped static (ps_2529E3266E9B864C_e034_220c2302a691.ll):
+// the irradiance volume gives way to the 5-basis lightmap, each tap (k_ambient_lightmaps at LIGHTUV.z x 5 + k, x
+// kGiBasis5TapWeight) a directional light along kGiBasis5 in the unnormalised vertex frame: Lambert under
+// k_world_ambient x cavity plus GGX at max(roughness^2, 0.25) under k_world_ambient_spec x the SG weight
+// (:2119-2982). The AO pair occludes only the probe (no diffuse AO0). The clustered lights read PunOcc and the
+// directional light is the static path's by LPIDX's dl byte (:4119-4762, sps_dir_light). k_one[0] (:2119) is 1.
+float4 sp_220c2302a691(VSOut i, MaterialPass p) {
+    const BplFrame f = bpl_frame(i);
+    const float slice = float(i.arraytexidx);
+    const float valid = uint(slice) != 0xFFFFFFFFu ? 1.0f : 0.0f;
+    const float4 base_tint = float4(bp_matparam(p, 48u), bp_matparam(p, 52u), bp_matparam(p, 56u), bp_matparam(p, 60u));
+    const float4 spec_map = bp_tex_array(p, 1u, i.uv, slice) * valid;
+    const float3 albedo = base_tint.xyz * valid * base_tint.w * bp_tex_array(p, 0u, i.uv, slice).rgb;
+    const float metal = saturate(spec_map.r + bp_matparam(p, 128u));
+    const float rough = max(spec_map.g * bp_matparam(p, 132u), 0.00100000005f);
+    const float tint_mix = saturate(spec_map.b + bp_matparam(p, 136u));
+    const float diffuse_scale = saturate(spec_map.a * bp_matparam(p, 140u));
+    const float2 occlusion = bp_tex_array(p, 3u, i.uv, slice).gb * valid;
+    const float cavity = occlusion.x;
+    const float spec_occ = occlusion.y;
+
+    const float3 b_raw = cross(i.normal, i.tangent.xyz) * i.tangent.w;
+    const float strength = bp_matparam(p, 164u);
+    const float2 xy = bp_tex_array(p, 2u, i.uv, slice).rg * valid * 2.0f - 1.0f;
+    const float z = sqrt(saturate(1.0f - xy.y * xy.y - xy.x * xy.x)) - 1.0f;
+    float3 n = xy.x * strength * i.tangent.xyz + xy.y * strength * b_raw + (z * strength + 1.0f) * i.normal;
+    n *= rsqrt(dot(n, n));
+
+    const float r2 = rough * rough;
+    const float3 diffuse_albedo = (albedo - metal * albedo) * diffuse_scale;
+    const float3 metal_a = metal * (albedo - 0.0299999993f);
+    const float3 f0 = metal_a + 0.0299999993f;
+    const float3 low = 1.0f - (float3)(f0 > 0.5f);
+    const float3 overlay = saturate(albedo * 2.0f * f0 * low +
+                                    (1.0f - low) * (1.0f - (1.0f - albedo) * 2.0f * (0.970000029f - metal_a)));
+    const float3 spec = (overlay - f0) * tint_mix + f0;
+
+    const float4 sg = bpl_sgopts();
+    const float sg_weight = saturate((rough - sg.x + sg.y) / sg.y);
+
+    const float3 r = -f.v - 2.0f * dot(-f.v, n) * n;
+    const float3 luv = float3(i.lightuv, float(i.lightset));
+    float occ = 1.0f;
+    if (any(luv != 0.0f)) {
+        const float2 ao0 = bpl_lm(i, 3u, luv.z, float4(1.0f, 0.5f, 0.0f, 0.0f)).xy;
+        const float2 ao1 = bpl_lm(i, 4u, luv.z, float4(0.5f, 0.5f, 0.0f, 0.0f)).xy;
+        const float3 r_ts = float3(dot(r, i.tangent.xyz), dot(r, b_raw), dot(r, i.normal));
+        const float inv = rsqrt(dot(r_ts, r_ts));
+        const float ty = r_ts.y * (0.99999994f - ao0.y * 1.99999988f);
+        const float tz = (r_ts.z * 2.0f * inv - 1.0f) * (ao1.x * 1.99999988f - 0.99999994f);
+        const float tx = ((0.99999994f - ao1.y * 1.99999988f) * r_ts.x + ty) * inv;
+        occ = saturate(tz + ao0.x + tx);
+    }
+
+    // :2119-2982, the five lightmap taps.
+    const float rg = max(r2, 0.25f);
+    const float a2 = rg * rg;
+    const float k = (rg * 0.5f + 0.5f) * (rg * 0.5f + 0.5f);
+    const float spec_gate = saturate(dot(spec, float3(333.0f, 333.0f, 333.0f)));
+    const float3 ambient_diffuse = bpl_world_ambient() * cavity;
+    const float3 ambient_spec = bpl_world_ambient_spec() * sg_weight;
+    const float lm_slice = float(i.lightset) * 5.0f;
+    float3 c = float3(0.0f, 0.0f, 0.0f);
+    [unroll] for (uint t = 0u; t < 5u; ++t) {
+        const float3 l = kGiBasis5[t].x * i.tangent.xyz + kGiBasis5[t].y * b_raw + kGiBasis5[t].z * i.normal;
+        const float3 radiance = bpl_lm(i, 0u, lm_slice + float(t), float4(0.0f, 0.0f, 0.0f, 0.0f)).rgb * kGiBasis5TapWeight;
+        const float ndl = saturate(dot(l, n));
+        float3 lobe = float3(0.0f, 0.0f, 0.0f);
+        if (ndl > 0.0f) {
+            const float3 h = normalize(f.v + l);
+            const float ndh = saturate(dot(n, h));
+            const float nv = saturate(dot(n, f.v));
+            const float gl = 1.0f / (sqrt(ndl * ndl * (1.0f - k) + k) + ndl);
+            const float gv = 1.0f / (sqrt(nv * nv * (1.0f - k) + k) + nv);
+            const float q = ndh * ndh * (a2 - 1.0f) + 1.0f;
+            const float dist = a2 / (q * q * 3.14159274f);
+            const float3 fr = bpl_pow5(saturate(dot(l, h))) * (1.0f - spec) + spec;
+            lobe = (ndl * spec_occ * (gl * dist * gv) * spec_gate) * fr;
+        }
+        c += radiance * (lobe * ambient_spec + diffuse_albedo * 0.318309873f * ambient_diffuse * ndl);
+    }
+
+    if (1.0f - sg_weight > 0.0f && i.probe < bpl_probe_count()) {
+        const float3 dir = probe_box_direction(bpl_probe_box(i.probe), i.world, r);
+        const float3 cube = bpl_probe_sample(i.probe, dir, rough * 8.0f);
+        const float ndv = saturate(dot(n, f.v));
+        const float ndv2 = ndv * ndv;
+        const float bias = saturate(rough * 0.0306613445f + -0.0454747751f + 0.0238299724f / (r2 * rough + 0.0272458177f + ndv2));
+        const float scale = saturate(0.991086423f - r2 * 0.363848269f + rough * 0.412367702f * ndv2 - r2 * 0.758634388f * ndv - bias);
+        c += cube * ((1.0f - sg_weight) * spec_occ * occ) * (spec * scale + bias) * bpl_world_ambient_spec();
+    }
+
+    BplSurface s;
+    s.albedo = diffuse_albedo;
+    s.spec = spec;
+    s.spec_a = 0.0f;
+    s.rough = rough;
+    s.cavity = 1.0f;
+    s.metal_keep = 1.0f;
+    s.n = n;
+    const float pun_occ = bpl_lm(i, 2u, float(i.lightset), float4(1.0f, 1.0f, 1.0f, 1.0f)).x;
+    c += bpl_punctual_lights(i, s, camera_pos, pun_occ, RT_LIGHTS_STATIC, spec_occ) +
+         sps_dir_light(i, s, camera_pos, bpl_dir_occ(i), spec_occ);
+    return float4(bpl_perframe_fog(c, f.dist, i.world.y), 1.0f);
+}

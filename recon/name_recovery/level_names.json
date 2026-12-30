@@ -1,0 +1,368 @@
+{
+  "corpus": "<ECHO_ROOT>\\types\\echovr_clean_extract\\48037dc70b0ecab2",
+  "rad_hash_impl": "<ECHO_ROOT>\\CustomMaps\\source\\echomod\\radhash.py (imported, not reimplemented)",
+  "level_count": 32,
+  "known_at_start": 14,
+  "recovered": 18,
+  "unrecovered": 0,
+  "levels": {
+    "0x08A1AF9E108DEF0B": {
+      "name": "mpl_combat_war_room",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: it is the declared parent of all four combat maps and its own parent is r14_glb_global_mp (CGameLevelInfoResource).",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 4200,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x21F2F1C7F92158B6": {
+      "name": "mpl_tutorial_movement",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated twice: parent = r14_glb_global_tutorial, and rad_hash('mpl_tutorial_movement_lowspec') == 0x7365DB8D054C7BA9, a level present in the independent Android extract.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 3336,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0x3C8D74713CED8C3F": {
+      "name": "mpl_tutorial_lobby",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 8624,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x3C8D747532E18A35": {
+      "name": "mpl_tutorial_hands",
+      "status": "RECOVERED",
+      "evidence": "differential decode against mpl_tutorial_lobby (hash diff confined to the last 5 bytes). Corroborated: rad_hash('mpl_tutorial_hands_lowspec') == 0x2998EC0C8237FB01 in the Android extract.",
+      "source_angle": "A4",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 4296,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0x3C8D747C21EA8027": {
+      "name": "mpl_tutorial_arena",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 11408,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x3C8D747F3CE09D32": {
+      "name": "mpl_tutorial_boost",
+      "status": "RECOVERED",
+      "evidence": "differential decode against mpl_tutorial_lobby. Corroborated: rad_hash('mpl_tutorial_boost_lowspec') == 0xA3C484AEDEB7C231 in the Android extract.",
+      "source_angle": "A4",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 6776,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0x3F9915D3001DC28E": {
+      "name": "r14_glb_global_mp",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43934C379CF1E366",
+      "game_level_resource_bytes": 4976,
+      "parent_name": "r14_glb_global_root"
+    },
+    "0x42670F2BED45703C": {
+      "name": "mpl_combat_combustion",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x08A1AF9E108DEF0B",
+      "game_level_resource_bytes": 84432,
+      "parent_name": "mpl_combat_war_room"
+    },
+    "0x4325BA19DAD081B7": {
+      "name": "mpl_tutorial_air_brake",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = r14_glb_global_tutorial, and rad_hash('mpl_tutorial_air_brake_lowspec') == 0x7368F90A9FB6C3E1 in the Android extract.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 2840,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0x43934C379CF1E366": {
+      "name": "r14_glb_global_root",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": null,
+      "game_level_resource_bytes": 1400,
+      "parent_name": null
+    },
+    "0x43E2DA7914642604": {
+      "name": "mpl_combat_dyson",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x08A1AF9E108DEF0B",
+      "game_level_resource_bytes": 85368,
+      "parent_name": "mpl_combat_war_room"
+    },
+    "0x43E2DA7A0C623A19": {
+      "name": "mpl_combat_gauss",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x08A1AF9E108DEF0B",
+      "game_level_resource_bytes": 81680,
+      "parent_name": "mpl_combat_war_room"
+    },
+    "0x4D82118C7C91B6BB": {
+      "name": "mnu_master_mp_ingame",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43934C379CF1E366",
+      "game_level_resource_bytes": 2608,
+      "parent_name": "r14_glb_global_root"
+    },
+    "0x555BE9BCB4759006": {
+      "name": "mpl_combat_gauss_section02",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_gauss, and the gauss level-load script (bin/win10/scripts/e9a57ec0c6890cb1.dll) contains the event names 'section02_mid_reached', 'section02_bottom_ramp', 'section02_largedoor_countdown_*'.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43E2DA7A0C623A19",
+      "game_level_resource_bytes": 1976,
+      "parent_name": "mpl_combat_gauss"
+    },
+    "0x555BE9BCB4759007": {
+      "name": "mpl_combat_gauss_section03",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_gauss; the same script contains 'section03_mid_reached', 'section03_final_push', 'section03_post_tunnel', 'section03_final_checkpoint'. Also consistent with hash(...06)^hash(...07)==1, i.e. the two names differ only in their final character ('2' vs '3').",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43E2DA7A0C623A19",
+      "game_level_resource_bytes": 1616,
+      "parent_name": "mpl_combat_gauss"
+    },
+    "0x576ED3F8428EBC4B": {
+      "name": "mpl_arena_a",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 18944,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x61B0162ADBD446FF": {
+      "name": "mpl_combat_celebration_room_orange",
+      "status": "RECOVERED",
+      "evidence": "derived from the blue twin: tail-solve from prefix 'mpl_combat_celebration_room_' gives 'orange' as the unique in-charset completion, and rad_hash matches exactly. 'blue'/'orange' are Echo VR's two team colours. Same four-combat-script reference set and same parent as blue.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 1832,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x6DAA00A6D33D44B7": {
+      "name": "mpl_lobby_b_arena",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 9520,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0x836C5B14CCC58201": {
+      "name": "mpl_combat_fission_cargobay",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_fission, and the fission level-load script (ec45140bac45242c.dll) contains 'cargo_checkpoint_on_start' and 'cargo_tunnels_mid_reached'.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xDF5CA7B7DFA383D4",
+      "game_level_resource_bytes": 2552,
+      "parent_name": "mpl_combat_fission"
+    },
+    "0x906C4707CBC28C16": {
+      "name": "mpl_combat_fission_pantheon",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_fission.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xDF5CA7B7DFA383D4",
+      "game_level_resource_bytes": 2840,
+      "parent_name": "mpl_combat_fission"
+    },
+    "0x907F461FCCC0961D": {
+      "name": "mpl_combat_fission_prologue",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_fission.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xDF5CA7B7DFA383D4",
+      "game_level_resource_bytes": 1976,
+      "parent_name": "mpl_combat_fission"
+    },
+    "0xA46F74BBC1F3AE6A": {
+      "name": "mpl_tutorial_master",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 1400,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0xAC360E41E4EDE056": {
+      "name": "mnu_master",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43934C379CF1E366",
+      "game_level_resource_bytes": 5488,
+      "parent_name": "r14_glb_global_root"
+    },
+    "0xBE0FF249E3C43780": {
+      "name": "mpl_combat_gauss_section01b",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_gauss; the gauss script contains 'section01_mid_reached' and 'section01_first_speed_update'; and hash(...80)^hash(...83)==3, i.e. the pair differs only in its final character ('b' vs 'a').",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43E2DA7A0C623A19",
+      "game_level_resource_bytes": 1688,
+      "parent_name": "mpl_combat_gauss"
+    },
+    "0xBE0FF249E3C43783": {
+      "name": "mpl_combat_gauss_section01a",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage; same corroboration as section01b.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43E2DA7A0C623A19",
+      "game_level_resource_bytes": 1544,
+      "parent_name": "mpl_combat_gauss"
+    },
+    "0xC3F6CC278EBB6827": {
+      "name": "mpl_tutorial_micro_thrusters",
+      "status": "RECOVERED",
+      "evidence": "the tutorial transition script bin/win10/scripts/f5af4c0ef6039266.dll contains the five module-completion events evt_tut_hands_finish / _boost_finish / _air_brake_finish / _movement_finish / _micro_thrusters_finish; the first four map onto the four already-recovered tutorial levels, leaving 'micro_thrusters' for this hash - and rad_hash matches exactly. Corroborated twice more: parent = r14_glb_global_tutorial, and rad_hash('mpl_tutorial_micro_thrusters_lowspec') == 0xD61EBFE6D3E5028B, the last unnamed level in the independent Android extract.",
+      "source_angle": "A1",
+      "rad_hash_verified": true,
+      "parent_hash": "0xE24C89DF8235DD7A",
+      "game_level_resource_bytes": 6512,
+      "parent_name": "r14_glb_global_tutorial"
+    },
+    "0xCB9977F7FC2B4526": {
+      "name": "mpl_lobby_b_combat",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Independently produced by the parallel combat/AI inventory agent; reproduced here from prefix 'mpl_lobby_' as a pipeline self-check. Corroborated: parent = r14_glb_global_mp, sibling of mpl_lobby_b_arena.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 86976,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0xD09AFD15B1C75C04": {
+      "name": "mpl_lobby_b2",
+      "status": "RECOVERED",
+      "evidence": "plaintext in the shipped game config sourcedb/rad15/json/r14/config/matchsettings_config.json and mp_spectator_cameras.json; rad_hash matches exactly. Corroborated: rad_hash('mpl_lobby_b2_lowspec') == 0x05361C73BB73DB19 in the Android extract.",
+      "source_angle": "A2",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 19016,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0xDF5CA7B7DFA383D4": {
+      "name": "mpl_combat_fission",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x08A1AF9E108DEF0B",
+      "game_level_resource_bytes": 82528,
+      "parent_name": "mpl_combat_war_room"
+    },
+    "0xE1A3AE700140D9D5": {
+      "name": "mpl_combat_celebration_room_blue",
+      "status": "RECOVERED",
+      "evidence": "tail-solve over stem+word bases; the only preimage scoring 1.00 on the engine vocabulary. Corroborated: parent = r14_glb_global_mp; loaded by the level-load script of ALL FOUR combat maps (a per-team post-match room is exactly that); the gauss script contains the event 'nevt_to_all_team_room_wait_enter'; and its orange twin exists at 0x61B0162ADBD446FF.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0x3F9915D3001DC28E",
+      "game_level_resource_bytes": 2552,
+      "parent_name": "r14_glb_global_mp"
+    },
+    "0xE24C89DF8235DD7A": {
+      "name": "r14_glb_global_tutorial",
+      "status": "KNOWN",
+      "evidence": "name shipped in the engine symbol pool inside echovr.exe (hash stored next to the plaintext; self-verifying) and used as the extract's filename.",
+      "source_angle": "A0",
+      "rad_hash_verified": true,
+      "parent_hash": "0x43934C379CF1E366",
+      "game_level_resource_bytes": 1408,
+      "parent_name": "r14_glb_global_root"
+    },
+    "0xF919F210BBDA872C": {
+      "name": "mpl_combat_fission_climax",
+      "status": "RECOVERED",
+      "evidence": "tail-solve; sole plausible preimage. Corroborated: parent = mpl_combat_fission.",
+      "source_angle": "A3",
+      "rad_hash_verified": true,
+      "parent_hash": "0xDF5CA7B7DFA383D4",
+      "game_level_resource_bytes": 2552,
+      "parent_name": "mpl_combat_fission"
+    }
+  },
+  "android_extract_bonus": {
+    "0x05361C73BB73DB19": {
+      "name": "mpl_lobby_b2_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    },
+    "0x2998EC0C8237FB01": {
+      "name": "mpl_tutorial_hands_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    },
+    "0x7365DB8D054C7BA9": {
+      "name": "mpl_tutorial_movement_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    },
+    "0x7368F90A9FB6C3E1": {
+      "name": "mpl_tutorial_air_brake_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    },
+    "0xA3C484AEDEB7C231": {
+      "name": "mpl_tutorial_boost_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    },
+    "0xD61EBFE6D3E5028B": {
+      "name": "mpl_tutorial_micro_thrusters_lowspec",
+      "status": "RECOVERED",
+      "rad_hash_verified": true,
+      "evidence": "Android build names levels '<pc_name>_lowspec'; rad_hash matches the hash-only filename in <ECHO_ROOT>\\types\\evr_android_extract\\48037dc70b0ecab2\\CGameLevelResourceAndroid."
+    }
+  }
+}

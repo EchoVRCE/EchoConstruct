@@ -1,0 +1,35 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+key	combat_match
+title	Combat match
+description	Combat rules, the mode-logic host, the loadout terminal and its screens, and the team spawns of a combat match.
+source	mpl_combat_dyson
+mode	combat
+requires	combat_weapons
+parent	mpl_combat_war_room
+gametype	echo_combat
+rules_source	mpl_combat_dyson
+root	rules-actor	table:CR15NetKillTickerCRWin10
+# dyson #1852; 0x2370C16DB6A58F05 is its name (K-4)
+root	mode-logic-host	script-hosts:d15781bbaa4a767f
+# map_settings, mp_echovr_actor
+root	balance-owner	actor:74dbd6ceee217d1a
+root	balance-owner	actor:ba21571f64a5a81a
+root	loadout-terminal	script-hosts:e0fdfda9a944e8ff	reparent
+# The terminal's display screens (FS_K1 m2): only b6690eae on the LOD-zone parent K-5 leaves behind names them.
+root	loadout-terminal	script-targets:d754cb7ae01046c8:b6690eaeaeaa7f70	reparent
+root	spawn	table:CR15SpawnPointCRWin10
+drop	actor:20a1750df05fe9ad	refs-in: a script on a non-member names the mode-logic targets
+drop	actor:586c36fc440460c7	refs-in: a script on a non-member names the mode-logic targets
+drop	actor:ef5df7431a807d11	refs-in: a script on a non-member names the mode-logic targets
+drop	actor:b1f32fd50156703f	refs-in: a script on a non-member names the mode-logic targets
+drop	actor:7291f973e27002e9	refs-in: a script on a non-member names the mode-logic targets
+drop	actor:3b92ded027434a05	refs-in: a script on a non-member names the mode-logic targets
+# The mode-logic host carries d15781bb and the level script e9a57ec3 (instance level_script): each spawn point's
+# e5733295 reads its flag. It streams only the shared celebration rooms and dyson's own name, which export re-points.
+# Not the capture round b7d10bcf (instance gamemode_script).
+script	d15781bbaa4a767f	b5e090a5da5234b5
+script	e9a57ec3de8f10ac	b5e090a5da5234b5
+require	combat	COMBAT.RULES	role	rules-actor	1	warning	This map has no Combat rules, so the game starts no round and counts no points.
+require	combat	COMBAT.MODE_LOGIC	script	d15781bbaa4a767f	1	warning	The script that runs a combat match is missing from this map.
+require	combat	COMBAT.LOADOUT	role	loadout-terminal	1	warning	This combat map has no Loadout podium, so players can't change weapons.
+require	combat	COMBAT.PARENT	level-fact	parent=mpl_combat_war_room	1	warning	This map's parent level isn't the combat war room, which gives both teams their spawn points. The map then needs its own.

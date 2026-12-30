@@ -1,0 +1,20 @@
+   5.008  door_solved = 1
+   5.008  door_open = 1
+   5.008  object 00000000000005b7 off
+   8.008  event door_closing
+  10.008  door_open = 0
+  10.258  object 00000000000005b7 on
+  12.017  door_solved = 2
+  12.017  door_open = 1
+  12.258  object 00000000000005b7 off
+  15.017  event door_closing
+  17.017  door_open = 0
+  17.258  object 00000000000005b7 on
+  27.008  door_solved = 3
+  27.008  door_open = 1
+  27.008  object 00000000000005b7 off
+  30.008  event door_closing
+  32.008  door_open = 0
+  32.017  event door_won
+  32.258  object 00000000000005b7 on
+end, fault None, dropped events 0, moves 0

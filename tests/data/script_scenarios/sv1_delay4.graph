@@ -1,0 +1,11 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	40800000	\0
+node	3	TeleportNode	400	0
+lit	3	mode	0	3	\0
+node	4	DebugPrintNode	600	0
+lit	4	message	6	0	EMK2-SCRIPT-OK
+link	1	0	2
+link	2	0	3
+link	3	0	4

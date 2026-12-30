@@ -1,0 +1,213 @@
+emk2-graph 2
+var	goal	real
+var	p	real
+node	1	OnEvent	0	0
+lit	1	event	2	8fea3716c99b8122	\0
+node	2	Branch	220	0
+node	3	R15NetGameExpression	100	150
+node	4	R15NetSendEventNode	440	0
+lit	4	excludepeer	2	ffffffffffffffff	\0
+lit	4	name	2	8fea3716c99b8122	\0
+lit	4	relay	4	0	\0
+lit	4	teamid	0	ffffffff	\0
+node	5	OnEvent	0	300
+lit	5	event	2	6f884020dc2e8d0c	\0
+node	6	Branch	220	300
+node	7	R15NetGameExpression	100	450
+node	8	R15NetSendEventNode	440	300
+lit	8	excludepeer	2	ffffffffffffffff	\0
+lit	8	name	2	6f884020dc2e8d0c	\0
+lit	8	relay	4	0	\0
+lit	8	teamid	0	ffffffff	\0
+node	48	R15NetPeerExpression	320	225
+node	9	OnEvent	0	600
+lit	9	event	2	8fea3716c99b8122	\0
+node	10	SetVariable	220	600
+lit	10	value	1	3f800000	\0
+nvar	10	goal
+node	11	OnEvent	0	750
+lit	11	event	2	6f884020dc2e8d0c	\0
+node	12	SetVariable	220	750
+lit	12	value	1	0	\0
+nvar	12	goal
+node	13	OnStart	0	1000
+node	14	Branch	220	1000
+node	15	NotEqualNumber	100	1150
+node	16	GetVariable	-100	1150
+nvar	16	p
+node	17	GetVariable	-100	1250
+nvar	17	goal
+node	18	SetVariable	440	1000
+nvar	18	p
+node	19	GetVariable	-100	1400
+nvar	19	goal
+node	20	MultiplyNumbers	50	1400
+lit	20	b	1	40000000	\0
+node	21	SubtractNumbers	200	1400
+lit	21	b	1	3f800000	\0
+node	22	FrameTime	50	1500
+node	23	DivideNumbers	200	1500
+lit	23	b	1	40000000	\0
+node	24	MultiplyNumbers	350	1450
+node	25	GetVariable	200	1600
+nvar	25	p
+node	26	AddNumbers	500	1500
+node	27	MinNumber	650	1500
+lit	27	b	1	3f800000	\0
+node	28	MaxNumber	800	1500
+lit	28	b	1	0	\0
+node	29	GetVariable	500	1700
+nvar	29	p
+node	30	MultiplyNumbers	650	1700
+lit	30	b	1	40000000	\0
+node	31	SubtractNumbers	800	1700
+lit	31	a	1	40400000	\0
+node	32	MultiplyNumbers	650	1800
+node	33	MultiplyNumbers	950	1750
+node	34	SubtractNumbers	1100	1750
+node	35	MultiplyNumbers	1250	1750
+lit	35	b	1	3f800000	\0
+node	36	AddNumbers	1400	1750
+node	37	MultiplyNumbers	1550	1650
+lit	37	b	1	0	\0
+node	38	AddNumbers	1700	1650
+lit	38	b	1	40c00000	\0
+node	39	MultiplyNumbers	1550	1750
+lit	39	b	1	40400000	\0
+node	40	AddNumbers	1700	1750
+lit	40	b	1	0	\0
+node	41	MultiplyNumbers	1550	1850
+lit	41	b	1	0	\0
+node	42	AddNumbers	1700	1850
+lit	42	b	1	c0c00000	\0
+node	46	EnableCollisionNode	440	600
+lit	46	actor	7	5eed00000000d001	\0	external
+lit	46	affectqueries	4	1	\0
+lit	46	dynamics	4	1	\0
+lit	46	enable	4	0	\0
+lit	46	model	2	5b8cc538e22ad937	\0
+lit	46	statics	4	1	\0
+node	47	EnableCollisionNode	440	750
+lit	47	actor	7	5eed00000000d001	\0	external
+lit	47	affectqueries	4	1	\0
+lit	47	dynamics	4	1	\0
+lit	47	enable	4	1	\0
+lit	47	model	2	5b8cc538e22ad937	\0
+lit	47	statics	4	1	\0
+node	43	TransformSetPositionNode	660	1000
+lit	43	actor	7	5eed00000000d001	\0	external
+lit	43	space	0	0	\0
+lit	43	transform	2	ffffffffffffffff	\0
+node	44	WaitAFrameNode	880	1000
+node	102	R15NetSetFlag	440	150
+lit	102	actorname	2	ffffffffffffffff	\0
+lit	102	componentname	2	ffffffffffffffff	\0
+lit	102	instanced	4	0	\0
+lit	102	localvars	4	0	\0
+lit	102	name	7	5eed00000000d001	door_open	external
+lit	102	value	4	1	\0
+node	104	R15NetSetFlag	440	450
+lit	104	actorname	2	ffffffffffffffff	\0
+lit	104	componentname	2	ffffffffffffffff	\0
+lit	104	instanced	4	0	\0
+lit	104	localvars	4	0	\0
+lit	104	name	7	5eed00000000d001	door_open	external
+lit	104	value	4	0	\0
+node	110	OnStart	0	2100
+node	111	DelayNode	220	2100
+lit	111	time	1	3dcccccd	\0
+node	112	WaitUntil	440	2100
+node	113	R15NetFlag	330	2250
+lit	113	actorname	2	ffffffffffffffff	\0
+lit	113	componentname	2	ffffffffffffffff	\0
+lit	113	instanced	4	0	\0
+lit	113	localvars	4	0	\0
+lit	113	name	7	5eed00000000d001	door_open	external
+node	120	WaitUntil	440	2450
+node	121	Not	330	2600
+node	116	SetVariable	660	2100
+lit	116	value	1	3f800000	\0
+nvar	116	goal
+node	117	EnableCollisionNode	880	2100
+lit	117	actor	7	5eed00000000d001	\0	external
+lit	117	affectqueries	4	1	\0
+lit	117	dynamics	4	1	\0
+lit	117	enable	4	0	\0
+lit	117	model	2	5b8cc538e22ad937	\0
+lit	117	statics	4	1	\0
+node	125	SetVariable	660	2450
+lit	125	value	1	0	\0
+nvar	125	goal
+node	128	EnableCollisionNode	880	2450
+lit	128	actor	7	5eed00000000d001	\0	external
+lit	128	affectqueries	4	1	\0
+lit	128	dynamics	4	1	\0
+lit	128	enable	4	1	\0
+lit	128	model	2	5b8cc538e22ad937	\0
+lit	128	statics	4	1	\0
+link	10	0	46
+link	12	0	47
+link	1	0	2
+link	2	0	102
+link	102	0	4
+link	5	0	6
+link	6	0	104
+link	104	0	8
+link	110	0	111
+link	111	0	112
+link	112	0	116
+link	116	0	117
+link	117	0	120
+link	120	0	125
+link	125	0	128
+link	128	0	111
+link	9	0	10
+link	11	0	12
+link	13	0	14
+link	14	0	18
+link	14	1	44
+link	18	0	43
+link	43	0	44
+link	44	0	14
+data	113	value_out	112	condition
+data	113	value_out	121	value
+data	121	result	120	condition
+data	3	isserver	2	condition
+data	7	isserver	6	condition
+data	48	selfandallpeers	4	peer
+data	48	selfandallpeers	8	peer
+data	16	value	15	a
+data	17	value	15	b
+data	15	result	14	condition
+data	19	value	20	a
+data	20	result	21	a
+data	22	result	23	a
+data	21	result	24	a
+data	23	result	24	b
+data	25	value	26	a
+data	24	result	26	b
+data	26	result	27	a
+data	27	result	28	a
+data	28	result	18	value
+data	29	value	30	a
+data	30	result	31	b
+data	29	value	32	a
+data	29	value	32	b
+data	32	result	33	a
+data	31	result	33	b
+data	33	result	34	a
+data	29	value	34	b
+data	34	result	35	a
+data	35	result	36	b
+data	29	value	36	a
+data	36	result	37	a
+data	37	result	38	a
+data	36	result	39	a
+data	39	result	40	a
+data	36	result	41	a
+data	41	result	42	a
+data	38	result	43	position.x
+data	40	result	43	position.y
+data	42	result	43	position.z
+comment	131	-20	1980	1500	90	Players who join later: the server keeps in a shared value whether it is open. Every game reads that value when it starts and whenever it changes, and opens or closes by it. The value is named after the object, so each has its own.
+comment	45	-20	-120	1900	90	Door: on the server, the open (close) event relays a network event to every headset; each headset then slides the object from its closed position by the open offset over the duration (ease 1 = smooth start and stop, 0 = linear). The game never moves a static body, so with Collision off while open (the default) the object's collision is off from the open and back on at the close, as stock doors do it (EnableCollisionNode).

@@ -1,0 +1,5 @@
+# SC3: On Start -> Pass Through -> SendEventNode 0x5c3e0a11d00df00d -> End. Pass Through continues
+# through its exit; the SendEventNode nothing links to never runs.
+seconds 1
+expect 0 0.05 SENDEVENTNODE name=0x5c3e0a11d00df00d
+forbid 0 1 SENDEVENTNODE name=0x158092b2e6533095

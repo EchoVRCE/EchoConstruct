@@ -1,0 +1,9 @@
+# The light solver's fitted values for mpl_combat_gauss. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_combat_gauss
+lights	3
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,bounce;punocc_punctual=RuntimePunOcc,bounce;overrides=0:RuntimeDirOcc,nobounce|2:RuntimeOnly,nobounce;emissive=InGi,bounce;emissive_scale=2.18207502;bounces=3;ambient=ConstantSky;ambient_radiance=0.0253173932,0.0251240507,0.0246785879;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=bdf7ca541720d013:1.27739632,16.4289837,11.6133051|d818767d458df85b:399.22583,2197.33154,2917.29541|df9e9f33e298bf8e:0.87653774,11.0626631,7.82437563;source=fitted|mpl_combat_gauss
+sky	0.1862923	0.6325698	1	0.00029055736
+light	f9ced8a05bbb3eb0	0	both	2	0.074601434	0.5728517	0.79490936	35.858692	150	150	90	360	0	1	0	0	1	0	65535

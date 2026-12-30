@@ -1,0 +1,3 @@
+##  Classes with a `Get` symbol but NOT ONE readable body, and the refusal that
+##  stopped each. A class with any readable body is absent from this file.
+class	causes

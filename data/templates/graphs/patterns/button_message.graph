@@ -1,0 +1,26 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	WaitUntil	250	0
+node	3	R15PointerInteractStateExpression	100	200
+lit	3	actor	7	ffffffffffffffff	\0	none
+lit	3	component	2	ffffffffffffffff	\0
+lit	3	element	2	ffffffffffffffff	\0
+lit	3	behaviorname	2	ffffffffffffffff	\0
+node	4	EqualSymbol	250	200
+lit	4	b	2	4eca5fb430c28f17	\0
+node	5	SetText2Node	500	0
+lit	5	text	6	0	MESSAGE
+node	6	WaitUntil	1000	0
+node	7	NotEqualSymbol	1000	200
+lit	7	b	2	4eca5fb430c28f17	\0
+link	1	0	2
+link	2	0	5
+link	5	0	6
+node	8	WaitAFrameNode	1250	0
+link	6	0	8
+link	8	0	2
+data	3	currentstate	4	a
+data	4	result	2	condition
+data	3	currentstate	7	a
+data	7	result	6	condition
+comment	100	-20	-120	1250	90	Button writes a message: when the player presses the button, writes the message on the screen; it fires once per press. Runs on the pressing player's headset only.

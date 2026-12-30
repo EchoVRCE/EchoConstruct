@@ -1,0 +1,1039 @@
+# What client_program_tests has been told is right as it is. Its columns stand in tests/client_program_main.cpp.
+# A new line in the generator: give it a rule in client_program.cpp, or a row here with the reason.
+host	inline string_t text_param	    for (int b = #; b < # && at[b] != #; ++b) s.data[b] = static_cast<char>(at[b]);
+host	inline string_t text_param	    return s;
+host	inline string_t text_param	    string_t s{};
+host	inline string_t text_param	inline string_t text_param(const unsigned char* at) {
+host	inline string_t text_param	}
+host	static # execute_thread	        EXECUTION_GRAPH* g = t.graph;
+host	static # execute_thread	        const # nxt = next_node(t.currentnode, static_cast<#>(pin));
+host	static # execute_thread	        if (nxt == -#) free_thread(t);
+host	static # execute_thread	        if (pin == -#) return pin;
+host	static # execute_thread	        pin = execute_node(t);
+host	static # execute_thread	        t.currentnode = nxt;
+host	static # execute_thread	        t.endtime = #;
+host	static # execute_thread	        t.nodestate = #;
+host	static # execute_thread	        t.spawnedthread = -#;
+host	static # execute_thread	        t.starttime = g->gametime;
+host	static # execute_thread	        t.timelinestarttime = g->gametime;
+host	static # execute_thread	    # pin = #;
+host	static # execute_thread	    do {
+host	static # execute_thread	    if (t.currentnode == -#) return #;
+host	static # execute_thread	    return pin;
+host	static # execute_thread	    } while (t.currentnode != -#);
+host	static # execute_thread	static # execute_thread(EXECUTION_THREAD& t) {
+host	static # execute_thread	static # execute_thread(EXECUTION_THREAD& t);
+host	static # execute_thread	}
+host	static # ext_genupdategroup	    return reinterpret_cast<# (*)(EXECUTION_THREAD*, actor_var_t, #)>(ext_bindings[#])(t, a, target);
+host	static # ext_genupdategroup	static # ext_genupdategroup(EXECUTION_THREAD* t, actor_var_t a, # target) {
+host	static # ext_genupdategroup	}
+host	static # read_#	static # read_#(const char* p) { # v; copy_bytes(&v, p, #); return v; }
+host	static # script_function_num_params	        return #;
+host	static # script_function_num_params	    if (f == #) {
+host	static # script_function_num_params	    return #;
+host	static # script_function_num_params	    }
+host	static # script_function_num_params	static # script_function_num_params(# f) {
+host	static # script_function_num_params	static # script_function_num_params(#) { return #; }
+host	static # script_function_num_params	}
+host	static # script_function_param_name	        return funcdata_#_paramnames[i];
+host	static # script_function_param_name	    if (f == #) {
+host	static # script_function_param_name	    return ~#;
+host	static # script_function_param_name	    }
+host	static # script_function_param_name	static # script_function_param_name(# f, # i) {
+host	static # script_function_param_name	static # script_function_param_name(#, #) { return ~#{#}; }
+host	static # script_function_param_name	}
+host	static # script_function_param_type	        return funcdata_#_paramtypes[i];
+host	static # script_function_param_type	    if (f == #) {
+host	static # script_function_param_type	    return ~#;
+host	static # script_function_param_type	    }
+host	static # script_function_param_type	static # script_function_param_type(# f, # i) {
+host	static # script_function_param_type	static # script_function_param_type(#, #) { return ~#{#}; }
+host	static # script_function_param_type	}
+host	static # script_get_global_data_len	static # script_get_global_data_len() { return sizeof(EXECUTION_DATA); }
+host	static # script_get_thread_data_len	static # script_get_thread_data_len() { return #; }
+host	static # thread_of_buffer	        if (static_cast<const char*>(g->threads[k].nodebuffer) + offset == p) return k;
+host	static # thread_of_buffer	    for (int k = #; k < #; ++k) {
+host	static # thread_of_buffer	    if (p == nullptr) return -#;
+host	static # thread_of_buffer	    return -#;
+host	static # thread_of_buffer	    }
+host	static # thread_of_buffer	static # thread_of_buffer(EXECUTION_GRAPH* g, const void* p, int offset) {
+host	static # thread_of_buffer	}
+host	static EXECUTION_THREAD* arm_thread	        break;
+host	static EXECUTION_THREAD* arm_thread	        if (g->threads[i].currentnode != -#) continue;
+host	static EXECUTION_THREAD* arm_thread	        t = &g->threads[i];
+host	static EXECUTION_THREAD* arm_thread	        t->endtime = #;
+host	static EXECUTION_THREAD* arm_thread	        t->function_semaphor_sentinel = t->while_sentinel = t->forloop_sentinel = nullptr;
+host	static EXECUTION_THREAD* arm_thread	        t->functioncalldata = nullptr;
+host	static EXECUTION_THREAD* arm_thread	        t->iteratorcount = #;
+host	static EXECUTION_THREAD* arm_thread	        t->manualupdate = t->fastforward = t->initializeinprogress = t->needsdelayinit = false;
+host	static EXECUTION_THREAD* arm_thread	        t->nodestate = #;
+host	static EXECUTION_THREAD* arm_thread	        t->overridetime = -#;
+host	static EXECUTION_THREAD* arm_thread	        t->repeat_sentinel = t->#_sentinel = nullptr;
+host	static EXECUTION_THREAD* arm_thread	        t->rootexternalfunctioncallmemslot = t->externalfunctioncallmemslot = -#;
+host	static EXECUTION_THREAD* arm_thread	        t->spawnedthread = -#;
+host	static EXECUTION_THREAD* arm_thread	        t->spawntime = t->timelinestarttime = t->starttime = g->gametime;
+host	static EXECUTION_THREAD* arm_thread	        t->threadindex = i;
+host	static EXECUTION_THREAD* arm_thread	        t->timeline_sentinel = t->event_sentinel = t->function_complete_sentinel = nullptr;
+host	static EXECUTION_THREAD* arm_thread	        t->updategroup = -#;
+host	static EXECUTION_THREAD* arm_thread	    EXECUTION_THREAD* t = nullptr;
+host	static EXECUTION_THREAD* arm_thread	    for (int i = #; i < #; ++i) {
+host	static EXECUTION_THREAD* arm_thread	    return t;
+host	static EXECUTION_THREAD* arm_thread	    }
+host	static EXECUTION_THREAD* arm_thread	static EXECUTION_THREAD* arm_thread(EXECUTION_GRAPH* g) {
+host	static EXECUTION_THREAD* arm_thread	static EXECUTION_THREAD* arm_thread(EXECUTION_GRAPH* g);
+host	static EXECUTION_THREAD* arm_thread	}
+host	static EXECUTION_THREAD* restore_thread	        at = #;
+host	static EXECUTION_THREAD* restore_thread	        if (at == #) return nullptr;
+host	static EXECUTION_THREAD* restore_thread	        while (at < # && g->threads[at].currentnode != -#) ++at;
+host	static EXECUTION_THREAD* restore_thread	    EXECUTION_THREAD& t = g->threads[at];
+host	static EXECUTION_THREAD* restore_thread	    if (at < # || at >= # || g->threads[at].currentnode != -#) {
+host	static EXECUTION_THREAD* restore_thread	    return &t;
+host	static EXECUTION_THREAD* restore_thread	    t.endtime = #;
+host	static EXECUTION_THREAD* restore_thread	    t.externalfunctioncallmemslot = -#;
+host	static EXECUTION_THREAD* restore_thread	    t.function_semaphor_sentinel = t.while_sentinel = t.forloop_sentinel = nullptr;
+host	static EXECUTION_THREAD* restore_thread	    t.functioncalldata = nullptr;
+host	static EXECUTION_THREAD* restore_thread	    t.iteratorcount = #;
+host	static EXECUTION_THREAD* restore_thread	    t.manualupdate = t.fastforward = t.initializeinprogress = t.needsdelayinit = false;
+host	static EXECUTION_THREAD* restore_thread	    t.nodestate = #;
+host	static EXECUTION_THREAD* restore_thread	    t.overridetime = -#;
+host	static EXECUTION_THREAD* restore_thread	    t.repeat_sentinel = t.#_sentinel = nullptr;
+host	static EXECUTION_THREAD* restore_thread	    t.rootexternalfunctioncallmemslot = -#;
+host	static EXECUTION_THREAD* restore_thread	    t.spawnedthread = -#;
+host	static EXECUTION_THREAD* restore_thread	    t.spawntime = t.timelinestarttime = t.starttime = g->gametime;
+host	static EXECUTION_THREAD* restore_thread	    t.threadindex = at;
+host	static EXECUTION_THREAD* restore_thread	    t.timeline_sentinel = t.event_sentinel = t.function_complete_sentinel = nullptr;
+host	static EXECUTION_THREAD* restore_thread	    t.updategroup = -#;
+host	static EXECUTION_THREAD* restore_thread	    }
+host	static EXECUTION_THREAD* restore_thread	static EXECUTION_THREAD* restore_thread(EXECUTION_GRAPH* g, int at) {
+host	static EXECUTION_THREAD* restore_thread	}
+host	static EXECUTION_THREAD* start_thread	        break;
+host	static EXECUTION_THREAD* start_thread	        if (td[i].refcount__ != #) continue;
+host	static EXECUTION_THREAD* start_thread	        t->data = &td[i];
+host	static EXECUTION_THREAD* start_thread	        td[i].refcount__ = #;
+host	static EXECUTION_THREAD* start_thread	        td[i].userdata__ = reinterpret_cast<void*>(static_cast<#>(-#));
+host	static EXECUTION_THREAD* start_thread	    EXECUTION_THREAD* t = arm_thread(g);
+host	static EXECUTION_THREAD* start_thread	    EXECUTION_THREAD_DATA* td = static_cast<EXECUTION_THREAD_DATA*>(g->threaddata);
+host	static EXECUTION_THREAD* start_thread	    for (int i = #; i < #; ++i) {
+host	static EXECUTION_THREAD* start_thread	    free_thread(*t);
+host	static EXECUTION_THREAD* start_thread	    if (t == nullptr) return nullptr;
+host	static EXECUTION_THREAD* start_thread	    if (t->data) return t;
+host	static EXECUTION_THREAD* start_thread	    return nullptr;
+host	static EXECUTION_THREAD* start_thread	    t->currentnode = node;
+host	static EXECUTION_THREAD* start_thread	    t->data = nullptr;
+host	static EXECUTION_THREAD* start_thread	    }
+host	static EXECUTION_THREAD* start_thread	static EXECUTION_THREAD* start_thread(EXECUTION_GRAPH* g, # node) {
+host	static EXECUTION_THREAD* start_thread	static EXECUTION_THREAD* start_thread(EXECUTION_GRAPH* g, # node);
+host	static EXECUTION_THREAD* start_thread	}
+host	static bool ext_exists	    return reinterpret_cast<bool (*)(EXECUTION_THREAD*, actor_var_t, #, #)>(ext_bindings[#])(t, a, target, function);
+host	static bool ext_exists	static bool ext_exists(EXECUTION_THREAD* t, actor_var_t a, # target, # function) {
+host	static bool ext_exists	}
+host	static bool ext_shouldownthread	    return reinterpret_cast<bool (*)(EXECUTION_THREAD*, actor_var_t, #)>(ext_bindings[#])(t, a, target);
+host	static bool ext_shouldownthread	static bool ext_shouldownthread(EXECUTION_THREAD* t, actor_var_t a, # target) {
+host	static bool ext_shouldownthread	}
+host	static bool is_call_node	    (void)v;
+host	static bool is_call_node	    return false;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == # || v == #;
+host	static bool is_call_node	    return v == # || v == #;
+host	static bool is_call_node	    return v == #;
+host	static bool is_call_node	static bool is_call_node(# v) {
+host	static bool is_call_node	}
+host	static bool is_external_call	    (void)v;
+host	static bool is_external_call	    return false;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == # || v == #;
+host	static bool is_external_call	    return v == # || v == #;
+host	static bool is_external_call	    return v == #;
+host	static bool is_external_call	static bool is_external_call(# v) {
+host	static bool is_external_call	}
+host	static bool is_own_function	    (void)v;
+host	static bool is_own_function	    return false;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == # || v == #;
+host	static bool is_own_function	    return v == # || v == #;
+host	static bool is_own_function	    return v == #;
+host	static bool is_own_function	static bool is_own_function(# v) {
+host	static bool is_own_function	}
+host	static bool parks_loop_state	    (void)v;
+host	static bool parks_loop_state	    return false;
+host	static bool parks_loop_state	    return v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == # || v == # || v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == # || v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == # || v == #;
+host	static bool parks_loop_state	    return v == # || v == #;
+host	static bool parks_loop_state	    return v == #;
+host	static bool parks_loop_state	static bool parks_loop_state(# v) {
+host	static bool parks_loop_state	}
+host	static bool same_actor	    if (a.gamespace == -# || b.gamespace == -#) return a.nodeid == b.nodeid;
+host	static bool same_actor	    return a.gamespace == b.gamespace && a.idx == b.idx && a.genidx == b.genidx;
+host	static bool same_actor	static bool same_actor(const actor_var_t& a, const actor_var_t& b) {
+host	static bool same_actor	static bool same_actor(const actor_var_t& a, const actor_var_t& b);
+host	static bool same_actor	}
+host	static bool saved_thread	static bool saved_thread(const EXECUTION_THREAD& t) { return t.currentnode != -# && t.timeline_sentinel == nullptr; }
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == # || f == #;
+host	static bool script_function_exists	    return f == # || f == #;
+host	static bool script_function_exists	    return f == #;
+host	static bool script_function_exists	static bool script_function_exists(# f) {
+host	static bool script_function_exists	static bool script_function_exists(#) { return false; }
+host	static bool script_function_exists	}
+host	static const char* load_call_arguments	        (void)name;
+host	static const char* load_call_arguments	        const # name = read_#(p), type = read_#(p + #);
+host	static const char* load_call_arguments	        if (f == # && name == # && type == #) copy_bytes(&reinterpret_cast<savedargs_#*>(block)->#, p, #);
+host	static const char* load_call_arguments	        p += #;
+host	static const char* load_call_arguments	        p += argument_size(type);
+host	static const char* load_call_arguments	    # count = read_#(p);
+host	static const char* load_call_arguments	    (void)f; (void)block;
+host	static const char* load_call_arguments	    for (; count != #; --count) {
+host	static const char* load_call_arguments	    p += #;
+host	static const char* load_call_arguments	    return p;
+host	static const char* load_call_arguments	    }
+host	static const char* load_call_arguments	static const char* load_call_arguments(const char* p, # f, char* block) {
+host	static const char* load_call_arguments	}
+host	static const char* skip_text	        ++points;
+host	static const char* skip_text	        else if ((*s & #) == # && (s[#] & #) == #) width = #;
+host	static const char* skip_text	        if ((*s & #) == # && (s[#] & #) == # && (s[#] & #) == #) width = #;
+host	static const char* skip_text	        int width = #;
+host	static const char* skip_text	        s += width;
+host	static const char* skip_text	    const unsigned char* s = reinterpret_cast<const unsigned char*>(text);
+host	static const char* skip_text	    int points = #;
+host	static const char* skip_text	    return text + points + #;
+host	static const char* skip_text	    while (points < # && *s != #) {
+host	static const char* skip_text	    }
+host	static const char* skip_text	static const char* skip_text(const char* text) {
+host	static const char* skip_text	}
+host	static float sample_curve	    const float a = t * k[i + #] + s * k[i + #], b = t * k[i + #] + s * k[p + #], c = t * k[p + #] + s * k[p + #];
+host	static float sample_curve	    const float d = a * t + s * b, e = c * s + b * t;
+host	static float sample_curve	    const float t = (x - k[p]) / (k[i] - k[p]), s = #.# - t;
+host	static float sample_curve	    const int p = i - # < # ? # : i - #;
+host	static float sample_curve	    if (i == p) return k[p + #];
+host	static float sample_curve	    if (i >= n) return k[n - #];
+host	static float sample_curve	    if (lo > x) x = lo;
+host	static float sample_curve	    if (x > hi) x = hi;
+host	static float sample_curve	    int i = #;
+host	static float sample_curve	    return d * t + e * s;
+host	static float sample_curve	    while (i < n && x > k[i]) i += #;
+host	static float sample_curve	static float sample_curve(const float* k, int n, float lo, float hi, float x) {
+host	static float sample_curve	}
+host	static float xf_bits	static float xf_bits(unsigned b) { float f; copy_bytes(&f, &b, #); return f; }
+host	static float xf_invcos	    const bool negative = #.# > x;
+host	static float xf_invcos	    const float r = xf_invtan(#.# / xf_invsqrt(#.# - x * x) / x);
+host	static float xf_invcos	    if (-#.# > x) return xf_bits(#);
+host	static float xf_invcos	    if (negative) x = xf_bits(xf_raw(x) & #);
+host	static float xf_invcos	    if (x != x) return #.#;
+host	static float xf_invcos	    if (x > #.#) return xf_bits(#);
+host	static float xf_invcos	    return negative ? xf_bits(#) - r : r;
+host	static float xf_invcos	static float xf_invcos(float x) {
+host	static float xf_invcos	}
+host	static float xf_invsqrt	    const float half = x * #.#;
+host	static float xf_invsqrt	    float y = xf_bits(# - static_cast<unsigned>(static_cast<int>(xf_raw(x)) >> #));
+host	static float xf_invsqrt	    for (int k = #; k < #; ++k) y = y * (#.# - half * y * y);
+host	static float xf_invsqrt	    if (!(xf_bits(#) < xf_bits(xf_raw(x) & #)) && x == x) return xf_bits(#);
+host	static float xf_invsqrt	    return y;
+host	static float xf_invsqrt	static float xf_invsqrt(float x) {
+host	static float xf_invsqrt	}
+host	static float xf_invtan	                     ? static_cast<unsigned>(static_cast<long long>(scaled)) : #;
+host	static float xf_invtan	        const float f = (s - static_cast<float>(i) * step) / step;
+host	static float xf_invtan	        const float step = xf_bits(#);
+host	static float xf_invtan	        float q = s * s / #.#;
+host	static float xf_invtan	        q = !(#.# > q) ? #.# : #.# < q ? q : #.#;
+host	static float xf_invtan	        r = (#.# - f) * xf_bits(xf_invtan_table[i]) + f * xf_bits(xf_invtan_table[i + #]);
+host	static float xf_invtan	        r = (#.# - q) * xf_bits(xf_invtan_table[#]) + q * xf_bits(#);
+host	static float xf_invtan	    const float s = #.# / xf_invsqrt(xf_bits(xf_raw(x) & #));
+host	static float xf_invtan	    const float scaled = s * #.# / #.#;
+host	static float xf_invtan	    const float sign = x > #.# ? #.# : -#.#;
+host	static float xf_invtan	    float r;
+host	static float xf_invtan	    if (i == #) {
+host	static float xf_invtan	    if (i > #) i = #;
+host	static float xf_invtan	    if (x != x) return #.#;
+host	static float xf_invtan	    return r * sign;
+host	static float xf_invtan	    unsigned i = scaled >= -#.# && scaled < #.#
+host	static float xf_invtan	    }
+host	static float xf_invtan	    } else {
+host	static float xf_invtan	static float xf_invtan(float x) {
+host	static float xf_invtan	}
+host	static float xf_powi	            --e;
+host	static float xf_powi	            r *= v;
+host	static float xf_powi	        e = static_cast<int>(# - power);
+host	static float xf_powi	        e >>= #;
+host	static float xf_powi	        if (e & #) {
+host	static float xf_powi	        v *= v;
+host	static float xf_powi	        v = #.# / v;
+host	static float xf_powi	        }
+host	static float xf_powi	    float r = #.#;
+host	static float xf_powi	    if (e < #) {
+host	static float xf_powi	    if (e == #) return r;
+host	static float xf_powi	    int e = static_cast<int>(power);
+host	static float xf_powi	    return r * v;
+host	static float xf_powi	    while (e > #) {
+host	static float xf_powi	    }
+host	static float xf_powi	static float xf_powi(float v, unsigned power) {
+host	static float xf_powi	}
+host	static float xf_realdiv	        reinterpret_cast<void (*)(const char*, int, const char*, ...)>(write_log)(t.graph->name, #, "realdiv(%x) divide by zero", static_cast<int>(t.currentnode));
+host	static float xf_realdiv	        return a;
+host	static float xf_realdiv	    if (b == #.#) {
+host	static float xf_realdiv	    return a / b;
+host	static float xf_realdiv	    }
+host	static float xf_realdiv	static float xf_realdiv(EXECUTION_THREAD& t, float a, float b) {
+host	static float xf_realdiv	}
+host	static float xf_round	                --e;
+host	static float xf_round	                scale *= b;
+host	static float xf_round	            b *= b;
+host	static float xf_round	            e >>= #;
+host	static float xf_round	            if (e & #) {
+host	static float xf_round	            }
+host	static float xf_round	        float b = d < # ? xf_bits(#) : #.#;
+host	static float xf_round	        int e = d < # ? static_cast<int>(# - digits) : d;
+host	static float xf_round	        scale *= b;
+host	static float xf_round	        while (e > #) {
+host	static float xf_round	        }
+host	static float xf_round	    const float x = scale * v + #.#;
+host	static float xf_round	    const int d = static_cast<int>(digits);
+host	static float xf_round	    float scale = #.#;
+host	static float xf_round	    if (d != #) {
+host	static float xf_round	    if (static_cast<float>(static_cast<int>(i)) > x) --i;
+host	static float xf_round	    return static_cast<float>(static_cast<int>(i)) / scale;
+host	static float xf_round	    unsigned i = static_cast<unsigned>(static_cast<int>(x));
+host	static float xf_round	    }
+host	static float xf_round	static float xf_round(float v, unsigned digits) {
+host	static float xf_round	}
+host	static float xf_sin	    a = (a - static_cast<float>(c)) * pi;
+host	static float xf_sin	    a = (a - static_cast<float>(c)) * two_pi;
+host	static float xf_sin	    a = a / pi;
+host	static float xf_sin	    c = static_cast<int>(a);
+host	static float xf_sin	    const float f = (a - static_cast<float>(static_cast<long long>(i)) * step) / step;
+host	static float xf_sin	    const float half = a > pi ? -#.# : #.#;
+host	static float xf_sin	    const float pi = xf_bits(#), two_pi = xf_bits(#), step = xf_bits(#);
+host	static float xf_sin	    const float sign = x > #.# ? #.# : -#.#;
+host	static float xf_sin	    const unsigned j = i + # > # ? # : i + #;
+host	static float xf_sin	    float a = xf_bits(xf_raw(x) & #) / two_pi;
+host	static float xf_sin	    if (i > #) i = #;
+host	static float xf_sin	    if (static_cast<float>(c) > a) --c;
+host	static float xf_sin	    if (x != x) return #.#;
+host	static float xf_sin	    int c = static_cast<int>(a);
+host	static float xf_sin	    return (f * xf_bits(xf_sin_table[j]) + (#.# - f) * xf_bits(xf_sin_table[i])) * (half * sign);
+host	static float xf_sin	    unsigned i = static_cast<unsigned>(static_cast<long long>(a * #.# / pi));
+host	static float xf_sin	static float xf_sin(float x) {
+host	static float xf_sin	}
+host	static int argument_size	    case #: case #: case #: return #;
+host	static int argument_size	    case #: case #: return #;
+host	static int argument_size	    case #: return #;
+host	static int argument_size	    default: return #;
+host	static int argument_size	    switch (type) {
+host	static int argument_size	    }
+host	static int argument_size	static int argument_size(# type) {
+host	static int argument_size	}
+host	static int execute_graph	        ++ran;
+host	static int execute_graph	        EXECUTION_THREAD& t = g->threads[i];
+host	static int execute_graph	        execute_thread(t);
+host	static int execute_graph	        if (t.manualupdate || t.updategroup != -# || t.currentnode == -#) continue;
+host	static int execute_graph	    for (int i = #; i < #; ++i) {
+host	static int execute_graph	    int ran = #;
+host	static int execute_graph	    return ran;
+host	static int execute_graph	    }
+host	static int execute_graph	static int execute_graph(EXECUTION_GRAPH* g) {
+host	static int execute_graph	}
+host	static int expr_value_size	    case #: case #: return #;    // #, CSoundSymbol
+host	static int expr_value_size	    case #: case #: return #;    // int, float
+host	static int expr_value_size	    case #: return #;            // bool
+host	static int expr_value_size	    case #: return #;            // char const*
+host	static int expr_value_size	    case #: return #;           // CFixedStringT<#>
+host	static int expr_value_size	    case #: return #;           // SScriptActorData
+host	static int expr_value_size	    default: return #;           // outside the engine's own switch: bind nothing
+host	static int expr_value_size	    switch (valtype) {
+host	static int expr_value_size	    }
+host	static int expr_value_size	static int expr_value_size(int valtype) {
+host	static int expr_value_size	}
+host	static int ext_sentinelvalue	    return reinterpret_cast<int (*)(EXECUTION_THREAD*, actor_var_t, #, memslot_t)>(ext_bindings[#])(t, a, target, s);
+host	static int ext_sentinelvalue	static int ext_sentinelvalue(EXECUTION_THREAD* t, actor_var_t a, # target, memslot_t s) {
+host	static int ext_sentinelvalue	}
+host	static int read_#	static int read_#(const char* p) { int v; copy_bytes(&v, p, #); return v; }
+host	static int script_get_metadata	    *static_cast<int*>(value) = #;
+host	static int script_get_metadata	    if (static_cast<#>(name) != # && static_cast<#>(name) != #) return #;
+host	static int script_get_metadata	    if (static_cast<#>(type) != #) return #;
+host	static int script_get_metadata	    return #;
+host	static int script_get_metadata	static int script_get_metadata(# name, # type, void* value) {
+host	static int script_get_metadata	}
+host	static int script_get_thread_count	static int script_get_thread_count() { return #; }
+host	static int script_get_thread_data_count	static int script_get_thread_data_count() { return #; }
+host	static int script_get_variable	    (void)g; (void)name; (void)type; (void)value;
+host	static int script_get_variable	    EXECUTION_DATA* d = g->data;
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { *static_cast<char**>(value) = d->#_#.data; return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { *static_cast<char**>(value) = d->string_#_#.data; return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->#_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->actor_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->asked_to_open_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->assetelement_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->begun_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->counting_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->door_open_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->empty_for_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->end_after_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->ends_at_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->flag_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->flag_ffffffff_ffffffffffffffff, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->flash_color_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->flash_tint_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->gamemode_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->goal_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->inside_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->int_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->int_eddcabce_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->k_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->k_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->last_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->last_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->left_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->n_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->n_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->near_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->p_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->real_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->rotation_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->soundsymbol_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->symbol_#_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->symbol_cacbfcaa_#, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->symbol_ffffffff_ffffffffffffffff, #); return #; }
+host	static int script_get_variable	    if (static_cast<#>(type) == # && static_cast<#>(name) == #) { copy_bytes(value, &d->waits_#, #); return #; }
+host	static int script_get_variable	    return #;
+host	static int script_get_variable	static int script_get_variable(EXECUTION_GRAPH* g, # name, # type, void* value) {
+host	static int script_get_variable	}
+host	static string_t xs_concat	    for (; n + k < # && b.data[k]; ++k) r.data[n + k] = b.data[k];
+host	static string_t xs_concat	    if (n == #) return r;
+host	static string_t xs_concat	    r.data[n + k] = #;
+host	static string_t xs_concat	    return r;
+host	static string_t xs_concat	    string_t r = a;
+host	static string_t xs_concat	    unsigned k = #;
+host	static string_t xs_concat	    unsigned n = #;
+host	static string_t xs_concat	    while (n < # && r.data[n]) ++n;
+host	static string_t xs_concat	static string_t xs_concat(const string_t& a, const string_t& b) {
+host	static string_t xs_concat	}
+host	static string_t xs_substring	                ++taken;
+host	static string_t xs_substring	                for (unsigned j = #; j < step; ++j) r.data[out + j] = static_cast<char>(xs_byte(s, k + j));
+host	static string_t xs_substring	                out += step;
+host	static string_t xs_substring	                r.data[out] = #;
+host	static string_t xs_substring	            const unsigned step = xs_#_step(s, k);
+host	static string_t xs_substring	            if (++n >= limit) break;
+host	static string_t xs_substring	            if (index >= start && taken < count) {
+host	static string_t xs_substring	            k += step;
+host	static string_t xs_substring	            r.data[n] = static_cast<char>(xs_byte(s, from + n));
+host	static string_t xs_substring	            }
+host	static string_t xs_substring	        for (unsigned k = #; xs_byte(s, k) != #; ++index) {
+host	static string_t xs_substring	        return r;
+host	static string_t xs_substring	        unsigned taken = #, out = #, index = #;
+host	static string_t xs_substring	        while (n < # && xs_byte(s, from + n) != #) {
+host	static string_t xs_substring	        }
+host	static string_t xs_substring	    bool multibyte = false;
+host	static string_t xs_substring	    const unsigned from = start > end ? end : start;
+host	static string_t xs_substring	    const unsigned limit = end - from - #;
+host	static string_t xs_substring	    for (unsigned k = #; k < # && xs_byte(s, k) != # && !multibyte; ++k) multibyte = xs_#_step(s, k) > #;
+host	static string_t xs_substring	    if (end > #) end = #;
+host	static string_t xs_substring	    if (limit != #)
+host	static string_t xs_substring	    if (multibyte) {
+host	static string_t xs_substring	    r.data[n] = #;
+host	static string_t xs_substring	    return r;
+host	static string_t xs_substring	    string_t r{};
+host	static string_t xs_substring	    unsigned end = start + # + count;
+host	static string_t xs_substring	    unsigned n = #;
+host	static string_t xs_substring	    }
+host	static string_t xs_substring	static string_t xs_substring(const string_t& s, unsigned start, unsigned count) {
+host	static string_t xs_substring	}
+host	static string_t xs_upper	        const unsigned char c = static_cast<unsigned char>(s.data[n]);
+host	static string_t xs_upper	        r.data[n] = static_cast<char>(c - # <= # ? c - # : c);
+host	static string_t xs_upper	    for (; n < # && s.data[n]; ++n) {
+host	static string_t xs_upper	    r.data[n] = #;
+host	static string_t xs_upper	    return r;
+host	static string_t xs_upper	    string_t r{};
+host	static string_t xs_upper	    unsigned n = #;
+host	static string_t xs_upper	    }
+host	static string_t xs_upper	static string_t xs_upper(const string_t& s) {
+host	static string_t xs_upper	}
+host	static unsigned char xs_byte	    return k < # ? static_cast<unsigned char>(s.data[k]) : #;
+host	static unsigned char xs_byte	static unsigned char xs_byte(const string_t& s, unsigned k) {
+host	static unsigned char xs_byte	}
+host	static unsigned xf_raw	static unsigned xf_raw(float f) { unsigned b; copy_bytes(&b, &f, #); return b; }
+host	static unsigned xs_#_step	    const unsigned char c = xs_byte(s, k);
+host	static unsigned xs_#_step	    if ((c & #) == # && (xs_byte(s, k + #) & #) == # && (xs_byte(s, k + #) & #) == #) return #;
+host	static unsigned xs_#_step	    if ((c & #) == # && (xs_byte(s, k + #) & #) == #) return #;
+host	static unsigned xs_#_step	    return #;
+host	static unsigned xs_#_step	static unsigned xs_#_step(const string_t& s, unsigned k) {
+host	static unsigned xs_#_step	}
+host	static unsigned xs_compare	            if (static_cast<unsigned char>(c - #) <= #) c = static_cast<signed char>(c + #);
+host	static unsigned xs_compare	            if (static_cast<unsigned char>(d - #) <= #) d = static_cast<signed char>(d + #);
+host	static unsigned xs_compare	        if (!exact) {
+host	static unsigned xs_compare	        if (c < d) return #;
+host	static unsigned xs_compare	        if (c == # && d == #) return #;
+host	static unsigned xs_compare	        if (c > d) return #;
+host	static unsigned xs_compare	        signed char c = static_cast<signed char>(a.data[n]), d = static_cast<signed char>(b.data[n]);
+host	static unsigned xs_compare	        }
+host	static unsigned xs_compare	    for (unsigned n = #;; ++n) {
+host	static unsigned xs_compare	    }
+host	static unsigned xs_compare	static unsigned xs_compare(const string_t& a, const string_t& b, bool exact) {
+host	static unsigned xs_compare	}
+host	static unsigned xs_length	        ++n;
+host	static unsigned xs_length	        else if ((p[#] & #) == # && (p[#] & #) == #) step = #;
+host	static unsigned xs_length	        if ((p[#] & #) == # && (p[#] & #) == # && (p[#] & #) == #) step = #;
+host	static unsigned xs_length	        p += step;
+host	static unsigned xs_length	        unsigned step = #;
+host	static unsigned xs_length	    const unsigned char* p = reinterpret_cast<const unsigned char*>(s.data);
+host	static unsigned xs_length	    return n;
+host	static unsigned xs_length	    unsigned n = #;
+host	static unsigned xs_length	    while (n < # && p[#] != #) {
+host	static unsigned xs_length	    }
+host	static unsigned xs_length	static unsigned xs_length(const string_t& s) {
+host	static unsigned xs_length	}
+host	static void copy_bytes	        static_cast<unsigned char*>(dst)[i] = static_cast<const unsigned char*>(src)[i];
+host	static void copy_bytes	    for (int i = #; i < n; ++i)
+host	static void copy_bytes	static void copy_bytes(void* dst, const void* src, int n) {
+host	static void copy_bytes	}
+host	static void ext_call	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, memslot_t, #, bool)>(ext_bindings[#])(t, a, target, s, group, flag);
+host	static void ext_call	static void ext_call(EXECUTION_THREAD* t, actor_var_t a, # target, memslot_t s, # group, bool flag) {
+host	static void ext_call	}
+host	static void ext_freeslot	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, memslot_t)>(ext_bindings[#])(t, a, target, s);
+host	static void ext_freeslot	static void ext_freeslot(EXECUTION_THREAD* t, actor_var_t a, # target, memslot_t s) {
+host	static void ext_freeslot	}
+host	static void ext_getparam	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, #, memslot_t, void*)>(ext_bindings[#])(t, a, target, name, s, value);
+host	static void ext_getparam	static void ext_getparam(EXECUTION_THREAD* t, actor_var_t a, # target, # name, memslot_t s, void* value) {
+host	static void ext_getparam	}
+host	static void ext_manualupdateupdategroup	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, #)>(ext_bindings[#])(t, a, target, group);
+host	static void ext_manualupdateupdategroup	static void ext_manualupdateupdategroup(EXECUTION_THREAD* t, actor_var_t a, # target, # group) {
+host	static void ext_manualupdateupdategroup	}
+host	static void ext_propagatecues	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, memslot_t)>(ext_bindings[#])(t, a, target, s);
+host	static void ext_propagatecues	static void ext_propagatecues(EXECUTION_THREAD* t, actor_var_t a, # target, memslot_t s) {
+host	static void ext_propagatecues	}
+host	static void ext_reserveslot	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, #, bool, bool, memslot_t*)>(ext_bindings[#])(t, a, target, function, release, flag, s);
+host	static void ext_reserveslot	static void ext_reserveslot(EXECUTION_THREAD* t, actor_var_t a, # target, # function, bool release, bool flag, memslot_t* s) {
+host	static void ext_reserveslot	}
+host	static void ext_setparam	    reinterpret_cast<void (*)(EXECUTION_THREAD*, actor_var_t, #, #, void*, memslot_t)>(ext_bindings[#])(t, a, target, name, value, s);
+host	static void ext_setparam	static void ext_setparam(EXECUTION_THREAD* t, actor_var_t a, # target, # name, void* value, memslot_t s) {
+host	static void ext_setparam	}
+host	static void free_thread	    if (t.data) { --t.data->refcount__; t.data = nullptr; }
+host	static void free_thread	    release_sentinel(t.#_sentinel);
+host	static void free_thread	    release_sentinel(t.event_sentinel);
+host	static void free_thread	    release_sentinel(t.forloop_sentinel);
+host	static void free_thread	    release_sentinel(t.function_complete_sentinel);
+host	static void free_thread	    release_sentinel(t.function_semaphor_sentinel);
+host	static void free_thread	    release_sentinel(t.repeat_sentinel);
+host	static void free_thread	    release_sentinel(t.timeline_sentinel);
+host	static void free_thread	    release_sentinel(t.while_sentinel);
+host	static void free_thread	    t.currentnode = -#;
+host	static void free_thread	    t.externalfunctioncallmemslot = -#;
+host	static void free_thread	    t.rootexternalfunctioncallmemslot = -#;
+host	static void free_thread	static void free_thread(EXECUTION_THREAD& t) {
+host	static void free_thread	}
+host	static void load_graph	                    d->shuffle_out_#[j] = d->shuffle_out_#[placed];
+host	static void load_graph	                    d->shuffle_out_#[placed] = exit;
+host	static void load_graph	                    d->shuffle_out_afeffbff[j] = d->shuffle_out_afeffbff[placed];
+host	static void load_graph	                    d->shuffle_out_afeffbff[placed] = exit;
+host	static void load_graph	                    if (++placed >= #) break;
+host	static void load_graph	                    if (d->shuffle_out_#[j] != exit) continue;
+host	static void load_graph	                    if (d->shuffle_out_afeffbff[j] != exit) continue;
+host	static void load_graph	                const int exit = read_#(saved + # * k);
+host	static void load_graph	                for (int j = #; j < #; ++j) {
+host	static void load_graph	                }
+host	static void load_graph	            (void)key;
+host	static void load_graph	            const # key = read_#(p);
+host	static void load_graph	            copy_bytes(t->nodebuffer, p + #, #);
+host	static void load_graph	            d->function_out_of_memory_semaphor_# = read_#(p + #);
+host	static void load_graph	            d->shuffle_idx_# = placed;
+host	static void load_graph	            d->shuffle_idx_afeffbff = placed;
+host	static void load_graph	            entries = read_#(p);
+host	static void load_graph	            for (int k = #; k < dealt; ++k) {
+host	static void load_graph	            if (entries > #) p += # * entries;
+host	static void load_graph	            if (group == # && key == #) d->flow_listener_# = read_#(p + #);
+host	static void load_graph	            if (group == # && key == #) d->save_counter_# = read_#(p + #);
+host	static void load_graph	            if (key == #) td[k].forloop_#_count__ = read_#(p + #);
+host	static void load_graph	            if (key == #) td[k].repeat_#_count__ = read_#(p + #);
+host	static void load_graph	            if (key == #) td[k].wait_#__ = read_#(p + #);
+host	static void load_graph	            if (key == #) td[k].while_#_count__ = read_#(p + #);
+host	static void load_graph	            if (state) d->shuffle_rng_#.state = state;
+host	static void load_graph	            if (state) d->shuffle_rng_afeffbff.state = state;
+host	static void load_graph	            int placed = #;
+host	static void load_graph	            p += #;
+host	static void load_graph	            t->nodestate = read_#(p + #);
+host	static void load_graph	            }
+host	static void load_graph	        (void)event; (void)delegate_event; (void)while_loop; (void)for_loop; (void)repeat_loop; (void)semaphore;
+host	static void load_graph	        (void)group;
+host	static void load_graph	        (void)key;
+host	static void load_graph	        (void)key; (void)state;
+host	static void load_graph	        EXECUTION_THREAD& t = g->threads[i];
+host	static void load_graph	        EXECUTION_THREAD* t = restore_thread(g, read_#(p));
+host	static void load_graph	        char* nb = static_cast<char*>(t.nodebuffer);
+host	static void load_graph	        const # complete = read_#(p + #), calldata = read_#(p + #);
+host	static void load_graph	        const # event = read_#(p + #), delegate_event = read_#(p + #);
+host	static void load_graph	        const # group = read_#(p);
+host	static void load_graph	        const # key = read_#(p);
+host	static void load_graph	        const # name = read_#(p + #);
+host	static void load_graph	        const # semaphore = read_#(p + #);
+host	static void load_graph	        const # while_loop = read_#(p + #), for_loop = read_#(p + #), repeat_loop = read_#(p + #);
+host	static void load_graph	        const bool on_forloop = parks_loop_state(read_#(p + #));
+host	static void load_graph	        const char* saved = p + #;
+host	static void load_graph	        const int data = read_#(p + #);
+host	static void load_graph	        const int dealt = read_#(p + #);
+host	static void load_graph	        const int entries = read_#(p + #);
+host	static void load_graph	        const unsigned state = static_cast<unsigned>(read_#(saved + # * dealt));
+host	static void load_graph	        copy_bytes(&t->manualupdate, p + #, #);
+host	static void load_graph	        copy_bytes(nb + #, p + #, #);
+host	static void load_graph	        copy_bytes(nb, p, #);
+host	static void load_graph	        copy_bytes(t.nodebuffer, p, #);
+host	static void load_graph	        entries = read_#(p);
+host	static void load_graph	        for (int i = #; i < entries; ++i, p += #) {
+host	static void load_graph	        for (int k = #; k < entries; ++k, p += #) {
+host	static void load_graph	        for (int s = #; s < #; ++s) {
+host	static void load_graph	        if (!is_call_node(static_cast<#>(t.currentnode))) continue;
+host	static void load_graph	        if (!is_external_call(static_cast<#>(t.currentnode))) continue;
+host	static void load_graph	        if (calldata >= # && calldata < #) t->functioncalldata = static_cast<char*>(g->threads[calldata].nodebuffer) + #;
+host	static void load_graph	        if (complete >= # && complete < #) t->function_complete_sentinel = static_cast<int*>(g->threads[complete].nodebuffer);
+host	static void load_graph	        if (entries > #) p += # * entries;
+host	static void load_graph	        if (event == # && delegate_event == #) t->event_sentinel = &d->flow_listener_#;
+host	static void load_graph	        if (event == # && delegate_event == #) t->event_sentinel = &d->save_counter_#;
+host	static void load_graph	        if (event == # && delegate_event == ~#) t->event_sentinel = &d->event_#;
+host	static void load_graph	        if (event == # && delegate_event == ~#) t->event_sentinel = &d->flow_listener_#;
+host	static void load_graph	        if (event == # && delegate_event == ~#) t->event_sentinel = &d->save_counter_#;
+host	static void load_graph	        if (for_loop == # && t->data) t->forloop_sentinel = &t->data->forloop_#_count__;
+host	static void load_graph	        if (is_own_function(name)) p = load_call_arguments(p, name, nb + #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->#_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->actor_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->empty_for_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->end_after_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->ends_at_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->flash_color_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->flash_tint_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->gamemode_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->goal_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->inside_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->int_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->int_eddcabce_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->k_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->k_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->last_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->last_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->left_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->n_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->n_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->p_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->real_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->soundsymbol_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->symbol_#_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->symbol_cacbfcaa_#, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->symbol_ffffffff_ffffffffffffffff, p + #, #);
+host	static void load_graph	        if (key == #) copy_bytes(&d->waits_#, p + #, #);
+host	static void load_graph	        if (key == #) d->#_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->asked_to_open_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->begun_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->counting_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->door_open_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->event_# = read_#(p + #);
+host	static void load_graph	        if (key == #) d->flag_#_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->flag_ffffffff_ffffffffffffffff = p[#] != #;
+host	static void load_graph	        if (key == #) d->flow_listener_# = read_#(p + #);
+host	static void load_graph	        if (key == #) d->function_semaphor_# = read_#(p + #);
+host	static void load_graph	        if (key == #) d->inside_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->limit_# = read_#(p + #);
+host	static void load_graph	        if (key == #) d->near_# = p[#] != #;
+host	static void load_graph	        if (key == #) d->save_counter_# = read_#(p + #);
+host	static void load_graph	        if (key == #) read_text(d->#_#.data, p + #);
+host	static void load_graph	        if (key == #) read_text(d->string_#_#.data, p + #);
+host	static void load_graph	        if (key == #) {
+host	static void load_graph	        if (on_forloop) {
+host	static void load_graph	        if (read_#(p + #) == #) t->function_semaphor_sentinel = &d->function_out_of_memory_semaphor_#;
+host	static void load_graph	        if (repeat_loop == # && t->data) t->repeat_sentinel = &t->data->repeat_#_count__;
+host	static void load_graph	        if (semaphore == #) t->function_semaphor_sentinel = &d->function_semaphor_#;
+host	static void load_graph	        if (t == nullptr) continue;
+host	static void load_graph	        if (while_loop == # && t->data) t->while_sentinel = &t->data->while_#_count__;
+host	static void load_graph	        int entries = read_#(p);
+host	static void load_graph	        p += #;
+host	static void load_graph	        p = saved + # * (dealt + #);
+host	static void load_graph	        p = skip_text(p + #);
+host	static void load_graph	        record = on_forloop ? # : #;
+host	static void load_graph	        t->currentnode = read_#(p + #);
+host	static void load_graph	        t->data = data >= # && data < # ? &td[data] : nullptr;
+host	static void load_graph	        t->externalfunctioncallmemslot = read_#(p + #);
+host	static void load_graph	        t->rootexternalfunctioncallmemslot = read_#(p + #);
+host	static void load_graph	        t->spawnedthread = read_#(p + #);
+host	static void load_graph	        t->spawntime = g->gametime - read_#(p + #);
+host	static void load_graph	        t->starttime = g->gametime - read_#(p + #);
+host	static void load_graph	        t->timelinestarttime = g->gametime - read_#(p + #);
+host	static void load_graph	        t->updategroup = read_#(p + #);
+host	static void load_graph	        td[k].refcount__ = read_#(p + #);
+host	static void load_graph	        td[k].userdata__ = reinterpret_cast<void*>(read_#(p));
+host	static void load_graph	        }
+host	static void load_graph	    (void)d;
+host	static void load_graph	    *size = static_cast<int>(p - buffer);
+host	static void load_graph	    EXECUTION_DATA* d = g->data;
+host	static void load_graph	    EXECUTION_THREAD_DATA* td = static_cast<EXECUTION_THREAD_DATA*>(g->threaddata);
+host	static void load_graph	    const char* p = buffer + #;
+host	static void load_graph	    for (int i = #; i < #; ++i) {
+host	static void load_graph	    for (int i = #; i < n; ++i) {
+host	static void load_graph	    for (int i = #; i < n; ++i, p += #) {
+host	static void load_graph	    for (int i = #; i < n; ++i, p += record) {
+host	static void load_graph	    for (int k = #; k < n; ++k) {
+host	static void load_graph	    g->loadedsave = true;
+host	static void load_graph	    g->seed = read_#(buffer + #);
+host	static void load_graph	    if (buffer[#] != #) return;
+host	static void load_graph	    if (n > #) p += # * n;
+host	static void load_graph	    if (n > #) return;
+host	static void load_graph	    int n = read_#(p);
+host	static void load_graph	    int record = #;
+host	static void load_graph	    n = read_#(p);
+host	static void load_graph	    p += #;
+host	static void load_graph	    }
+host	static void load_graph	static void load_graph(EXECUTION_GRAPH* g, char* buffer, int* size) {
+host	static void load_graph	}
+host	static void put_#	static void put_#(char*& p, # v) { put_bytes(p, &v, #); }
+host	static void put_#	static void put_#(char*& p, int v) { put_bytes(p, &v, #); }
+host	static void put_bytes	static void put_bytes(char*& p, const void* v, int n) { copy_bytes(p, v, n); p += n; }
+host	static void put_call_arguments	        put_#(p, #);
+host	static void put_call_arguments	        put_#(p, #); put_#(p, #); put_bytes(p, &reinterpret_cast<const savedargs_#*>(block)->#, #);
+host	static void put_call_arguments	        return;
+host	static void put_call_arguments	    (void)block;
+host	static void put_call_arguments	    if (f == #) {
+host	static void put_call_arguments	    put_#(p, #);
+host	static void put_call_arguments	    }
+host	static void put_call_arguments	static void put_call_arguments(char*& p, # f, const char* block) {
+host	static void put_call_arguments	}
+host	static void put_text	    *p++ = #;
+host	static void put_text	    for (int n = #; n < # && s[n] != #; ++n) *p++ = s[n];
+host	static void put_text	static void put_text(char*& p, const char* s) {
+host	static void put_text	}
+host	static void read_text	    dst[n] = #;
+host	static void read_text	    for (; n < # && src[n] != #; ++n) dst[n] = src[n];
+host	static void read_text	    int n = #;
+host	static void read_text	static void read_text(char* dst, const char* src) {
+host	static void read_text	}
+host	static void release_sentinel	static void release_sentinel(int*& s) { if (s) { --*s; s = nullptr; } }
+host	static void script_clear_update_group	        if (g->threads[i].updategroup == group) g->threads[i].updategroup = -#;
+host	static void script_clear_update_group	    for (int i = #; i < #; ++i) {
+host	static void script_clear_update_group	    if (!g->threads) return;
+host	static void script_clear_update_group	    }
+host	static void script_clear_update_group	static void script_clear_update_group(EXECUTION_GRAPH* g, # group) {
+host	static void script_clear_update_group	}
+host	static void script_function_get_param	    
+host	static void script_function_get_param	        const funcdata_#* d = static_cast<const funcdata_#*>(parammem);
+host	static void script_function_get_param	        if (param == #) *static_cast<#*>(output) = d->variable_symbol_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<#_t*>(output) = d->variable_#_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<actor_var_t*>(output) = d->variable_actor_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<float*>(output) = d->variable_real_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<int*>(output) = d->variable_int_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<rotation_t*>(output) = d->variable_rotation_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<unsigned char*>(output) = d->variable_flag_#;
+host	static void script_function_get_param	        if (param == #) *static_cast<unsigned char*>(output) = d->variable_flag_ffffffffffffffff;
+host	static void script_function_get_param	        if (param == #) { const char* src = d->variable_string_#.data; char* dst = static_cast<char*>(output); if (dst != src) { unsigned n = #; for (; n < # && src[n] != #; ++n) dst[n] = src[n]; dst[n] = #; } }
+host	static void script_function_get_param	    if (f == #) {
+host	static void script_function_get_param	    }
+host	static void script_function_get_param	static void script_function_get_param(EXECUTION_GRAPH*, # f, # param, const void* parammem, void* output) {
+host	static void script_function_get_param	static void script_function_get_param(EXECUTION_GRAPH*, #, #, const void*, void*) {}
+host	static void script_function_get_param	}
+host	static void script_function_rebind	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_function_rebind	        if (t.externalfunctioncallmemslot != memslot) continue;
+host	static void script_function_rebind	        t.function_complete_sentinel = static_cast<int*>(sentinel);
+host	static void script_function_rebind	        t.functioncalldata = parammem;
+host	static void script_function_rebind	    for (int i = #; i < #; ++i) {
+host	static void script_function_rebind	    if (!g->threads) return;
+host	static void script_function_rebind	    }
+host	static void script_function_rebind	static void script_function_rebind(EXECUTION_GRAPH* g, void* sentinel, void* parammem, # memslot) {
+host	static void script_function_rebind	}
+host	static void script_function_set_param	    
+host	static void script_function_set_param	        funcdata_#* d = static_cast<funcdata_#*>(parammem);
+host	static void script_function_set_param	        if (param == #) d->variable_#_# = *static_cast<const #_t*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_actor_# = *static_cast<const actor_var_t*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_flag_# = *static_cast<const unsigned char*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_flag_ffffffffffffffff = *static_cast<const unsigned char*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_int_# = *static_cast<const int*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_real_# = *static_cast<const float*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_rotation_# = *static_cast<const rotation_t*>(value);
+host	static void script_function_set_param	        if (param == #) d->variable_symbol_# = *static_cast<const #*>(value);
+host	static void script_function_set_param	        if (param == #) { const char* src = static_cast<const char*>(value); char* dst = d->variable_string_#.data; if (dst != src) { unsigned n = #; for (; n < # && src[n] != #; ++n) dst[n] = src[n]; dst[n] = #; } }
+host	static void script_function_set_param	    if (f == #) {
+host	static void script_function_set_param	    }
+host	static void script_function_set_param	static void script_function_set_param(# f, # param, void* value, void* parammem) {
+host	static void script_function_set_param	static void script_function_set_param(#, #, void*, void*) {}
+host	static void script_function_set_param	}
+host	static void script_function_shutdown_threads	            EXECUTION_THREAD& t = g->threads[i];
+host	static void script_function_shutdown_threads	            else free_thread(t);
+host	static void script_function_shutdown_threads	            if (execute_node(t) == -#) again = true;
+host	static void script_function_shutdown_threads	            if (t.rootexternalfunctioncallmemslot != memslot) continue;
+host	static void script_function_shutdown_threads	            t.endtime = g->gametime;
+host	static void script_function_shutdown_threads	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_function_shutdown_threads	        again = false;
+host	static void script_function_shutdown_threads	        for (int i = #; i < #; ++i) {
+host	static void script_function_shutdown_threads	        free_thread(t);
+host	static void script_function_shutdown_threads	        if (t.rootexternalfunctioncallmemslot != memslot) continue;
+host	static void script_function_shutdown_threads	        t.endtime = now + #;
+host	static void script_function_shutdown_threads	        }
+host	static void script_function_shutdown_threads	    const # now = g->gametime;
+host	static void script_function_shutdown_threads	    for (bool again = true; again;) {
+host	static void script_function_shutdown_threads	    for (int i = #; i < #; ++i) {
+host	static void script_function_shutdown_threads	    g->aborting = false;
+host	static void script_function_shutdown_threads	    g->aborting = true;
+host	static void script_function_shutdown_threads	    g->gametime = now + #;
+host	static void script_function_shutdown_threads	    g->gametime = now;
+host	static void script_function_shutdown_threads	    if (!g->threads) return;
+host	static void script_function_shutdown_threads	    }
+host	static void script_function_shutdown_threads	static void script_function_shutdown_threads(EXECUTION_GRAPH* g, # memslot) {
+host	static void script_function_shutdown_threads	}
+host	static void script_jump_threads_to_time	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_jump_threads_to_time	        if (t.updategroup != group) continue;
+host	static void script_jump_threads_to_time	        t.endtime = -#;
+host	static void script_jump_threads_to_time	        t.starttime = -#;
+host	static void script_jump_threads_to_time	        t.timelinestarttime = g->gametime - time;
+host	static void script_jump_threads_to_time	    for (int i = #; i < #; ++i) {
+host	static void script_jump_threads_to_time	    if (!g->threads) return;
+host	static void script_jump_threads_to_time	    }
+host	static void script_jump_threads_to_time	static void script_jump_threads_to_time(EXECUTION_GRAPH* g, # time, # group) {
+host	static void script_jump_threads_to_time	}
+host	static void script_manual_update_function_thread	            free_thread(t);
+host	static void script_manual_update_function_thread	            t.currentnode = -#;
+host	static void script_manual_update_function_thread	            t.endtime = #;
+host	static void script_manual_update_function_thread	            t.nodestate = #;
+host	static void script_manual_update_function_thread	            t.spawnedthread = -#;
+host	static void script_manual_update_function_thread	            t.timelinestarttime = t.starttime = t.graph->gametime;
+host	static void script_manual_update_function_thread	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_manual_update_function_thread	        execute_thread(g->threads[i]);
+host	static void script_manual_update_function_thread	        if (g->threads[i].function_complete_sentinel != sentinel) continue;
+host	static void script_manual_update_function_thread	        if (t.function_complete_sentinel != sentinel) continue;
+host	static void script_manual_update_function_thread	        return;
+host	static void script_manual_update_function_thread	        while (t.currentnode != -#) {
+host	static void script_manual_update_function_thread	        }
+host	static void script_manual_update_function_thread	    for (int i = #; i < #; ++i) {
+host	static void script_manual_update_function_thread	    if (!g->threads) return;
+host	static void script_manual_update_function_thread	    }
+host	static void script_manual_update_function_thread	static void script_manual_update_function_thread(EXECUTION_GRAPH* g, void* sentinel) {
+host	static void script_manual_update_function_thread	}
+host	static void script_manual_update_update_group	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_manual_update_update_group	        if (t.updategroup == group && !t.manualupdate) execute_thread(t);
+host	static void script_manual_update_update_group	    for (int i = #; i < #; ++i) {
+host	static void script_manual_update_update_group	    if (!g->threads) return;
+host	static void script_manual_update_update_group	    }
+host	static void script_manual_update_update_group	static void script_manual_update_update_group(EXECUTION_GRAPH* g, # group) {
+host	static void script_manual_update_update_group	}
+host	static void script_short_circuit_timelines	        EXECUTION_THREAD& t = g->threads[i];
+host	static void script_short_circuit_timelines	        if (t.updategroup != group) continue;
+host	static void script_short_circuit_timelines	        t.endtime = g->gametime;
+host	static void script_short_circuit_timelines	        t.fastforward = true;
+host	static void script_short_circuit_timelines	    for (int i = #; i < #; ++i) {
+host	static void script_short_circuit_timelines	    if (!g->threads) return;
+host	static void script_short_circuit_timelines	    }
+host	static void script_short_circuit_timelines	static void script_short_circuit_timelines(EXECUTION_GRAPH* g, # group) {
+host	static void script_short_circuit_timelines	}
+host	static void script_state_components	static void script_state_components(#** names, int* count) { *names = nullptr; *count = #; }
+host	static void script_state_names	static void script_state_names(#, #** names, #**, int* count) { *names = nullptr; *count = #; }
+host	static void shutdown_graph	        g->threads[i].nodebuffer = nullptr;
+host	static void shutdown_graph	        release(g->context, g->threads[i].nodebuffer);
+host	static void shutdown_graph	    const FreeFn release = reinterpret_cast<FreeFn>(g->free_);
+host	static void shutdown_graph	    for (int i = #; i < #; ++i) {
+host	static void shutdown_graph	    g->data = nullptr;
+host	static void shutdown_graph	    g->shuttingdown = false;
+host	static void shutdown_graph	    g->shuttingdown = true;
+host	static void shutdown_graph	    g->threaddata = nullptr;
+host	static void shutdown_graph	    g->threads = nullptr;
+host	static void shutdown_graph	    release(g->context, g->data);
+host	static void shutdown_graph	    release(g->context, g->threaddata);
+host	static void shutdown_graph	    release(g->context, g->threads);
+host	static void shutdown_graph	    stop_graph(g);
+host	static void shutdown_graph	    }
+host	static void shutdown_graph	static void shutdown_graph(EXECUTION_GRAPH* g) {
+host	static void shutdown_graph	}
+host	static void stop_graph	        EXECUTION_THREAD& t = g->threads[i];
+host	static void stop_graph	        if (t.currentnode != -#) free_thread(t);
+host	static void stop_graph	        t.endtime = now + #;
+host	static void stop_graph	    const # now = g->gametime;
+host	static void stop_graph	    for (int i = #; i < #; ++i) {
+host	static void stop_graph	    g->aborting = false;
+host	static void stop_graph	    g->aborting = true;
+host	static void stop_graph	    g->gametime = now + #;
+host	static void stop_graph	    g->gametime = now;
+host	static void stop_graph	    }
+host	static void stop_graph	static void stop_graph(EXECUTION_GRAPH* g) {
+host	static void stop_graph	}
+host	template <class T, class R> void Shuffle	        a[i] = x;
+host	template <class T, class R> void Shuffle	        a[j] = a[i];
+host	template <class T, class R> void Shuffle	        const T x = a[j];
+host	template <class T, class R> void Shuffle	        const int j = static_cast<int>(randfn() % static_cast<unsigned>(i + #));
+host	template <class T, class R> void Shuffle	    for (int i = n - #; i > #; --i) {
+host	template <class T, class R> void Shuffle	    }
+host	template <class T, class R> void Shuffle	template <class T, class R> void Shuffle(T* a, int n, R& randfn) {
+host	template <class T, class R> void Shuffle	}
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&event_handler);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&execute_graph);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&init_allocate);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&init_autorun);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&init_checkpoint);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&init_run);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&init_run_initialize_threads);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&load_graph);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&save_graph);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_clear_update_group);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_debug_names);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_call);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_exists);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_get_param);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_num_params);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_param_name);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_param_type);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_rebind);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_set_param);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_function_shutdown_threads);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_global_data_len);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_metadata);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_thread_count);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_thread_data_count);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_thread_data_len);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_get_variable);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_jump_threads_to_time);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_manual_update_function_thread);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_manual_update_update_group);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_set_variable);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_short_circuit_timelines);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_state_components);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&script_state_names);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&shutdown_graph);
+host	void setup_bindings	    b->slot[#] = reinterpret_cast<void*>(&stop_graph);
+host	void setup_bindings	    for (int i = #; i < #; ++i) ext_bindings[i] = b->slot[# + i];
+host	void setup_bindings	    write_log = b->slot[#]; node_executed = b->slot[#]; thread_finished = b->slot[#];
+host	void setup_bindings	extern "C" __declspec(dllexport) void setup_bindings(EXECUTION_BINDINGS* b) {
+host	void setup_bindings	}
+never	S5 (persist)	part of a message or a proof key, never in a script
+never	(EXECUTION_THREAD& t, float a1) {	no script has a value that takes an argument; the exporter refuses it
+never	(EXECUTION_THREAD& t, unsigned long long a1) {	no script has a value that takes an argument; the exporter refuses it
+never	.,:;#?@$-	part of a message or a proof key, never in a script
+never	every planner (the graph does not validate, and the planners assume it does)	part of a message or a proof key, never in a script
+never	variables and writes, node types, emission (they read the flow plan, which was refused)	part of a message or a proof key, never in a script
+never	node types, emission (they read the variable plan, which was refused)	part of a message or a proof key, never in a script
+never	emission (exit table, timeline clips, accessor completeness: it needs every plan)	part of a message or a proof key, never in a script
+never	order=	part of a message or a proof key, never in a script
+never	{ const char* p = reinterpret_cast<const char*>(	no graph here gives a question a text pointer; the exporter writes in.text
+never	.bytes, &p, 8); }	no graph here gives a question a text pointer; the exporter writes in.text
+never	(t, xf_bits(0x	no script has a value that takes an argument; the exporter refuses it
+never	(t, 0x	no script has a value that takes an argument; the exporter refuses it
+never	static constexpr bool clip[] = {	no graph here starts a step without a time window beside clips; the exporter writes spawn with 0
+never	c->starttime = clip[i] ? -1 : t.graph->gametime;	goes with clip[]
+never	c->endtime = clip[i] ? -1 : 0;	goes with clip[]
+never	(void)ev;	an event sent to no listener; the exporter leaves it out
+never	delegate.start=1	part of a message or a proof key, never in a script

@@ -1,0 +1,6 @@
+# Fitted levels that ship older values than today's solver gives, on purpose. tools/ship_lighting_fits.ps1 -Proof
+# doesn't take them as its proof and prints them as not proven. A row holds only for the file with this SHA-256.
+level	file_sha256	reason
+mpl_combat_celebration_room_blue	243b9a8b7ac05a0e1251502dbe01626206ea2087173287d8221923ad561037ef	today's solver wants brighter walls (grey 0.55), but its sum is 30 % above the finished bake; the limit is 5 %
+mpl_combat_fission_prologue	a03bab75e1990e57a147c54a60bf525919231496c5b2f48f39a783ad7e6ef016	today's solver wants brighter walls (grey 0.4), but its sum is 5.7 % above the finished bake; the limit is 5 %
+mpl_tutorial_movement	369be1c106e9d951c8fd4f2d17eb68e9979674d72b9230b12ecb1ee5ba7494c0	today's solver wants brighter walls (grey 0.55), and this level's result can't be scored against the original

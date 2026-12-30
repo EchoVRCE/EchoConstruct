@@ -1,0 +1,58 @@
+##  SR-ROSTER-EXPORT-FLOOR -- what the export EMITS for each map of SR-MAP-ROSTER, as a floor.
+##
+##  `roster-export-byte-exact` compares every emitted artifact against the stock file it
+##  reconstructs. That comparison is blind to a package that is SHORT: a stage that stops
+##  emitting takes its artifact out of the left side and out of the right side at once, every
+##  remaining artifact still matches, and the fraction stays 1.0. The actor-table-drop shape.
+##
+##  So this file records the artifact count and the payload byte total per map. THE FLOOR MAY
+##  ONLY GROW: fewer artifacts or fewer bytes than a row records is `artifact-dropped`; growth
+##  is published on the run and is the intended direction.
+##
+##  FLOORED FROM BOTH ENDS. Deleting a row does not lower the bar, it fails the gate under
+##  `map-unmeasured` -- the file must carry exactly one row per SR-MAP-ROSTER row, and
+##  SR-MAP-ROSTER is pinned at 32. A floor that counts one side is defeated by a change that
+##  moves the other.
+##
+##  WHAT IT DOES NOT CLAIM. It is minted from a run, so on the day it is written it says
+##  nothing about whether that run was RIGHT -- it detects a later fall. The byte-exactness of
+##  what IS emitted is the gate's own assertion against the stock corpus, and
+##  `export-baseline-anchored` is the arm anchored to a pinned baseline on one map.
+##
+##  Raising it is a REGISTRY DIFF A REVIEWER APPROVES, never a tool's own repair: there is no
+##  --write mode on the gate, because a documented repair that rewrites the floor is the route
+##  by which a deletion is laundered green (see SR-OPEN-ITEM-COUNT and SR-EXPORT-BASELINE).
+#
+# level	artifacts	bytes
+mnu_master	30	439359
+mnu_master_mp_ingame	28	262560
+mpl_arena_a	59	98349622
+mpl_combat_celebration_room_blue	21	3205736
+mpl_combat_celebration_room_orange	21	4161808
+mpl_combat_combustion	53	50838328
+mpl_combat_dyson	53	53459300
+mpl_combat_fission	53	4985024
+mpl_combat_fission_cargobay	25	41867716
+mpl_combat_fission_climax	28	27025176
+mpl_combat_fission_pantheon	25	18005498
+mpl_combat_fission_prologue	25	7825300
+mpl_combat_gauss	55	4163048
+mpl_combat_gauss_section01a	23	16746116
+mpl_combat_gauss_section01b	23	28129400
+mpl_combat_gauss_section02	23	24930176
+mpl_combat_gauss_section03	23	24917416
+mpl_combat_war_room	29	50531176
+mpl_lobby_b2	60	73718106
+mpl_lobby_b_arena	44	22303036
+mpl_lobby_b_combat	50	58007076
+mpl_tutorial_air_brake	32	4629166
+mpl_tutorial_arena	54	98123510
+mpl_tutorial_boost	36	4837100
+mpl_tutorial_hands	36	4547642
+mpl_tutorial_lobby	42	73093514
+mpl_tutorial_master	20	21600
+mpl_tutorial_micro_thrusters	36	6025688
+mpl_tutorial_movement	33	15034870
+r14_glb_global_mp	50	332764
+r14_glb_global_root	17	662490
+r14_glb_global_tutorial	31	48948

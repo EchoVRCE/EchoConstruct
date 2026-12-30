@@ -1,0 +1,111 @@
+emk2-graph 1
+var	last	real
+var	n	int
+var	k	real
+node	1	OnStart	0	0
+node	2	DelayNode	250	0
+lit	2	time	1	3e800000	\0
+node	3	R15NetReal	0	200
+lit	3	actorname	2	ffffffffffffffff	\0
+lit	3	componentname	2	ffffffffffffffff	\0
+lit	3	instanced	4	0	\0
+lit	3	localvars	4	0	\0
+lit	3	name	2	b2996ad484f1d1e8	\0
+node	4	LessNumber	200	350
+lit	4	b	1	0	\0
+node	5	SetText2Node	1900	0
+node	6	SelectNumber	400	200
+lit	6	if true	1	0	\0
+node	7	AddNumbers	600	200
+lit	7	b	1	3f7fbe77	\0
+node	8	NumberToInteger	800	200
+node	9	IntegerToNumber	800	350
+node	10	DivideNumbers	1000	350
+lit	10	b	1	42700000	\0
+node	11	NumberToInteger	1200	350
+node	12	MultiplyIntegers	1200	500
+lit	12	b	0	3c	\0
+node	13	SubtractIntegers	1400	450
+node	14	inttostring	1400	250
+lit	14	numleadingzeros	0	0	\0
+node	15	inttostring	1550	450
+lit	15	numleadingzeros	0	0	\0
+node	16	LessInteger	1550	600
+lit	16	b	0	a	\0
+node	17	ConcatenateText	1700	500
+lit	17	a	6	0	0
+node	18	SelectText	1850	450
+node	19	ConcatenateText	1600	250
+lit	19	b	6	0	:
+node	20	ConcatenateText	1900	250
+node	21	SetVariable	0	900
+lit	21	value	1	ff800000	\0
+nvar	21	last
+node	22	SetVariable	150	900
+lit	22	value	0	0	\0
+nvar	22	n
+node	23	SetVariable	300	900
+nvar	23	k
+node	24	GetVariable	450	900
+nvar	24	k
+node	25	GetVariable	600	900
+nvar	25	last
+node	26	NotEqualNumber	750	900
+node	27	GetVariable	900	900
+nvar	27	n
+node	28	BitwiseAndIntegers	1050	900
+lit	28	b	0	7	\0
+node	29	EqualInteger	1200	900
+lit	29	b	0	0	\0
+node	30	Or	1350	900
+node	31	Branch	1500	900
+node	32	SetVariable	1650	900
+nvar	32	last
+node	33	AddIntegers	1800	900
+lit	33	b	0	1	\0
+node	34	SetVariable	1950	900
+nvar	34	n
+link	1	0	21
+link	2	0	23
+link	5	0	32
+data	3	value_out	4	a
+data	3	value_out	6	if false
+data	4	result	6	condition
+data	6	result	7	a
+data	7	result	8	value
+data	8	result	9	value
+data	9	result	10	a
+data	10	result	11	value
+data	11	result	12	a
+data	8	result	13	a
+data	12	result	13	b
+data	11	result	14	value_in
+data	13	result	15	value_in
+data	13	result	16	a
+data	15	value_out	17	b
+data	16	result	18	condition
+data	17	result	18	if true
+data	15	value_out	18	if false
+data	14	value_out	19	a
+data	19	result	20	a
+data	18	result	20	b
+data	20	result	5	text
+data	3	value_out	23	value
+data	24	value	26	a
+data	25	value	26	b
+data	27	value	28	a
+data	28	result	29	a
+data	26	result	30	a
+data	29	result	30	b
+data	30	result	31	condition
+data	24	value	32	value
+data	27	value	33	a
+data	33	result	34	value
+link	21	0	22
+link	22	0	2
+link	23	0	31
+link	31	0	5
+link	31	1	34
+link	32	0	34
+link	34	0	2
+comment	100	-20	-120	2000	90	Round clock on a screen: every quarter second, reads the round clock the arena rules publish (game_timer) and writes it on the screen as minutes:seconds, rounded up so 5:00 shows until 4:59 starts; a negative clock shows 0:00. Display only.

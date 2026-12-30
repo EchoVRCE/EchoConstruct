@@ -1,0 +1,8 @@
+# GM-P2 team_counter (server): the event adds the amount (1) to the own value the server reads (4), so it writes 5.
+# The same graph on a client (team_counter_client.scn) writes nothing; the pattern graph without its gate does.
+seconds 3
+value 0 R15NetGameExpression isserver true
+value 0 R15NetInt value_out 4 in:name=0x1c97052a21e09f11
+event 1 0xe88e2ed95f05728a
+forbid 0 0.99 R15NETSETINT
+expect 1 1.1 R15NETSETINT name=0x1c97052a21e09f11 value=5

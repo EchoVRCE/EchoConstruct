@@ -1,0 +1,15 @@
+# MUSTFAIL: no map name is stored, so the combat main loop never runs.
+# C2 (COMBAT-1): the combat rules 6fa8cc9cd721a563 as the editor imports them. The main loop runs on a server in a
+# combat match in game once a map name is stored (in game a level script calls SpecifyMapName; the setvar row stands in).
+# The round length is the balance value 0x2d9c68d5740167f0 (30 s here). game_state reaches main_loop_update at 0.08 s,
+# game_timer (0xb2996ad484f1d1e8) then falls one per second, and at zero the rules send evt_cbt_round_time_expired.
+seconds 33
+value 0 R15NetGameExpression isserver true
+value 0 R15NetGameExpression matchiscombat true
+value 0 R15NetLobbyStatusExpression ingame true
+value 0 R15NetBalanceQueryExpression routput 30 in:key=0x2d9c68d5740167f0
+expect 0.07 0.09 R15NETSETSYMBOL name=0xb2996ad399fdc0ff value=0xab08d245b707b56b
+expect 9.99 10.01 R15NETSETREAL name=0xb2996ad484f1d1e8 value=20.0785
+expect 19.99 20.01 R15NETSETREAL name=0xb2996ad484f1d1e8 value=10.0787
+expect 30.07 30.09 SENDEVENTGLOBALNODE name=0x731fec95d374bfa8
+forbid 0 30.06 SENDEVENTGLOBALNODE name=0x731fec95d374bfa8

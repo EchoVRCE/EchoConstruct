@@ -1,0 +1,9 @@
+# The light solver's fitted values for mpl_combat_celebration_room_orange. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_combat_celebration_room_orange
+lights	1
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,bounce;overrides=;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0217088815,0.0189257637,0.0194414612;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;source=fitted|mpl_combat_celebration_room_orange
+sky	1	0.5562397	0.5604936	0.07710476
+light	bf1a573076a25d2f	0	both	2	0.82526475	0.5349612	0.5347526	246.4808	150	150	90	360	0	1	0	0	0	0	2

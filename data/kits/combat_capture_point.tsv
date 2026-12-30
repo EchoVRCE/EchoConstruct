@@ -1,0 +1,24 @@
+kit	combat_capture_point
+title	Capture point
+description	The capture zone a team holds to score in a capture point match.
+source	mpl_combat_dyson
+objective	capture_point
+mode	combat
+requires	combat_match
+anchor	0	0	0	1	60.743034	0	0.048377275	1	1	1
+root_shape	bf3e7e0fab60246d
+member	511822c28f234d84	keep	placed	root:capture-volume	-
+member	91c747c17e503998	keep	placed	root:script-host	-
+member	29aea741fa3d6e2c	mint	placed	root:script-host	-
+member	91daf0256ddbe333	mint	placed	root:script-host	-
+member	99ad83be8ba1c5e1	mint	placed	root:script-host	-
+member	b5e090a5da5234b5	keep	fixed	root:script-host	-
+alias	8ef2501bc4f095b5	511822c28f234d84
+alias	0f702d88227d0422	91c747c17e503998
+alias	2370c16db6a58f05	b5e090a5da5234b5
+script	cdfb3188071a31c0	511822c28f234d84	keep
+script	8a2739f7ebfd117b	91c747c17e503998	keep
+script	b286e82b306a5afe	29aea741fa3d6e2c	keep
+script	b286e82b306a5afe	91daf0256ddbe333	keep
+script	b286e82b306a5afe	99ad83be8ba1c5e1	keep
+script	b7d10bcffcb2a780	b5e090a5da5234b5	keep

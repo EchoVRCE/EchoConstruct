@@ -1,0 +1,16 @@
+0	name	door_open	mpl_mode_door/door_open
+0	name	door_solved	mpl_mode_door/door_solved
+0	name	door_closing	mpl_mode_door/door_closing
+0	name	door_won	mpl_mode_door/door_won
+0	zone	da0779b4bd6e7e95	-4	0	0	2
+0	zone	d3f7e24ab7fbbfd3	4	0	0	2
+0	join	0	0	90	90	90
+0	join	1	1	90	90	90
+2	at	0	-4	0	0
+3	at	1	4	0	0
+18	at	1	90	90	90
+22	at	0	4	0	0
+22	at	1	-4	0	0
+25	at	0	-4	0	0
+25	at	1	4	0	0
+45	end

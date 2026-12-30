@@ -1,0 +1,58 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x07014a58e9eec60e	R15NetUserSlotToUserIdExpression	expression	free	yes	yes	userslot:0	userid:0		no value of its inputs can do harm
+0x0cddc9d4ba79db70	R15NetPlayerByUserIdExpression	expression	checked	yes	no	userid:0	abilityactive:4 abilitycdtimestamp:1 arena:4 blockattemptfailed:4 blockcooldownactive:4 blockcooldownpercent:1 blocking:4 blockprogresspercent:1 bodyup.x:1 bodyup.y:1 bodyup.z:1 boosting:4 braking:4 combat:4 distancetoplayer:1 handattachedplayerleft:4 handattachedplayerright:4 handattachedstaticleft:4 handattachedstaticright:4 headori.x:1 headori.y:1 headori.z:1 headpos.x:1 headpos.y:1 headpos.z:1 hit:4 invulnerable:4 lefthandpunching:4 leftthrusting:4 occluded:4 punchedfromlefthand:4 punchedfromrighthand:4 righthandpunching:4 rightthrusting:4 spforward.x:1 spforward.y:1 spforward.z:1 spposition.x:1 spposition.y:1 spposition.z:1 stunned:4 timesincelastblockedpunch:1 valid:4 velocity.x:1 velocity.y:1 velocity.z:1	userid=user	the host checks these before the step runs
+0x104db7b42cc40251	R15NetSetEnemyTeamMutedNode	step	free	yes	yes	enable:4			no value of its inputs can do harm
+0x11d18e02f277fb8e	R15NetPlayerEquipmentLookupFromUserIDExpression	expression	checked	yes	yes	type:2 userid:0	arm:0 item:2	userid=user	the host checks these before the step runs
+0x16c9e0cdf09da20e	R15NetTeamIndexToUserIdExpression	expression	checked	yes	yes	teamidx:0 teamid:0	userid:0	teamidx=-1..4 teamid=-1..4	the host checks these before the step runs
+0x1727fbff5cc3eadb	R15NetPlayerEquipmentSetWeaponArmNode	step	free	yes	no	actor:2 arg1:4 component:2			no value of its inputs can do harm
+0x1a6eb9ff43a56e84	R15NetUserExpression	expression	checked	yes	yes	userid:0	afk:4 afkttl:1 alignment:0 bodytype:2 isbot:4 isdev:4 isghost:4 islocal:4 ismoderator:4 isplayer:4 isremote:4 isspectator:4 joining:4 loadoutnumber:0 matchmaking:4 ping:0 teamid:0 teamidx:0 teamslot:0 username:6 userslot:0 valid:4 xplatformid:6	userid=user	the host checks these before the step runs
+0x1b162fa683688416	R15NetAlignmentExpression	expression	free	yes	yes	actor:7 customization:4 component:2	output:0		no value of its inputs can do harm
+0x1ebd16928fe522ad	R15NetSocialGroupsSetActiveNode	step	free	yes	yes	groupidx:0			no value of its inputs can do harm
+0x205195b0fefa508a	R15NetTeamExpression	expression	free	yes	yes	teamid:0	teamalignment:0 teamcount:0 teamname:6		no value of its inputs can do harm
+0x21732d287202d584	R15NetTeamByAlignmentExpression	expression	checked	yes	yes	alignment:0	output:0	alignment=-1..3	the host checks these before the step runs
+0x238105b30630e7ef	R15NetSetTeamNode	step	checked	yes	yes	actor:7 componentname:2 team:0		team=-1..4	the host checks these before the step runs
+0x26cb226d9abe4738	R15NetUserIdExpression	expression	free	yes	yes		userid:0		no value of its inputs can do harm
+0x28318a918e43f389	R15NetLocalPlayerNode	step	free	yes	yes	actor:7 specifyactor:4			no value of its inputs can do harm
+0x2a5cd2407385f252	R15NetPlayerEquipmentWeaponArmExpression	expression	free	yes	yes	actor:7 component:2	output:0		no value of its inputs can do harm
+0x2ae608704d4d1ebc	R15NetActiveSocialGroupIdxExpression	expression	free	yes	yes		output:0		no value of its inputs can do harm
+0x2f7c2ea1ac17c5cc	R15NetUserIdToUserIndexExpression	expression	checked	yes	yes	userid:0	useridx:0	userid=user	the host checks these before the step runs
+0x31d8d19bc170fb96	R15NetLocalPlayerPingExpression	expression	free	yes	yes		ping:0		no value of its inputs can do harm
+0x327f45b166a2e160	R15NetLocalPlayerTierRewardExpression	expression	free	yes	yes		stat:6 tier:6 xp:0		no value of its inputs can do harm
+0x33a47cd1b3c85bd4	R15NetAlignmentsExpression	expression	free	yes	yes		alignment0:0 alignment1:0 alignment2:0		no value of its inputs can do harm
+0x49d9635613d5a024	R15NetPlayerEquipmentLookupExpression	expression	free	yes	yes	component:2 type:2 actor:2	item:2		no value of its inputs can do harm
+0x4c54f2c76fb5585a	R15NetPlayerEquipmentWeaponActorExpression	expression	free	yes	yes	actor:7 component:2	weapon:7		no value of its inputs can do harm
+0x4eb4a9131a960e93	R15NetGetHumanOnlyUsersNode	step	free	yes	yes	actor:7 componentname:2			no value of its inputs can do harm
+0x50f86bcbc07e14d3	R15NetPlayerEquipmentSetWeaponSlotNode	step	free	yes	no	actor:2 arg1:2 component:2			no value of its inputs can do harm
+0x5355846b81e2fb2c	R15NetActorLookupExpression	expression	free	yes	yes	actor:7 bot:4 remoteuser:4 anyuser:4 localbot:4 localplayer:4	output:4		no value of its inputs can do harm
+0x587b6a466b4e4ea2	R15NetPlayerHoldingUserExpression	expression	free	yes	yes	arm:0	output:0		no value of its inputs can do harm
+0x59f51938216a4dce	R15NetUserIndexToUserIdExpression	expression	free	yes	yes	useridx:0	userid:0		no value of its inputs can do harm
+0x5f8de07e12a7da3f	R15NetSetSocialGroupTextNode	step	free	yes	yes	actor:7 componentname:2 groupidx:0 socialgroupkey:2 uielementname:2			no value of its inputs can do harm
+0x67f31bffa1082756	R15NetTeamSlotToUserIdExpression	expression	checked	yes	yes	teamslot:0 teamid:0	userid:0	teamslot=-1..15 teamid=-1..4	the host checks these before the step runs
+0x6a913c9d70fddcb0	R15NetUserPlatformExpression	expression	checked	yes	yes	xplatformid:6	platform:0	xplatformid=text:63	the host checks these before the step runs
+0x72a184b4efa3b12b	R15AlignmentSwitchNode	step	free	yes	yes	actor:7 component:2			no value of its inputs can do harm
+0x76360948b28716f2	R15NetPlayerExpression	expression	free	yes	yes	actor:7	abilityactive:4 abilitycdtimestamp:1 arena:4 blockattemptfailed:4 blockcooldownactive:4 blockcooldownpercent:1 blocking:4 blockprogresspercent:1 bodyup.x:1 bodyup.y:1 bodyup.z:1 boosting:4 braking:4 combat:4 distancetoplayer:1 handattachedplayerleft:4 handattachedplayerright:4 handattachedstaticleft:4 handattachedstaticright:4 headori.x:1 headori.y:1 headori.z:1 headpos.x:1 headpos.y:1 headpos.z:1 hit:4 invulnerable:4 lefthandpunching:4 leftthrusting:4 occluded:4 punchedfromlefthand:4 punchedfromrighthand:4 righthandpunching:4 rightthrusting:4 spforward.x:1 spforward.y:1 spforward.z:1 spposition.x:1 spposition.y:1 spposition.z:1 stunned:4 timesincelastblockedpunch:1 valid:4 velocity.x:1 velocity.y:1 velocity.z:1		no value of its inputs can do harm
+0x778b08acebd42e31	R15NetPlayerEquipmentSetWeaponActorNode	step	free	yes	yes	actor:7 componentname:2 weapon:7			no value of its inputs can do harm
+0x78514ab68bde00bc	R15NetLoggedInUserExpression	expression	free	yes	yes		bodytype:2 isdemo:4 isdev:4 name:6 userid:0 xplatformid:6		no value of its inputs can do harm
+0x7d114517d979241a	R15NetTeamCountExpression	expression	checked	yes	yes	teamid:0	teamcount:0	teamid=-1..4	the host checks these before the step runs
+0x7e8a91748ab818e6	R15NetPlayerEquipmentWeaponSlotExpression	expression	free	yes	yes	actor:7 component:2	output:2		no value of its inputs can do harm
+0x8af2bf9cc36a359d	R15NetCustomizationOverrideAlignmentNode	step	checked	yes	yes	actor:7 alignment:0 component:2		alignment=-1..3	the host checks these before the step runs
+0x8bb52ce01a3eae25	R15NetOpenSocialGroupLinkNode	step	checked	yes	yes	groupidx:0		groupidx=below:R15NetSocialGroupCountExpression	the host checks these before the step runs
+0x8d8a9d9d9793b2da	R15NetTeamsExpression	expression	free	yes	yes		team0:0 team1:0 team2:0 team3:0 team4:0		no value of its inputs can do harm
+0x91b88c1750f42b7e	R15NetVolumeUserIdAtIndexExpression	expression	free	yes	yes	actor:2 component:2 index:0	output:0		no value of its inputs can do harm
+0x93cbdb6499360ede	R15NetSocialGroupCountExpression	expression	free	yes	yes		output:0		no value of its inputs can do harm
+0x95059dff70206c6a	R15NetBodyTypesExpression	expression	free	yes	yes		arena:2 combat:2		no value of its inputs can do harm
+0x96ca912160e28ca0	R15NetSocialGroupIdxExpression	expression	checked	yes	yes	id:6	output:0	id=text:63	the host checks these before the step runs
+0x97115af9c068efde	R15NetUserPlatformsExpression	expression	free	yes	yes	platform:0	bot:4 demo:4 oculus:4 playstation:4 steam:4 unknown:4 xbox:4		no value of its inputs can do harm
+0x9cd50ccfe5cd9be4	R15NetOnSameAlignmentExpression	expression	free	yes	yes	actor:7 actorb:7 component:2 componentb:2	output:4		no value of its inputs can do harm
+0xac9d6fb575d78459	R15NetPlayerSetEquipmentNode	step	free	yes	yes	actor:7 componentname:2 item:2 type:2			no value of its inputs can do harm
+0xb3f7419cc54831ae	R15NetUserPeerExpression	expression	checked	yes	yes	userid:0	peer:2	userid=user	the host checks these before the step runs
+0xb5365bbb9f649366	R15NetUserIdToActorExpression	expression	checked	yes	yes	userid:0	actor:7	userid=user	the host checks these before the step runs
+0xc74b699ee35b6bbd	R15NetChangePhysBodyTypeNode	step	checked	?	yes	actorname:2 animated:4 bullet:4 characterdriver:4 componentname:2 container:4 fury:4 npc:4 player:4 prop:4 ragdoll:4 scannable:4 scanningtool:4 shield:4 socketableitem:4 spore:4 teamblue:4 teamred:4 touchray:4		step=count:network	the host checks these before the step runs
+0xd52d317f8e99177c	R15NetUsersCanTalkExpression	expression	checked	yes	yes	receiver:0 sender:0	output:4	receiver=user sender=user	the host checks these before the step runs
+0xdb6bc1f91d1a20ac	R15NetTeamAlignmentExpression	expression	free	yes	yes	teamidx:0	output:0		no value of its inputs can do harm
+0xdb9531766e8ad40a	R15NetActorToUserIdExpression	expression	free	yes	yes	actor:7	userid:0		no value of its inputs can do harm
+0xde9bc46cbc17bfad	R15NetRealignTeamsNode	step	checked	yes	yes	alignments.0:0 alignments.1:0 alignments.padding:0 alignments.used:0		alignments.0=-1..4 alignments.1=-1..4 alignments.used=0..2 step=count:network	the host checks these before the step runs
+0xe813bc4ce1c5402f	R15NetChangeTeamNode	step	checked	yes	yes	newteamid:0 wait:4		newteamid=-1..4 step=count:network	the host checks these before the step runs
+0xf810421ef4963b44	R15NetIsOnAlignmentExpression	expression	checked	yes	yes	actor:7 component:2 team:0 teamselect:0	output:4	team=-1..4 teamselect=-1..4	the host checks these before the step runs
+0xf8fb59b2df4ff764	R15NetBodyTypeToStatGroupExpression	expression	free	yes	yes	bodytype:2	statgroup:6		no value of its inputs can do harm
+0xfba5a75fb32ec068	R15NetSocialGroupExpression	expression	free	yes	yes	idx:0	moderated:4 name:6		no value of its inputs can do harm

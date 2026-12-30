@@ -1,0 +1,66 @@
+{
+ "program": 1,
+ "name": "koth",
+ "threads": 8,
+ "vars": [
+  {"name": "blue_in", "type": "int", "hash": "00000000000000a1"},
+  {"name": "orange_in", "type": "int", "hash": "00000000000000a2"},
+  {"name": "over", "type": "flag", "hash": "00000000000000a4"}
+ ],
+ "starts": [
+  {"on": "event", "step": 0, "event": "90ba3b2dd8cfe432"},
+  {"on": "event", "step": 4, "event": "90ba3b24d3daf725"},
+  {"on": "start", "step": 8}
+ ],
+ "functions": [
+  {"name": "add", "hash": "00000000000000f1", "alias": "0", "step": 16, "params": ["symbol", "int", "int"]}
+ ],
+ "steps": [
+  {"id": "2", "do": "Branch", "in": {"condition": {"x": 0}}, "next": [1]},
+  {"id": "4", "do": "Branch", "in": {"condition": {"x": 4}}, "next": [2, 3]},
+  {"id": "9", "do": "SetVariable", "var": 0, "in": {"value": {"x": 6}}, "next": []},
+  {"id": "b", "do": "SetVariable", "var": 1, "in": {"value": {"x": 8}}, "next": []},
+  {"id": "15", "do": "Branch", "in": {"condition": {"x": 0}}, "next": [5]},
+  {"id": "16", "do": "Branch", "in": {"condition": {"x": 4}}, "next": [6, 7]},
+  {"id": "17", "do": "SetVariable", "var": 0, "in": {"value": {"x": 9}}, "next": []},
+  {"id": "19", "do": "SetVariable", "var": 1, "in": {"value": {"x": 10}}, "next": []},
+  {"id": "1f", "do": "Branch", "in": {"condition": {"x": 0}}, "next": [9]},
+  {"id": "20", "do": "While", "in": {"condition": {"x": 12}}, "next": [10, 13]},
+  {"id": "22", "do": "DelayNode", "in": {"time": {"r": 1.0}}, "next": [11]},
+  {"id": "23", "do": "CallFunction", "fn": 0, "in": {"p1": {"x": 5}, "p0": {"s": "e774aa7acee1e709"}, "p2": {"x": 7}}, "next": [12]},
+  {"id": "24", "do": "CallFunction", "fn": 0, "in": {"p1": {"x": 7}, "p0": {"s": "2fe653e420738147"}, "p2": {"x": 5}}, "next": []},
+  {"id": "25", "do": "R15NetSendEventNode", "in": {"name": {"s": "3de2801f16e88b68"}, "peer": {"x": 13}, "relay": {"b": false}}, "next": [14]},
+  {"id": "27", "do": "DelayNode", "in": {"time": {"r": 15.0}}, "next": [15]},
+  {"id": "28", "do": "R15NetReturnToLobbyNode", "next": []},
+  {"id": "33", "do": "Branch", "in": {"condition": {"x": 18}}, "next": [17]},
+  {"id": "37", "do": "R15NetSetInt", "in": {"name": {"x": 19}, "value": {"x": 21}}, "next": [18]},
+  {"id": "3a", "do": "Branch", "in": {"condition": {"x": 22}}, "next": [19]},
+  {"id": "3c", "do": "SetVariable", "var": 2, "in": {"value": {"b": true}}, "next": []}
+ ],
+ "values": [
+  ["ask", "R15NetGameExpression", "isserver", {}],
+  ["ask", "EventActivatingActorNodeIDExpression", "nodeid", {}],
+  ["ask", "R15NetActorToUserIdExpression", "userid", {"actor": {"x": 1}}],
+  ["ask", "R15NetUserExpression", "teamid", {"userid": {"x": 2}}],
+  ["op", "EqualInteger", {"a": {"x": 3}, "b": {"i": 0}}],
+  ["var", 0],
+  ["op", "AddIntegers", {"a": {"x": 5}, "b": {"i": 1}}],
+  ["var", 1],
+  ["op", "AddIntegers", {"a": {"x": 7}, "b": {"i": 1}}],
+  ["op", "AddIntegers", {"a": {"x": 5}, "b": {"i": -1}}],
+  ["op", "AddIntegers", {"a": {"x": 7}, "b": {"i": -1}}],
+  ["var", 2],
+  ["op", "Not", {"value": {"x": 11}}],
+  ["ask", "R15NetPeerExpression", "allpeers", {}],
+  ["param", 1],
+  ["op", "GreaterInteger", {"a": {"x": 14}, "b": {"i": 0}}],
+  ["param", 2],
+  ["op", "EqualInteger", {"a": {"x": 16}, "b": {"i": 0}}],
+  ["op", "And", {"a": {"x": 15}, "b": {"x": 17}}],
+  ["param", 0],
+  ["ask", "R15NetInt", "value_out", {"name": {"x": 19}}],
+  ["op", "AddIntegers", {"a": {"x": 20}, "b": {"i": 1}}],
+  ["op", "GreaterOrEqualInteger", {"a": {"x": 20}, "b": {"i": 100}}]
+ ],
+ "needs": ["EventActivatingActorNodeIDExpression", "R15NetActorToUserIdExpression", "R15NetGameExpression", "R15NetInt", "R15NetPeerExpression", "R15NetReturnToLobbyNode", "R15NetSendEventNode", "R15NetSetInt", "R15NetUserExpression"]
+}

@@ -1,0 +1,31 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+# One of the arena's launch tubes: tube 0 of tools/stock_volume_events.py's grouping of arena_tubes by position
+# (across z, link 2.0 m: ten groups of 12), the group at z -50.8 holding launcher host 8c973992.
+# Its screen 24e63fb0 (script 9a69cb25) names the canvas host bfb955ed73fafeb3 in canvasuiactor.nodeid; every tube's
+# screen names that one host, so the kit carries it (a root here) and declares the other eight screens' refs-in as drops.
+# Placed with arena_match's placement (K-14), as arena_tubes is.
+key	arena_tubes_single
+title	Arena launch tube
+description	One of the arena's launch tubes with its door, launcher scripts, sounds and the screens' shared canvas host.
+source	mpl_arena_a
+mode	arena
+requires	arena_match
+gametype	echo_arena
+root	launcher	actor:8c9739920ccca1ab
+root	launcher	actor:eef10dcd5c2f8ceb
+root	launcher	actor:5fe05c204e841485
+root	launcher	actor:24e63fb00306916d
+root	launcher	actor:3e73e2397c274081
+root	sound-host	actor:f4377d9d41b54c69
+root	sound-host	actor:f4377d9d41b54c6b
+root	sound-host	actor:f4377d9d41b54c6d
+root	launcher	actor:cc090310089c3b76	placed
+root	launcher	actor:bfb955ed73fafeb3
+drop	actor:f507d0dae2c64f2f	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:b3a37b2e6a26cc0d	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:9f0010f9d9e700e5	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:2f905782c8fbb95f	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:4c23b04b3cf21a2d	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:d126bcaa892dc009	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:61b6fbd1983179b3	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3
+drop	actor:4d1590062bf0b55b	refs-in: another tube's screen (script 9a69cb25) names the shared canvas host bfb955ed73fafeb3

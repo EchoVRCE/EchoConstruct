@@ -1,0 +1,13 @@
+# Commands that run with no map open (WAVE6 W6-UI, ER-08). Every other command waits for a map.
+# One CommandInfo::text_key per line; a key that is no command is a startup warning and fails gate.tables.keys_known.
+command.preferences
+command.search
+menu.file.exit
+menu.file.new_template
+menu.file.open_project
+menu.help.about
+menu.help.copy_diagnostics
+menu.help.setup
+menu.help.shortcuts
+menu.help.user_guide
+menu.view.reset_layout

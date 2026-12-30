@@ -1,0 +1,114 @@
+# What Check map, Export and Play say about a map, in the words of its maker: at most two short sentences, what does not
+# work and what to do. {object} is the user's name for the object. The producer's own sentence stays under Advanced.
+
+# Objects
+VAL.REF.ACTOR	{object} uses an object that was deleted. Undo the delete, or delete this object too.
+VAL.REF.RESOURCE	{object} uses a model or material that is gone. Pick another one in Details, or delete the object.
+VAL.NAME.MISMATCH	Scripts can't find {object} by its name. Duplicate it, then delete the old one.
+VAL.NAME.DUPLICATE	{object} can't be told apart in the game. Delete the copies and duplicate the first one again.
+VAL.COMPONENT.DUPLICATE	{object} has one of its parts twice, so the map won't load. Delete the object and add it again.
+VAL.COMPONENT.NEEDED	{object} is missing a part it needs, so the map won't load. Put the part back, or delete the object.
+VAL.SIBLINGS.MISSING	{object} is missing a part it needs to work. Delete it and add it again from the Library.
+VAL.PARENT.MISSING	{object} moves with an object that was deleted. Choose another one under Moves with in Details.
+VAL.PARENT.CYCLE	{object} moves with itself, so it can't be placed. Set Moves with to none in Details.
+VAL.MOVER.LEFT_BEHIND	{object} still slides from its old place, so it jumps away in the game. Let it start from where it stands now.
+VAL.MOVER.LEFT_BEHIND_UNSURE	{object} may still slide from its old place and jump away. Let it start from where it stands now, then try it with Play.
+VAL.MOVER.SNAPPED	A script puts {object} somewhere while it slides by itself, so it jumps around. Remove that step from the script.
+VAL.MOVER.UNDRIVEN	{object} can open or move, but nothing makes it. Pick what should make it move.
+VAL.PHYSICS.RANGE	{object} has a physics value the game can't use. Reset it under Physics in Details.
+VAL.MOVABLE.INCOMPLETE	{object} should move, but a part it needs for that is missing. Make it movable again.
+VAL.LIMIT.ACTORS	The map has more objects than the game can load. Delete some of them.
+VAL.LIMIT.COMPONENTS	The map has too many objects of one kind for the game to load. Delete some of them.
+SCN.CHECK.SHAPE_OWNER	{object} has lost part of its zone, so the map can't be exported. Undo that, or delete the object.
+PRE.PROP.NO_COLLISION	Players and discs pass through {object}. That's fine for decoration.
+PRE.SCREEN.SCRIPT_NOT_EDITABLE	{object} works, but how it behaves can't be edited yet. Its text and pictures can.	-	note
+
+# Scripts
+VAL.SCRIPT.TARGET	Your script opens or moves {object}, but fixed scenery doesn't move in the game, and its wall stays solid. Let scripts move it, or remove that step.
+VAL.SCRIPT.TARGET_GAME	Your script opens or moves {object}, a fixed part of the game's level. It won't move, and if it has a wall, the wall stays solid.
+VAL.SCRIPT.NO_LIGHT	Your script changes the light of an object, but no object has a light of its own, so nothing happens. Remove that step.
+VAL.SCRIPT.NO_PART	Your script has a step that does nothing to {object} in the game, because it works on another kind of model. Use the button, or pick another object.
+VAL.SCRIPT.TARGET_MISSING	Some of the original map's scripts use things you deleted, so those parts do nothing. Undo the delete if you miss them.
+VAL.EVENT.NO_SENDER	A script waits for something that never happens in this map. Add a button or trigger zone that sets it off.
+
+# The map
+VAL.LEVEL.NO_PARENT	The map isn't connected to the game's multiplayer content, so it won't load. Choose a level under Built on in Map settings.
+VAL.LEVEL.PARENT	The map is built on an unusual level, so parts of the game may be missing. Change Built on in Map settings unless you meant it.
+VAL.SPAWN.NONE	The map has no spawn points, so nobody can start in it. Add some from the Library.
+VAL.SPAWN.DUPLICATE_ID	{object} shares its number with another spawn point, so one of them won't be used. Give them free numbers.
+VAL.SPAWN.TEAM_EMPTY	A team has no spawn points of its own. Add them.
+VAL.GOAL.MISSING	The map is missing a goal for one of the teams, and the game crashes without it. Restore it; a copied goal can't take its place.
+VAL.DISC.MISSING	The map has no disc the game can use. Restore it; a copied disc doesn't count.
+VAL.DISC.MORE	The map has more than one disc. On a game server all of them count only if the map's scripts run the match.
+VAL.COMBAT.PARENT	The teams have no spawn points in this combat map. Set Built on in Map settings to a combat map.
+VAL.COMBAT.NO_OBJECTIVE	This combat map has nothing to fight over. Add a capture point or a payload cart from the Library.
+PRE.COMBAT.NO_END	Nothing ends this match: when the clock reaches 0:00 it stays in play. Let the clock end it, and the team with more kills wins.
+PRE.COMBAT.NO_LIMIT	Nobody can win before the clock runs out, and it is set to 67 minutes.
+VAL.COMBAT.ZONE_MISSING	{object} has lost its capture zone, so nobody can take it. Restore the zone.
+VAL.COMBAT.TRACK_MISSING	{object} has lost its track, so it can't move. Restore the track.
+VAL.COMBAT.TRACK_BROKEN	The payload track stops at {object}, because the next point is gone. Restore it.
+VAL.COMBAT.TRACK_CUT	The payload track is cut at {object}, so the cart can't reach the end. Restore the missing points.
+VAL.COMBAT.TRACK_END_NO_EVENT	The match doesn't end when the payload cart arrives. Make the end of the track end the match.
+VAL.SHAPE.KEY_CLASH	{object} clashes with a zone the game already has, so the map won't load. Delete it and add it again.
+VAL.SHAPE.KEYS_UNREAD	Some zones couldn't be compared with the game's, because its files couldn't be read. Check the game under Settings.
+VAL.CARRIED.STALE	Bots may still move as if the map hadn't changed. The editor can't update that yet.	-	note
+VAL.CARRIED.UNREAD	Parts of the original map couldn't be read, so they stay as they were.	-	note
+
+# Game mode
+MODE.GRAPH.LEGACY	The mode's rules come from an older editor and go wrong with more than one player. Update the rules.
+MODE.GRAPH.ORPHAN	The mode has no rules left, but the old ones still run. Remove the old rules.
+MODE.GAMETYPE.NOVEL	The game doesn't know this kind of match, so the map runs without its rules. Choose Arena, Combat or Social under Game mode.
+MODE.FILE.UNREADABLE	The map's own game mode couldn't be read, so it isn't shown. Choose the mode again to replace it.
+MODE.PART.UNKNOWN	The game mode has a rule this editor doesn't know. Remove it, or update the editor.
+MODE.NET.UNGATED	One of the mode's rules runs once for every player, so it counts too often. Let only the host count it.
+MODE.NET.WRITES	One of the mode's rules sets the score in a way other players don't see. Remove it and use a rule that gives points.
+GM.VALUE.WRITE_RACE	Two of the mode's rules change the same value at the same time, so one gets lost. Remove one of them.
+
+# Trigger zones
+ZONE.	-
+ZONE.OBJECT_GONE	{object} uses an object that was deleted. Pick another one in Details, or remove that line.	Select
+
+# Lights
+LIGHT.MASK_NONE	A light shines on nothing. Set Lights surfaces to All in its Details.
+LIGHT.RANGE	A light reaches further than any light in the game. Lower its Reach unless you need it.
+LIGHT.ID_CLASH	Two lights can't be told apart by scripts, so both change together. Duplicate one, then delete the old one.
+LIGHT.COUNT	The map has more lights than the game's own maps. If it runs slowly, remove some.	-	note
+LIGHT.SHADOW_SPOTS	The map has many lights with moving shadows. If it runs slowly, turn off some of those shadows.	-	note
+VIS.BUDGET	The map has many visibility areas, so some places are drawn when they needn't be. Nothing goes missing.	-	note
+VIS.HIDE_OPEN	Two visibility areas next to each other hide one another, so objects can vanish. Let them see each other.
+
+# Looks
+MAT.TEXTURE.TWICE	A material uses two pictures in one place. Reset the picture under Look in Details, then choose it again.
+MAT.PARAM.NONFINITE	A material has a value the game can't use. Reset the material, then set it again.
+MAT.TINT_RANGE	A material has a colour the game can't show. Pick the colour again under Look in Details.
+MAT.TINT_HUE_RANGE	A picture's colour change can't be shown in the game. Set it again under Look in Details.
+MAT.TEXTURE.MISSING	A material uses a picture that is gone. Choose it again under Look in Details.
+MAT.LAYER.UNDRAWN	A material has a layer the game won't show. Turn that layer off, or choose another starting material.
+TEX.FORMAT.UNSUPPORTED	The game can't read one of your pictures, so the map can't be exported. Import the picture again under Look in Details.
+TEX.SOURCE.MISSING	A picture's file is no longer where you imported it from. The map keeps its own copy.	-	note
+TEX.BUDGET	The pictures take more room than in any of the game's maps. Use fewer or smaller ones if the map loads slowly.
+
+# What Quest does differently
+QP.	-
+QP.COMBAT_WALK_ONLY	Combat maps on Quest are not finished. You can export one, but only one has run on a headset so far.	-	note
+QP.DROPPED	Some things in this map only work on PC, so the Quest map leaves them out.	-	note
+QP.F2	Some things in this map haven't been seen working on Quest yet. Try it on the headset.	-	note
+QP.F3	Combat things may not work on Quest. Try the map on the headset.	-	note
+QP.SCRIPT_MISSING	Some of the original map's moving or changing things stay still on Quest.	-	note
+QP.SOUNDS	Your own sounds haven't been tried on Quest yet. Listen to them on the headset.	-	note
+QP.OVER_BUDGET	-
+QP.SOUND_ID	One of your sounds clashes with a sound of the Quest game, so the Quest map can't be made. Press Regenerate sound ids beside your sounds.
+QP.PC_ONLY_SCRIPT	-	-	note
+QP.NO_QUEST_DATA	-	-	log
+
+# Sound
+AUDIO.NO_SOUND	{object} has no sound to play. Pick one in Details.
+AUDIO.UNKNOWN_SOUND	The game doesn't have the sound {object} plays. Pick another one in Details.
+AUDIO.NEVER_AUDIBLE	Nobody can hear {object}, because its distance is zero. Set a distance.
+
+# Nothing a player or map maker can act on: the log has the exact words
+PRJ.JOURNAL.HISTORY_DROPPED	-	-	log
+PRJ.JOURNAL.BASE_CHANGED	-	-	log
+PRJ.JOURNAL.BASE_MISSING	-	-	log
+PRJ.ORIGINS.RECOGNIZER_REFUSED	-	-	log
+LIT.LIFT.UNPARSED	-	-	log

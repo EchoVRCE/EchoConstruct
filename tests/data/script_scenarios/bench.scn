@@ -1,0 +1,4 @@
+# Plan section 6: a 1,000-node graph driven 300 s at 90 Hz (bench.graph); the run line adds --budget-seconds 5.
+seconds 300
+expect 0.04 0.07 TELEPORTNODE
+expect 299 300 DEBUGPRINTNODE

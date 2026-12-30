@@ -1,0 +1,5 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x0a5d675babbe8171	R15NetIsServerNode	step	free	?	yes				no value of its inputs can do harm
+0x0c7780401aad4f15	R15NetIsDedicatedNode	step	free	?	yes				no value of its inputs can do harm
+0xc2649dbcdc36d824	R15NetPeerExpression	expression	free	yes	yes		allpeers:2 invalid:2 self:2 selfandallpeers:2 senderpeer:2 senderuserid:0 server:2		no value of its inputs can do harm
+0xf878d3058518274c	R15NetServerInfoExpression	expression	free	yes	yes		address:6		no value of its inputs can do harm

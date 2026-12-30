@@ -1,0 +1,5 @@
+# GM-P2 must-fail scenario for the ungated team_counter pattern graph, which has no isserver input: on a client it still sends.
+seconds 3
+value 0 R15NetInt value_out 4 in:name=0x1c97052a21e09f11
+event 1 0xe88e2ed95f05728a
+forbid 0 3 R15NETSETINT

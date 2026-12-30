@@ -1,0 +1,54 @@
+scene_part.no_map	No map is open. Choose Maps to start one or open one.
+scene_part.empty	Your map is empty. Drag something in from the Library below.
+hierarchy.layer_row	The game loads this level with your map. You can look at it here, but not change it.
+scene_part.no_match	Nothing in your map has that name.
+scene_part.eye	Hide it here. It stays in the map.
+scene_part.eye_light	Hides the marker. The light still shines.
+scene_part.lock	Lock it, so a click or a drag in the map can't change it.
+scene_part.show_all	Show everything you have hidden.
+scene_part.by_type	Lists every object under its kind and leaves your folders out. Your folders stay as they are.
+scene_part.search	Search the objects in your map.
+scene_part.needs	This object needs something. Select it to see what.
+maps_window.no_levels	The game's levels are still being read. They show here in a moment.
+maps_window.no_quest	Get the Quest game's files from your headset, or choose the folder that holds them. Its levels show here then.
+maps_window.no_recent	Nothing yet. Maps you save show here.
+maps_window.backdrop	The sky and the far scenery. Left alone, a blank map has none and a copied level keeps its own.
+map_settings.backdrop	The sky and the far scenery around the map. Click it to pick another one, or none.
+map_settings.backdrop_remove	Takes the whole backdrop out of the map and out of the exported file. Undo brings it back.
+maps_window.clear_recent	Forgets which maps you opened lately. No map is deleted, and those in your maps folder still show here.
+maps_window.open_file	Open a map from a file, also one somebody sent you.
+maps_window.copy_level	Start a new map from this level.
+maps_window.open_quest	Open a level from the Quest version of the game.
+library_part.no_map	Open or make a map first. Then drag things from here into it.
+library_part.no_match	Nothing here has that name. Try another kind, or a shorter word.
+library_part.none_in_map	Nothing from the game is in this map yet. All has everything you can place.
+library_part.none_from_there	Nothing here comes from there. Choose All levels to see everything.
+library_part.none_starred	No favourites yet. Point at a prop and click its star.
+library_part.none_placed	Nothing placed yet. The props you place last are listed here.
+library_part.none_mine	Nothing of your own yet. Import a model, or right-click objects in your map and choose Save as my own piece.
+library_part.none_materials	No materials yet. An imported model brings its own.
+library_part.reading	Still reading the game's files. This fills in by itself.
+library_part.import	Bring in your own models, pictures and sounds. You can also drop the files on the map.
+library_part.open_piece	Opens a piece file (.eckit) somebody sent you. You can also drop it on the map.
+library_part.remove_unused	Takes out the models no object uses and the materials nothing wears. One undo step.
+library_part.delete_piece	It leaves the Library for good. Copies already placed in your maps stay.
+library_part.save_piece	It keeps what you selected with everything of yours that it uses: models, pictures, sounds, lights, folders, scripts and changed values. You can place it again in any map on this PC. A file for a friend holds less: only the objects that came with the game's level, unchanged.
+library_part.save_piece_without	These can't be kept in a piece:
+library_part.star	Star it, so it stays at the front of the list.
+library_part.unstar	Take the star off.
+library_part.my_sounds	How loud your own sounds are, how far they carry, and whether they repeat.
+import_window.start	Drop a model, a picture or a sound on the editor, or choose a file below.
+import_window.no_map	Make or open a map first. Then bring your files in.
+import_window.types	Models: .glb, .gltf, .obj, .blend and .fbx. Pictures: .png, .jpg, .bmp, .tif, .gif, .tga, .hdr and .dds. Sounds: .wav.
+import_window.choose	Pick one or more files.
+import_window.add	Puts it where you are looking and selects it.
+import_window.keep	Adds the sound to the Library without placing it. Scripts can play it too.
+import_window.skip	Leaves this file out and goes to the next one.
+import_window.glows	The picture shows at full brightness in the dark, like a screen.
+import_window.size	1 keeps the size in the file. Type 3 m to make it 3 metres high.
+import_window.up	An .obj file doesn't say which way is up. The pictures below show how it will stand.
+import_window.separate	Each object in the file can be selected and moved by itself. Off: they become one object.
+import_window.lods	For a file with simpler copies named _LOD1, _LOD2 and so on: the map shows those from far away.
+import_window.positions	For a scene built to fit the map. Off: it lands where you are looking.
+import_window.sound_3d	On: it is louder near the spot where you put it. Off: everybody hears it the same.
+import_window.save_first	A sound is kept beside your map's file, so save the map once first.

@@ -1,0 +1,29 @@
+##  SR-MODULE-FILE-MAP -- module -> source directory (01 s10.1, owned by F0-Build).
+##
+##  THE INDEPENDENT DENOMINATOR every source-scanning gate is censused against (13 s5.3). A gate
+##  enumerates its scope as `git ls-files` restricted by this map -- the version-control index,
+##  which is a different artifact from the gate's own glob and which the gate cannot edit. 40 of
+##  attempt #2's 52 gates had implementer-controlled glob scope, and `scope-census` had only the
+##  glob's own expansion available as its "independent" denominator.
+##
+##  The mapping is IDENTITY: directory name == module name == CMake target name == the row id in
+##  design/contracts/layers.txt. There is nothing to translate, so there is nothing to mistranslate.
+##  Changing a row is a DESIGN CHANGE (13 s7); the file's sha256 is pinned as SR-MODULE-FILE-MAP in
+##  registry/pins.tsv so a quiet re-map to a directory containing three files fails a gate.
+##
+##  Every tracked source file under src/ must lie inside exactly one of these directories.
+#
+# module	directory
+foundation	src/foundation
+spec-registry	src/spec-registry
+document-model	src/document-model
+codecs	src/codecs
+bakes	src/bakes
+scripting	src/scripting
+capture	src/capture
+persistence	src/persistence
+importers	src/importers
+assembler	src/assembler
+renderer	src/renderer
+distribution	src/distribution
+shell-ui	src/shell-ui

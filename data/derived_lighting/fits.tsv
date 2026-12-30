@@ -1,0 +1,41 @@
+# EchoConstruct shipped lighting fits. Written by tools/ship_lighting_fits.ps1; never edit by hand.
+#key_scheme	light-fit-law/1
+#law_key	0519cefd5600ac69f229d5b56fc2c9ab964fd8f56a806ef4490e874f059fc9fb
+#law_row_sha256	714bed001eaabecc50909e54f66ae0398f1ea3752488d40a096580c081a274d3
+#fit_method	12
+#baker	27
+#fit_code	1579af33374dd56fce8a2c681bdb6324193a1e4c5d2edee89d0eb1c2e97e0620
+#fit_code_proof	proof mpl_combat_gauss_section01a Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange byte-identical
+level	outcome	stock_lightmap_sha256	file	seconds	attempts	code	stages	gather_digest	note
+mnu_master	refused	dcb35e76f080949d67f484b78604a2134eaf03529a83d3c78832e13b79171a41	-	2	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	mnu_master: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.
+mnu_master_mp_ingame	refused	dcb35e76f080949d67f484b78604a2134eaf03529a83d3c78832e13b79171a41	-	2	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	mnu_master_mp_ingame: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.
+mpl_arena_a	solved	11941d7b9addf36a5fe067ae78d65fd53b6c3294a09adaddafd79f35e835250b	mpl_arena_a.tsv	2	1	-	-	-	covered by data/solved_lighting/mpl_arena_a.tsv
+mpl_combat_celebration_room_blue	fitted	c5f02c7af344e135ec4885dd769a28b32321d8c12ccbb998ab24d799e191ef08	mpl_combat_celebration_room_blue-c5f02c7af344e135ec4885dd769a28b3-m12-0519cefd5600ac69.lighting	29	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	278e4f179906f7f54cfce170e693520b14d8e695f0a4a5838c7c332d0ca19955	-
+mpl_combat_celebration_room_orange	solved	acc6b05a2b49da66202a84834e2c9dbd2f158de987768d591f9b8768aa8fc530	mpl_combat_celebration_room_orange.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_combat_celebration_room_orange.tsv
+mpl_combat_combustion	refused	a5e9b72bec4ddf1db961147c0b143762c08d519eed365bed87dbd8811d1af969	-	48	2	BAKE.LIGHTING.UNUSABLE_STOCK	-	-	mpl_combat_combustion: the stock lightmap cannot calibrate this level: no odd-chart samples.
+mpl_combat_dyson	fitted	01e2142aa23f96f6af76bc4294ce0fec0637673f54a86a9b2a78337139f0d43e	mpl_combat_dyson-01e2142aa23f96f6af76bc4294ce0fec-m12-0519cefd5600ac69.lighting	458	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	5435f9c8684f774b1723ded58649bc72a95ce105727d335aa03f701216150ba8	-
+mpl_combat_fission	refused	0c46a4401244643517c5de8b8a61955a33e00001689a68a4f24489d1eedb0841	-	26	2	BAKE.LIGHTING.UNUSABLE_STOCK	-	-	mpl_combat_fission: the stock lightmap cannot calibrate this level: no odd-chart samples.
+mpl_combat_fission_cargobay	solved	ad4506daf3e8ab3bbce72974aeb190f057a10298a48fde7672503a4b2e0d8ac4	mpl_combat_fission_cargobay.tsv	1	1	-	-	-	covered by data/solved_lighting/mpl_combat_fission_cargobay.tsv
+mpl_combat_fission_climax	fitted	04f2c8626770a7d5b417b74b559f0c85f116141c35243c6a32dd79af2b743692	mpl_combat_fission_climax-04f2c8626770a7d5b417b74b559f0c85-m12-0519cefd5600ac69.lighting	312	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	56c31f38959cff8e3b815fd1dba7a7087205e53ffc16fc629642f1297e5184fb	-
+mpl_combat_fission_pantheon	solved	9322201c884e2e2eff8c898eb5b03554b2fc659751553f68b3ad39bcb175a459	mpl_combat_fission_pantheon.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_combat_fission_pantheon.tsv
+mpl_combat_fission_prologue	fitted	46d304b563829aad248c0413c4ffaac9500bb78fca5edabf8d3680446e1c745b	mpl_combat_fission_prologue-46d304b563829aad248c0413c4ffaac9-m12-0519cefd5600ac69.lighting	132	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	ee6e13f889bcd169b29ff2bd3a8f497f251b5bb1fea887e268260466c2e8850c	-
+mpl_combat_gauss	solved	948687e01d6514238704c81b3ce1086cd5e6771538d223fbe8494111bc38b356	mpl_combat_gauss.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_combat_gauss.tsv
+mpl_combat_gauss_section01a	fitted	19e05094c2ce3c2a179dd980b9831f085389eddc6c1116f2c1a3279d6709c2c5	mpl_combat_gauss_section01a-19e05094c2ce3c2a179dd980b9831f08-m12-0519cefd5600ac69.lighting	137	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	2ddb596fdffc179b0a51a48d854847da6190a2d4daae98aab2b91f1d553e6eb2	-
+mpl_combat_gauss_section01b	fitted	84e312c6e1007d3056695c2c20ac8d1fe7c1274f8329b60691c699b90ad2172e	mpl_combat_gauss_section01b-84e312c6e1007d3056695c2c20ac8d1f-m12-0519cefd5600ac69.lighting	320	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	a94b9796e85adc7c5eed934607e8a41f7f64b7127af716feb585e8cd8e1b3752	-
+mpl_combat_gauss_section02	fitted	e6130da313fd70bc68effc6dbe03961a9113dc6db9028a90f7b6c224ed523b1c	mpl_combat_gauss_section02-e6130da313fd70bc68effc6dbe03961a-m12-0519cefd5600ac69.lighting	215	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	0e579fdd85c0be26b6a6f037ad262225dc148a94a5be26611f6892fca25e63d7	-
+mpl_combat_gauss_section03	fitted	4a25d0b9f559be1c2069a7c8b41cfffad0be67526dcb06711361e116a2fd7c7b	mpl_combat_gauss_section03-4a25d0b9f559be1c2069a7c8b41cfffa-m12-0519cefd5600ac69.lighting	283	1	-	Sampling,SunShadows,LightSources,RowFit,GroundSky,SkyRange	71de4156b919258fd75a870a13ef4834decf66b1a511173e75fcd374b8a8f276	-
+mpl_combat_war_room	solved	6585a5a2192f26b52ef63cab03acb62ad9ec2a3e2e1030fc4d416f18306a1383	mpl_combat_war_room.tsv	1	1	-	-	-	covered by data/solved_lighting/mpl_combat_war_room.tsv
+mpl_lobby_b2	solved	cd0aebfcafbbc907752fa410c7d05ba9a5547f19c9e3de40d8661f97b67e5d67	mpl_lobby_b2.tsv	1	1	-	-	-	covered by data/solved_lighting/mpl_lobby_b2.tsv
+mpl_lobby_b_arena	solved	0102d577b9333c2d2fc00f4beafd7bc3b485d6ee721dc68fa9363778714daaca	mpl_lobby_b_arena.tsv	1	1	-	-	-	covered by data/solved_lighting/mpl_lobby_b_arena.tsv
+mpl_lobby_b_combat	solved	8789ecbb26c72fee7c4cfc6330ed47e69ae79655c8f3db3854298899327465dd	mpl_lobby_b_combat.tsv	2	1	-	-	-	covered by data/solved_lighting/mpl_lobby_b_combat.tsv
+mpl_tutorial_air_brake	solved	567faaefc62312297802d9e51ff4030f786eb59198c3dd42c25190c5cbac08b2	mpl_tutorial_air_brake.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_air_brake.tsv
+mpl_tutorial_arena	solved	95d6f1fe357fa8dc07cb612513704cf5eba80b0934704ad0cda2668888ef41be	mpl_tutorial_arena.tsv	2	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_arena.tsv
+mpl_tutorial_boost	solved	5faa6c9cfe2ffde78a45e5c66783f67b6de3cac51f3bb7bfd86ad06da8591b2e	mpl_tutorial_boost.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_boost.tsv
+mpl_tutorial_hands	solved	9588e246e0aba362dd9f4baef9433ea370f8eae15f651f3e5159c64147de8fcf	mpl_tutorial_hands.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_hands.tsv
+mpl_tutorial_lobby	solved	8e03b6af922f92a82d0759270b9c2d5f579c9496a068d54032270901c48332f2	mpl_tutorial_lobby.tsv	1	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_lobby.tsv
+mpl_tutorial_master	refused	c0ec8d13e144d25932b1b90d3f2c17f1ab67ebe27afafdddde0557bc38362fb3	-	2	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	mpl_tutorial_master: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.
+mpl_tutorial_micro_thrusters	solved	1cee471f512601be9ac906e23eb5aef40c8e1ab2a029faf9e728ff2070e0b3b6	mpl_tutorial_micro_thrusters.tsv	0	1	-	-	-	covered by data/solved_lighting/mpl_tutorial_micro_thrusters.tsv
+mpl_tutorial_movement	fitted	4cfbd9fd1680eab0cdf3ffa82b23078bef429e38cd8f35d1c8c1fd70b4f828f9	mpl_tutorial_movement-4cfbd9fd1680eab0cdf3ffa82b23078b-m12-0519cefd5600ac69.lighting	48	1	-	Sampling,LightSources,RowFit,GroundSky,SkyRange	5e6eced50be01636529c24526c25f825ace24f83267504346e18cc324c874372	-
+r14_glb_global_mp	refused	dcb35e76f080949d67f484b78604a2134eaf03529a83d3c78832e13b79171a41	-	3	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	r14_glb_global_mp: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.
+r14_glb_global_root	refused	64b1133c3234c8ff09957c977d93d592f7ebfa8fefa01bcf5b632d630588f000	-	1	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	r14_glb_global_root: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.
+r14_glb_global_tutorial	refused	64b1133c3234c8ff09957c977d93d592f7ebfa8fefa01bcf5b632d630588f000	-	2	2	BAKE.LIGHTING.NO_STOCK_LIGHTMAP	-	-	r14_glb_global_tutorial: it has no stock lightmap: its lightmap resource names no texture, so the game lights it with its engine defaults.

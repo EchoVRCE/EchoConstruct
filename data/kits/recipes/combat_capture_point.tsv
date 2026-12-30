@@ -1,0 +1,23 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+key	combat_capture_point
+title	Capture point
+description	The capture zone a team holds to score in a capture point match.
+source	mpl_combat_dyson
+mode	combat
+objective	capture_point
+requires	combat_match
+root	capture-volume	table:CR15NetCaptureVolumeCRWin10
+# What players see of it: the glowing volume in the owner's colour, its progress screen and its two markers.
+root	script-host	actor:91c747c17e503998	placed
+root	script-host	actor:29aea741fa3d6e2c	placed
+root	script-host	actor:91daf0256ddbe333	placed
+root	script-host	actor:99ad83be8ba1c5e1	placed
+# The capture round b7d10bcf: possession, contention and lock, on the mode host's gamemode_script (Dyson and
+# Combustion both run it there). The spawn manager 4ddac101 reads that slot. It names no actor. combat_match brings
+# the host, so the round grafts onto it (KIT.HOST_SHARED), as the payload round 45e8df51 does.
+root	script-host	actor:b5e090a5da5234b5
+script	b7d10bcffcb2a780	b5e090a5da5234b5
+require	combat	CAPTURE_POINT.ZONE	role	capture-volume	1	warning	Capture point needs a capture zone: the area a team stands in to take the point.
+parent_provided	actor:c26a04cad4e6ff59
+# The mode host's name reference; combat_match carries it.
+parent_provided	actor:b02671405b7bea31

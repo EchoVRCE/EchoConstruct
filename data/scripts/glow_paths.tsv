@@ -1,0 +1,7 @@
+# GOALFLASH-V3 §4.4: how a Goal flash reaches an object, from its model component type. The first type in this file that an
+# object carries decides; an object with none of them is `none` (no script node sets its materials). Paths: model, instance_model,
+# none, twin. A type named twice, or one the editor does not know, is refused (SCR.GLOW_PATHS).
+# type	path	why
+CModelCRWin10	model	Set Material Property Color (SMPC) addresses its materials
+CInstanceModelCRWin10	instance_model	the instance-model material setters address it (stock type 0)
+CStaticInstanceModelCRWin10	none	baked static geometry: no node family addresses it

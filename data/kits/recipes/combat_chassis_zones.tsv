@@ -1,0 +1,9 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+key	combat_chassis_zones
+title	Combat chassis zones
+description	The two event zones that swap the player between the combat and arena chassis.
+source	mpl_lobby_b_combat
+mode	any
+requires	combat_weapons
+root	event-zone	actor:79e54fea717049f4
+root	event-zone	actor:79e54fea717259ee

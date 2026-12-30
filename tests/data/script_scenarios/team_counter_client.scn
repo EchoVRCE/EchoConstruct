@@ -1,0 +1,6 @@
+# GM-P2 team_counter on a client (isserver false): the event writes no value. MUSTFAIL: the ungated pattern graph.
+seconds 3
+value 0 R15NetGameExpression isserver false
+value 0 R15NetInt value_out 4 in:name=0x1c97052a21e09f11
+event 1 0xe88e2ed95f05728a
+forbid 0 3 R15NETSETINT

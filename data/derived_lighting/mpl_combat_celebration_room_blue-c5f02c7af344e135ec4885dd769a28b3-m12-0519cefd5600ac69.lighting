@@ -1,0 +1,9 @@
+method=12
+level=mpl_combat_celebration_room_blue
+stock_lightmap_sha256=c5f02c7af344e135ec4885dd769a28b32321d8c12ccbb998ab24d799e191ef08
+law_sha256=0519cefd5600ac69f229d5b56fc2c9ab964fd8f56a806ef4490e874f059fc9fb
+samples=453812
+gather_digest=278e4f179906f7f54cfce170e693520b14d8e695f0a4a5838c7c332d0ca19955
+even_ev=0:+0.3694,1:+0.0163,2:-0.5427,3:-1.2720
+odd_ev=2:-1.5214
+assignment=version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=InGi,bounce;point=InGi,bounce;punocc_punctual=RuntimePunOcc,nobounce;overrides=;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0389994271,0.0318505131,0.0322592147;sun_angular_radius_deg=0.5;dirocc_occluders=AllGeometry;punocc=StrongestPunctual;status=Approximate;fit_error_ev=1.52138162;ground_ratio=1.28053665,1.32126737,1.36923885;sky_law=Exposure;emissive_scales=e8be73d52905d618:1.5,1.5,1.5|fffffffffffffffd:0.5,0.5,0.5;source=derived|c5f02c7af344e135ec4885dd769a28b32321d8c12ccbb998ab24d799e191ef08

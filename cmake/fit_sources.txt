@@ -1,0 +1,128 @@
+# The lighting fit's code, hashed into echo::bakes::kFitCode (LIGHTING-FIT-SHIP 4.7 (i), rev 3.3, re-audit R1 ruling).
+# Owned by S0; no later packet edits this file. Every line must be blank, a comment, a path or
+# 'covered-by <kBakerVersion|input-recorded> <path>'; hash_fit_sources.cmake refuses any other by number, and refuses
+# the retired 'gather' and 'decoder' kinds by name.
+# This list does not close the fit on its own. Four mechanisms each cover one part:
+# - Hashed (plain lines), the fit math's code. The fit's TUs and headers: light_fit_stages.*, ui/lighting_fit.hpp,
+#   calibration.cpp and what their includes reach by rules 1-3 up to a covered-by file. Then every header (and the
+#   .inc it includes) that those files compile, through any src/ include chain, and that defines a macro, constant,
+#   constexpr or inline function, template, type or alias one of them names outside a member access (mechanical scan,
+#   name collisions err toward hashing). A type reached only as a member of a hashed type is not followed.
+# - fit_math_golden: 107 fit values on synthetic inputs, re-recorded only with -Proof. It checks the math's answers.
+# - covered-by input-recorded, the fit's inputs: the gather and the level decoders, whose code only builds BakeInputs.
+#   Each .lighting file records a digest of the gather's output, and the CPU row lighting_ship_gather_digest
+#   recomputes it for every stock level, so a gather, decoder, header or callee edit that changes the inputs fails
+#   there, whatever this list holds.
+# - covered-by kBakerVersion, the GPU baker (src/renderer/bake): bump kBakerVersion on an edit. Its headers that the
+#   fit names are hashed above.
+# P6's lighting_fit_code guard reads this file through fit_list_hashed and follows the fit TUs' include closure with
+# the same header rule.
+
+src/shell-ui/light_fit_stages.cpp
+src/shell-ui/light_fit_stages.hpp
+src/shell-ui/include/ui/lighting_fit.hpp
+src/bakes/calibration.cpp
+src/bakes/light_tree.cpp
+# Rule-3 definitions the hashed code calls (pre-P2 fixes): CPU bake code in src/bakes, not the GPU baker.
+# validate @ light_fit_stages.cpp:721 and calibration.cpp:300
+src/bakes/bake_seams.cpp
+# bake_keys @ light_fit_stages.cpp:739
+src/bakes/bake_key.cpp
+# baked_spot, punctual_factor, nth_directional, spot_support_cos @ light_tree.cpp:50
+src/bakes/bake_lights.cpp
+src/foundation/include/echo/foundation/work_counters.hpp
+src/foundation/work_counters.cpp
+src/bakes/chart_plan.cpp
+# unfolded_lightmap_uvs @ chart_plan.cpp
+src/bakes/chart_unfold.cpp
+src/bakes/gi_fit.cpp
+src/bakes/include/echo/bakes/bake_types.hpp
+src/bakes/include/echo/bakes/chart_plan.hpp
+src/bakes/include/echo/bakes/gi_fit.hpp
+src/bakes/include/echo/bakes/light_fit.hpp
+src/bakes/include/echo/bakes/volume_bake.hpp
+src/bakes/include/echo/bakes/volume_emitters.hpp
+src/bakes/light_fit.cpp
+src/bakes/sha256.cpp
+src/bakes/sha256.hpp
+src/bakes/volume_bake.cpp
+src/bakes/volume_emitters.cpp
+src/codecs/bc7_partitions.inc
+src/codecs/bc_decode.cpp
+src/codecs/bc_encoder.cpp
+src/codecs/include/codec_bytes/byte_reader.hpp
+src/codecs/include/codec_bytes/byte_writer.hpp
+src/codecs/include/echo/codecs/bc_decode.hpp
+src/codecs/include/echo/codecs/bc_encoder.hpp
+src/codecs/include/echo/codecs/irradiance_volumes.hpp
+src/codecs/include/echo/codecs/scene_resource.hpp
+src/codecs/irradiance_volumes.cpp
+src/codecs/scene_resource.cpp
+src/foundation/include/echo/foundation/primitives.hpp
+src/foundation/include/echo/foundation/worker_pool.hpp
+src/foundation/primitives.cpp
+src/foundation/worker_pool.cpp
+src/persistence/blob_ref.cpp
+src/persistence/include/echo/persistence/blob_ref.hpp
+src/renderer/baked_lighting.cpp
+src/renderer/include/echo/renderer/baked_lighting.hpp
+src/shell-ui/include/ui/derived_lighting.hpp
+# Headers the fit's files compile and use (re-audit R1 ruling: symbol and first use site).
+# constant:kPunOccOverlapShare @ src/bakes/light_tree.cpp:298
+src/bakes/include/echo/bakes/bake.hpp
+# constant:kLightPunOccChannel @ src/bakes/light_tree.cpp:84
+src/bakes/include/echo/bakes/bake_gpu_layout.hpp
+# type:ScenePlacementModel @ src/bakes/volume_emitters.cpp:145
+src/codecs/include/echo/codecs/placement_model.hpp
+# type:ReflectionProbeResource @ src/bakes/include/echo/bakes/bake_types.hpp:397
+src/codecs/include/echo/codecs/probe_resource.hpp
+# type:LightSources @ src/shell-ui/include/ui/lighting_fit.hpp:51
+src/codecs/include/echo/codecs/scene_emit.hpp
+# type:VolumetricLight @ src/bakes/include/echo/bakes/volume_emitters.hpp:23
+src/codecs/include/echo/codecs/volumetric_lights.hpp
+# constant:end @ src/shell-ui/light_fit_stages.cpp:420
+src/distribution/include/echo/distribution/kfclvl_format.hpp
+# type:CarriedFile @ src/persistence/blob_ref.cpp:105
+src/document-model/include/echo/document-model/carried.hpp
+# constant:kLightUsageRuntime @ src/shell-ui/light_fit_stages.cpp:98
+src/document-model/include/echo/document-model/scene_lights.hpp
+# type:TlasRow @ src/shell-ui/light_fit_stages.cpp:275
+src/renderer/bake/dxr_baker.hpp
+# type:BakeProgress @ src/shell-ui/light_fit_stages.cpp:405
+src/renderer/include/echo/renderer/bake.hpp
+# constant:end @ src/shell-ui/light_fit_stages.cpp:420
+src/renderer/include/echo/renderer/box_bvh.hpp
+# type:TextureBlobs @ src/shell-ui/light_fit_stages.cpp:102
+src/renderer/include/echo/renderer/material_scene.hpp
+# type:BakePipeline @ src/shell-ui/light_fit_stages.cpp:198
+src/shell-ui/include/ui/bake_job.hpp
+# type:ExportSnapshot @ src/shell-ui/light_fit_stages.cpp:194
+src/shell-ui/include/ui/map_builder.hpp
+# type:CorpusLightmapProvider @ src/shell-ui/light_fit_stages.cpp:102
+src/shell-ui/include/ui/mesh_source.hpp
+
+covered-by kBakerVersion src/renderer/bake/bake_watch.cpp
+covered-by kBakerVersion src/renderer/bake/bake_watch.hpp
+covered-by kBakerVersion src/renderer/bake/dxr_internal.hpp
+covered-by kBakerVersion src/renderer/bake/fit_pass.cpp
+covered-by kBakerVersion src/renderer/bake/gi_filter.cpp
+covered-by kBakerVersion src/renderer/bake/gi_filter.hpp
+covered-by kBakerVersion src/renderer/bake/gi_pass.cpp
+covered-by kBakerVersion src/renderer/bake/gpu_baker.cpp
+covered-by kBakerVersion src/renderer/bake/gpu_bc.cpp
+covered-by kBakerVersion src/renderer/bake/slice_planner.cpp
+covered-by kBakerVersion src/renderer/bake/slice_planner.hpp
+covered-by kBakerVersion src/renderer/bake/visibility_pass.cpp
+covered-by kBakerVersion src/renderer/bake/volume_pass.cpp
+covered-by kBakerVersion src/shell-ui/bake_device.hpp
+
+covered-by input-recorded src/shell-ui/bake_job.cpp
+covered-by input-recorded src/bakes/bake_inputs.cpp
+covered-by input-recorded src/shell-ui/map_builder.cpp
+covered-by input-recorded src/shell-ui/mesh_source.cpp
+covered-by input-recorded src/codecs/emitters.cpp
+covered-by input-recorded src/codecs/placement_model.cpp
+covered-by input-recorded src/codecs/probe_resource.cpp
+covered-by input-recorded src/codecs/volumetric_lights.cpp
+covered-by input-recorded src/codecs/scene_emit.cpp
+covered-by input-recorded src/document-model/scene_lights.cpp

@@ -1,0 +1,9 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	SendEventGlobalNode	300	0
+lit	2	actor	2	ffffffffffffffff	\0
+lit	2	component	2	ffffffffffffffff	\0
+lit	2	name	2	e88e2ed95f05728a	\0
+link	1	0	2
+comment	100	-20	-120	900	90	Broadcast: when one event happens, sends another to every script in the level (UI pages and objects listening for it react).

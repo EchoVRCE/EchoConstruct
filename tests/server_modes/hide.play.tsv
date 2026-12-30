@@ -1,0 +1,13 @@
+0	name	hide_countdown	mpl_mode_hide/hide_countdown
+0	name	hide_found	mpl_mode_hide/hide_found
+0	name	hide_over	mpl_mode_hide/hide_over
+0	name	hide_seen	mpl_mode_hide/hide_seen
+0	name	hide_won	mpl_mode_hide/hide_won
+0	join	0	0	0	0	0
+0	join	1	1	20	0	0
+0	join	2	1	30	0	0
+5	at	1	1	0	0
+7	at	1	20	0	0
+12	at	1	2.5	0	0
+15	at	2	0	2.9	0
+20	end

@@ -1,0 +1,43 @@
+# The full-page editors: Script, Screen, Paint and Game file. key<TAB>text[<TAB>shortcut]
+bar.script.add	Search every node and put one in the middle.	Tab
+bar.script.comment	A box with a note, to group steps.
+bar.script.why	Shows on the right what stops the selected step from running.
+bar.script.tidy	Lines the steps up. With two or more selected, only those.
+bar.script.fit	Shows the whole script.
+bar.script.more	Ready-made parts, the check of the game's scripts and the script tools.
+bar.script.check	Opens every script of the game once to learn which nodes work. Takes several minutes in the background. After that the node list can show only proven nodes.
+bar.script.tools	Scripts on Quest need Microsoft's script tools, a 3 to 4 GB download. PC maps don't.
+bar.script.runs	Which objects run this script.
+bar.script.pins	Leaves out the pins nothing is connected to.
+bar.script.file	Saves the script as a file, or loads one into it.
+bar.screen.text	Adds a text in the middle of the screen.
+bar.screen.picture	Adds a picture: one of the game's, or a file of yours.
+bar.screen.panel	Adds a coloured panel.
+bar.screen.button	Adds a copy of a button already on this screen. It does what that button does.
+bar.screen.duplicate	Copies what is selected.
+bar.screen.delete	Takes it off the screen. Something the game put there is hidden and can be shown again.
+bar.screen.order	What is drawn over what.
+bar.screen.align	Lines it up with the edges or the middle of the screen.
+bar.screen.shape	The size of this screen, and new screens in other shapes.
+bar.screen.fit	Shows the whole screen.
+bar.screen.full_size	Shows every dot at its real size.
+maps_window.menu_screen	Look at one of the game's own menus.
+maps_window.game_file	For experts: the raw files this map is made from.
+bar.paint.add	Puts a colour, picture or pattern on top.
+bar.paint.mask	Picks where the layer shows.
+bar.paint.duplicate	Makes a copy of the layer, just above it.
+bar.paint.delete	Removes the layer.
+bar.paint.order	Moves the layer up or down.
+bar.paint.save	Keeps this material in the Library, to use on other objects.
+bar.paint.more	Saved materials, material files, and what uses this material.
+paint.wear	How far the wear reaches in from the edges.
+paint.size	Bigger is sharper, and makes the map file bigger.
+paint.scroll	How fast the picture slides along the surface while you play.
+bar.gamefile.save	Keeps your version. The exported map uses it.
+bar.gamefile.revert	Goes back to the game's own file.
+bar.gamefile.check	Looks for mistakes without saving.
+bar.gamefile.tidy	Lines the text up so it's easier to read.
+why.gamefile.fields	Save the text or fix its mistake first.
+ux6.script_edit	Opens the script on its own page.
+ux6.value_reset	Puts back the game's own value, or the script's own value where the game sets none.
+ux6.values_change	Selects what runs this script and shows its values in Details.

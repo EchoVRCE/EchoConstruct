@@ -1,0 +1,6 @@
+# Plan SC2 / audit F4: two R15NetTeamMatchStatExpression nodes (teamid 0 and 1) each gate a print (teams.graph).
+# Only team 1's node is stubbed, so a graph or host that cannot tell them apart fails.
+seconds 3
+value 0 R15NetTeamMatchStatExpression intval 5 in:teamid=1
+expect 0.9 1.1 DEBUGPRINTNODE message=EMK2-TEAM1
+forbid 0 3 DEBUGPRINTNODE message=EMK2-TEAM0

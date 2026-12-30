@@ -1,0 +1,151 @@
+ecgraph 1
+object	1460	mpl_mode_survival/actor_7F6DED8DA0F37FE5_(2)
+graph
+emk2-graph 2
+var	hot	flag
+var	over	flag
+var	lowered	real
+node	1	OnStart	32	72
+node	2	R15NetGameExpression	262	102
+node	3	Branch	514.5	102
+node	4	Fork	812	132
+node	5	ForLoop	1459.5	162
+lit	5	count	0	5	\0
+node	6	ForLoopIndex	1757	296
+node	7	AddIntegers	1962	296
+lit	7	b	0	1	\0
+node	8	R15NetSetInt	2159.5	192
+lit	8	actorname	2	ffffffffffffffff	\0
+lit	8	componentname	2	ffffffffffffffff	\0
+lit	8	instanced	4	0	\0
+lit	8	localvars	4	0	\0
+lit	8	name	2	159f7463c0bec3e7	surv_wave
+node	9	R15NetPeerExpression	3227	330
+node	10	R15NetSendEventNode	3419.5	304
+lit	10	excludepeer	2	ffffffffffffffff	\0
+lit	10	name	2	c3bdb2f9ef078787	\0
+lit	10	relay	4	0	\0
+node	11	SetVariable	3419.5	580
+lit	11	value	4	1	\0
+nvar	11	hot
+clip	11	2dc6c0	7a1200	7a1200	41f00000
+node	12	SetVariable	5459.5	782
+lit	12	value	4	0	\0
+nvar	12	hot
+node	13	DelayNode	3419.5	752
+lit	13	time	1	4101999a	\0
+node	14	PlayTimeline	2677	222
+node	15	DelayNode	5917	812
+lit	15	time	1	3ecccccd	\0
+node	16	SetVariable	2159.5	468
+lit	16	value	4	1	\0
+nvar	16	over
+node	17	R15NetSetInt	2677	498
+lit	17	actorname	2	ffffffffffffffff	\0
+lit	17	componentname	2	ffffffffffffffff	\0
+lit	17	instanced	4	0	\0
+lit	17	localvars	4	0	\0
+lit	17	name	2	159f7463d8a9d0f0	surv_over
+lit	17	value	0	1	\0
+node	18	R15NetPeerExpression	3227	924
+node	19	R15NetSendEventNode	3419.5	898
+lit	19	excludepeer	2	ffffffffffffffff	\0
+lit	19	name	2	574d0cfe9c05ed96	\0
+lit	19	relay	4	0	\0
+node	20	GetVariable	1042	334
+nvar	20	over
+node	21	Not	1232	334
+node	22	While	1459.5	308
+node	23	DelayNode	2159.5	614
+lit	23	time	1	3f000000	\0
+node	24	GetVariable	2487	826
+nvar	24	hot
+node	25	Branch	2677	774
+node	26	R15NetVolumeNumberOfPlayersInVolumeExpression	3004.5	1226
+lit	26	actor	2	7dd74d471ffdd9d1	Trigger zone
+lit	26	component	2	ffffffffffffffff	\0
+node	27	ForLoop	3419.5	1174
+node	28	ForLoopIndex	3732	1490
+node	29	R15NetVolumeUserIdAtIndexExpression	3937	1412
+lit	29	actor	2	7dd74d471ffdd9d1	Trigger zone
+lit	29	component	2	ffffffffffffffff	\0
+node	30	R15NetUserIdToActorExpression	4269.5	1386
+node	31	ActorExpression	4549.5	1204
+node	32	R15CurrentHealthExpression	4777	1204
+lit	32	component	2	ffffffffffffffff	\0
+node	33	SubtractNumbers	5034.5	1204
+lit	33	b	1	41200000	\0
+node	34	MaxNumber	5262	1204
+lit	34	b	1	3f800000	\0
+node	35	SetVariable	5459.5	1204
+nvar	35	lowered
+node	36	GetVariable	5727	1338
+nvar	36	lowered
+node	37	R15NetDamageableSetCurrentHealthNode	5917	1234
+lit	37	component	2	ffffffffffffffff	\0
+node	38	R15NetInt	1072	1974
+lit	38	actorname	2	ffffffffffffffff	\0
+lit	38	componentname	2	ffffffffffffffff	\0
+lit	38	instanced	4	0	\0
+lit	38	localvars	4	0	\0
+lit	38	name	2	159f7463c0bec3e7	surv_wave
+node	39	OnStart	32	1728
+node	40	DelayNode	262	1758
+lit	40	time	1	3f000000	\0
+node	41	R15NetGameExpression	522	1788
+node	42	Branch	774.5	1788
+node	43	inttostring	1359.5	1948
+lit	43	numleadingzeros	0	0	\0
+node	44	ConcatenateText	1662	1922
+lit	44	a	6	0	WAVE: 
+node	45	SetText2Node	1897	1844
+lit	45	actorname	7	5b4	\0
+lit	45	componentname	2	35ec9a0128ec916f	CanvasUI
+lit	45	uiitemname	2	41d2c9281721020c	number
+link	13	0	12
+link	12	0	15
+link	1	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	8
+link	8	0	14
+link	5	1	16
+link	16	0	17
+link	17	0	19
+link	4	1	22
+link	22	0	23
+link	23	0	25
+link	25	0	27
+link	27	0	35
+link	35	0	37
+link	39	0	40
+link	40	0	42
+link	42	1	45
+link	45	0	40
+play	14	10	0
+play	14	11	0
+play	14	13	0
+data	2	isserver	3	condition
+data	6	result	7	a
+data	7	result	8	value
+data	9	allpeers	10	peer
+data	18	allpeers	19	peer
+data	20	value	21	value
+data	21	result	22	condition
+data	24	value	25	condition
+data	26	output	27	count
+data	28	result	29	index
+data	29	output	30	userid
+data	30	actor	31	actor
+data	31	nodeid	32	actor
+data	32	output	33	a
+data	33	result	34	a
+data	34	result	35	value
+data	31	nodeid	37	actor
+data	36	value	37	arg1
+data	41	isserver	42	condition
+data	38	value_out	43	value_in
+data	43	value_out	44	b
+data	44	result	45	text
+comment	46	0	0	6286.5	1552	On Start	l
+comment	47	0	1656	2176.5	1364	On Start	l

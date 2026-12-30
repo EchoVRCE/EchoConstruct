@@ -1,0 +1,3 @@
+sets.new	Make a set of the selected objects. A set is a named list you can select, hide and lock together; an object can be in several. Sets stay with the project and never change the level.
+sets.eye	Hide or show every object in this set in the editor. The map itself does not change.
+sets.lock	Lock or unlock every object in this set, so clicks and the move handles leave them alone.

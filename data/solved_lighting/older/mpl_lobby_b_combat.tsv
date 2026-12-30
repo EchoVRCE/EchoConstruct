@@ -1,0 +1,18 @@
+# The light solver's fitted values for mpl_lobby_b_combat. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_lobby_b_combat
+lights	26
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,bounce;overrides=3:RuntimePunOcc,nobounce|8:RuntimeDirOcc,nobounce|25:InGi,bounce;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0217088815,0.0189257637,0.0194414612;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=404b79a112bb81f9:0,0,0|62a46558cab59054:1.49641383,2.93790531,1.86976147|99bec119a0afba53:20.1482258,10.5319347,10.0035324|a57bfbf7dd822add:2.04425311,2.36157274,2.48993468|f225dae49ebb00d6:0,0,0|fa90c7447f0e78b9:0,0,0;source=fitted|mpl_lobby_b_combat
+sky	1	0.45039913	0.41282174	0.026341671
+light	d5b704db67bf313e	0	both	1	0.9089541	0.7337371	0.5165128	108.39616	10	10	120.009995	0	3	1	0.5	0	1	0	65535
+light	72866f102d2166b0	0	both	1	0	0.94914746	1.3251636	38.66564	10	10	120.009995	0	3	1	0.5	0	1	0	65535
+light	9d35e33c79c7d6cd	0	both	1	0.7466959	0.5561419	0.77316034	822.35864	10	10	109.089195	45.452835	0	1	0.6918182	0	0	0	65535
+light	19697cf2aa7133c3	0	both	1	0.9687374	0.77045107	0.35775107	247.40361	9	9	52.38636	20.000013	0	1	2	1	1	0	65535
+light	8eed901f3f2f0d4f	0	both	1	0.6844404	0.64486253	0.2747851	408.2086	4.8	4.8	36	9.99997	0	1	2	1	1	0	65535
+light	25c34105eab07553	0	both	1	0.8651747	0.6007759	0.17930907	212.09256	4.8	4.8	36	9.99997	0	1	2	1	1	0	65535
+light	52029422b5adef54	0	both	1	1.0591613	0.7444309	0.34924003	190.77621	9	9	62	30.000006	0	1	2	1	1	0	65535
+light	1e17ced8dd3bd493	0	both	1	0.67304844	0.45934558	0.44291803	145.07285	4.6	4.6	69.99999	20.000013	0	1	2	1	1	0	65535
+light	f2fb3bd7f2bf90c8	0	both	1	0.9701307	0.6091717	0.4544205	324.42236	4.6	4.6	69.99999	20.000013	0	1	2	1	1	0	65535
+light	60eb5000795eb00d	0	both	1	1.4728687	0.75959265	0.7397154	1311.857	11.5	11.6	65	14.999977	0	1	4	0	1	0	4095

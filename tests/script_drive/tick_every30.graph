@@ -1,0 +1,74 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DebugPrintNode	200	0
+lit	2	message	6	0	EMK2-VTICK-START
+node	3	WaitAFrameNode	400	0
+node	4	DebugPrintNode	600	0
+lit	4	message	6	0	EMK2-VTICK-FRAME1
+node	5	WaitAFrameNode	200	200
+node	6	WaitAFrameNode	240	200
+node	7	WaitAFrameNode	280	200
+node	8	WaitAFrameNode	320	200
+node	9	WaitAFrameNode	360	200
+node	10	WaitAFrameNode	400	200
+node	11	WaitAFrameNode	440	200
+node	12	WaitAFrameNode	480	200
+node	13	WaitAFrameNode	520	200
+node	14	WaitAFrameNode	560	200
+node	15	WaitAFrameNode	600	200
+node	16	WaitAFrameNode	640	200
+node	17	WaitAFrameNode	680	200
+node	18	WaitAFrameNode	720	200
+node	19	WaitAFrameNode	760	200
+node	20	WaitAFrameNode	800	200
+node	21	WaitAFrameNode	840	200
+node	22	WaitAFrameNode	880	200
+node	23	WaitAFrameNode	920	200
+node	24	WaitAFrameNode	960	200
+node	25	WaitAFrameNode	1000	200
+node	26	WaitAFrameNode	1040	200
+node	27	WaitAFrameNode	1080	200
+node	28	WaitAFrameNode	1120	200
+node	29	WaitAFrameNode	1160	200
+node	30	WaitAFrameNode	1200	200
+node	31	WaitAFrameNode	1240	200
+node	32	WaitAFrameNode	1280	200
+node	33	WaitAFrameNode	1320	200
+node	34	WaitAFrameNode	1360	200
+node	35	DebugPrintNode	1600	0
+lit	35	message	6	0	EMK2-VTICK-EVERY30
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7
+link	7	0	8
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	11	0	12
+link	12	0	13
+link	13	0	14
+link	14	0	15
+link	15	0	16
+link	16	0	17
+link	17	0	18
+link	18	0	19
+link	19	0	20
+link	20	0	21
+link	21	0	22
+link	22	0	23
+link	23	0	24
+link	24	0	25
+link	25	0	26
+link	26	0	27
+link	27	0	28
+link	28	0	29
+link	29	0	30
+link	30	0	31
+link	31	0	32
+link	32	0	33
+link	33	0	34
+link	34	0	35
+link	35	0	5

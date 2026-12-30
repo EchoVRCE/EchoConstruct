@@ -1,0 +1,9 @@
+method=12
+level=mpl_combat_fission_prologue
+stock_lightmap_sha256=46d304b563829aad248c0413c4ffaac9500bb78fca5edabf8d3680446e1c745b
+law_sha256=0519cefd5600ac69f229d5b56fc2c9ab964fd8f56a806ef4490e874f059fc9fb
+samples=460190
+gather_digest=ee6e13f889bcd169b29ff2bd3a8f497f251b5bb1fea887e268260466c2e8850c
+even_ev=0:-0.2978,1:+0.3430,2:-0.2464
+odd_ev=0:-0.1062,1:-0.1438,2:+0.1035,3:-0.4433
+assignment=version=1;directional=RuntimeDirOcc,nobounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,nobounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,nobounce;overrides=;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0281874556,0.0360582024,0.0316231474;sun_angular_radius_deg=0.5;dirocc_occluders=AllGeometry;punocc=StrongestPunctual;status=Calibrated;fit_error_ev=0.443273574;ground_ratio=0,0,0;outside_sky_range=1;sky_law=Exposure;emissive_scales=c009db6d2bdbcfb0:0.5,0.5,0.5|ffffffffffffffff:4,4,4;source=derived|46d304b563829aad248c0413c4ffaac9500bb78fca5edabf8d3680446e1c745b

@@ -1,0 +1,77 @@
+{
+ "format": "echo-server-map",
+ "version": 1,
+ "note": "Example of a made-up custom map: one hill, 100 points win. PLACEHOLDERS: every name hash, handle and place; no such map exists. The script is programs/koth.json, packed by sim/pack_script.py. The collision is one plain 60 x 20 x 60 m room.",
+ "requires": ["ids/1", "vars/1", "events/1", "places/1", "collision/1", "scripts/1"],
+ "uses": [],
+ "map": {
+  "name": "example_koth_yard",
+  "title": "KOTH Yard (example)",
+  "author": "nobody",
+  "version": "0.1",
+  "level": "8bc4e803aadc5006",
+  "made_with": "written by hand",
+  "net_fingerprint": "90ede3c922a8477e6cd04d8aefa66f864fcc24757831ed9b2ae8439260adf49d",
+  "clients": [{"platform": "pc", "level": "8bc4e803aadc5006"}],
+  "check": {"symbol": "262cca9c9acc3bc7", "module": "99d82da1edd8952b"}
+ },
+ "ids": {
+  "levels": [
+   {
+    "id": "main",
+    "name": "example_koth_yard",
+    "level": "8bc4e803aadc5006",
+    "entries": [
+     {"name": "a726c4993cb3c6ef", "handles": ["001b"], "note": "koth_yard_rules"},
+     {"name": "8744db71705ccae8", "handles": ["001c"], "note": "koth_yard_hill_marker"},
+     {"name": "6b2220308f79dc0f", "handles": ["001d"], "note": "koth_yard_door_blue"},
+     {"name": "47dae415ce633cd5", "handles": ["001e"], "note": "koth_yard_door_orange"}
+    ]
+   },
+   {"id": "players", "use": "r14_glb_global_mp", "level": "3f9915d3001dc28e"}
+  ],
+  "targets": {"rules": "main/0", "marker": "main/1"}
+ },
+ "vars": {
+  "level": "main",
+  "streams": [
+   [
+    {"key": "e774aa7acee1e709", "type": "int", "writer": "mode", "start": 0, "label": "koth_points_blue"},
+    {"key": "2fe653e420738147", "type": "int", "writer": "mode", "start": 0, "label": "koth_points_orange"}
+   ]
+  ]
+ },
+ "events": {"client": [{"symbol": "a726c48821bac6ee", "module": "31fc9e406810c825", "then": "relay", "per_second": 2}]},
+ "places": {
+  "zones": [
+   {
+    "id": "hill",
+    "positions": [{"sphere": {"centre": [0.0, 0.0, 0.0], "radius": 4.0}}],
+    "target": "marker",
+    "says": {"enter": "90ba3b2dd8cfe432", "leave": "90ba3b24d3daf725"}
+   }
+  ]
+ },
+ "collision": {
+  "layout": "tri-cm16/1",
+  "packing": "zstd+base64",
+  "bodies": 1,
+  "triangles": 12,
+  "size": 132,
+  "sha256": "c183b963b972b5f692ae8c23f5527d3e94e02009e0288b9f9b979e2efcd1a8e1",
+  "data": "KLUv/SCEfQIA4gUOEeAtB9YVEwAoxXR9sLK7u3cKRRM0SXAs4aUZmmIIknHSHM1yDMVFsGiIIeaWaG4h5tZTbj39HAQJCBDoBwHDL7oL9IuBYScBXFwJAw=="
+ },
+ "scripts": {
+  "programs": [
+   {
+    "id": "koth",
+    "packing": "zstd+base64",
+    "size": 3682,
+    "sha256": "8347bae416e0c703c6acc925dd2e2cb0c547fa4f711f6db3ca6ecfad53019af2",
+    "data": "KLUv/WBiDe0bAMbhZSQQb/RCTizJwPqWIiL9W6SIh6elcuCbxP+w7k4nEURVVYeAwwFcAFsAWAAZqlTUwBYjl06+595HUCNle5w/zFnY9Bm/5KvN1zN+KI1qPYjT6L6kQapfu1SrnUWwR3KdU0ZeyrLqrHiKPhNFaVBclzRY+t9IXpFsLdZLXpdWBJbkF2LvtJTGJAFXmlnahQynb9Bcd+unMzLBmhOxdtqJHZWFYRrCbvphnqIuuS55+vi8LpH/wXHK0t5bqkdnjK9VhTFltdCaRKDql8DKJuf0j2VR+0gZeEl+fWIa+6TekZRe7QyQ05o33c3J1ZGji0079zxWwULUS+V3aCCM7zH16Lnu/jfM0zTPdNSsaS+d1wNZ/yH/AmwH2GB83bjI2nsHmY9afC225bD4/Q95dH8xPmYT7KlGCJR6gWsWjarxkP+VXQbWKFvBIpSV6fb6fva/CT9R6t+wrGwXWgSI3RBLOcBcwuZzH/K5OqhTF5OV/HPli5KOCAshZzVwXAupM7tkZmigmtzHeGL8d8I4eMkTlmWBfVFQNz8tgOKoEUmMqCRJUuhgRIToyLQBkpAoRkEcizAYTDKjCJERETGRMLmJsQFLSJDgFmy9GDH3oAeDyAuL7Av79OIBEWhiZ06sAQTzodRPTggFu2Cs7tcv2QAY+HwHyawRARpYP8cgVm57uh1vmQANKl63Rp6LMhSkiyfgtq8idn/Lba/JV1lNPjpY2glNgykHUcVjoHhw8nKpyU3tNVwLHpFyc+xALSfKyTDuCwUSw6VCdgCjo+Q0mkaEcJ/10q43NqnbSwB3jozS6IZ3w0uK3ZIbxOtJJBYdpKQSH1fw3mt7gmWK3hKA94PGGB+IlIZjGu3e4HBUJLmtzAm2DhA5WFGJ7Hsc2++KMF3sdW+mXhfYhaNOd3EFMmS8jjzKuvvSyR4YW1tcu4dCEJ1S0VwmVlIyI9n6HY71qolqU9M6jTcHwnOhyrwuPzUSibnxTpnPiGVzMpcP0AdL0a5pr0qmNNKk31oBSFAghSM3G0FvX8yrTJwN8HkO4kEk6SPLzZQddCBQFBN8RI0Ce9HGZODNK7pzKxL8EZ80U5XdM8wl2g+ABzpg7XGA05MH0DKnid/rgqTN8g3BMQjI66xlUwTDDV925q94GTxuYWDq+LFHUb9oDm35HsPzcIE/Wj7IIT2Zkid3kn9V"
+   }
+  ],
+  "run": [{"program": "koth", "module": "31fc9e406810c825", "target": "rules"}]
+ },
+ "modes": [{"gametypes": ["echo_arena_private"], "flow": "scripts"}]
+}

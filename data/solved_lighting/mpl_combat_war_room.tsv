@@ -1,0 +1,15 @@
+# The light solver's fitted values for mpl_combat_war_room. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_combat_war_room
+baker	21
+lights	17
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,nobounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,bounce;overrides=2:RuntimeOnly,bounce|10:RuntimeOnly,bounce;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0217088815,0.0189257637,0.0194414612;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=92543c4659974fd4:0.220885813,0.364915609,0.45307079|fa90c7447f0e78b9:0.169151753,0,0;source=fitted|mpl_combat_war_room
+sky	1	0.8897979	0.951553	0.067911714
+light	7a68e2f7d59e8183	0	both	2	0.6303946	0.5313725	0.69036466	16.802324	150	150	90	360	0	1	0	0	0	0	2
+light	7fb3f97d54b43920	0	both	1	0	0.97805154	1.0388447	1296.1045	10	10	46.999996	14.999977	0	2	3.3	0	1	0	387
+light	4e08257cbcef0752	0	baked	0	0	0.88501865	1.9604118	5.541121	15	15	90	360	0	2	0	1	0	0	1
+light	0c903ed52f55f8bb	0	both	2	0.82400185	0.53074574	0.6392442	11.325004	150	150	90	360	0	1	0	0	0	0	2
+light	d7cbad8be37a55bd	0	both	1	1	0.8666667	0.7647059	0	10	10	46.999996	14.999977	0	2	3.3	0	1	0	387
+light	18ab8fb40add64ca	0	baked	0	1.3227588	0.8116443	0.8249235	16.250984	15	15	90	360	0	2	0	1	0	0	1

@@ -1,0 +1,23 @@
+# FW-VOLUMES (FEATURES_MASTER_DESIGN 3.1): needs rows for objects whose feature_origins record says FW-VOLUMES placed
+# them as a kind (volume_kind_of, 2.2). Grammar: data/objects/needs.tsv (FW-NEEDS).
+kind	id	check	subject	severity	fix	fix_arg	evidence	sentence
+volume:trigger	VOL.TRIGGER.SHAPE	owns-shape		warning	open-panel	inspector	V	This volume needs a box, or nothing can enter it.
+volume:kill	VOL.KILL.SHAPE	owns-shape		warning	open-panel	inspector	V	This volume needs a box, or nothing can enter it.
+volume:out_of_bounds_respawn	VOL.OUT_OF_BOUNDS_RESPAWN.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:out_of_bounds_return	VOL.OUT_OF_BOUNDS_RETURN.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:out_of_bounds_return	VOL.OUT_OF_BOUNDS_RETURN.SCRIPT	script		warning	attach-graph	fw_return_zone	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:disc_reset	VOL.DISC_RESET.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:disc_reset	VOL.DISC_RESET.SCRIPT	script		warning	attach-graph	fw_disc_reset	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:object_gravity	VOL.OBJECT_GRAVITY.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:object_gravity	VOL.OBJECT_GRAVITY.SCRIPT	script		warning	attach-graph	fw_object_gravity	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:push	VOL.PUSH.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:push	VOL.PUSH.SCRIPT	script		warning	attach-graph	gravity_zone	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:push_path	VOL.PUSH_PATH.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:push_path	VOL.PUSH_PATH.SCRIPT	script		warning	attach-graph	gravity_zone	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:checkpoint	VOL.CHECKPOINT.SHAPE	owns-shape		warning	open-panel	inspector	V	This volume needs a box, or nothing can enter it.
+volume:checkpoint_scratch	VOL.CHECKPOINT_SCRATCH.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:player_gravity	VOL.PLAYER_GRAVITY.SHAPE	owns-shape		warning	open-panel	inspector	R	This volume needs a box, or nothing can enter it.
+volume:player_gravity	VOL.PLAYER_GRAVITY.SCRIPT	script		warning	attach-graph	fw_player_gravity	R	This volume does its work through its own script; rebuild the script if it was deleted.
+volume:out_of_bounds_return	VOL.OUT_OF_BOUNDS_RETURN.POINT	starter-param	fw_return_zone.x+y+z	warning	pick	point	R	Players have nowhere to be sent back to. Pick the place.
+volume:object_gravity	VOL.OBJECT_GRAVITY.TARGET	starter-param	fw_object_gravity.target	warning	pick	object	R	Its gravity pulls nothing. Pick the disc or the object it should pull.
+volume:disc_reset	VOL.DISC_RESET.DISC	starter-param	fw_disc_reset.disc	warning	pick	object	R	It doesn't know which disc to put back. Pick the disc.

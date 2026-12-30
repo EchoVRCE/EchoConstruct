@@ -1,0 +1,54 @@
+##  SR-MAP-ROSTER -- the stock level roster, as PRODUCT DATA.
+##
+##  D-27: 18 of these 32 names are RECOVERED rather than shipped symbols, and without a name a level
+##  cannot mint an identity (03 s2.1). The editor was reading them straight out of
+##  recon/name_recovery/level_names.json -- a research directory in a shipping read path, i.e. a
+##  product dependency on someone's scratch output. Research may be an INPUT to product data; it may
+##  not BE product data.
+##
+##  DERIVED from that recovery evidence, not authored: each row is one `levels` entry of
+##  recon/name_recovery/level_names.json, projected to (self_hash, name, parent_hash, parent_name,
+##  status, rad_hash_verified) and sorted by name. The EVIDENCE and per-name corroboration stay in
+##  recon/, where they belong; only the facts the product needs at run time live here.
+##
+##  `status` is carried verbatim so a RECOVERED name is never silently read as a SHIPPED one.
+##  Measured over this file: 14 KNOWN, 18 RECOVERED, 32 total, rad_hash_verified on all 32.
+##  An empty parent_hash/parent_name means the tree root.
+##
+##  REGENERATE, NEVER EDIT: python design/tools/derive_level_roster.py --write
+##
+##  Columns: self_hash, name, parent_hash, parent_name, status, rad_hash_verified
+#
+# self_hash	name	parent_hash	parent_name	status	rad_hash_verified
+0xAC360E41E4EDE056	mnu_master	0x43934C379CF1E366	r14_glb_global_root	KNOWN	True
+0x4D82118C7C91B6BB	mnu_master_mp_ingame	0x43934C379CF1E366	r14_glb_global_root	KNOWN	True
+0x576ED3F8428EBC4B	mpl_arena_a	0x3F9915D3001DC28E	r14_glb_global_mp	KNOWN	True
+0xE1A3AE700140D9D5	mpl_combat_celebration_room_blue	0x3F9915D3001DC28E	r14_glb_global_mp	RECOVERED	True
+0x61B0162ADBD446FF	mpl_combat_celebration_room_orange	0x3F9915D3001DC28E	r14_glb_global_mp	RECOVERED	True
+0x42670F2BED45703C	mpl_combat_combustion	0x08A1AF9E108DEF0B	mpl_combat_war_room	KNOWN	True
+0x43E2DA7914642604	mpl_combat_dyson	0x08A1AF9E108DEF0B	mpl_combat_war_room	KNOWN	True
+0xDF5CA7B7DFA383D4	mpl_combat_fission	0x08A1AF9E108DEF0B	mpl_combat_war_room	KNOWN	True
+0x836C5B14CCC58201	mpl_combat_fission_cargobay	0xDF5CA7B7DFA383D4	mpl_combat_fission	RECOVERED	True
+0xF919F210BBDA872C	mpl_combat_fission_climax	0xDF5CA7B7DFA383D4	mpl_combat_fission	RECOVERED	True
+0x906C4707CBC28C16	mpl_combat_fission_pantheon	0xDF5CA7B7DFA383D4	mpl_combat_fission	RECOVERED	True
+0x907F461FCCC0961D	mpl_combat_fission_prologue	0xDF5CA7B7DFA383D4	mpl_combat_fission	RECOVERED	True
+0x43E2DA7A0C623A19	mpl_combat_gauss	0x08A1AF9E108DEF0B	mpl_combat_war_room	KNOWN	True
+0xBE0FF249E3C43783	mpl_combat_gauss_section01a	0x43E2DA7A0C623A19	mpl_combat_gauss	RECOVERED	True
+0xBE0FF249E3C43780	mpl_combat_gauss_section01b	0x43E2DA7A0C623A19	mpl_combat_gauss	RECOVERED	True
+0x555BE9BCB4759006	mpl_combat_gauss_section02	0x43E2DA7A0C623A19	mpl_combat_gauss	RECOVERED	True
+0x555BE9BCB4759007	mpl_combat_gauss_section03	0x43E2DA7A0C623A19	mpl_combat_gauss	RECOVERED	True
+0x08A1AF9E108DEF0B	mpl_combat_war_room	0x3F9915D3001DC28E	r14_glb_global_mp	RECOVERED	True
+0xD09AFD15B1C75C04	mpl_lobby_b2	0x3F9915D3001DC28E	r14_glb_global_mp	RECOVERED	True
+0x6DAA00A6D33D44B7	mpl_lobby_b_arena	0x3F9915D3001DC28E	r14_glb_global_mp	KNOWN	True
+0xCB9977F7FC2B4526	mpl_lobby_b_combat	0x3F9915D3001DC28E	r14_glb_global_mp	RECOVERED	True
+0x4325BA19DAD081B7	mpl_tutorial_air_brake	0xE24C89DF8235DD7A	r14_glb_global_tutorial	RECOVERED	True
+0x3C8D747C21EA8027	mpl_tutorial_arena	0x3F9915D3001DC28E	r14_glb_global_mp	KNOWN	True
+0x3C8D747F3CE09D32	mpl_tutorial_boost	0xE24C89DF8235DD7A	r14_glb_global_tutorial	RECOVERED	True
+0x3C8D747532E18A35	mpl_tutorial_hands	0xE24C89DF8235DD7A	r14_glb_global_tutorial	RECOVERED	True
+0x3C8D74713CED8C3F	mpl_tutorial_lobby	0x3F9915D3001DC28E	r14_glb_global_mp	KNOWN	True
+0xA46F74BBC1F3AE6A	mpl_tutorial_master	0xE24C89DF8235DD7A	r14_glb_global_tutorial	KNOWN	True
+0xC3F6CC278EBB6827	mpl_tutorial_micro_thrusters	0xE24C89DF8235DD7A	r14_glb_global_tutorial	RECOVERED	True
+0x21F2F1C7F92158B6	mpl_tutorial_movement	0xE24C89DF8235DD7A	r14_glb_global_tutorial	RECOVERED	True
+0x3F9915D3001DC28E	r14_glb_global_mp	0x43934C379CF1E366	r14_glb_global_root	KNOWN	True
+0x43934C379CF1E366	r14_glb_global_root			KNOWN	True
+0xE24C89DF8235DD7A	r14_glb_global_tutorial	0x43934C379CF1E366	r14_glb_global_root	KNOWN	True

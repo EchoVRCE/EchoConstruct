@@ -1,0 +1,34 @@
+[package]
+name = "echo_server_map"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+description = "Reads and checks Echo server map files (FORMAT.md, version 1)"
+publish = false
+
+[lib]
+name = "echo_server_map"
+
+[[bin]]
+name = "server-map-check"
+path = "src/main.rs"
+required-features = ["programs"]
+
+[features]
+default = ["programs"]
+# Loads the programs too. Without it the crate only unpacks them.
+programs = ["dep:echo-script"]
+
+[dependencies]
+echo-script = { path = "echo-script", optional = true }
+serde = { version = "1", default-features = false, features = ["std"] }
+# float_roundtrip: without it the last bit of a number can be off, and `real` values would differ between readers
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+zstd = { version = "0.13", default-features = false }
+
+[profile.dev]
+opt-level = 1
+
+[workspace]

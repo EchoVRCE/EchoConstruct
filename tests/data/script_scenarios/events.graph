@@ -1,0 +1,11 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	6f884020dc2e8d0c	\0
+node	2	DebugPrintNode	200	0
+lit	2	message	6	0	EMK2-HEARD
+node	3	OnStart	0	200
+node	4	DelayNode	200	200
+lit	4	time	1	3f000000	\0
+link	1	0	2
+link	3	0	4
+link	4	0	4

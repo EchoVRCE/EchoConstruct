@@ -1,0 +1,6 @@
+# SCN decorative shape owners (FROMSCRATCH_PLAN 4.2a G7; codecs::install_decorative_shape_owners).
+# A row lists an actor whose shapes are decorative: no RefPoint name lookup (RefPointIndex -> IndexOfName)
+# and no collision table reaches them, so duplicating it without its shapes is a Warning, not Blocking.
+# A GunPool-closure member is never listed. No owner has been measured yet, so the list is empty and
+# every owner stays Blocking (fail closed). Add a row only with its evidence.
+nodeid	evidence

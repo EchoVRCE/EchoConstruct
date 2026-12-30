@@ -1,0 +1,26 @@
+# G7 intents (GAMEMODE_DESIGN 4.7): what the author wants to make. The start picker and mode.create {intent} read it.
+# intent <key> <title> <sentence>
+# offer <intent> <family> <preset key|-> <reason when '-'>
+intent	rounds_score	Rounds and score	Teams score over one or more rounds; the score decides the match.
+offer	rounds_score	arena	first_to_n	-
+offer	rounds_score	arena	rounds_arena	-
+offer	rounds_score	arena	zone_points	-
+offer	rounds_score	combat	timed_score_combat	-
+offer	rounds_score	combat	zone_points_combat	-
+offer	rounds_score	social	-	Social levels keep no team score or rounds: the social rules run no match.
+intent	timed	Timed round	A round that ends when its clock runs out.
+offer	timed	arena	timed_round	-
+offer	timed	combat	timed_round_combat	-
+offer	timed	social	-	Social levels keep no round clock: the social rules run no match.
+intent	hold_zone	Hold a zone	Holding a zone scores for the team inside it.
+offer	hold_zone	arena	-	The arena score request runs the stock goal sequence (replay and round restart) on every point, so a held zone cannot score over time (U21).
+offer	hold_zone	combat	capture_point	-
+offer	hold_zone	social	-	Social levels keep no team score: the social rules run no match.
+intent	ffa	Every player for themselves	Each player scores for themselves.
+offer	ffa	arena	-	The game scores teams, not players (U13).
+offer	ffa	combat	-	The game scores teams, not players (U13).
+offer	ffa	social	-	The game scores teams, not players (U13).
+intent	custom	Custom	Start from an empty custom mode and add the parts yourself.
+offer	custom	arena	custom_empty	-
+offer	custom	combat	custom_empty	-
+offer	custom	social	custom_empty	-

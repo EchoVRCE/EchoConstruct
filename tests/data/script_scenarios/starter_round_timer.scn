@@ -1,0 +1,7 @@
+# SC8 round timer starter (data/templates/graphs/round_timer.graph, 120 s, arena's request): armed at start, the
+# round-end request at 120 s and not before.
+seconds 121
+expect 0 0.1 DEBUGPRINTNODE message=EMK2-STARTER-TIMER-ARMED
+expect 119.9 120.1 DEBUGPRINTNODE message=EMK2-STARTER-TIMER-END
+expect 119.9 120.1 SENDEVENTGLOBALNODE name=nevt_force_end_round
+forbid 0 119.8 SENDEVENTGLOBALNODE

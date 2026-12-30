@@ -1,0 +1,18 @@
+# A blank arena custom mode from a preset, its screens picked and a Make scoreboard, exported through the real builder.
+open blank
+call ec_edit {"label":"E2E preset","ops":[{"op":"mode.create","preset":"first_to_n","family":"arena"}]}
+call ec_read {"reads":[{"k":"gamemode"}]}
+let scr results.0.value.screens.0.actor
+call ec_edit {"label":"E2E screen picks","ops":[{"op":"mode.part.set","id":1,"args":{"team":"blue","screen":"${scr}"}},{"op":"mode.part.set","id":2,"args":{"team":"orange","screen":"${scr}"}},{"op":"mode.build"}]}
+scoreboard ${scr}
+call ec_edit {"label":"E2E rebuild","ops":[{"op":"mode.build"}]}
+call ec_read {"reads":[{"k":"validate","intent":"export"}]}
+exportmap pkg/e2e_blank_arena.kfclvl
+noblocking
+kfclvl echo_arena
+shippedpvs
+issue MODE.EXPORT.REPORT
+# An AI agent's export to the project: ec_job through content_jobs, which must carry the same mode scripts.
+jobexport
+kfclvl echo_arena
+unchecked

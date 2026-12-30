@@ -1,0 +1,43 @@
+# The role of every stock roster level in a level session (D2c; format in
+# src/distribution/include/echo/distribution/level_roles.hpp). One row per roster level. `[I, R-SL1x]` marks a
+# role read from structure rather than a log; rung R-SL1x logs real origins and settles it. Where a level's
+# top-level role is unsettled the row says `play`: an API load of it then runs the sweep (never a silent taint).
+# loader_hash is the level whose load brings this one in: its parent_hash, except for a sub-level that
+# another level of the same parent loads (the lobby sections, by mpl_lobby_b2).
+# host_hash is the level whose runtime load brings this one in additively, the level Play launches to
+# test it (16 zeros: none, the level is loaded top-level or only as a parent). A celebration room is
+# loaded after any combat map; its row names dyson, the map whose log shows it [I, R-SL1x].
+# Regenerate stock_levels.hpp after an edit: python tools/gen_stock_levels.py
+level_hash	name	role	parent_hash	loader_hash	host_hash	evidence
+08a1af9e108def0b	mpl_combat_war_room	parent	3f9915d3001dc28e	3f9915d3001dc28e	0000000000000000	loaded nested inside each combat map's load as its parent (SUBLEVELS 1.1 [V logs])
+21f2f1c7f92158b6	mpl_tutorial_movement	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	tutorial section under global_tutorial, no local log of a tutorial session; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+3c8d74713ced8c3f	mpl_tutorial_lobby	play	3f9915d3001dc28e	3f9915d3001dc28e	0000000000000000	tutorial level under global_mp; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+3c8d747532e18a35	mpl_tutorial_hands	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	tutorial section under global_tutorial, no local log of a tutorial session; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+3c8d747c21ea8027	mpl_tutorial_arena	play	3f9915d3001dc28e	3f9915d3001dc28e	0000000000000000	tutorial level under global_mp; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+3c8d747f3ce09d32	mpl_tutorial_boost	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	tutorial section under global_tutorial, no local log of a tutorial session; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+3f9915d3001dc28e	r14_glb_global_mp	session	43934c379cf1e366	43934c379cf1e366	0000000000000000	loaded by the network session, NETGAME state 4; the server keeps it across matches (OVERRIDE_UNLOAD 2)
+42670f2bed45703c	mpl_combat_combustion	play	08a1af9e108def0b	08a1af9e108def0b	0000000000000000	combat match level; loads war_room as its parent (roster, SUBLEVELS 1.1)
+4325ba19dad081b7	mpl_tutorial_air_brake	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	tutorial section under global_tutorial, no local log of a tutorial session; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+43934c379cf1e366	r14_glb_global_root	session	0000000000000000	0000000000000000	0000000000000000	the roster root; loaded first and unloaded only at exit (SUBLEVELS 1.1 [V logs])
+43e2da7914642604	mpl_combat_dyson	play	08a1af9e108def0b	08a1af9e108def0b	0000000000000000	combat match level; loads war_room as its parent (roster, dyson log)
+43e2da7a0c623a19	mpl_combat_gauss	play	08a1af9e108def0b	08a1af9e108def0b	0000000000000000	combat match level; loads war_room as its parent (roster, gauss_r14.log)
+4d82118c7c91b6bb	mnu_master_mp_ingame	session	43934c379cf1e366	43934c379cf1e366	0000000000000000	per match, loaded before the map and unloaded after it (SUBLEVELS 1.1 [V logs])
+555be9bcb4759006	mpl_combat_gauss_section02	sublevel	43e2da7a0c623a19	43e2da7a0c623a19	43e2da7a0c623a19	state-mask sub-level, loaded after gauss is enabled (gauss_r14.log :627-722)
+555be9bcb4759007	mpl_combat_gauss_section03	sublevel	43e2da7a0c623a19	43e2da7a0c623a19	43e2da7a0c623a19	state-mask sub-level, loaded after gauss is enabled (gauss_r14.log :627-722)
+576ed3f8428ebc4b	mpl_arena_a	play	3f9915d3001dc28e	3f9915d3001dc28e	0000000000000000	the arena match level, loaded top-level by -level and by the match flow (D2C-7)
+61b0162adbd446ff	mpl_combat_celebration_room_orange	sublevel	3f9915d3001dc28e	3f9915d3001dc28e	43e2da7914642604	loaded additively after a combat map is enabled (dyson log :620/:704, gauss log :723/:727)
+6daa00a6d33d44b7	mpl_lobby_b_arena	sublevel	3f9915d3001dc28e	d09afd15b1c75c04	d09afd15b1c75c04	the lobby is a main lobby plus a sub-level per section; no spawn points in its chain (SUBLEVELS 0) [I, R-SL1x]; loader mpl_lobby_b2, not its parent global_mp: mpl_lobby_b2's CLODRegionCR names both lobby sections, and mpl_lobby_b_combat's scene repeats 975 shape keys of each combat map, on which the game stops (sshapelist.h:441), so stock never loads it with them [V corpus 48037, GLR-2a]
+836c5b14ccc58201	mpl_combat_fission_cargobay	sublevel	df5ca7b7dfa383d4	df5ca7b7dfa383d4	df5ca7b7dfa383d4	fission stage, loaded into fission's gamespace by its script after the map is enabled (SUBLEVELS 1.1) [I, R-SL1x]
+906c4707cbc28c16	mpl_combat_fission_pantheon	sublevel	df5ca7b7dfa383d4	df5ca7b7dfa383d4	df5ca7b7dfa383d4	fission stage, loaded into fission's gamespace by its script after the map is enabled (SUBLEVELS 1.1) [I, R-SL1x]
+907f461fccc0961d	mpl_combat_fission_prologue	sublevel	df5ca7b7dfa383d4	df5ca7b7dfa383d4	df5ca7b7dfa383d4	fission stage, loaded into fission's gamespace by its script after the map is enabled (SUBLEVELS 1.1) [I, R-SL1x]
+a46f74bbc1f3ae6a	mpl_tutorial_master	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	the tutorial's top-level level, holds the tutorial environment scene [I, R-SL1x]
+ac360e41e4ede056	mnu_master	session	43934c379cf1e366	43934c379cf1e366	0000000000000000	permanent menu level, disabled when a match is enabled; the first FE050 fire (gauss_r14.log :52)
+be0ff249e3c43780	mpl_combat_gauss_section01b	sublevel	43e2da7a0c623a19	43e2da7a0c623a19	43e2da7a0c623a19	state-mask sub-level, loaded after gauss is enabled (gauss_r14.log :627-722)
+be0ff249e3c43783	mpl_combat_gauss_section01a	sublevel	43e2da7a0c623a19	43e2da7a0c623a19	43e2da7a0c623a19	state-mask sub-level, loaded after gauss is enabled (gauss_r14.log :627-722)
+c3f6cc278ebb6827	mpl_tutorial_micro_thrusters	play	e24c89df8235dd7a	e24c89df8235dd7a	0000000000000000	tutorial section under global_tutorial, no local log of a tutorial session; play is the safe reading (a top-level load runs the sweep) until R-SL1x
+cb9977f7fc2b4526	mpl_lobby_b_combat	sublevel	3f9915d3001dc28e	d09afd15b1c75c04	d09afd15b1c75c04	the lobby is a main lobby plus a sub-level per section (SUBLEVELS 0) [I, R-SL1x]; loader mpl_lobby_b2, not its parent global_mp: mpl_lobby_b2's CLODRegionCR names both lobby sections, and mpl_lobby_b_combat's scene repeats 975 shape keys of each combat map, on which the game stops (sshapelist.h:441), so stock never loads it with them [V corpus 48037, GLR-2a]
+d09afd15b1c75c04	mpl_lobby_b2	play	3f9915d3001dc28e	3f9915d3001dc28e	0000000000000000	the main social lobby: spawn points and a CResourceLoaderCR (SUBLEVELS 0) [I, R-SL1x]
+df5ca7b7dfa383d4	mpl_combat_fission	play	08a1af9e108def0b	08a1af9e108def0b	0000000000000000	combat match level; loads war_room as its parent (roster, SUBLEVELS 1.1)
+e1a3ae700140d9d5	mpl_combat_celebration_room_blue	sublevel	3f9915d3001dc28e	3f9915d3001dc28e	43e2da7914642604	loaded additively after a combat map is enabled (dyson log :620/:704, gauss log :723/:727)
+e24c89df8235dd7a	r14_glb_global_tutorial	session	43934c379cf1e366	43934c379cf1e366	0000000000000000	the tutorial's global level, parent of every tutorial level, the counterpart of global_mp (roster) [I, R-SL1x]
+f919f210bbda872c	mpl_combat_fission_climax	sublevel	df5ca7b7dfa383d4	df5ca7b7dfa383d4	df5ca7b7dfa383d4	fission stage, loaded into fission's gamespace by its script after the map is enabled (SUBLEVELS 1.1) [I, R-SL1x]

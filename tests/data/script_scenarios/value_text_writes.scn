@@ -1,0 +1,8 @@
+# GM-P3 value_text_writes: the value_text loop writes on a change and refreshes every 8th tick (2 s): ticks read
+# 0, 7, 7, 12 and then 12, so 3 changes + the refresh at tick 9 = 4 writes. MUSTFAIL: value_text_nocompare.graph.
+seconds 3.0
+value 0 R15NetInt value_out 0 in:name=0x1c97052a21e09f11
+value 0.4 R15NetInt value_out 7 in:name=0x1c97052a21e09f11
+value 0.9 R15NetInt value_out 12 in:name=0x1c97052a21e09f11
+expect 0 3.0 SETTEXT2NODE writes=4
+expect 0.95 1.2 SETTEXT2NODE text=12

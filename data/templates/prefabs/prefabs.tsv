@@ -1,0 +1,61 @@
+# Prefabs (PREFABS_DESIGN_v2 4.1): per-object recipes Make into and Library > Prefabs apply to a placed or imported model.
+# Columns are tab separated; a prefab's sentence is its last column.
+# prefab <key> <title> <sentence>
+# step   <key> movable | mover_rows | graph <starter key>
+# arg    <key> <name> <real|vec3|event|bool> <default> <sink> [min=<n>] [label=<text>] [tip=<text>]
+#   sink: rows.offset | rows.duration | rows.turn | graph.<starter param>. Every arg has a default (no "-").
+#   rows.turn is degrees per axis (x y z); a prefab with rows.turn may leave rows.offset out (a turn only).
+# The order here is the order of Make it move's menu.
+#   bool default on|off; it binds a starter bool param whose choices are labelled on and off.
+prefab	slide	Slide	Slides sideways by an offset when an event fires and back when another does; it stays solid while it moves.
+step	slide	mover_rows
+step	slide	graph	door_stock
+arg	slide	offset	vec3	3 0 0	rows.offset	label=Slide offset (m)
+arg	slide	duration	real	2	rows.duration	min=0.1	label=Duration (s)
+arg	slide	open_on	event	nevt_round_start	graph.open_on	label=Slide on
+arg	slide	close_on	event	nevt_round_restart	graph.close_on	label=Slide back on
+arg	slide	also_close_on	event	nevt_round_reset	graph.also_close_on	label=Also slide back on
+arg	slide	auto_close	real	0	graph.auto_close	min=0	label=Slide back after (s)
+arg	slide	collision_off_while_open	bool	off	graph.collision_off_while_open	label=Collision off while open
+prefab	rotate	Rotate	Turns by an angle when an event fires and back when another does, in place; it stays solid while it turns.
+step	rotate	mover_rows
+step	rotate	graph	door_stock
+arg	rotate	turn	vec3	0 90 0	rows.turn	label=Turn (degrees, x y z)	tip=Degrees around each axis: 0 90 0 turns it a quarter around the vertical axis.
+arg	rotate	duration	real	2	rows.duration	min=0.1	label=Duration (s)
+arg	rotate	open_on	event	nevt_round_start	graph.open_on	label=Turn on
+arg	rotate	close_on	event	nevt_round_restart	graph.close_on	label=Turn back on
+arg	rotate	also_close_on	event	nevt_round_reset	graph.also_close_on	label=Also turn back on
+arg	rotate	auto_close	real	0	graph.auto_close	min=0	label=Turn back after (s)
+arg	rotate	collision_off_while_open	bool	off	graph.collision_off_while_open	label=Collision off while open
+prefab	door	Door (sliding)	Slides open by an offset when an event fires and back when another does, as the arena's doors do; its collision is off while it is open.
+step	door	mover_rows
+step	door	graph	door_stock
+arg	door	offset	vec3	0 3 0	rows.offset	label=Open offset (m)
+arg	door	duration	real	2	rows.duration	min=0.1	label=Duration (s)
+arg	door	open_on	event	nevt_round_start	graph.open_on	label=Open on
+arg	door	close_on	event	nevt_round_restart	graph.close_on	label=Close on
+arg	door	also_close_on	event	nevt_round_reset	graph.also_close_on	label=Also close on
+arg	door	auto_close	real	0	graph.auto_close	min=0	label=Auto close (s)
+arg	door	collision_off_while_open	bool	on	graph.collision_off_while_open	label=Collision off while open
+prefab	door_timed	Door (opens after a wait)	Stays shut for some seconds after an event, then slides open, and closes when another event fires; its collision is off while it is open.
+step	door_timed	mover_rows
+step	door_timed	graph	door_timed
+arg	door_timed	offset	vec3	0 3 0	rows.offset	label=Open offset (m)
+arg	door_timed	duration	real	2	rows.duration	min=0.1	label=Duration (s)
+arg	door_timed	open_on	event	nevt_round_start	graph.open_on	label=Wait starts on
+arg	door_timed	open_after	real	10	graph.open_after	min=0.1	label=Opens after (s)
+arg	door_timed	close_on	event	nevt_round_restart	graph.close_on	label=Close on
+arg	door_timed	also_close_on	event	nevt_round_reset	graph.also_close_on	label=Also close on
+arg	door_timed	collision_off_while_open	bool	on	graph.collision_off_while_open	label=Collision off while open
+prefab	platform	Platform (lift)	Moves an object by an offset and back on events, as the arena's tube platforms do; it stays solid while it moves.
+step	platform	mover_rows
+step	platform	graph	door_stock
+arg	platform	offset	vec3	0 2 0	rows.offset	label=Move offset (m)
+arg	platform	duration	real	2	rows.duration	min=0.1	label=Duration (s)
+arg	platform	open_on	event	nevt_round_start	graph.open_on	label=Move on
+arg	platform	close_on	event	nevt_round_restart	graph.close_on	label=Return on
+arg	platform	also_close_on	event	nevt_round_reset	graph.also_close_on	label=Also return on
+arg	platform	auto_close	real	0	graph.auto_close	min=0	label=Return after (s)
+arg	platform	collision_off_while_open	bool	off	graph.collision_off_while_open	label=Collision off while open
+prefab	movable	Allow scripts to move it	Collision moves with it and scripts can move it; it stops being baked static geometry.
+step	movable	movable

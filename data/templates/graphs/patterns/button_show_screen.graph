@@ -1,0 +1,28 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	WaitUntil	250	0
+node	3	R15PointerInteractStateExpression	100	200
+lit	3	actor	7	ffffffffffffffff	\0	none
+lit	3	component	2	ffffffffffffffff	\0
+lit	3	element	2	ffffffffffffffff	\0
+lit	3	behaviorname	2	ffffffffffffffff	\0
+node	4	EqualSymbol	250	200
+lit	4	b	2	4eca5fb430c28f17	\0
+node	5	EnableComponentNode	500	0
+node	6	EnableComponentNode	750	0
+lit	6	enable	4	0	\0
+node	7	WaitUntil	1250	0
+node	8	NotEqualSymbol	1250	200
+lit	8	b	2	4eca5fb430c28f17	\0
+link	1	0	2
+link	2	0	5
+link	5	0	6
+link	6	0	7
+node	9	WaitAFrameNode	1500	0
+link	7	0	9
+link	9	0	2
+data	3	currentstate	4	a
+data	4	result	2	condition
+data	3	currentstate	8	a
+data	8	result	7	condition
+comment	100	-20	-120	1500	90	Button shows a screen: when the player presses the button, shows the target screen and hides the button's own; it fires once per press. Runs on the pressing player's headset only.

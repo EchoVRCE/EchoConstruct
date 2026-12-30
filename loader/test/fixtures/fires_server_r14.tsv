@@ -1,0 +1,14 @@
+# D2c section 12.1 group 6: <ECHO_ROOT>/ready-at-dawn-echo-arena/_local/r14logs/[r14(server)]-[05-27-2026]_[03-44-42]_111788.log
+# lines 192-281 and 406-423. The server hosts mpl_arena_a, here replaced by an installed map; the match level
+# and 0x4D82 unload after the match, global_mp does not.
+# columns: line (in the log), op (load|unload), level, origin (hand-annotated: logs carry no return
+# addresses; R-SL1x logs real origins and P4 diffs them against this column), gs (hand-annotated gamespace
+# identity), expected class (load) and expected live set after the op.
+# "map" rows install a map: name, level_hash, parent_hash, clone_source_hash (0 = none). Each gets one
+# override row; replaces_stock follows from the level being in the stock roster.
+map	my_arena	576ed3f8428ebc4b	3f9915d3001dc28e	0
+192	load	4d82118c7c91b6bb	api	g1	session	none
+281	load	576ed3f8428ebc4b	api	g2	playmap	my_arena
+408	unload	576ed3f8428ebc4b	-	g2	-	none
+411	unload	4d82118c7c91b6bb	-	g1	-	none
+423	load	4d82118c7c91b6bb	api	g3	session	none

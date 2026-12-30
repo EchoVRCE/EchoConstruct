@@ -1,0 +1,9 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	SetText2Node	300	0
+lit	2	text	6	0	MESSAGE
+node	3	EnableComponentNode	600	0
+link	1	0	2
+link	2	0	3
+comment	100	-20	-120	900	90	Message on an event: when the event happens, writes the message on the screen and shows the screen. Display only.

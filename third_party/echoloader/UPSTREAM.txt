@@ -1,0 +1,10 @@
+name: EchoLoader (loads bin\win10\plugins\*.dll into Echo VR; installed as bin\win10\dbgcore.dll)
+url: https://github.com/EchoTools/EchoLoader
+commit: a9229e458ed05d6e2e33307c8ef0664196b520f8
+commit_date: 2024-02-16
+checked: 2026-10-16 (git ls-remote: master == commit; file list: .gitattributes .gitignore EchoLoader.sln EchoLoader/EchoLoader.vcxproj EchoLoader/EchoLoader.vcxproj.filters EchoLoader/dllmain.cpp README.md)
+license: NONE (no licence file upstream yet; a licence is pending there)
+permission: the repository's owner permits building and redistributing it with EchoConstruct (2026-10-19), see PERMISSION.txt
+redistribute: yes
+dbgcore_sha256: 0dc50d79570e0bb8c055cf145d2c286bbc8b3ee1933cddc2061ae00e42426eda
+dbgcore_built_with: MSVC 19.38.33145 (14.38), Release, /Brepro; any other toolchain gives other bytes and check_package refuses them

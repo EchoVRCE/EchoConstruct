@@ -1,0 +1,17 @@
+# The spawn ids each stock level holds: make_kits' corpus census (make_kits --check compares it). A combat
+# map counts its parent's spawns in its shared pool (FROMSCRATCH K7).
+level	spawn_ids
+mpl_arena_a	0,1,2,3,4,100,101,102,103,104,200,201,202,203,204,205,206,207,208,209,210,211,10000,10100,65535
+mpl_combat_combustion	200,201,202,203,204
+mpl_combat_dyson	200,201,202,203,204
+mpl_combat_fission	200,201,202,203,204
+mpl_combat_gauss	200,201,202,203,204
+mpl_combat_war_room	0,1,2,3,4,100,101,102,103,104
+mpl_lobby_b2	300,301,302,303,304,305,306,307,308,309,310,311,312,313,314,400
+mpl_tutorial_air_brake	65535
+mpl_tutorial_arena	0
+mpl_tutorial_boost	65535,65535
+mpl_tutorial_hands	65535
+mpl_tutorial_lobby	300,301,302,303,304,305,306,307,308,309,310,311,312,313,314,400
+mpl_tutorial_micro_thrusters	65535,65535
+mpl_tutorial_movement	65535

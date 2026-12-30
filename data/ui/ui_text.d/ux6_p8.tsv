@@ -1,0 +1,20 @@
+bar.map.move_step	How far a move goes in one step. Type a new number, or drag it sideways.
+bar.map.turn_step	How far an object turns in one step.
+bar.map.scale_step	How much bigger or smaller an object gets in one step.
+bar.map.follow_object	On: the arrows point the way the object is turned. Off: they point the way of the map.
+bar.map.measure	Click two points in the map to see how far apart they are.
+bar.map.more.trigger	A box that notices players. It arrives in front of you, already picked.
+bar.map.more.teleport	An orb that sends a player to another place. It arrives in front of you, with its target beside it.
+view.camera.fov	How much you see at once. A bigger number shows more, and everything looks smaller.
+view.options.screens	Draws what the game's screens show. Off, they are dark.
+view.options.lighting_areas	A box around each area with finished lighting.
+view.options.reflection_points	The points shiny things take their reflections from.
+view.options.light_beams	A box around each beam of light you can see in the air.
+view.options.visibility_zones	Your zones that decide what players can see from where.
+view.options.script_points	The places scripts send things to.
+view.options.icon_size	How big icons are in the map.
+view.options.icon_distance	How far away icons can still be seen.
+scene_part.filter	Choose what this list shows. The map itself doesn't change.
+scene_part.material	Lists only the objects that use one material.
+scene_part.also_in	It stays in the folders it is in now. In the list you can also drag it onto a folder and hold Ctrl.
+scene_part.leave_parent	It stays where it is, but no longer moves with the object it was attached to.

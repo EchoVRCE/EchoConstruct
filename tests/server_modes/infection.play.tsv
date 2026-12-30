@@ -1,0 +1,10 @@
+0	name	inf_sick	mpl_mode_infection/inf_sick
+0	name	inf_healthy	mpl_mode_infection/inf_healthy
+0	name	inf_over	mpl_mode_infection/inf_over
+0	name	inf_won	mpl_mode_infection/inf_won
+0	join	1	0	0	0	0
+0	join	4	1	10	0	0
+0	join	6	0	20	0	0
+8	at	4	1	0	0
+10	at	6	2.4	0	0
+15	end

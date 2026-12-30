@@ -1,0 +1,50 @@
+{
+ "program": 1,
+ "name": "infection",
+ "threads": 8,
+ "vars": [
+  {"name": "first", "type": "int", "hash": "00000000000000a1"},
+  {"name": "hunting", "type": "flag", "hash": "00000000000000a3"}
+ ],
+ "starts": [
+  {"on": "start", "step": 0},
+  {"on": "event", "step": 9, "event": "1065155f42be79ca"},
+  {"on": "start", "step": 11}
+ ],
+ "functions": [],
+ "steps": [
+  {"id": "2", "do": "Branch", "in": {"condition": {"x": 0}}, "next": [1]},
+  {"id": "4", "do": "DelayNode", "in": {"time": {"r": 0.25}}, "next": [2]},
+  {"id": "5", "do": "Branch", "in": {"condition": {"x": 2}}, "next": [3, 1]},
+  {"id": "7", "do": "SetVariable", "var": 0, "in": {"value": {"x": 4}}, "next": [4]},
+  {"id": "a", "do": "R15NetChangeTeamNode", "in": {"newteamid": {"i": 1}, "userid": {"x": 6}}, "next": [5]},
+  {"id": "c", "do": "SetVariable", "var": 1, "in": {"value": {"b": true}}, "next": [6]},
+  {"id": "d", "do": "DelayNode", "in": {"time": {"r": 180.0}}, "next": [7]},
+  {"id": "e", "do": "R15NetSetInt", "in": {"name": {"s": "106516574bb779dc"}, "value": {"i": 0}}, "next": [8]},
+  {"id": "f", "do": "SendEventGlobalNode", "in": {"name": {"s": "6eb64549b82e85ae"}}, "next": []},
+  {"id": "15", "do": "Branch", "in": {"condition": {"x": 10}}, "next": [10]},
+  {"id": "19", "do": "R15NetChangeTeamNode", "in": {"newteamid": {"i": 1}, "userid": {"x": 11}}, "next": []},
+  {"id": "1f", "do": "WaitUntil", "in": {"condition": {"x": 12}}, "next": [12]},
+  {"id": "20", "do": "DelayNode", "in": {"time": {"r": 0.25}}, "next": [13]},
+  {"id": "21", "do": "Branch", "in": {"condition": {"x": 13}}, "next": [14, 12]},
+  {"id": "23", "do": "R15NetSetInt", "in": {"name": {"s": "106516574bb779dc"}, "value": {"i": 1}}, "next": [15]},
+  {"id": "24", "do": "SendEventGlobalNode", "in": {"name": {"s": "6eb64549b82e85ae"}}, "next": []}
+ ],
+ "values": [
+  ["ask", "R15NetGameExpression", "isserver", {}],
+  ["ask", "R15NetGameExpression", "blueteamcount", {}],
+  ["op", "GreaterOrEqualInteger", {"a": {"x": 1}, "b": {"i": 3}}],
+  ["op", "SubtractIntegers", {"a": {"x": 1}, "b": {"i": 1}}],
+  ["op", "RandomInteger", {"high": {"x": 3}, "low": {"i": 0}}],
+  ["var", 0],
+  ["ask", "R15NetTeamSlotToUserIdExpression", "userid", {"teamid": {"i": 0}, "teamslot": {"x": 5}}],
+  ["ask", "EventActivatingActorNodeIDExpression", "nodeid", {}],
+  ["ask", "R15NetDamageableLastHitShooterExpression", "userid", {"actor": {"x": 7}}],
+  ["ask", "R15NetUserExpression", "teamid", {"userid": {"x": 8}}],
+  ["op", "EqualInteger", {"a": {"x": 9}, "b": {"i": 1}}],
+  ["ask", "R15NetActorToUserIdExpression", "userid", {"actor": {"x": 7}}],
+  ["var", 1],
+  ["op", "EqualInteger", {"a": {"x": 1}, "b": {"i": 0}}]
+ ],
+ "needs": ["EventActivatingActorNodeIDExpression", "R15NetActorToUserIdExpression", "R15NetChangeTeamNode", "R15NetDamageableLastHitShooterExpression", "R15NetGameExpression", "R15NetSetInt", "R15NetTeamSlotToUserIdExpression", "R15NetUserExpression", "SendEventGlobalNode"]
+}

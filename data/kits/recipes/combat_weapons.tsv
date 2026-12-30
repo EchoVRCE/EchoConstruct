@@ -1,0 +1,10 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+# The weapon block: the actors dyson shares with the other three combat maps and lobby_b_combat.
+key	combat_weapons
+title	Combat weapons
+description	The combat gun pool (8 gun types x 15 slots, attached on join) and its equipment and weapon balance owner.
+source	mpl_combat_dyson
+mode	any
+root	gun-pool	shared-with:mpl_combat_combustion,mpl_combat_fission,mpl_combat_gauss,mpl_lobby_b_combat
+root	balance-owner	actor:03f1465abde345a2
+require	combat	COMBAT.WEAPONS	balance-owner	03f1465abde345a2	1	warning	This combat map has no weapons, because the settings that hold them are missing.

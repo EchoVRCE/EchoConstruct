@@ -1,0 +1,14 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	TeleportNode	260	0
+lit	2	targetpos.x	1	00000000	\0
+lit	2	targetpos.y	1	00000000	\0
+lit	2	targetpos.z	1	00000000	\0
+node	3	R15SetFrisbeeVelocityNode	520	0
+lit	3	arg1.x	1	00000000	\0
+lit	3	arg1.y	1	00000000	\0
+lit	3	arg1.z	1	00000000	\0
+link	1	0	2
+link	2	0	3
+comment	4	-20	-120	800	90	Disc reset: the trigger's enter event teleports the disc to the point (the centre by default; y is up), then sets its velocity to zero.

@@ -1,0 +1,11 @@
+hash	name	use	class	pc	quest	inputs	outputs	limits	reason
+0x15f0be4c351362d2	R15NetVarNameExpression	expression	free	yes	yes		varname:2		no value of its inputs can do harm
+0x23a7b24137e6c53e	R15NetSetSymbol	step	checked	yes	yes	actorname:2 componentname:2 instanced:4 lifetime:1 localvars:4 name:2 value:2		step=count:network	the host checks these before the step runs
+0x5d23ac8ea76ce204	R15NetSymbol	expression	free	yes	yes	instanced:4 localvars:4 componentname:2 name:2 actorname:2	value_out:2		no value of its inputs can do harm
+0x5d23ac92be67e31c	R15NetSetInt	step	checked	yes	yes	actorname:2 componentname:2 instanced:4 localvars:4 name:2 value:0		step=count:network	the host checks these before the step runs
+0x7a29e8954a6eafd6	R15NetInstancedNetVarNameExpression	expression	free	yes	yes	nvname:2	output:2		no value of its inputs can do harm
+0x7a814a0a9b21489c	R15NetInt	expression	free	yes	yes	instanced:4 localvars:4 componentname:2 name:2 actorname:2	value_out:0		no value of its inputs can do harm
+0x85ce4f2fe5b6b583	R15NetFlag	expression	free	yes	yes	instanced:4 localvars:4 componentname:2 name:2 actorname:2	value_out:4		no value of its inputs can do harm
+0x85ce4f2ff1bfb588	R15NetReal	expression	free	yes	yes	instanced:4 localvars:4 componentname:2 name:2 actorname:2	value_out:1		no value of its inputs can do harm
+0x9c83eed92e00a0de	R15NetSetReal	step	checked	yes	yes	actorname:2 componentname:2 instanced:4 localvars:4 name:2 value:1		step=count:network	the host checks these before the step runs
+0x9c83eed93a09a0d5	R15NetSetFlag	step	checked	yes	yes	actorname:2 componentname:2 instanced:4 localvars:4 name:2 value:4		step=count:network	the host checks these before the step runs

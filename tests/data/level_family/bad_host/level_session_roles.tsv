@@ -1,0 +1,5 @@
+# Must-fail fixture for level_family_tests: mpl_lobby_b_arena names host mpl_lobby_b2, which this table lacks.
+level_hash	name	role	parent_hash	loader_hash	host_hash	evidence
+3f9915d3001dc28e	r14_glb_global_mp	session	43934c379cf1e366	43934c379cf1e366	0000000000000000	loaded by the network session, NETGAME state 4 at 0x1B8C6D (P0 B); the server keeps it across matches (OVERRIDE_UNLOAD 2)
+43934c379cf1e366	r14_glb_global_root	session	0000000000000000	0000000000000000	0000000000000000	the roster root; loaded first and unloaded only at exit (SUBLEVELS 1.1 [V logs])
+6daa00a6d33d44b7	mpl_lobby_b_arena	sublevel	3f9915d3001dc28e	d09afd15b1c75c04	d09afd15b1c75c04	the lobby is a main lobby plus a sub-level per section; no spawn points in its chain (SUBLEVELS 0) [I, R-SL1x]; loader mpl_lobby_b2, not its parent global_mp: mpl_lobby_b2's CLODRegionCR names both lobby sections, and mpl_lobby_b_combat's scene repeats 975 shape keys of each combat map, on which the game stops (sshapelist.h:441), so stock never loads it with them [V corpus 48037, GLR-2a]

@@ -1,0 +1,14 @@
+# The light solver's fitted values for mpl_combat_fission_cargobay. A stock import applies them.
+# light: engine id, order among equal ids, use, kind, colour rgb, intensity, range, fade range, cone outer, cone inner,
+# spot falloff, atten exponent, offset start, baked shadow, live shadow, sun, light mask
+solved_lighting	1
+level	mpl_combat_fission_cargobay
+lights	10
+law	version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,bounce;point=RuntimeOnly,bounce;punocc_punctual=RuntimePunOcc,bounce;overrides=3:RuntimePunOcc,nobounce|5:RuntimeOnly,bounce|7:InGi,bounce;emissive=InGi,bounce;emissive_scale=2.18207502;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.0253173932,0.0251240507,0.0246785879;sun_angular_radius_deg=0.5;dirocc_occluders=None;punocc=StrongestPunctual;status=Calibrated;sky_law=Exposure;emissive_scales=16008e0595818aa7:4.2899127,13.5323429,8.82929802;source=fitted|mpl_combat_fission_cargobay
+sky	1	0.5201994	0.4836705	0.013468923
+light	92c7f6e29b5e0f6b	0	both	1	0.70423955	0.34114632	0.2180584	20553.365	15	15	63.41909	0	0	2	1.4	1	1	0	65535
+light	9be1ded036f06f25	0	both	1	0.9939209	0.6192578	0.42713624	1894.7019	25	25	79.99999	30.000006	0	2	1.3636364	0	1	0	65535
+light	cc3bdb0ccf015f8d	0	both	1	4.007381	0	2.0502884	863.59625	10	10	33	4.9999695	0	2	4.55	1	1	0	65535
+light	5ee18b351591ddb5	0	both	1	0.52216506	0.5632918	0.7348258	198.67737	15	1000	65	4.9999695	0	1	2.5	0	1	0	65535
+light	d6b3ba4a7eb52f85	0	baked	0	0.5868576	0.3924013	0.50579065	41.331493	15	15	90	360	0	1	0	1	0	0	1
+light	8fc811ae07fc32f1	0	both	2	1.0794659	0.55252314	0.49929026	20.901318	150	150	90	360	0	1	0	0	0	0	2

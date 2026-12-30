@@ -1,0 +1,230 @@
+emk2-graph 1
+var	asked_to_open	flag
+var	door_open	flag
+var	waits	int
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+lit	1	limit	0	5	\0
+node	2	Branch	220	0
+node	3	GetVariable	100	150
+nvar	3	asked_to_open
+node	4	SetVariable	440	0
+lit	4	value	4	1	\0
+nvar	4	asked_to_open
+node	5	DelayNode	1100	0
+lit	5	time	1	00000000	\0
+node	6	Branch	2180	0
+node	7	GetVariable	2060	150
+nvar	7	asked_to_open
+node	8	Branch	2400	0
+node	9	GetVariable	2280	150
+nvar	9	door_open
+node	10	SetVariable	2620	0
+lit	10	value	4	1	\0
+nvar	10	door_open
+node	11	EnableCollisionNode	2840	0
+lit	11	affectqueries	4	1	\0
+lit	11	dynamics	4	1	\0
+lit	11	enable	4	0	\0
+lit	11	model	2	5b8cc538e22ad937	\0
+lit	11	statics	4	1	\0
+node	12	EnablePlatformNode	3060	0
+lit	12	component	2	52cf6567aec114f1	\0
+lit	12	enable	4	0	\0
+lit	12	gamespace	2	ffffffffffffffff	\0
+lit	12	type	2	e2821ac0e8dc978c	\0
+node	13	EnablePlatformNode	3280	0
+lit	13	component	2	226f59e3a6111642	\0
+lit	13	enable	4	1	\0
+lit	13	gamespace	2	ffffffffffffffff	\0
+lit	13	type	2	e2821ac0e8dc978c	\0
+node	14	OnEvent	0	300
+lit	14	event	2	0000000000000000	\0
+node	15	OnEvent	0	450
+lit	15	event	2	0000000000000000	\0
+node	16	Branch	220	300
+node	17	GetVariable	100	600
+nvar	17	asked_to_open
+node	18	SetVariable	440	300
+lit	18	value	4	0	\0
+nvar	18	asked_to_open
+node	19	Branch	660	300
+node	20	GetVariable	540	450
+nvar	20	door_open
+node	21	SetVariable	880	300
+lit	21	value	4	0	\0
+nvar	21	door_open
+node	22	EnablePlatformNode	1100	300
+lit	22	component	2	226f59e3a6111642	\0
+lit	22	enable	4	0	\0
+lit	22	gamespace	2	ffffffffffffffff	\0
+lit	22	type	2	e2821ac0e8dc978c	\0
+node	23	EnablePlatformNode	1320	300
+lit	23	component	2	52cf6567aec114f1	\0
+lit	23	enable	4	1	\0
+lit	23	gamespace	2	ffffffffffffffff	\0
+lit	23	type	2	e2821ac0e8dc978c	\0
+node	24	EnableCollisionNode	1540	300
+lit	24	affectqueries	4	1	\0
+lit	24	dynamics	4	1	\0
+lit	24	enable	4	1	\0
+lit	24	model	2	5b8cc538e22ad937	\0
+lit	24	statics	4	1	\0
+node	26	GetVariable	460	150
+nvar	26	waits
+node	27	AddIntegers	680	150
+lit	27	b	0	1	\0
+node	28	SetVariable	880	0
+nvar	28	waits
+node	29	GetVariable	1120	150
+nvar	29	waits
+node	30	AddIntegers	1340	150
+lit	30	b	0	ffffffff	\0
+node	31	SetVariable	1540	0
+nvar	31	waits
+node	32	GetVariable	1560	150
+nvar	32	waits
+node	33	EqualInteger	1760	150
+lit	33	b	0	0	\0
+node	34	Branch	1960	0
+node	100	Branch	220	900
+node	101	R15NetGameExpression	100	1050
+node	102	R15NetSetFlag	440	900
+lit	102	actorname	2	ffffffffffffffff	\0
+lit	102	componentname	2	ffffffffffffffff	\0
+lit	102	instanced	4	0	\0
+lit	102	localvars	4	0	\0
+lit	102	name	7	0000000000000000	door_open
+lit	102	value	4	1	\0
+node	103	Branch	880	900
+node	104	R15NetSetFlag	1100	900
+lit	104	actorname	2	ffffffffffffffff	\0
+lit	104	componentname	2	ffffffffffffffff	\0
+lit	104	instanced	4	0	\0
+lit	104	localvars	4	0	\0
+lit	104	name	7	0000000000000000	door_open
+lit	104	value	4	0	\0
+node	110	OnStart	0	1250
+node	111	DelayNode	220	1250
+lit	111	time	1	3dcccccd	\0
+node	112	WaitUntil	440	1250
+node	113	R15NetFlag	330	1400
+lit	113	actorname	2	ffffffffffffffff	\0
+lit	113	componentname	2	ffffffffffffffff	\0
+lit	113	instanced	4	0	\0
+lit	113	localvars	4	0	\0
+lit	113	name	7	0000000000000000	door_open
+node	120	WaitUntil	440	1600
+node	121	Not	330	1750
+node	114	Branch	660	1250
+node	115	GetVariable	550	1400
+nvar	115	door_open
+node	116	SetVariable	880	1250
+lit	116	value	4	1	\0
+nvar	116	door_open
+node	117	EnableCollisionNode	1100	1250
+lit	117	affectqueries	4	1	\0
+lit	117	dynamics	4	1	\0
+lit	117	enable	4	0	\0
+lit	117	model	2	5b8cc538e22ad937	\0
+lit	117	statics	4	1	\0
+node	118	EnablePlatformNode	1320	1250
+lit	118	component	2	52cf6567aec114f1	\0
+lit	118	enable	4	0	\0
+lit	118	gamespace	2	ffffffffffffffff	\0
+lit	118	type	2	e2821ac0e8dc978c	\0
+node	119	EnablePlatformNode	1540	1250
+lit	119	component	2	226f59e3a6111642	\0
+lit	119	enable	4	1	\0
+lit	119	gamespace	2	ffffffffffffffff	\0
+lit	119	type	2	e2821ac0e8dc978c	\0
+node	123	Branch	660	1600
+node	125	SetVariable	880	1600
+lit	125	value	4	0	\0
+nvar	125	door_open
+node	126	EnablePlatformNode	1100	1600
+lit	126	component	2	226f59e3a6111642	\0
+lit	126	enable	4	0	\0
+lit	126	gamespace	2	ffffffffffffffff	\0
+lit	126	type	2	e2821ac0e8dc978c	\0
+node	127	EnablePlatformNode	1320	1600
+lit	127	component	2	52cf6567aec114f1	\0
+lit	127	enable	4	1	\0
+lit	127	gamespace	2	ffffffffffffffff	\0
+lit	127	type	2	e2821ac0e8dc978c	\0
+node	128	EnableCollisionNode	1540	1600
+lit	128	affectqueries	4	1	\0
+lit	128	dynamics	4	1	\0
+lit	128	enable	4	1	\0
+lit	128	model	2	5b8cc538e22ad937	\0
+lit	128	statics	4	1	\0
+node	129	SetVariable	1760	1250
+lit	129	value	4	1	\0
+nvar	129	asked_to_open
+node	130	SetVariable	1760	1600
+lit	130	value	4	0	\0
+nvar	130	asked_to_open
+link	1	0	2
+link	2	1	4
+link	4	0	28
+link	28	0	5
+link	5	0	31
+link	31	0	34
+link	34	0	6
+link	6	0	8
+link	8	1	10
+link	11	0	12
+link	12	0	13
+link	14	0	16
+link	15	0	16
+link	16	0	18
+link	18	0	19
+link	19	0	21
+link	10	0	100
+link	100	0	102
+link	100	1	11
+link	102	0	11
+link	21	0	103
+link	103	0	104
+link	103	1	22
+link	104	0	22
+link	110	0	111
+link	111	0	112
+link	112	0	114
+link	114	0	120
+link	114	1	116
+link	116	0	117
+link	117	0	118
+link	118	0	119
+link	119	0	129
+link	129	0	120
+link	120	0	123
+link	123	0	125
+link	123	1	111
+link	125	0	126
+link	126	0	127
+link	127	0	128
+link	128	0	130
+link	130	0	111
+link	22	0	23
+link	23	0	24
+data	101	isserver	100	condition
+data	101	isserver	103	condition
+data	113	value_out	112	condition
+data	113	value_out	121	value
+data	121	result	120	condition
+data	115	value	114	condition
+data	115	value	123	condition
+data	3	value	2	condition
+data	7	value	6	condition
+data	9	value	8	condition
+data	17	value	16	condition
+data	20	value	19	condition
+data	26	value	27	a
+data	27	result	28	value
+data	29	value	30	a
+data	30	result	31	value
+data	32	value	33	a
+data	33	result	34	condition
+comment	131	-20	780	1500	90	Players who join later: the server keeps in a shared value whether it is open. Every game reads that value when it starts and whenever it changes, and opens or closes by it. The value is named after the object, so each has its own.
+comment	25	-20	-120	3600	90	Door that waits: the stock door form (door_stock) with a wait between the event and the slide. A door closed again during the wait stays shut: closing one that never opened would make it jump to its open place first. waits counts the running waits: after a round restart only the newest wait opens the door.

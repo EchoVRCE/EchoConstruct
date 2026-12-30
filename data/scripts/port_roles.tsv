@@ -1,0 +1,12 @@
+# GOALFLASH-V3 §4.6: what a node's literal port names, by (class, port). Loaded once by script::port_role.
+# level_light: the literal is a Symbol holding the engine id of one of the level's lights (the panel and agent show its name).
+# this_level: the literal is a Symbol holding ~0, as stock writes it (shown as "this level").
+# class	port	role
+SetLevelLightColorNode	light	level_light
+SetLevelLightColorNode	level	this_level
+SetLevelLightIntensityNode	light	level_light
+SetLevelLightIntensityNode	level	this_level
+SetLevelLightAttenuationNode	light	level_light
+SetLevelLightAttenuationNode	level	this_level
+ShowLevelLightNode	light	level_light
+ShowLevelLightNode	level	this_level

@@ -1,0 +1,214 @@
+ecgraph 1
+object	1460	mpl_mode_tag/actor_7F6DED8DA0F37FE5_(2)
+graph
+emk2-graph 2
+var	it	int
+var	touched	int
+var	since	real
+var	over	flag
+node	1	OnStart	32	72
+node	2	R15NetGameExpression	262	102
+node	3	Branch	514.5	102
+node	4	R15NetGameExpression	812	132
+node	5	GreaterOrEqualInteger	1064.5	132
+lit	5	b	0	2	\0
+node	6	WaitUntil	1359.5	132
+node	7	Fork	1657	162
+node	8	GetVariable	1887	816
+nvar	8	it
+node	9	R15NetUserSlotToUserIdExpression	2077	790
+node	10	R15NetUserExpression	2387	192
+node	11	Branch	2622	192
+node	12	GetVariable	2919.5	498
+nvar	12	it
+node	13	AddIntegers	3109.5	498
+lit	13	b	0	1	\0
+node	14	BitwiseAndIntegers	3307	498
+lit	14	b	0	f	\0
+node	15	SetVariable	3564.5	498
+nvar	15	it
+node	16	DelayNode	4082	528
+lit	16	time	1	3dcccccd	\0
+node	17	GetVariable	3374.5	378
+nvar	17	it
+node	18	R15NetSetInt	3564.5	222
+lit	18	actorname	2	ffffffffffffffff	\0
+lit	18	componentname	2	ffffffffffffffff	\0
+lit	18	instanced	4	0	\0
+lit	18	localvars	4	0	\0
+lit	18	name	2	41d2d33c1d1c0e0a	tag_it
+node	19	DelayNode	4082	252
+lit	19	time	1	3dcccccd	\0
+node	20	GetVariable	4412	334
+nvar	20	over
+node	21	Branch	4602	282
+node	22	GameTime	4914.5	338
+node	23	GetVariable	4967	424
+nvar	23	since
+node	24	SubtractNumbers	5157	338
+node	25	LessNumber	5384.5	338
+lit	25	a	1	40000000	\0
+node	26	Branch	5582	338
+node	27	SetVariable	5879.5	368
+lit	27	value	0	ffffffffffffffff	\0
+nvar	27	touched
+node	28	ForLoop	6147	398
+lit	28	count	0	10	\0
+node	29	ForLoopIndex	6414.5	1440
+node	30	GetVariable	7049.5	454
+nvar	30	it
+node	31	NotEqualInteger	7344.5	428
+node	32	R15NetUserSlotToUserIdExpression	6929.5	1164
+node	33	R15NetUserExpression	7352	566
+node	34	GetVariable	6429.5	1328
+nvar	34	it
+node	35	R15NetUserSlotToUserIdExpression	6619.5	1414
+node	36	R15NetUserIdToActorExpression	6959.5	1388
+node	37	R15NetUserSlotToUserIdExpression	6619.5	1302
+node	38	R15NetUserIdToActorExpression	6959.5	1276
+node	39	DistanceExpression	7239.5	1250
+lit	39	component	2	abfe651c8d260515	\0
+lit	39	sourcejointorrefpoint	2	ffffffffffffffff	\0
+lit	39	sourcemodel	2	ffffffffffffffff	\0
+lit	39	sourcetype	0	0	\0
+lit	39	targetcomponent	2	abfe651c8d260515	\0
+lit	39	targetjointorrefpoint	2	ffffffffffffffff	\0
+lit	39	targetmodel	2	ffffffffffffffff	\0
+lit	39	targettype	0	0	\0
+lit	39	usesquaredistance	4	0	\0
+node	40	LessNumber	7587	566
+lit	40	b	1	3fc00000	\0
+node	41	And	7587	428
+node	42	And	7784.5	428
+node	43	Branch	7982	428
+node	44	SetVariable	8469.5	458
+nvar	44	touched
+node	45	GetVariable	7497	1630
+nvar	45	touched
+node	46	GreaterOrEqualInteger	7687	1630
+lit	46	b	0	0	\0
+node	47	Branch	7982	1630
+node	48	GetVariable	8279.5	1712
+nvar	48	touched
+node	49	SetVariable	8469.5	1660
+nvar	49	it
+node	50	GameTime	8737	1742
+node	51	SetVariable	8979.5	1690
+nvar	51	since
+node	52	R15NetPeerExpression	9247	1746
+node	53	R15NetSendEventNode	9439.5	1720
+lit	53	excludepeer	2	ffffffffffffffff	\0
+lit	53	name	2	dee456e9052fb8ce	\0
+lit	53	relay	4	0	\0
+node	54	DelayNode	2622	910
+lit	54	time	1	42700000	\0
+node	55	SetVariable	3564.5	940
+lit	55	value	4	1	\0
+nvar	55	over
+node	56	GetVariable	3892	1126
+nvar	56	it
+node	57	R15NetSetInt	4082	970
+lit	57	actorname	2	ffffffffffffffff	\0
+lit	57	componentname	2	ffffffffffffffff	\0
+lit	57	instanced	4	0	\0
+lit	57	localvars	4	0	\0
+lit	57	name	2	d105aee8534a28e6	tag_loser
+node	58	R15NetPeerExpression	4409.5	1026
+node	59	R15NetSendEventNode	4602	1000
+lit	59	excludepeer	2	ffffffffffffffff	\0
+lit	59	name	2	fee497b64d5e5ca2	\0
+lit	59	relay	4	0	\0
+node	60	R15NetInt	1072	2386
+lit	60	actorname	2	ffffffffffffffff	\0
+lit	60	componentname	2	ffffffffffffffff	\0
+lit	60	instanced	4	0	\0
+lit	60	localvars	4	0	\0
+lit	60	name	2	41d2d33c1d1c0e0a	tag_it
+node	61	OnStart	32	2140
+node	62	DelayNode	262	2170
+lit	62	time	1	3f000000	\0
+node	63	R15NetGameExpression	522	2200
+node	64	Branch	774.5	2200
+node	65	inttostring	1359.5	2360
+lit	65	numleadingzeros	0	0	\0
+node	66	ConcatenateText	1662	2334
+lit	66	a	6	0	IT: 
+node	67	SetText2Node	1897	2256
+lit	67	actorname	7	5b4	\0
+lit	67	componentname	2	35ec9a0128ec916f	CanvasUI
+lit	67	uiitemname	2	41d2c9281721020c	number
+link	11	1	15
+link	15	0	16
+link	16	0	11
+link	1	0	3
+link	3	0	6
+link	6	0	7
+link	7	0	11
+link	11	0	18
+link	18	0	19
+link	19	0	21
+link	21	1	26
+link	26	0	27
+link	27	0	28
+link	28	0	43
+link	43	0	44
+link	26	1	11
+link	28	1	47
+link	47	0	49
+link	49	0	51
+link	51	0	53
+link	53	0	11
+link	47	1	11
+link	7	1	54
+link	54	0	55
+link	55	0	57
+link	57	0	59
+link	61	0	62
+link	62	0	64
+link	64	1	67
+link	67	0	62
+data	2	isserver	3	condition
+data	4	numberofrealusers	5	a
+data	5	result	6	condition
+data	8	value	9	userslot
+data	9	userid	10	userid
+data	10	isplayer	11	condition
+data	12	value	13	a
+data	13	result	14	a
+data	14	result	15	value
+data	17	value	18	value
+data	20	value	21	condition
+data	22	result	24	a
+data	23	value	24	b
+data	24	result	25	b
+data	25	result	26	condition
+data	29	result	31	a
+data	30	value	31	b
+data	29	result	32	userslot
+data	32	userid	33	userid
+data	29	result	35	userslot
+data	35	userid	36	userid
+data	34	value	37	userslot
+data	37	userid	38	userid
+data	36	actor	39	actor
+data	38	actor	39	targetactor
+data	39	output	40	a
+data	31	result	41	a
+data	33	isplayer	41	b
+data	41	result	42	a
+data	40	result	42	b
+data	42	result	43	condition
+data	29	result	44	value
+data	45	value	46	a
+data	46	result	47	condition
+data	48	value	49	value
+data	50	result	51	value
+data	52	allpeers	53	peer
+data	56	value	57	value
+data	58	allpeers	59	peer
+data	63	isserver	64	condition
+data	60	value_out	65	value_in
+data	65	value_out	66	b
+data	66	result	67	text
+comment	68	0	0	9704	1964	On Start	l
+comment	69	0	2068	2176.5	1364	On Start	l

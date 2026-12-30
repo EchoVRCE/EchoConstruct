@@ -1,0 +1,11 @@
+0	name	surv_wave	mpl_mode_survival/surv_wave
+0	name	surv_over	mpl_mode_survival/surv_over
+0	name	surv_warning	mpl_mode_survival/surv_warning
+0	name	surv_won	mpl_mode_survival/surv_won
+0	zone	7dd74d471ffdd9d1	0	0	0	4
+0	join	0	0	0	0	0
+0	join	1	1	90	90	90
+10	at	0	90	90	90
+12	at	1	0	0	0
+14	at	1	90	90	90
+50	end

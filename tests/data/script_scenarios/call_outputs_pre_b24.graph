@@ -1,0 +1,28 @@
+emk2-graph 2
+node	1	OnInitialize	0	0
+node	2	CallFunction	260	0
+lit	2	count	0	7	\0
+lit	2	done	4	0	\0
+nvar	2	fn
+node	3	CallFunction	520	0
+lit	3	level	0	2	\0
+nvar	3	idle
+node	4	End	780	0
+node	20	FunctionEntry	0	300
+node	21	SetFunctionOutputFlag	260	300
+lit	21	output.fparam	0	4	\0
+lit	21	value	4	1	\0
+node	22	End	520	300
+node	30	FunctionEntry	0	600
+node	31	End	260	600
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	20	0	21
+link	21	0	22
+link	30	0	31
+func	fn	20
+param	count	int
+param	done	flag
+func	idle	30
+param	level	int

@@ -1,0 +1,143 @@
+# B1b editability triage. Type rows have an empty field; field rows
+# name one editable field. Fields the decoders could not name ([name?]) are absent until B5-B9 confirm them.
+type	rows	group	decision	packet	field	label	widget	unit	range	tooltip	source	reason
+CTransformCRWin10	24878	c	AdvancedOnly									is the Transform section already
+CFrustumCullCRWin10	4907	c	AdvancedOnly									bounds derived by the bake
+COcclusionCullCRWin10	4895	c	AdvancedOnly									bounds derived by the bake
+CBoundingSphereCRWin10	4373	b	Auto				ReadOnly					derived from the model; shown read-only
+CModelCRWin10	3636	a	Friendly	B4b								model resource picker; F2 may own it instead
+CTextureStreamingCRWin10	3636	b	Auto				ReadOnly					derived from the model; shown read-only
+CLevelAABBCRWin10	3617	b	Auto				ReadOnly					derived from the model; shown read-only
+CStaticInstanceModelCRWin10	3617	a	Friendly	B4b								model resource picker; F2 may own it instead
+CScriptCRWin10	3075	a	Friendly	S3								script graph
+CR15NetGhostLODCRWin10	2238	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CR15ButtonInteractCRWin10	2169	a	Friendly	B5								a mapper edits interaction volumes and events
+CR15ButtonInteractCRWin10					triggerminbounds	Trigger min corner	box	m	abs<=3	Volume the player's hand must enter to press	decoder	
+CR15ButtonInteractCRWin10					triggermaxbounds	Trigger max corner	box	m	abs<=3	Volume the player's hand must enter to press	decoder	
+CCanvasUICRWin10	2033	a	Friendly	U1b								UI canvas elements
+CComponentLODCRWin10	1750	a	Friendly	B7								a mapper edits detail distances and physics shape
+CTextureOverrideCRWin10	1688	a	Friendly	B6								a mapper edits sounds, textures and effects
+CSoundCRWin10	1511	a	Friendly	B6								a mapper edits sounds, textures and effects
+CSoundCRWin10					scale	Emitter scale	drag	x	0.01..100	Size of the sound emitter	decoder	
+CSoundCRWin10					position	Emitter offset	vec3	m		Emitter offset from the actor	decoder	
+CSoundCRWin10					use_transform_offset	Follow a named transform	checkbox			Follow a named transform instead	decoder	
+CAnimationCRWin10	1385	a	Friendly	B6b								a mapper picks the animation clip and speed
+CInstanceModelCRWin10	977	a	Friendly	B4b								model resource picker; F2 may own it instead
+CR15NetIdCRWin10	958	c	AdvancedOnly									runtime ids and network pooling, generated at runtime
+CR15NetRewardItemCRWin10	941	c	AdvancedOnly									reward table data, engine-managed; revisit in B9 if mappers need it
+CPhysicsCRWin10	711	a	Friendly	B7								a mapper edits detail distances and physics shape
+CPhysicsCRWin10					physics_scale	Physics scale	drag	x	0.01..100	Scales the physics shape	decoder	
+CPhysicsCRWin10					physics_resource_ref	Collision shape	resource			Collision shape resource	decoder	
+CPhysicsCRWin10					body_type_exclusion	Ignored body types	flags			Body types it ignores	decoder	
+CR15NetDebugDrawCRWin10	516	b	Auto									rare engine tuning: enable flags and simple values
+CR15NetBitFieldCRWin10	480	b	Auto									rare engine tuning: enable flags and simple values
+CR15NetGunCRWin10	480	a	Friendly	B8								gameplay values and objective markers
+CDecalCRWin10	473	a	Friendly	B6								a mapper edits sounds, textures and effects
+CDecalCRWin10					color_map	Colour map	texture			Texture for the decal's colour	decoder	
+CDecalCRWin10					normal_map	Normal map	texture			Texture for the decal's surface bumps	decoder	
+CDecalCRWin10					components_map	Components map	texture			Texture for the decal's surface properties	decoder	
+CDecalCRWin10					emissive_map	Glow map	texture			Texture for where the decal glows	decoder	
+CDecalCRWin10					opacity_map	Opacity map	texture			Texture for where the decal shows	decoder	
+CDecalCRWin10					emissive_tint_rgb	Glow colour	colour			Glow colour	decoder	
+CDecalCRWin10					emissive_intensity	Glow intensity	drag	x	0..50	How bright the glow is	decoder	
+CDecalCRWin10					opacity	Opacity	slider		0..1	How strongly the decal blends	decoder	
+CDecalCRWin10					diffuse_opacity	Colour opacity	slider		0..1	How strongly the decal's colour blends	decoder	
+CDecalCRWin10					normal_opacity	Bump opacity	slider		0..1	How strongly the decal's bumps blend	decoder	
+CDecalCRWin10					specular_opacity	Shine opacity	slider		0..1	How strongly the decal's shine blends	decoder	
+CActorRegionLODCRWin10	439	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CStaticLODRegionTargetCRWin10	423	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CR15TouchInteractCRWin10	285	a	Friendly	B5								a mapper edits interaction volumes and events
+CEventCRWin10	256	a	Friendly	B5								a mapper edits interaction volumes and events
+CPlatformCRWin10	204	a	Friendly	B8								opaque decoder: decode in B8 or defer to B9
+CActorLODCRWin10	201	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CBillboardCRWin10	160	a	Friendly	B6								a mapper edits sounds, textures and effects
+CBillboardCRWin10					up_vec	Up direction	vec3		unit	Which way is up for the sprite	decoder	
+CBillboardCRWin10					target_transform_name	Face toward	transform			Transform the sprite faces	decoder	
+CBillboardCRWin10					transform_name	Attach point	transform			Transform the sprite is attached to	decoder	
+CParticleEffectCRWin10	119	a	Friendly	B6								a mapper edits sounds, textures and effects
+CSharedCanvasUICRWin10	108	a	Friendly	U1b								UI canvas elements
+CTeamCRWin10	88	a	Friendly	B8								gameplay values and objective markers
+CR15NetTouchInteractCRWin10	86	a	Friendly	B5								a mapper edits interaction volumes and events
+CR15NetTouchInteractCRWin10					reset_on_idle_time	Reset after idle	drag	s	0..3600	Seconds untouched before it resets to idle	decoder	
+CR15UIPage2CRWin10	80	a	Friendly	B9								UI page and dialogue text
+CR15NetActorCRWin10	78	c	AdvancedOnly									runtime ids and network pooling, generated at runtime
+CListCRWin10	73	b	Auto									rare names and lists
+CR15NetPhysicsCRWin10	63	b	Auto									rare gameplay tuning
+CR15SpawnPointCRWin10	62	a	Friendly	B8								gameplay values and objective markers
+CR15SpawnPointCRWin10					max_angle	Max facing angle	drag	deg	0..360 or unconstrained	How far off facing a spawn may be	decoder	
+CR15SpawnPointCRWin10					max_angular_speed	Max turn speed	drag	deg/s	>=0 or unconstrained	How fast a spawn may turn	decoder	
+CR15SpawnPointCRWin10					sync_time	Sync time	drag	s	0..10	Seconds the spawn waits to sync	decoder	
+CR15NetAimAssistCRWin10	60	a	Friendly	B8								gameplay values and objective markers
+CR15NetDamageableCRWin10	57	a	Friendly	B8								gameplay values and objective markers
+CR15NetHoloBitCRWin10	52	b	Auto									rare engine tuning: enable flags and simple values
+CR15TeamCRWin10	47	a	Friendly	B8								gameplay values and objective markers
+CR15NetExplosionCRWin10	39	a	Friendly	B8								gameplay values and objective markers
+CR15NetBulletCRWin10	36	a	Friendly	B8								gameplay values and objective markers
+CDynamicLODRegionTargetCRWin10	34	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CR15BounceCRWin10	34	a	Friendly	B8								gameplay values and objective markers
+CR15BounceCRWin10					parallel_restitution	Bounce along the surface	slider		0..1.5	Bounce kept along the surface	decoder	
+CR15BounceCRWin10					perpendicular_restitution	Bounce off the surface	slider		0..1.5	Bounce kept off the surface	decoder	
+CR15PlatformCRWin10	34	a	Friendly	B8								opaque decoder: decode in B8 or defer to B9
+CR15SyncGrabCRWin10	34	a	Friendly	B5								a mapper edits interaction volumes and events
+CR15ParentedConstraintCRWin10	33	a	Friendly	B5								a mapper edits interaction volumes and events
+CR15NetSensorTargetCRWin10	31	b	Auto									rare engine tuning: enable flags and simple values
+CR15CollisionCRWin10	28	b	Auto									rare; collision is edited in the Collision editor
+CR15NetMagazineCRWin10	28	a	Friendly	B8								gameplay values and objective markers
+CR15NetBalanceSettingsCRWin10	25	a	Friendly	B8								gameplay values and objective markers
+CLODRegionCRWin10	24	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CR15DialoguePOICRWin10	24	a	Friendly	B9								UI page and dialogue text
+CJsonConfigCRWin10	22	b	Auto									config references as plain text
+CR15FrisbeeCRWin10	22	a	Friendly	B8								gameplay values and objective markers
+CR15DampenerCRWin10	21	a	Friendly	B8								gameplay values and objective markers
+CR15DampenerCRWin10					linear_decel	Linear slow-down	drag	1/s	>=0	Slow-down rate	decoder	
+CR15DampenerCRWin10					angular_decel	Angular slow-down	drag	1/s	>=0	Turning slow-down rate	decoder	
+CAmbientSoundCRWin10	20	a	Friendly	B6								a mapper edits sounds, textures and effects
+CBlackboardCRWin10	19	b	Auto									rare names and lists
+CR15ImpulseToHandTouchTypeCRWin10	18	b	Auto									rare gameplay tuning
+CResourceLoaderCRWin10	17	c	AdvancedOnly									engine plumbing or derived cache
+CMaterialTypeCRWin10	14	c	AdvancedOnly									engine plumbing or derived cache
+CStaticRaycastCRWin10	14	c	AdvancedOnly									engine plumbing or derived cache
+CModelSwapperCRWin10	13	a	Friendly	B4b								model resource picker; F2 may own it instead
+CInputCRWin10	12	c	AdvancedOnly									engine plumbing or derived cache
+CR15RigidAttachConstraintCRWin10	12	a	Friendly	B5								a mapper edits interaction volumes and events
+CR15UIPageCRWin10	12	a	Friendly	B9								UI page and dialogue text
+CTagCRWin10	12	b	Auto									rare names and lists
+CR15FlagBaseCRWin10	9	a	Friendly	B8								gameplay values and objective markers
+CR15FlagBaseCRWin10					team_id	Defending team	dropdown			Which team defends this goal	decoder	
+CR15FlagBaseCRWin10					respawn_box	Respawn box	box	m		Where the flag returns to	decoder	
+CR15FlagBaseCRWin10					goal_box	Goal box	box	m		Goal detection volume	decoder	
+CR15FlagBaseCRWin10					respawn_sphere	Respawn sphere	sphere	m		Where the flag returns to	decoder	
+CR15FlagBaseCRWin10					goal_sphere	Goal sphere	sphere	m		Goal detection volume	decoder	
+CR15FlagBaseCRWin10					shot_on_goal_sphere	Shot on goal sphere	sphere	m		Volume that counts a shot on goal	decoder	
+CR15FlagBaseCRWin10					score_zone_0	Score zone 1	sphere	m		Goal detection volume	decoder	
+CR15FlagBaseCRWin10					score_zone_1	Score zone 2	sphere	m		Goal detection volume	decoder	
+CR15FlagBaseCRWin10					score_zone_2	Score zone 3	sphere	m		Goal detection volume	decoder	
+CR15NetVarCRWin10	9	c	AdvancedOnly									runtime ids and network pooling, generated at runtime
+CR15NetPooledActorCRWin10	8	c	AdvancedOnly									runtime ids and network pooling, generated at runtime
+CCheckpointCRWin10	6	b	Auto									rare names and lists
+CR15FlagCRWin10	6	a	Friendly	B8								gameplay values and objective markers
+CR15FlagCRWin10					team_id	Team	dropdown			Which team owns this flag	decoder	
+CR15FlagCRWin10					homebaseactor	Home goal	actor			Goal this flag scores into	decoder	
+CR15NetPlayerModelSwapperCRWin10	6	a	Friendly	B4b								model resource picker; F2 may own it instead
+CR15NetSpectatorCameraCRWin10	6	b	Auto									rare gameplay tuning
+CCharacterAnimationCRWin10	5	a	Friendly	B6b								a mapper picks the animation clip and speed
+CComponentLODZoneCRWin10	4	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CModelLODCRWin10	4	b	Auto									LOD family distances as plain values; B7 may promote CActorLODCR and CLODRegionCR
+CR15NetAutoTargetCRWin10	4	a	Friendly	B8								gameplay values and objective markers
+CR15NetDynamicCoverCRWin10	4	b	Auto									rare engine tuning: enable flags and simple values
+CR15NetFollowPlayerCRWin10	4	b	Auto									rare gameplay tuning
+CR15NetKillTickerCRWin10	4	b	Auto									rare engine tuning: enable flags and simple values
+CR15TagCRWin10	4	b	Auto									rare names and lists
+CR15TriggerCRWin10	4	a	Friendly	B8								gameplay values and objective markers
+CR15TriggerCRWin10					trigger_threshold	Trigger threshold	slider		0..1	How strongly it must be pushed to fire	decoder	
+CSettingsUICRWin10	4	b	Auto									config references as plain text
+CPluginCRWin10	3	b	Auto									rare names and lists
+CR15PlayerNavCRWin10	3	b	Auto									rare gameplay tuning
+CR15NetFrisbeeTrailCRWin10	2	b	Auto									rare engine tuning: enable flags and simple values
+CR15NetUISettingsCRWin10	2	b	Auto									config references as plain text
+CR15UISettingsCRWin10	2	b	Auto									config references as plain text
+CSVOPathPlannerCRWin10	2	c	AdvancedOnly									engine plumbing or derived cache
+CSettingsTranslatorCRWin10	2	b	Auto									config references as plain text
+CActorJugglerCRWin10	1	b	Auto									rare names and lists
+CPositionSelectionCRWin10	1	b	Auto									rare names and lists
+CRxAICRWin10	1	b	Auto									rare names and lists

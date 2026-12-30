@@ -1,0 +1,6 @@
+# Combat sub-modes (SCRIPTING_V3 7.5, M1 census, partial). A row exists only where the data shows the sub-mode;
+# objective is not offered: echovr.exe has [game_info][is_capture_point] and [game_info][is_payload] and no
+# is_objective string. stock_maps is unmeasured: the corpus *_map_settings bodies were not read in this pass.
+submode	map_settings_keys	stock_maps	required_actors	required_components	evidence
+capture_point	capture_point|points_to_win,capture_point|time_to_capture,capture_point|capture_point_lock_time,capture_point|point_accrual_requires_claim,capture_point|unclaimed_accrual_multiplier	unmeasured		CR15NetCaptureVolumeCRWin10	exe string [game_info][is_capture_point]; keys from the stock map_settings spread (game_rules.cpp); component from mode_checklist.cpp kObjectiveTypes
+payload	payload|payload_speed_max_mps	unmeasured		CR15NetPayloadCRWin10	exe string [game_info][is_payload]; R15NETPAYLOADRESETTOSTARTNODE in the node catalogue; keys from game_rules.cpp; component from mode_checklist.cpp kObjectiveTypes

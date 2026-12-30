@@ -1,0 +1,9 @@
+method=12
+level=mpl_combat_gauss_section01b
+stock_lightmap_sha256=84e312c6e1007d3056695c2c20ac8d1fe7c1274f8329b60691c699b90ad2172e
+law_sha256=0519cefd5600ac69f229d5b56fc2c9ab964fd8f56a806ef4490e874f059fc9fb
+samples=1328478
+gather_digest=a94b9796e85adc7c5eed934607e8a41f7f64b7127af716feb585e8cd8e1b3752
+even_ev=0:+0.4497,1:+0.7746,2:+0.4664,3:+0.2785,4:+1.2003,5:+1.0571,6:-0.6575,7:-1.5782
+odd_ev=0:+0.9776,1:+0.8216,2:+0.0110,3:+0.4724,4:+1.3442,5:+1.1961,6:+0.1195,7:-0.6325
+assignment=version=1;directional=RuntimeDirOcc,bounce;secondary_directional=RuntimeOnly,bounce;spot=RuntimeOnly,nobounce;point=RuntimeOnly,nobounce;punocc_punctual=RuntimePunOcc,nobounce;overrides=;emissive=InGi,bounce;emissive_scale=2.36948085;bounces=3;ambient=ShortRangeSky;ambient_radiance=0.025709372,0.0295005143,0.030736234;sun_angular_radius_deg=0.5;dirocc_occluders=AllGeometry;punocc=StrongestPunctual;status=Approximate;fit_error_ev=1.34424496;ground_ratio=0.273997486,0.224384755,0.181264907;outside_sky_range=16;sky_law=Exposure;emissive_scales=fffffffffffffffe:0,0,0|ffffffffffffffff:4,4,4;source=derived|84e312c6e1007d3056695c2c20ac8d1fe7c1274f8329b60691c699b90ad2172e

@@ -1,0 +1,10 @@
+# GM-P3 clock_text_writes: the clock gate compares whole seconds, so 125.0, 124.75, 124.5, 124.25 show 2:05 once and
+# 124.0 shows 2:04: 2 writes. MUSTFAIL: clock_text_rawcompare.graph compares the raw real and writes 5 times.
+seconds 1.6
+value 0 R15NetReal value_out 125 in:name=0xb2996ad484f1d1e8
+value 0.4 R15NetReal value_out 124.75 in:name=0xb2996ad484f1d1e8
+value 0.65 R15NetReal value_out 124.5 in:name=0xb2996ad484f1d1e8
+value 0.9 R15NetReal value_out 124.25 in:name=0xb2996ad484f1d1e8
+value 1.15 R15NetReal value_out 124 in:name=0xb2996ad484f1d1e8
+expect 0 1.6 SETTEXT2NODE writes=2
+expect 1.2 1.6 SETTEXT2NODE text=2:04

@@ -1,0 +1,35 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	DelayNode	200	0
+lit	2	time	1	3e800000	\0
+node	3	Branch	400	0
+node	4	GreaterOrEqualInteger	300	200
+lit	4	b	0	3	\0
+node	5	R15NetInt	100	200
+lit	5	actorname	2	ffffffffffffffff	\0
+lit	5	componentname	2	ffffffffffffffff	\0
+lit	5	instanced	4	0	\0
+lit	5	localvars	4	0	\0
+lit	5	name	2	1c97052a21e09f11	\0
+node	6	SetText2Node	600	0
+lit	6	text	6	0	MESSAGE
+node	7	EnableComponentNode	900	0
+node	8	DelayNode	1100	0
+lit	8	time	1	3e800000	\0
+node	9	Branch	1300	0
+node	10	SetText2Node	1500	0
+lit	10	text	6	0	
+link	1	0	2
+link	2	0	3
+link	3	0	6
+link	3	1	2
+link	6	0	7
+data	5	value_out	4	a
+data	4	result	3	condition
+link	7	0	8
+link	8	0	9
+link	9	0	8
+link	9	1	10
+link	10	0	2
+data	4	result	9	condition
+comment	100	-20	-120	1200	90	Winner on a screen: every quarter second reads the team's score; once it reaches N, writes the message and shows the screen. Once the score is below N again, in the next match or round, it takes the message off and watches anew. Display only.

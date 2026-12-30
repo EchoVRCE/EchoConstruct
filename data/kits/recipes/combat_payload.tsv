@@ -1,0 +1,64 @@
+# Recipe for make_kits; the record grammar is in arena_match.tsv's header.
+key	combat_payload
+title	Payload
+description	The payload cart and the path of track points it rides from start to end goal in a payload match, with its progress displays, checkpoint signs, forward spawns and round logic.
+source	mpl_combat_fission
+mode	combat
+objective	payload
+requires	combat_match
+required_level_name	mpl_combat_fission
+root	payload	table:CR15NetPayloadCRWin10
+root	track-point	table:CR15TrackPointCRWin10
+# Hosts that name the payload or its track points and travel with it (RCOMBAT2 item 4).
+root	script-host	actor:49b0341d8a5017ec
+root	script-host	actor:7cb6e2a45c9edc5c
+root	script-host	actor:0a367273048bb6b1
+root	script-host	actor:ba7c215bc151f4b1
+root	script-host	actor:bf9943d1717cf9b9
+# Forward spawns (RCOMBAT3): the two spawn orbs (e5733295). Each names its landing spots (2f32ceb5cb464110/15-17,
+# 192ef6bd81a28aa8/ad-af), the checkpoint signs, its orb models and one progress room's anchor. `placed`: the orb
+# and its transform-only landing spots move with the kit, so players land around the insert point.
+root	script-host	actor:73379bb5aa1e2b5f	placed
+root	script-host	actor:d6821bc3026fc865	placed
+# The payload progress display: two off-map rooms the game renders the cart's progress from, around the anchors
+# 881154c4 and b34b8597. Each holds a progress canvas (db94b293), a cart marker model (e6ae32d4, placed from the
+# cart and the room's anchor), ten track-progress canvases (10a27372), the room's frame model (4e083825) and the
+# forward-spawn state icons (96b14a7d, each naming an orb). All of them are the payload's UI, so they travel, and
+# `placed` keeps each room rigid around its anchor.
+# room around 881154c4a57e93d4
+root	script-host	actor:3fdce13ab170b8a5	placed
+root	script-host	actor:cd251eab09ab7469	placed
+root	script-host	actor:8cb8ce40d417e75a	placed
+root	script-host	actor:fc9e64a6d87475a2	placed
+root	script-host	actor:588e37b016aacfc0	placed
+root	script-host	actor:28a89d561ac95d38	placed
+root	script-host	actor:0159aaedc49fd538	placed
+root	script-host	actor:37991e78774aeca6	placed
+root	script-host	actor:47bfb49e7b297e5e	placed
+root	script-host	actor:e3afe788b5f7c43c	placed
+root	script-host	actor:93894d6eb99456c4	placed
+root	script-host	actor:ba787ad567c2dec4	placed
+root	script-host	actor:e0b3ef2e13cf4e34	placed
+root	script-host	actor:3709015fef6b443c	placed
+root	script-host	actor:c0696cd968b008da	placed
+# room around b34b859730dabd00
+root	script-host	actor:3db109a7445433ad	placed
+root	script-host	actor:62c8d45010714671	placed
+root	script-host	actor:cc39e85c281fde9e	placed
+root	script-host	actor:bc1f42ba247c4c66	placed
+root	script-host	actor:180f11aceaa2f604	placed
+root	script-host	actor:6829bb4ae6c164fc	placed
+root	script-host	actor:41d88cf13897ecfc	placed
+root	script-host	actor:460692004b727bce	placed
+root	script-host	actor:362038e64711e936	placed
+root	script-host	actor:92306bf089cf5354	placed
+root	script-host	actor:e216c11685acc1ac	placed
+root	script-host	actor:cbe7f6ad5bfa49ac	placed
+root	script-host	actor:9a8a01f55107fea4	placed
+root	script-host	actor:922d20041e797260	placed
+root	script-host	actor:654d4d8299a23e86	placed
+root	script-host	actor:faff244a564d6ad2	placed
+# The payload's round logic only; combat_match brings the combat mode logic d15781bb, and GameOver ec45140b stays on Fission.
+script	45e8df51b7524e20	bf9943d1717cf9b9
+require	combat	PAYLOAD.CART	role	payload	1	warning	There is no cart to push yet. It is in the Library as Payload cart and track.
+require	combat	PAYLOAD.PATH	role	track-point	2	warning	The payload cart needs a track with at least two track points: a start and an end.

@@ -1,0 +1,20 @@
+# FW families (phase T): the code families the feature wave's producers added, each with its row (rule F5).
+# A top family row carries no title (F1): its codes' own sentences, which name the object, file or level, stand.
+# The .DATA. sub-families are the editor's own shipped tables failing to read, so they are titled as editor failures.
+# key<TAB>title<TAB>goto<TAB>flags
+EVIDENCE.	-	
+EVIDENCE.DATA.	Something went wrong inside the editor while reading its list of features not tested in game yet. Your map is safe. Copy the details and report it.		internal
+FILE.	-	
+FIX.	-	
+GOAL.	-	Select
+KILL.	-	Select
+LIT.	-	Graph
+MODELS.	-	
+NEEDS.	-	
+NEEDS.DATA.	Something went wrong inside the editor while reading its list of what each object needs. Your map is safe. Copy the details and report it.		internal
+OBJ.	-	Select
+TRIGGER.	-	Select
+TUBES.	-	
+TUBES.DATA.	Something went wrong inside the editor while reading its list of launch tube pieces. Your map is safe. Copy the details and report it.		internal
+VOLKIND.	-	
+VOLKIND.DATA.	Something went wrong inside the editor while reading its list of volume kinds. Your map is safe. Copy the details and report it.		internal

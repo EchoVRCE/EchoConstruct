@@ -1,0 +1,44 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	e88e2ed95f05728a	\0
+node	2	R15NetInt	100	200
+lit	2	actorname	2	ffffffffffffffff	\0
+lit	2	componentname	2	ffffffffffffffff	\0
+lit	2	instanced	4	0	\0
+lit	2	localvars	4	0	\0
+lit	2	name	2	0000000000000000	\0
+node	3	AddIntegers	300	200
+lit	3	b	0	1	\0
+node	4	R15NetSetInt	500	0
+lit	4	actorname	2	ffffffffffffffff	\0
+lit	4	componentname	2	ffffffffffffffff	\0
+lit	4	instanced	4	0	\0
+lit	4	localvars	4	0	\0
+lit	4	name	2	0000000000000000	\0
+node	5	R15NetGameExpression	100	100
+node	6	Branch	300	0
+node	7	OnEvent	0	500
+lit	7	event	2	449ef6be2f7741e2	\0
+node	8	OnEvent	0	650
+lit	8	event	2	449ef6be2f7741e2	\0
+node	9	DelayNode	200	650
+lit	9	time	1	40400000	\0
+node	10	Branch	400	500
+node	11	R15NetSetInt	600	500
+lit	11	actorname	2	ffffffffffffffff	\0
+lit	11	componentname	2	ffffffffffffffff	\0
+lit	11	instanced	4	0	\0
+lit	11	localvars	4	0	\0
+lit	11	name	2	0000000000000000	\0
+lit	11	value	0	0	\0
+link	7	0	10
+link	8	0	9
+link	9	0	10
+link	10	0	11
+link	1	0	6
+link	6	0	4
+data	2	value_out	3	a
+data	3	result	4	value
+data	5	isserver	6	condition
+data	5	isserver	10	condition
+comment	100	-20	-120	900	90	Team counter: when the event happens, the server adds the amount to the team's own networked value. A rematch or a restart of the match (nevt_game_restart_confirmed) sets it back to 0. To begin every round at 0 too, set the event above the Delay to nevt_round_over: the Delay leaves the final score up for a moment.

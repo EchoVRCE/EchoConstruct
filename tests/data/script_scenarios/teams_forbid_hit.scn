@@ -1,0 +1,4 @@
+# MUSTFAIL: a forbid row that the run does match.
+seconds 3
+value 0 R15NetTeamMatchStatExpression intval 5 in:teamid=1
+forbid 0 3 DEBUGPRINTNODE message=EMK2-TEAM1

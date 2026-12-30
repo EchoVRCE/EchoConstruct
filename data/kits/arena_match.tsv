@@ -1,0 +1,84 @@
+kit	arena_match
+title	Arena match
+description	Goals, disc, arena rules, netsettings, spawns, spectator camera and the game-state scripts of an arena match.
+source	mpl_arena_a
+objective	
+mode	arena
+gametype	echo_arena
+anchor	0	0	0	1	0.19206491	-3.4000392	0.342767	1	1	1
+balance	395706ae94979c45	keep	02b48c1b4948e0a5,12220d7a60d8f9c3
+balance	ba21571f64a5a81a	keep	d7326dc105afb472,0a08fb3274d1619b,2ba5a5812d1af21a
+balance	12220d6976c0f3c2	keep	e3830436d1d46da9,12220d7860daffd8,302043c66f60d3ec
+member	e63c45dcb6789065	keep	placed	root:goal	the blue team goal
+member	14013f5f3b370a8d	keep	placed	root:goal	the orange team goal
+member	91a4a5864d973e76	keep	placed	root:disc	the disc
+member	e3b8354d79b3d383	keep	fixed	root:netsettings	-
+member	395706ae94979c45	keep	fixed	root:rules-actor	-
+member	10aefc7855e68c55	mint	fixed	root:swap-host	-
+member	6389c689f4d0e3bb	mint	fixed	root:script-host	-
+member	83c8772cab7b700c	mint	placed	root:spawn	-
+member	51bd50a830666447	mint	placed	root:spawn	-
+member	67f544dce99e6a6a	mint	placed	root:spawn	-
+member	a4186409e435c757	mint	placed	root:spawn	-
+member	e19c72279c1fd480	mint	placed	root:spawn	-
+member	227152f291b479bd	mint	placed	root:spawn	-
+member	878d388f72ec9344	mint	placed	root:spawn	-
+member	bb1b65b02a41414c	mint	placed	root:spawn	-
+member	8d5371c4f3b94f63	mint	placed	root:spawn	-
+member	4ebe5111fe12e250	mint	placed	root:spawn	-
+member	0b3a473f8638f181	mint	placed	root:spawn	-
+member	f774656b39cd41e0	mint	placed	root:spawn	-
+member	ecb4f80c2963d0da	mint	placed	root:spawn	-
+member	4bcad9820ada18b6	mint	placed	root:spawn	-
+member	4bcad9820ada18b7	mint	placed	root:spawn	-
+member	4bcad9820ada18b4	mint	placed	root:spawn	-
+member	4bcad9820ada18b5	mint	placed	root:spawn	-
+member	4bcad9820ada18b2	mint	placed	root:spawn	-
+member	4bcad9820ada18b3	mint	placed	root:spawn	-
+member	26bed7eeba2e062c	mint	placed	root:spawn	-
+member	26bed7eeba2e062d	mint	placed	root:spawn	-
+member	26bed7eeba2e0622	mint	placed	root:spawn	-
+member	26bed7eeba2e0623	mint	placed	root:spawn	-
+member	2e25f13aef852d0c	mint	placed	root:spawn	-
+member	2e25f13aef852d0d	mint	placed	root:spawn	-
+member	be1774f4a8c66ed1	keep	placed	root:spectator-camera	-
+member	ba21571f64a5a81a	keep	fixed	root:balance-owner	-
+member	12220d6976c0f3c2	keep	fixed	root:balance-owner	-
+member	03147fd8f518e997	keep	placed	child-of	-
+alias	92532405015e7124	e63c45dcb6789065
+alias	b600c6f8480d184c	14013f5f3b370a8d
+alias	bdfd09d890bc2055	be1774f4a8c66ed1
+alias	53ddc0e28407fa17	91a4a5864d973e76
+script	38965d90ab25e230	e63c45dcb6789065	keep
+script	38965d90ab25e230	14013f5f3b370a8d	keep
+script	d7e665463dc19334	91a4a5864d973e76	keep
+script	d7e665463dc19334	91a4a5864d973e76	keep
+script	d7e665463dc19334	91a4a5864d973e76	keep
+script	ae38d37e88d14ffd	91a4a5864d973e76	keep
+script	6ea592855b374be7	91a4a5864d973e76	keep
+script	38965d90a823f03f	91a4a5864d973e76	keep
+script	d616f3edfe0ae9ee	91a4a5864d973e76	keep
+script	b9fc2696159dbd89	91a4a5864d973e76	keep
+script	b9e136910995a482	91a4a5864d973e76	keep
+script	2253330b4eeaec10	91a4a5864d973e76	keep
+script	fc4cbaae440e658c	e3b8354d79b3d383	keep
+script	c7a0b2702adf162b	395706ae94979c45	keep
+script	08317e89cc3ae611	395706ae94979c45	keep
+script	b8ef7687fce5b024	395706ae94979c45	keep
+script	75e48e0e6041f259	395706ae94979c45	keep
+script	a1991b50876efaa1	395706ae94979c45	keep
+script	5db0735a60bb1093	395706ae94979c45	keep
+script	c11303ba08ebcab3	395706ae94979c45	keep
+script	e28785a6428603f9	395706ae94979c45	keep
+script	7b4a91f0d45a06d1	395706ae94979c45	keep
+script	12220d647ad3f5d3	10aefc7855e68c55	keep
+script	b1c34d3531053305	10aefc7855e68c55	keep
+script	12220d6560c7f5d3	6389c689f4d0e3bb	keep
+script	b780bfff9e91d902	be1774f4a8c66ed1	keep
+script	5678a53ac25b5f31	be1774f4a8c66ed1	keep
+script	ed71c77ec459c26b	ba21571f64a5a81a	keep
+script	351c49438bd38225	12220d6976c0f3c2	keep
+script	d7e665463dc19334	03147fd8f518e997	keep
+drop	1df6455a4e706d30	refs-in: #212, a second disc-like actor (CR15Bounce), script 38965d90 names kit members
+drop	5bc88cf6b46fc6f4	refs-in: #669, script 92868016 names the disc
+drop	5f8497ed918c8ac5	refs-in: #670, script 92868016 names the disc

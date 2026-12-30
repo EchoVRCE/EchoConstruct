@@ -1,0 +1,7 @@
+# MUSTFAIL: score_poll.scn reading red_score instead of blue_score fires at the first poll on red's 9.
+seconds 25
+value 0 R15NetInt value_out 9 in:name=red_score
+value 10 R15NetInt value_out 1 in:name=blue_score
+value 20 R15NetInt value_out 2 in:name=blue_score
+expect 20 20.3 SENDEVENTGLOBALNODE name=nevt_force_end_round
+forbid 0 19.9 SENDEVENTGLOBALNODE

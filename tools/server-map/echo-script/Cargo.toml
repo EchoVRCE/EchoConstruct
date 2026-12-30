@@ -1,0 +1,22 @@
+[package]
+name = "echo-script"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Runs the server half of an Echo VR map's scripts: node graphs, interpreted within fixed limits."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+# The server that runs this ends on a panic, so nothing that can panic gets in.
+[lints.clippy]
+expect_used = "deny"
+indexing_slicing = "deny"
+panic = "deny"
+string_slice = "deny"
+unreachable = "deny"
+unwrap_used = "deny"

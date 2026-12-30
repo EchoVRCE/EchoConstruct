@@ -1,0 +1,69 @@
+emk2-graph 1
+node	1	OnStart	0	0
+node	2	SetOutputNode	200	0
+lit	2	actor	7	0	\0
+lit	2	component	2	ffffffffffffffff	\0
+node	3	EventSetPositionNode	400	0
+lit	3	actor	7	0	\0
+lit	3	component	2	ffffffffffffffff	\0
+node	4	R15PlatformSetIsBoosterNode	600	0
+lit	4	actor	2	ffffffffffffffff	\0
+lit	4	component	2	ffffffffffffffff	\0
+node	5	R15SocketSetPlugVisibleNode	800	0
+lit	5	actor	2	ffffffffffffffff	\0
+lit	5	component	2	ffffffffffffffff	\0
+node	6	R15OrientationConstraintSetAnglesNode	1000	0
+lit	6	actor	2	ffffffffffffffff	\0
+lit	6	component	2	ffffffffffffffff	\0
+node	7	DebugPrintReal2Node	1200	0
+lit	7	duration	1	3f800000	\0
+lit	7	loglevel	0	1	\0
+lit	7	value.y	1	3f800000	\0
+node	8	GamespaceTimeExpression	1400	200
+lit	8	gsname	2	ffffffffffffffff	\0
+node	9	CosExpression	1600	200
+lit	9	indegrees	4	1	\0
+node	10	ShapePointExpression	1800	200
+lit	10	actor	7	0	\0
+lit	10	component	2	ffffffffffffffff	\0
+lit	10	space	0	1	\0
+lit	10	shapename	2	ffffffffffffffff	\0
+node	11	R15HeldObjectHasTagExpression	2000	200
+lit	11	actor	2	ffffffffffffffff	\0
+lit	11	tagname	2	ffffffffffffffff	\0
+node	12	PointInConeExpression	2200	200
+lit	12	tippos.x	1	3f800000	\0
+lit	12	tippos.y	1	3f800000	\0
+lit	12	tippos.z	1	3f800000	\0
+lit	12	direction.x	1	3f800000	\0
+lit	12	direction.y	1	3f800000	\0
+lit	12	direction.z	1	3f800000	\0
+lit	12	direction.w	1	3f800000	\0
+lit	12	radius	1	3f800000	\0
+lit	12	length	1	3f800000	\0
+node	13	R15OrientationConstraintAnglesExpression	2400	200
+lit	13	actor	2	ffffffffffffffff	\0
+lit	13	component	2	ffffffffffffffff	\0
+node	14	R15MoverDistanceToDestExpression	2600	200
+lit	14	actor	2	ffffffffffffffff	\0
+lit	14	component	2	ffffffffffffffff	\0
+node	15	R15NetServerTimeDivExpression	2800	200
+lit	15	seconds	1	3f800000	\0
+data	8	output	9	input
+data	9	output	2	value
+data	10	point.x	3	position.x
+data	10	point.y	3	position.y
+data	10	point.z	3	position.z
+data	10	point	12	point
+data	12	output	5	arg1
+data	11	hastag	4	arg1
+data	13	output.x	6	arg1.x
+data	13	output.y	6	arg1.y
+data	13	output.z	6	arg1.z
+data	14	output	7	value.x
+link	1	0	2
+link	2	0	3
+link	3	0	4
+link	4	0	5
+link	5	0	6
+link	6	0	7

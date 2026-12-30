@@ -1,0 +1,17 @@
+# FW-PORT-B (3.13): titles for the codes the train5e, train6wc and train7e heals report. The producer's sentence, which
+# names the material, model or object, stays as the first details line.
+# key<TAB>title<TAB>goto<TAB>flags
+MAT.STALE_BASE	A game update changed the game material this material was edited from. Edit it again on the current version.	Material
+MAT.BASE.CARRIED	A game update changed the game material this material starts from; your changes were carried over to the new version.	Material
+TEX.TINT.STALE_BASE	A game update changed a texture this material tints. The editor makes the tint again when the project is open; export after its notice.	Material
+TEX.TINT.REBASED	A game update changed a texture you tinted, so the tint was made again in the same colour.	Material
+TEX.TINT.RANGE	This tint colour is not a valid colour, so the map was not tinted. Pick the colour again.	Material
+TEX.TINT.CLAMPED	A tint colour was out of range, so the nearest colour was used.	Material
+BAKE.PROBE.EMPTY	The level had no reflection points, so finishing the lighting placed some to fit the layout.
+BAKE.PROBE.TOO_MANY	The level has more reflection points than the game reads, so only the first ones are used.
+ASM.COLLISION.MESH	A model's collision had a broken triangle, so the export left that triangle out.	Select
+ASM.COLLISION.POSE	An object's collision cannot follow it to where it was moved. Put it back, or delete it, then export again.	Select
+ASM.COLLISION.SPLIT	Some collision faces were too large for the game's physics, so the export split them into smaller ones.	Select
+CB.SI.LEVEL_RUN	A pasted prop can look different here from how it looks in its own level.	Select
+UI.MODEL.NO_PLACED_ROW	No other prop in this level draws that model any more, so this prop could not be changed to it.	Content
+UI.MODEL.OWN_ROW	No other prop in this level draws that model any more, so this prop got a row of its own for it.	Inspector

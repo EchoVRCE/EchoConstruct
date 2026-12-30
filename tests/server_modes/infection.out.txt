@@ -1,0 +1,9 @@
+   5.358  inf_sick = 2
+   5.358  inf_healthy = 2
+   8.108  inf_sick = 18
+   8.108  inf_healthy = 1
+  10.108  inf_sick = 82
+  10.108  inf_healthy = 0
+  10.108  inf_over = 1
+  10.108  event inf_won
+end, fault None, dropped events 0, moves 0

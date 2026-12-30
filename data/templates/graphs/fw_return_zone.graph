@@ -1,0 +1,7 @@
+emk2-graph 1
+node	1	OnEvent	0	0
+lit	1	event	2	0000000000000000	\0
+node	2	R15TeleportPlayerNode	260	0
+lit	2	actor	2	41d2d7311b3a020c	\0
+link	1	0	2
+comment	3	-20	-120	640	90	Out of bounds return: the trigger's enter event moves the player who went in to the picked point (position x, y, z; y is up).

@@ -1,0 +1,6 @@
+# GM-P2 request_on_event (server): the event sends the picked request once.
+seconds 3
+value 0 R15NetGameExpression isserver true
+event 1 0xe88e2ed95f05728a
+forbid 0 0.99 SENDEVENTGLOBALNODE
+expect 1 1.1 SENDEVENTGLOBALNODE name=nevt_force_end_round
